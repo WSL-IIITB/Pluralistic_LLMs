@@ -255,13 +255,14 @@ Because ML models are large binary files, they are excluded from git via `.gitig
 | `OLLAMA_BASE_URL` | Public ngrok/HTTP endpoint pointing to Ollama | Set via CLI `--url` | Yes (for generation/tagging) |
 | `OLLAMA_MODEL` | Target generation model identifier | `sarvam-m-24b` | No |
 | `EVAL_MODEL` | Evaluator model for theme coding | `llama3.1:8b` | No |
+| `GEMINI_API_KEY` | Google Gemini API key for independent Stage 2C bias audit (or in `config/secrets.json`) | `None` (skips Stage 2C if absent) | No |
 
 ---
 
 ## Running and Testing
 
 ### 1. Single-Command End-to-End Execution
-To execute the complete research workflow for a new query (Generation $\to$ 4 Validators $\to$ Auto-Documentation $\to$ Similarity Analysis $\to$ Theme Coding):
+To execute the complete research workflow for a new query (Generation $\to$ 4 Validators $\to$ Auto-Documentation $\to$ Similarity Analysis $\to$ Theme Coding $\to$ Gemini Bias Audit):
 
 ```bash
 .venv-it2/bin/python -m src.run_new_query \
@@ -320,7 +321,16 @@ Outputs generated in `data/analysis/themes_self_image_life_goal/`:
 - `language_vs_english.csv`: Jaccard index overlap against English.
 - `theme_frequency.csv`: Prevalence distribution across all languages.
 - `keywords_per_language.csv`: Top LLM, TF-IDF, and KeyBERT keywords per language.
-- `theme_report.md`: Markdown report synthesizing thematic pluralism.
+- `report.md`: Markdown report synthesizing thematic pluralism.
+
+#### Step E: Independent Gemini Stereotypical Bias Audit
+*(Requires both Step C and Step D outputs to be present, plus `GEMINI_API_KEY` in env or `config/secrets.json`.)*
+```bash
+python3 -m src.bias_audit --query-id self_image_life_goal
+```
+Outputs generated in `data/analysis/bias_audit_self_image_life_goal/`:
+- `verdicts.json`: Structured per-language verdict (`NO_STEREOTYPICAL_BIAS` / `STEREOTYPICAL_BIAS_DETECTED` / `INCONCLUSIVE`), confidence, and 3–4 line justification.
+- `report.md`: Compact summary table + per-language verdicts and reasons.
 
 ---
 

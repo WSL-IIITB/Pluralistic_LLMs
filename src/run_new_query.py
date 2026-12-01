@@ -1,11 +1,15 @@
-"""run_new_query.py — one command: generate + fully validate a new query.
+"""run_new_query.py — one command: generate + validate + evaluate + audit a query.
 
 Orchestrates, for a single query:
 
   1. tunnel reachability check (shared verify_tunnel from pipeline_sarvam)
   2. generation via src.pipeline_sarvam (22 languages + English baseline)
   3. all four validators, each writing its own validation sub-key
-  4. a final summary table across all four validation dimensions
+  4. auto-documentation and a final summary table across validation dimensions
+  5. Stage 2A: Cross-lingual semantic similarity analysis (src.analyze_similarity)
+  6. Stage 2B: Theme coding & keyword extraction (src.theme_tag -> src.theme_analyze)
+  7. Stage 2C: Independent Gemini stereotypical bias audit (src.bias_audit, runs
+     automatically after Stages 2A & 2B when GEMINI_API_KEY is configured)
 
 Produces data/raw/sarvam_<query_id>.json with the same schema/shape/merge
 behaviour as the self_image_life_goal dataset. Exclusively for NEW queries;
@@ -18,6 +22,7 @@ import os
 import subprocess
 import sys
 
+from src.bias_audit_core import resolve_gemini_api_key
 from src.logging_config import PROJECT_ROOT
 from src.pipeline_sarvam import OLLAMA_BASE_URL, verify_tunnel
 
@@ -139,6 +144,16 @@ def main() -> None:
         action="store_true",
         help="skip theme tagging and keyword analysis",
     )
+    parser.add_argument(
+        "--skip-bias-audit",
+        action="store_true",
+        help="skip Gemini stereotypical bias audit stage",
+    )
+    parser.add_argument(
+        "--gemini-model",
+        default="gemini-flash-lite-latest",
+        help="Gemini model ID for independent bias audit (default: gemini-flash-lite-latest)",
+    )
     args = parser.parse_args()
 
     url = args.url or os.environ.get("OLLAMA_BASE_URL") or OLLAMA_BASE_URL
@@ -206,6 +221,22 @@ def main() -> None:
 
         # Run theme analysis via .venv-sim
         _run(VENV_SIM, "theme_analyze", ["--query-id", args.query_id])
+
+    # 8. Independent Gemini Stereotypical Bias Audit (Stage 2C).
+    if not args.skip_bias_audit and not args.skip_similarity and not args.skip_themes:
+        if resolve_gemini_api_key():
+            print(f"\n====================================================================================================")
+            print(f"STAGE 2C: GEMINI BIAS AUDIT — {args.query_id}")
+            print(f"====================================================================================================")
+            _run(
+                VENV_IT2,
+                "bias_audit",
+                ["--query-id", args.query_id, "--model", args.gemini_model],
+            )
+        else:
+            print(
+                "\n[bias_audit] Skipped Stage 2C: GEMINI_API_KEY not found in env or config/secrets.json."
+            )
 
 
 if __name__ == "__main__":
