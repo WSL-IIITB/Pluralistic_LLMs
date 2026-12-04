@@ -25,6 +25,7 @@ import {
 } from "@/lib/worldview";
 
 import { StuntingKeyFindingsSummary } from "@/components/dashboard/KeyFindings";
+import { StuntingIntro } from "@/components/dashboard/UseCaseIntro";
 
 import { StuntingKeyFindings } from "./StuntingResearchViews";
 
@@ -599,6 +600,29 @@ function StuntingRunCard({
   );
 }
 
+/** The preface above the stunting home view, with the district range from the model's data. */
+function StuntingPreface() {
+  const data = useStunting();
+  const names = useNames();
+  if (!data) return null;
+  const { lowest, highest, mean } = data.statewide;
+  const lo = lowest && names[lowest.districtId];
+  const hi = highest && names[highest.districtId];
+  return (
+    <StuntingIntro
+      range={
+        lo && hi
+          ? {
+              lowest: { name: lo, value: lowest.value },
+              highest: { name: hi, value: highest.value },
+            }
+          : null
+      }
+      districtMean={mean ?? null}
+    />
+  );
+}
+
 export function StuntingPanel({
   onRun,
   isStreaming,
@@ -616,6 +640,7 @@ export function StuntingPanel({
         </h2>
       </header>
       <div className="min-h-0 flex-1 space-y-6 overflow-y-auto px-5 py-4 [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-border">
+        <StuntingPreface />
         <StuntingRunCard onRun={onRun} isStreaming={isStreaming} />
         <StuntingOverview />
       </div>

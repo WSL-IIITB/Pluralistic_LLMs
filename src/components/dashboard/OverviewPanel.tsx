@@ -8,6 +8,7 @@
 import { useMemo } from "react";
 
 import { KeyFindings } from "@/components/dashboard/KeyFindings";
+import { DropoutIntro } from "@/components/dashboard/UseCaseIntro";
 
 import {
   CATEGORY_EMOJI,
@@ -69,6 +70,15 @@ export function OverviewPanel() {
 
   const agg = useMemo(() => (research ? aggregateResearch(research) : null), [research]);
   const regionRates = useMemo(() => regionRatesFrom(byId), [byId]);
+  const range = useMemo(() => {
+    const rated = Object.values(byId)
+      .flatMap((d) => {
+        const name = research?.[d.districtId]?.name;
+        return typeof d.dropoutRate === "number" && name ? [{ name, value: d.dropoutRate }] : [];
+      })
+      .sort((a, b) => a.value - b.value);
+    return rated.length ? { lowest: rated[0]!, highest: rated[rated.length - 1]! } : null;
+  }, [byId, research]);
 
   return (
     <div className="panel-surface @container pointer-events-auto flex min-h-0 flex-1 flex-col overflow-hidden rounded-xl">
@@ -77,10 +87,6 @@ export function OverviewPanel() {
         <h2 className="mt-1 text-[15px] font-semibold text-foreground">
           Secondary school dropouts in India
         </h2>
-        <p className="mt-1 text-[12px] leading-relaxed text-muted-foreground">
-          What media, government and NGO sources say about why students leave school across
-          Karnataka&apos;s 30 districts. Click a region or district on the map to go deeper.
-        </p>
       </header>
 
       <div className="min-h-0 flex-1 space-y-7 overflow-y-auto px-5 py-5 [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-border">
@@ -90,6 +96,8 @@ export function OverviewPanel() {
           </p>
         ) : (
           <>
+            <DropoutIntro range={range} />
+
             <KeyFindings agg={agg} research={research!} regionRates={regionRates} />
 
             <div className="grid grid-cols-2 gap-2 @xl:grid-cols-4">

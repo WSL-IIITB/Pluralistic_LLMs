@@ -1,9 +1,16 @@
 import { Moon, Sun } from "lucide-react";
 
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
 import { setTheme, useTheme } from "@/lib/theme";
 import { assetUrl, STATIC_DATA } from "@/lib/worldview/api";
 import { DASHBOARD_TABS, useExplorerStore, type DashboardTab } from "@/lib/worldview/explorer";
-import { STUDY_TOPICS } from "@/lib/worldview/stunting";
+import { STUDY_TOPICS, type StudyTopic } from "@/lib/worldview/stunting";
 
 export { DASHBOARD_TABS, type DashboardTab };
 
@@ -35,30 +42,22 @@ export function TopBar({ activeTab, onTabChange }: TopBarProps) {
       </div>
 
       <div className="flex items-center">
-        <div
-          role="radiogroup"
-          aria-label="Study topic"
-          className="mr-3 flex items-center gap-0.5 rounded-full border border-panel-border p-0.5"
-          title="Which study the data views show; personas are shared"
-        >
-          {STUDY_TOPICS.map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              role="radio"
-              aria-checked={topic === t.id}
-              onClick={() => setTopic(t.id)}
-              className={
-                "rounded-full px-3 py-1 text-[11px] font-medium transition-colors " +
-                (topic === t.id
-                  ? "bg-foreground text-background"
-                  : "text-muted-foreground hover:text-foreground")
-              }
-            >
-              {t.label}
-            </button>
-          ))}
-        </div>
+        <Select value={topic} onValueChange={(v) => setTopic(v as StudyTopic)}>
+          <SelectTrigger
+            aria-label="Study topic"
+            title="Which study the data views show; personas are shared"
+            className="mr-3 h-8 w-auto gap-1.5 rounded-full border-panel-border bg-transparent px-3.5 text-xs font-medium text-foreground shadow-none"
+          >
+            <SelectValue />
+          </SelectTrigger>
+          <SelectContent align="start">
+            {STUDY_TOPICS.map((t) => (
+              <SelectItem key={t.id} value={t.id} className="text-xs">
+                {t.label}
+              </SelectItem>
+            ))}
+          </SelectContent>
+        </Select>
         <nav aria-label="Dashboard sections" className="flex items-center gap-1">
           {DASHBOARD_TABS.filter((tab) => !(STATIC_DATA && tab === "History")).map((tab) => {
             const isActive = tab === activeTab;
