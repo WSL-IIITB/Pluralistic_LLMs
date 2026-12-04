@@ -79,13 +79,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Pluralistic India — Worldview Explorer" },
+      { title: "Pluralistic Worldview Explorer" },
       {
         name: "description",
         content:
           "A dark cartographic dashboard exploring how regions of India hold different viewpoints on shared topics.",
       },
-      { property: "og:title", content: "Pluralistic India — Worldview Explorer" },
+      { property: "og:title", content: "Pluralistic Worldview Explorer" },
       {
         property: "og:description",
         content:

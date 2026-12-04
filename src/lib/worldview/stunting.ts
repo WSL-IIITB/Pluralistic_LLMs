@@ -96,9 +96,22 @@ export function useStunting(): StuntingModel | null | undefined {
   return data;
 }
 
+/** The use cases in the top bar's dropdown, each with the UN Sustainable Development Goal it falls under. */
 export const STUDY_TOPICS = [
-  { id: "dropout", label: "Dropout", long: "Secondary-school dropout" },
-  { id: "stunting", label: "Stunting", long: "Under-5 stunting" },
+  {
+    id: "dropout",
+    label: "Secondary School Dropouts",
+    short: "Dropouts",
+    sdg: "SDG 4 · Quality Education",
+    detail: "Why students leave school in Classes 9 and 10, district by district",
+  },
+  {
+    id: "stunting",
+    label: "Children Stunting",
+    short: "Stunting",
+    sdg: "SDG 2 · Zero Hunger",
+    detail: "Why children under five are too short for their age, district by district",
+  },
 ] as const;
 export type StudyTopic = (typeof STUDY_TOPICS)[number]["id"];
 

@@ -31,7 +31,7 @@ import type { LlmProvider, ResearchMode } from "@/lib/worldview/types";
 /** Show the query card (Explore / reasoning mode / Go deeper). Off: the dashboard opens on a finished analysis. */
 const SHOW_QUERY_CONTROLS = false;
 
-const TITLE = "Pluralistic Karnataka — Worldview Explorer";
+const TITLE = "Pluralistic Worldview Explorer";
 const DESCRIPTION =
   "How Karnataka's six regions — Old Mysuru, Bayaluseeme, Karavali, Malnad, Kitturu Karnataka and Kalyana Karnataka — hold different viewpoints on shared topics, answered by a male and a female persona from each region.";
 

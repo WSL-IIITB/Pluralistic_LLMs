@@ -23,6 +23,7 @@ export function TopBar({ activeTab, onTabChange }: TopBarProps) {
   const theme = useTheme();
   const topic = useExplorerStore((s) => s.topic);
   const setTopic = useExplorerStore((s) => s.setTopic);
+  const current = STUDY_TOPICS.find((t) => t.id === topic) ?? STUDY_TOPICS[0];
   return (
     <header className="fixed inset-x-0 top-0 z-40 flex h-14 items-center justify-between border-b border-panel-border bg-background/80 px-5 backdrop-blur-xl">
       <div className="flex items-center gap-3">
@@ -33,27 +34,36 @@ export function TopBar({ activeTab, onTabChange }: TopBarProps) {
           height={24}
           className="size-6 rounded-md"
         />
-        <h1 className="text-sm font-medium tracking-tight whitespace-nowrap text-foreground">
-          Pluralistic Karnataka
+        <h1 className="max-lg:sr-only text-sm font-medium tracking-tight whitespace-nowrap text-foreground">
+          Pluralistic Worldview Explorer
         </h1>
-        <span className="label-micro hidden self-end pb-px whitespace-nowrap 2xl:inline">
-          Worldview Explorer
-        </span>
       </div>
 
       <div className="flex items-center">
         <Select value={topic} onValueChange={(v) => setTopic(v as StudyTopic)}>
           <SelectTrigger
-            aria-label="Study topic"
-            title="Which study the data views show; personas are shared"
+            aria-label="Use case"
+            title="Which use case the data views show; personas are shared"
             className="mr-3 h-8 w-auto gap-1.5 rounded-full border-panel-border bg-transparent px-3.5 text-xs font-medium text-foreground shadow-none"
           >
-            <SelectValue />
+            <span className="label-micro border-r border-panel-border pr-2 max-xl:hidden!">
+              Use case
+            </span>
+            <SelectValue>
+              <span className="hidden xl:inline">{current.label}</span>
+              <span className="xl:hidden">{current.short}</span>
+            </SelectValue>
           </SelectTrigger>
-          <SelectContent align="start">
+          <SelectContent align="start" className="w-80">
             {STUDY_TOPICS.map((t) => (
-              <SelectItem key={t.id} value={t.id} className="text-xs">
-                {t.label}
+              <SelectItem key={t.id} value={t.id} className="items-start py-2.5">
+                <span className="block text-[13px] font-medium">{t.label}</span>
+                <span className="mt-1 inline-block rounded-full bg-primary/15 px-2 py-0.5 text-[10.5px] font-medium text-primary">
+                  {t.sdg}
+                </span>
+                <span className="mt-1 block text-[11.5px] leading-snug text-muted-foreground">
+                  {t.detail}
+                </span>
               </SelectItem>
             ))}
           </SelectContent>

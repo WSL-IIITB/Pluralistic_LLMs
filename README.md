@@ -1,4 +1,4 @@
-# Pluralistic Karnataka — Worldview Explorer
+# Pluralistic Worldview Explorer
 
 A dark, cartographic dashboard that shows how Karnataka's four regions —
 **Mysuru-Bengaluru**, **North Karnataka**, **Karavali** and **Malnad** — hold different
