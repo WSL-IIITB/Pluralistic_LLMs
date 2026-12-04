@@ -43,6 +43,22 @@ def persona(persona_id: str) -> dict:
     return record
 
 
+async def _with_fallback(provider: str | None, call):
+    """Run `call(llm, provider)`. If Claude was only the default (not asked for) and it fails -- a retired
+    deployment, quota, outage -- run it once more on the self-hosted Gemma. Returns (result, provider used)."""
+    llm, resolved = _llm(provider)
+    try:
+        return await call(llm, resolved), resolved
+    except ValueError:
+        raise  # bad input, not a provider problem
+    except Exception as exc:  # noqa: BLE001
+        if provider or resolved != "azure_anthropic" or not get_settings().has_remote_gemma:
+            raise
+        print(f"[persona-library] {resolved} failed, using gemma_remote: {exc}", flush=True)
+        llm, resolved = _llm("gemma_remote")
+        return await call(llm, resolved), resolved
+
+
 class GenerateRequest(BaseModel):
     districtId: str
     gender: str
@@ -53,11 +69,18 @@ class GenerateRequest(BaseModel):
 @router.post("/generate")
 async def generate(req: GenerateRequest) -> dict:
     """A draft persona for a district -- not saved until the user saves it."""
-    llm, provider = _llm(req.provider)
     try:
-        return await lib.generate(llm, district_id=req.districtId, gender=req.gender, traits=req.traits, provider=provider)
+        result, _ = await _with_fallback(
+            req.provider,
+            lambda llm, provider: lib.generate(
+                llm, district_id=req.districtId, gender=req.gender, traits=req.traits, provider=provider
+            ),
+        )
+        return result
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except HTTPException:
+        raise
     except Exception as exc:  # noqa: BLE001
         raise HTTPException(status_code=502, detail=f"persona generation failed: {exc}") from exc
 
@@ -70,12 +93,14 @@ class RebuildCardRequest(BaseModel):
 @router.post("/card")
 async def rebuild_card(req: RebuildCardRequest) -> dict:
     """Re-distil the display card from (edited) persona text."""
-    llm, _ = _llm(req.provider)
     try:
         record = lib._clean_record(req.persona)
-        return await lib.build_card(llm, record)
+        result, _ = await _with_fallback(req.provider, lambda llm, _provider: lib.build_card(llm, record))
+        return result
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except HTTPException:
+        raise
     except Exception as exc:  # noqa: BLE001
         raise HTTPException(status_code=502, detail=f"card rebuild failed: {exc}") from exc
 
@@ -124,10 +149,16 @@ async def ask(req: AskRequest) -> dict:
         record = lib.get_persona(req.personaId or "")
         if record is None:
             raise HTTPException(status_code=404, detail="no such persona")
-    llm, provider = _llm(req.provider)
     try:
         topic = req.topic if req.topic in lib.TOPICS_EVIDENCE else "dropout"
-        result = await lib.ask(llm, record, req.question.strip(), use_evidence=req.useEvidence, topic=topic)
+        result, provider = await _with_fallback(
+            req.provider,
+            lambda llm, _provider: lib.ask(
+                llm, record, req.question.strip(), use_evidence=req.useEvidence, topic=topic
+            ),
+        )
+    except HTTPException:
+        raise
     except Exception as exc:  # noqa: BLE001
         raise HTTPException(status_code=502, detail=f"answer failed: {exc}") from exc
     result["provider"] = provider

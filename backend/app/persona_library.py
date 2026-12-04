@@ -546,6 +546,8 @@ _ASK_TASK = (
     "government could practically do about them (services, schemes, staff, facilities, timing, money). Use numbers "
     "sparingly: at most two, and only where they make a point; never list rankings or percentages for their own "
     "sake. If the data says the district does well, still say what goes wrong for the families who are left behind.\n"
+    "If no person is described to you, answer as a neutral explainer in the third person ('families', 'students'): "
+    "never say 'I', 'we' or 'our', and never pretend to live there.\n"
     "If you have been given a person to speak as, answer in the first person as that person: talk about your own "
     "household, work, neighbours and village or town as described, the problems you or people around you face that "
     "connect to this issue, and what you would want the government to do for you -- specific help, not slogans. Do "
