@@ -8,6 +8,7 @@ import { ArrowLeft, ChevronDown, ExternalLink, X } from "lucide-react";
 import { DistrictMochaProfile } from "@/components/district/DistrictMochaProfile";
 import { StuntingDistrictSheet } from "@/components/stunting/StuntingResearchViews";
 import { StuntingRegionView } from "@/components/stunting/StuntingViews";
+import { IncomeDistrictSheet, IncomeRegionView } from "@/components/income/IncomeViews";
 import { useMemo, useState } from "react";
 
 import {
@@ -801,6 +802,7 @@ export function MapDetailSheet() {
             )}
             {!districtId && <span>Persona region</span>}
             {topic === "stunting" && <span>· under-5 stunting</span>}
+            {topic === "income" && <span>· district income</span>}
           </div>
         </div>
         <button
@@ -813,7 +815,13 @@ export function MapDetailSheet() {
         </button>
       </header>
       <div className="min-h-0 flex-1 overflow-y-auto px-4 py-4 [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-border">
-        {topic === "stunting" ? (
+        {topic === "income" ? (
+          districtId ? (
+            <IncomeDistrictSheet key={districtId} districtId={districtId} />
+          ) : (
+            <IncomeRegionView regionId={rid} />
+          )
+        ) : topic === "stunting" ? (
           districtId ? (
             <StuntingDistrictSheet key={districtId} districtId={districtId} />
           ) : (

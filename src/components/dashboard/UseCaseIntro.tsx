@@ -124,3 +124,50 @@ export function StuntingIntro({
     </IntroCard>
   );
 }
+
+const rs = (v: number) => `₹${Math.round(v).toLocaleString("en-IN")}`;
+const ordinalWord = (n: number) =>
+  ["first", "second", "third", "fourth", "fifth"][n - 1] ?? `#${n}`;
+
+export function IncomeIntro({
+  karnataka,
+  india,
+  latest,
+  rank,
+  ahead,
+  top,
+  bottom,
+  surveyUrl,
+}: {
+  karnataka: number;
+  india: number;
+  latest: { year: string; karnataka: number; india: number; status: string };
+  rank: number | null;
+  ahead: string[];
+  top: { name: string; value: number; share: number };
+  bottom: { name: string; value: number };
+  surveyUrl: string;
+}) {
+  return (
+    <IntroCard
+      sources={[{ label: "Economic Survey of Karnataka 2025-26", url: surveyUrl }]}
+      note="Per capita income is a district's output divided by its population, not what a typical household earns."
+    >
+      This use case looks at how unevenly income is spread across Karnataka&apos;s districts. As a
+      whole the state is well off:{" "}
+      <b className="font-semibold text-foreground">
+        per capita income was {rs(karnataka)} in 2024–25, against {rs(india)} across India
+      </b>
+      {rank
+        ? `, ${ordinalWord(rank)} among the 14 states the Survey compares${ahead.length ? `, after ${ahead.join(" and ")}` : ""}`
+        : ""}
+      . The {latest.year} {latest.status} is {rs(latest.karnataka)}, against {rs(latest.india)}{" "}
+      nationally. Inside the state the gap is wide: {top.name} produces {rs(top.value)} per person
+      and is {top.share}% of the state economy, while {bottom.name} produces {rs(bottom.value)}: a
+      gap of {(top.value / bottom.value).toFixed(1)} times. This page ranks every district, shows
+      how the gap opened since 1970, and sets income beside NITI Aayog&apos;s district poverty
+      figures and what local news and official reports say about each district&apos;s economy. Click
+      a district on the map to go deeper.
+    </IntroCard>
+  );
+}

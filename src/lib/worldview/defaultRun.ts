@@ -22,6 +22,7 @@ export async function loadDefaultRun(
   topic: StudyTopic = "dropout",
   force = false,
 ): Promise<boolean> {
+  if (topic === "income") return false; // a data-only use case: no analysis run (the current one stays)
   const store = useWorldviewStore.getState();
   if (store.runState === "connecting" || store.runState === "streaming") return false;
   if (!force && (store.runState !== "idle" || store.queryRunId)) return false;

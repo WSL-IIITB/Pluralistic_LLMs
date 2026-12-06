@@ -11,6 +11,7 @@ import { create } from "zustand";
 
 import { apiUrl, assetUrl, STATIC_DATA } from "./api";
 import type { PersonaCard } from "./personaCards";
+import type { StudyTopic } from "./stunting";
 
 export type PersonaSource = "curated" | "generated" | "custom" | "draft";
 export type Gender = "male" | "female";
@@ -68,7 +69,7 @@ export interface AskResult {
   question: string;
   personaId: string;
   personaVersion: string;
-  evidence: { used: boolean; district: string | null; topic?: "dropout" | "stunting" };
+  evidence: { used: boolean; district: string | null; topic?: StudyTopic };
   generic: AskAnswer;
   persona: AskAnswer;
   similarity: number | null;
@@ -266,7 +267,7 @@ export function askWithAndWithout(
   persona: LibraryPersona,
   question: string,
   useEvidence: boolean,
-  topic: "dropout" | "stunting" = "dropout",
+  topic: StudyTopic = "dropout",
 ): Promise<AskResult> {
   const body =
     persona.source === "draft"

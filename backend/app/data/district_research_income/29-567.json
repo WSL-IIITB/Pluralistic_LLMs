@@ -1,0 +1,185 @@
+{
+  "districtId": "29-567",
+  "name": "Davanagere",
+  "regionId": "bayaluseeme",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Davanagere's old textile and rice-mill base has faded, leaving a rain-dependent maize-led farm economy that is repeatedly hit by drought and crop loss.",
+  "summary": "The sources that name Davanagere describe two themes. Its once-prominent cotton mills declined from the 1980s, with rice mills following, hurting industry and mill workers. Today farming, especially rain-fed maize, is exposed to rainfall failure: 2023 reports show maize crops destroyed or withered, and 2019 reports show Jagaluru farmers becoming daily wage workers. The Upper Bhadra irrigation project is cited as the hoped-for remedy but remains stalled. Evidence on current jobs and industry is thin.",
+  "reasons": [
+    {
+      "factor": "Textile mills declined",
+      "category": "industry-jobs",
+      "detail": "Davangere was known for cotton mills, but the main mill began losing money in the 1980s and rice mills followed, hurting industry and mill workers.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Rain-fed maize exposed to drought",
+      "category": "drought-irrigation",
+      "detail": "Maize and other main crops withered with delayed rain in 2023, with some farmers reporting heavy yield losses and shifting to short-duration crops.",
+      "sources": [
+        4,
+        2
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Farmers pushed into daily wages",
+      "category": "farm-dependence",
+      "detail": "In Jagaluru taluk drought left land uncultivated and borewells dry, so many farmers took up daily wage work and water had to be bought.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Upper Bhadra irrigation stalled",
+      "category": "governance-funds",
+      "detail": "The Upper Bhadra project, meant to irrigate Davanagere and neighbouring districts long hit by crop failure and migration, is described as a promise on hold over central funding.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Low-technology rice milling",
+      "category": "industry-jobs",
+      "detail": "The city's many rice mills were described as running without modern technology, reflecting a low-productivity industrial base.",
+      "sources": [
+        1
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Davanagere maize destroyed by farmers, 2023",
+      "value": "1200 acres",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Davangere city rice mills (2010)",
+      "value": "over 380",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Upper Bhadra and a promise on hold",
+      "outlet": "Deccan Herald",
+      "date": "2025-12-23",
+      "url": "https://www.deccanherald.com/opinion/editorial/upper-bhadra-and-a-promise-on-hold-3839826",
+      "takeaway": "Editorial says Upper Bhadra, vital for Davanagere and neighbours, is stalled as the Centre retreats on funding."
+    },
+    {
+      "title": "With growing intensity of dry spell, Karnataka farmers turn to less water intensive crops",
+      "outlet": "Deccan Herald",
+      "date": "2023-09-15",
+      "url": "https://www.deccanherald.com/india/karnataka/with-growing-intensity-of-dry-spell-karnataka-farmers-turn-to-non-water-intensive-crops-2687054",
+      "takeaway": "Delayed rain withered main crops in Chitradurga and Davangere districts; farmers switched to short-term crops."
+    },
+    {
+      "title": "Davanagere: Distressed farmers destroy maize crop in 1,200 acres due to scarcity of rain",
+      "outlet": "thehansindia.com",
+      "date": "2023-08-16",
+      "url": "https://thehansindia.com/karnataka/davanagere-distressed-farmers-destroy-maize-crop-in-1200-acres-due-to-scarcity-of-rain-815948",
+      "takeaway": "Davanagere farmers destroyed maize across 1200 acres as rain failed, and sought crop compensation."
+    },
+    {
+      "title": "Drought: Farmers become daily wagers due to crop loss",
+      "outlet": "Deccan Herald",
+      "date": "2019-05-15",
+      "url": "https://www.deccanherald.com/india/karnataka/drought-farmers-become-daily-wagers-due-to-crop-loss-734061.html",
+      "takeaway": "Drought in Jagaluru taluk turned many farmers into daily wage workers."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Upper Bhadra Project is designed to bring irrigation, drinking water and groundwater recharge to Davanagere and neighbouring districts, but central funding is reported withheld.",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanherald.com/content/72617/whats-spin-dgere.html",
+      "title": "What's the new spin on D'gere?",
+      "date": "2010-05-31",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://thehansindia.com/karnataka/davanagere-distressed-farmers-destroy-maize-crop-in-1200-acres-due-to-scarcity-of-rain-815948",
+      "title": "Davanagere: Distressed farmers destroy maize crop in 1,200 acres due to scarcity of rain",
+      "date": "2023-08-16",
+      "outlet": "thehansindia.com",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/india/karnataka/drought-farmers-become-daily-wagers-due-to-crop-loss-734061.html",
+      "title": "Drought: Farmers become daily wagers due to crop loss",
+      "date": "2019-05-15",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/india/karnataka/with-growing-intensity-of-dry-spell-karnataka-farmers-turn-to-non-water-intensive-crops-2687054",
+      "title": "With growing intensity of dry spell, Karnataka farmers turn to less water intensive crops",
+      "date": "2023-09-15",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/opinion/editorial/upper-bhadra-and-a-promise-on-hold-3839826",
+      "title": "Upper Bhadra and a promise on hold",
+      "date": "2025-12-23",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Reports show a decayed mill-based industry and repeated drought hits to rain-fed maize, which fits a below-average income rank. But the sources give no district income, jobs or wage figures, and the industrial evidence is old.",
+    "proof": [
+      {
+        "claim": "Cotton and rice mills declined, a severe blow to Davangere industry.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "Drought turned Jagaluru farmers into daily wage workers.",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "coverage": "thin",
+  "gaps": "No recent district data on jobs, wages, MGNREGA, migration counts or industrial investment; industry evidence is from 2010 and farm evidence from 2019 and 2023; Invest Karnataka profile was unreadable.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 5,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 14,
+    "claimsDropped": 0,
+    "quotesFound": 14,
+    "quotesMissing": 0
+  },
+  "searches": 5
+}

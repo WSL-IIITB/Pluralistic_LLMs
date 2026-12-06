@@ -36,6 +36,8 @@ const STATIC_FILES: Record<string, string> = {
   "/api/stunting": "data/niti-stunting.json",
   "/api/stunting/research": "data/stunting-research.json",
   "/api/district-mocha": "data/district-mocha.json",
+  "/api/district-income": "data/district-income.json",
+  "/api/district-income/research": "data/income-research.json",
 };
 
 /** URL to read an API resource from: the backend, or its snapshot in a static build. */

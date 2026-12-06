@@ -1,0 +1,192 @@
+{
+  "districtId": "29-555",
+  "name": "Belagavi",
+  "regionId": "kitturu-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Belagavi has a large sugar and foundry base, but drought-hit eastern taluks and thin large-industry presence leave rural incomes low.",
+  "summary": "Local reporting describes Belagavi as the state's sugar bowl with a big foundry and auto-parts MSME base, yet large industry has been limited by land and infrastructure constraints. Eastern taluks such as Athani suffer chronic drought, dried borewells and crop failure, while rural workers fall back on MGNREGS or migrate to Goa, Maharashtra and Sangli. Fresh investment MoUs signed in 2025 promise jobs, but are projections only.",
+  "reasons": [
+    {
+      "factor": "Chronic drought in Athani",
+      "category": "drought-irrigation",
+      "detail": "Athani taluka has had scanty rain for over a decade; borewells have dried up and farmers rely on cattle rearing as alternative income. Belagavi is identified as a permanently drought-hit region.",
+      "sources": [
+        4
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Repeated drought declarations",
+      "category": "farm-dependence",
+      "detail": "In the 2023 drought most taluks were declared severely drought-hit and farmers faced heavy kharif crop loss, with workers leaving villages to seek jobs.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Few large industrial units",
+      "category": "industry-jobs",
+      "detail": "Lack of land and infrastructure limited entry of large industry; the base is MSMEs in foundry and auto spare parts.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Migration for work",
+      "category": "migration",
+      "detail": "Where MGNREGS work runs out, men of Belagavi villages resume migrating to Goa and Maharashtra; drought-hit border villagers move to Sangli district for farm work.",
+      "sources": [
+        3,
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Rural wage-work dependence",
+      "category": "other",
+      "detail": "Guaranteed rural work stabilises household income in Belagavi villages, but weak payments and lack of new projects shrink the opportunity.",
+      "sources": [
+        3
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Invest Karnataka 2025 MoUs for Belagavi",
+      "value": "₹28496.25 crore from ten companies",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Projected jobs from 2025 MoUs",
+      "value": "over 12500 direct jobs",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Small and medium enterprises in district",
+      "value": "over 10000",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Drought-hit taluks, 2023",
+      "value": "13 of the 18 taluks",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Two decades of MGNREGS: Karnataka workers say progress slipping as funds Decline",
+      "outlet": "Deccan Herald",
+      "date": "2025-11-16",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Ftwo-decades-of-mgnregs-karnataka-workers-say-progress-slipping-as-funds-decline-3799593",
+      "takeaway": "MGNREGS work in Belagavi's Lingamath village has run out, and men are returning to migration for work in Goa and Maharashtra."
+    },
+    {
+      "title": "Belagavi Attracts ₹28,000 Crore Investment: 10 Companies Sign MoUs At Invest Karnataka 2025",
+      "outlet": "allaboutbelgaum.com",
+      "date": "2025-05-17",
+      "url": "https://allaboutbelgaum.com/news/belagavi-attracts-%e2%82%b928000-crore-investment-10-companies-sign-mous-at-invest-karnataka-2025",
+      "takeaway": "Ten firms signed investment MoUs for Belagavi in 2025, with officials projecting thousands of jobs."
+    },
+    {
+      "title": "Cup of miseries brims over for farmers in Karnataka's 'sugar bowl'",
+      "outlet": "Deccan Herald",
+      "date": "2023-09-25",
+      "url": "https://www.deccanherald.com/india/karnataka/cup-of-miseries-brims-over-for-farmers-in-state-s-sugar-bowl-2699258",
+      "takeaway": "Undivided Belagavi and Vijayapura farmers in the sugar bowl faced severe drought in 2023, with rain failure and faulty water and power supply."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Invest Karnataka 2025 MoUs for Belagavi cover food processing, renewable energy, aerospace and construction materials; officials promise facilitation. These are commitments, not realised investment.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "text": "Fodder banks and tanker water were opened in drought-hit Athani villages, though availability was limited.",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://allaboutbelgaum.com/news/belagavi-attracts-%e2%82%b928000-crore-investment-10-companies-sign-mous-at-invest-karnataka-2025",
+      "title": "Belagavi Attracts ₹28,000 Crore Investment: 10 Companies Sign MoUs At Invest Karnataka 2025",
+      "date": "2025-05-17",
+      "outlet": "allaboutbelgaum.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/india/karnataka/cup-of-miseries-brims-over-for-farmers-in-state-s-sugar-bowl-2699258",
+      "title": "Cup of miseries brims over for farmers in Karnataka's 'sugar bowl'",
+      "date": "2023-09-25",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Ftwo-decades-of-mgnregs-karnataka-workers-say-progress-slipping-as-funds-decline-3799593",
+      "title": "Two decades of MGNREGS: Karnataka workers say progress slipping as funds Decline",
+      "date": "2025-11-16",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://scroll.in/article/927034/with-23-of-karnataka-30-districts-declared-drought-hit-farmers-are-selling-precious-cattle",
+      "title": "With 23 of Karnataka 30 districts declared drought",
+      "date": "2019-06-17",
+      "outlet": "Scroll",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Reports explain low rural incomes through chronic drought in some taluks, migration and a lack of large industry, but none directly explain the district's per capita rank.",
+    "proof": [
+      {
+        "claim": "Drought and crop failure in Athani cut farm incomes and push villagers to migrate.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "claim": "Large-scale industry has been limited by land and infrastructure shortages.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No current district-level data on wages, unemployment or factory closures; foundry-sector employment pages could not be cited; no recent poverty-focused local reporting found.",
+  "verificationNotes": [
+    "dropped fact (figure 34604, 160774 not attributable to Belagavi): Athani rabi 2018 crop loss, hectares 34604 hectares of the 160774-hectare sown area"
+  ],
+  "verification": {
+    "pagesCited": 5,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 16,
+    "claimsDropped": 1,
+    "quotesFound": 16,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

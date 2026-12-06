@@ -1,0 +1,259 @@
+{
+  "districtId": "29-582",
+  "name": "Chikkaballapur",
+  "regionId": "bayaluseeme",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Chikkaballapur's income is held down by borewell-dependent farming, declining dairy, modest industry and young people leaving for cities; water projects are still unfinished.",
+  "summary": "Sources describe Chikkaballapur as a drought-prone, groundwater-dependent district where farmers and dairy households carry much of the local economy. Groundwater extraction is well above recharge and milk collection has fallen. Climate shifts are eroding yields, and young people are leaving for cities. Industrial development has long been described as weak, though the district was among those cleared for many industries. The Yettinahole project promises water but has been delayed.",
+  "reasons": [
+    {
+      "factor": "Over-used groundwater, borewell farming",
+      "category": "drought-irrigation",
+      "detail": "Farmers rely on borewells, many have failed, and a national assessment put the district's groundwater extraction well above recharge, threatening vegetable farming that supplies Bengaluru.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Climate stress on farms",
+      "category": "farm-dependence",
+      "detail": "A 2026 study of weather data and farmer discussions finds rain and heat patterns eroding yields and incomes, with farmers surviving on compensation, seasonal migration and loans.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Young people leaving for cities",
+      "category": "migration",
+      "detail": "The same study reports young people leaving for the cities, removing labour from farming.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Falling milk collection",
+      "category": "farm-dependence",
+      "detail": "Dairy is a main rural livelihood, but daily milk collection fell between 2018 and 2022 as farmers moved to other income activities.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Weak industrial development, few jobs",
+      "category": "industry-jobs",
+      "detail": "In 2017 residents said industrial development was not up to the mark and women lacked jobs; Invest Karnataka lists only four large industries in the district.",
+      "sources": [
+        3,
+        8
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Unfinished water supply schemes",
+      "category": "infrastructure",
+      "detail": "Water supply is the district's biggest problem, hopes rest on the Yettinahole project, and a 2026 minister said it has been limping on administrative and technical issues.",
+      "sources": [
+        3,
+        6
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Chikkaballapur groundwater extraction, 2024 report",
+      "value": "145%",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Industries cleared in three years to 2023",
+      "value": "137",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Daily milk collection, December 2022",
+      "value": "351278 liters",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "Daily milk production, April 2018",
+      "value": "470216 liters",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "Large-scale industries in district, 2025 profile",
+      "value": "4",
+      "sources": [
+        8
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Seven decades of data show this Karnataka district’s farming seasons are being rewritten",
+      "outlet": "Down To Earth",
+      "date": "2026-08-25",
+      "url": "https://www.downtoearth.org.in/climate-change/seven-decades-of-data-show-this-karnataka-citys-farming-seasons-are-being-rewritten",
+      "takeaway": "An August 2026 analysis says Chikkaballapur is getting hotter and its rain is spilling beyond the monsoon, hurting crops and livelihoods."
+    },
+    {
+      "title": "Minister Ramalinga Reddy assures to expedite Yettinahole project",
+      "outlet": "Deccan Herald",
+      "date": "2026-07-01",
+      "url": "https://www.deccanherald.com/india/karnataka/minister-ramalinga-reddy-assures-to-expedite-yettinahole-project-4059031",
+      "takeaway": "In July 2026 a minister said Yettinahole water for Chikkaballapur and other districts has been held up by technical and land issues."
+    },
+    {
+      "title": "Bengaluru stares at insipid food table as water table dips in Kolar, Chikkaballapur",
+      "outlet": "Deccan Herald",
+      "date": "2024-03-18",
+      "url": "https://deccanherald.com/amp/story/india%2Fkarnataka%2Fb-luru-stares-at-insipid-food-table-as-water-table-dips-in-kolar-cb-pur-2940726",
+      "takeaway": "A 2024 report warned that falling groundwater in Chikkaballapur and Kolar puts local farming and Bengaluru's vegetable supply at risk."
+    },
+    {
+      "title": "Milk output witnesses drastic slump in Chikkaballapura",
+      "outlet": "thehansindia.com",
+      "date": "2023-01-14",
+      "url": "https://thehansindia.com/karnataka/milk-output-witnesses-drastic-slump-in-chikkaballapura-777602",
+      "takeaway": "Milk collection in the district fell sharply from 2018 to 2022 as farmers moved away from cattle rearing."
+    },
+    {
+      "title": "10 yrs on, CB Pur yet to fully reap benefits of development",
+      "outlet": "Deccan Herald",
+      "date": "2017-08-23",
+      "url": "https://www.deccanherald.com/content/629457/10-yrs-cb-pur-yet.html",
+      "takeaway": "A 2017 look at the district's first decade found drought, weak industry and limited jobs for women."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Yettinahole project, meant to bring water to Chikkaballapur and other districts, was said in July 2026 to be limping, with land acquisition issues at three places.",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "text": "Treated Bengaluru wastewater is sent to Kolar and parts of Chikkaballapur to recharge groundwater through lakes.",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "text": "Invest Karnataka lists industrial areas and land banks in Gowribidanur, Masthenahalli and Bagepalli to attract industry.",
+      "sources": [
+        8
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://deccanherald.com/amp/story/india%2Fkarnataka%2Fb-luru-stares-at-insipid-food-table-as-water-table-dips-in-kolar-cb-pur-2940726",
+      "title": "Bengaluru stares at insipid food table as water table dips in Kolar, Chikkaballapur",
+      "date": "2024-03-18",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.downtoearth.org.in/climate-change/seven-decades-of-data-show-this-karnataka-citys-farming-seasons-are-being-rewritten",
+      "title": "Seven decades of data show this Karnataka district’s farming seasons are being rewritten",
+      "date": "2026-08-25",
+      "outlet": "Down To Earth",
+      "type": "ngo"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/content/629457/10-yrs-cb-pur-yet.html",
+      "title": "10 yrs on, CB Pur yet to fully reap benefits of development",
+      "date": "2017-08-23",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-rural-district-got-more-industries-in-last-three-years-1191278.html",
+      "title": "Bengaluru Rural district got more industries in last three years",
+      "date": "2023-02-14",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://thehansindia.com/karnataka/milk-output-witnesses-drastic-slump-in-chikkaballapura-777602",
+      "title": "Milk output witnesses drastic slump in Chikkaballapura",
+      "date": "2023-01-14",
+      "outlet": "thehansindia.com",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/india/karnataka/minister-ramalinga-reddy-assures-to-expedite-yettinahole-project-4059031",
+      "title": "Minister Ramalinga Reddy assures to expedite Yettinahole project",
+      "date": "2026-07-01",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://scroll.in/article/944539/why-domestic-wastewater-from-bengaluru-is-being-sent-to-kolar-and-chikkaballapur",
+      "title": "Why domestic wastewater from Bengaluru is being sent to Kolar and Chikkaballapur",
+      "date": "2019-11-24",
+      "outlet": "Scroll",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://www.investkarnataka.co.in/locations/chikkaballapur/",
+      "title": "Chikkaballapur",
+      "date": "2025-01-28",
+      "outlet": "investkarnataka.co.in",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Local reporting supports a below-average income: over-used groundwater, climate stress on farms, shrinking dairy output, limited industry and young people leaving. No source measures income per person or poverty, and some industries were cleared in the district.",
+    "proof": [
+      {
+        "claim": "Groundwater extraction in Chikkaballapur was assessed well above recharge, hitting borewell-dependent farming.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "Daily milk collection in the district fell from April 2018 to December 2022.",
+        "sources": [
+          5
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No readable district-level wage, unemployment, MGNREGA or poverty reporting; silk, grape and flower income and Nandi Hills tourism effects were not found in readable, district-specific pages.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 8,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 21,
+    "claimsDropped": 0,
+    "quotesFound": 21,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

@@ -1,0 +1,742 @@
+{
+ "note": "Context for the income media research. Official figures: Economic Survey of Karnataka 2025-26 (district per capita income, 2024-25) and NITI Aayog National MPI 2023 (share of people multidimensionally poor). State average Rs 3,86,156; India Rs 2,05,324.",
+ "districts": [
+  {
+   "districtId": "29-582",
+   "name": "Chikkaballapur",
+   "regionId": "bayaluseeme",
+   "searchNames": [
+    "chikkaballapur",
+    "chikballapur",
+    "chickballapur",
+    "chikkaballapura"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 252588.0,
+    "rankOf31": 18,
+    "timesStateAverage": 0.65,
+    "shareOfStateEconomyPct": 1.3,
+    "economyBySectorPct": {
+     "agriculture": 21.7,
+     "industry": 21.0,
+     "services": 57.3
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 13.41,
+     "2019-21": 3.39
+    }
+   }
+  },
+  {
+   "districtId": "29-566",
+   "name": "Chitradurga",
+   "regionId": "bayaluseeme",
+   "searchNames": [
+    "chitradurga"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 227554.0,
+    "rankOf31": 21,
+    "timesStateAverage": 0.59,
+    "shareOfStateEconomyPct": 1.6,
+    "economyBySectorPct": {
+     "agriculture": 28.2,
+     "industry": 15.7,
+     "services": 56.1
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 14.81,
+     "2019-21": 5.84
+    }
+   }
+  },
+  {
+   "districtId": "29-567",
+   "name": "Davanagere",
+   "regionId": "bayaluseeme",
+   "searchNames": [
+    "davanagere",
+    "davangere"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 242159.0,
+    "rankOf31": 20,
+    "timesStateAverage": 0.63,
+    "shareOfStateEconomyPct": 1.6,
+    "economyBySectorPct": {
+     "agriculture": 26.3,
+     "industry": 21.6,
+     "services": 52.1
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 11.46,
+     "2019-21": 5.95
+    }
+   }
+  },
+  {
+   "districtId": "29-581",
+   "name": "Kolar",
+   "regionId": "bayaluseeme",
+   "searchNames": [
+    "kolar"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 249201.0,
+    "rankOf31": 19,
+    "timesStateAverage": 0.65,
+    "shareOfStateEconomyPct": 1.6,
+    "economyBySectorPct": {
+     "agriculture": 20.4,
+     "industry": 24.0,
+     "services": 55.6
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 9.53,
+     "2019-21": 1.78
+    }
+   }
+  },
+  {
+   "districtId": "29-571",
+   "name": "Tumakuru",
+   "regionId": "bayaluseeme",
+   "searchNames": [
+    "tumakuru",
+    "tumkur"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 334980.0,
+    "rankOf31": 10,
+    "timesStateAverage": 0.87,
+    "shareOfStateEconomyPct": 3.5,
+    "economyBySectorPct": {
+     "agriculture": 16.6,
+     "industry": 30.1,
+     "services": 53.4
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 12.71,
+     "2019-21": 4.69
+    }
+   }
+  },
+  {
+   "districtId": "29-565",
+   "name": "Ballari (incl. Vijayanagara)",
+   "regionId": "kalyana-karnataka",
+   "searchNames": [
+    "ballari",
+    "bellary",
+    "vijayanagara",
+    "hosapete",
+    "hospet"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 324111.0,
+    "rankOf31": 11,
+    "timesStateAverage": 0.84,
+    "shareOfStateEconomyPct": 2.1,
+    "economyBySectorPct": {
+     "agriculture": 11.5,
+     "industry": 28.2,
+     "services": 60.3
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 22.91,
+     "2019-21": 12.22
+    },
+    "alsoOnThisMapArea": [
+     {
+      "district": "Vijayanagara",
+      "perCapitaIncome2024_25_rs": 193230.0,
+      "rankOf31": 24
+     }
+    ]
+   }
+  },
+  {
+   "districtId": "29-558",
+   "name": "Bidar",
+   "regionId": "kalyana-karnataka",
+   "searchNames": [
+    "bidar"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 185079.0,
+    "rankOf31": 26,
+    "timesStateAverage": 0.48,
+    "shareOfStateEconomyPct": 1.4,
+    "economyBySectorPct": {
+     "agriculture": 17.2,
+     "industry": 16.5,
+     "services": 66.3
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 18.99,
+     "2019-21": 11.25
+    }
+   }
+  },
+  {
+   "districtId": "29-579",
+   "name": "Kalaburagi",
+   "regionId": "kalyana-karnataka",
+   "searchNames": [
+    "kalaburagi",
+    "gulbarga",
+    "kalburgi"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 144449.0,
+    "rankOf31": 31,
+    "timesStateAverage": 0.37,
+    "shareOfStateEconomyPct": 1.7,
+    "economyBySectorPct": {
+     "agriculture": 13.1,
+     "industry": 21.8,
+     "services": 65.1
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 21.1,
+     "2019-21": 18.63
+    }
+   }
+  },
+  {
+   "districtId": "29-560",
+   "name": "Koppal",
+   "regionId": "kalyana-karnataka",
+   "searchNames": [
+    "koppal"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 181152.0,
+    "rankOf31": 28,
+    "timesStateAverage": 0.47,
+    "shareOfStateEconomyPct": 1.1,
+    "economyBySectorPct": {
+     "agriculture": 27.7,
+     "industry": 18.4,
+     "services": 53.9
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 24.31,
+     "2019-21": 18.04
+    }
+   }
+  },
+  {
+   "districtId": "29-559",
+   "name": "Raichur",
+   "regionId": "kalyana-karnataka",
+   "searchNames": [
+    "raichur"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 178888.0,
+    "rankOf31": 29,
+    "timesStateAverage": 0.46,
+    "shareOfStateEconomyPct": 1.6,
+    "economyBySectorPct": {
+     "agriculture": 20.8,
+     "industry": 18.4,
+     "services": 60.8
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 31.65,
+     "2019-21": 20.19
+    }
+   }
+  },
+  {
+   "districtId": "29-580",
+   "name": "Yadgir",
+   "regionId": "kalyana-karnataka",
+   "searchNames": [
+    "yadgir",
+    "yadagiri"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 164388.0,
+    "rankOf31": 30,
+    "timesStateAverage": 0.43,
+    "shareOfStateEconomyPct": 0.9,
+    "economyBySectorPct": {
+     "agriculture": 24.0,
+     "industry": 17.6,
+     "services": 58.4
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 41.67,
+     "2019-21": 25.38
+    }
+   }
+  },
+  {
+   "districtId": "29-575",
+   "name": "Dakshina Kannada",
+   "regionId": "karavali",
+   "searchNames": [
+    "dakshina kannada",
+    "mangaluru",
+    "mangalore",
+    "south canara"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 626279.0,
+    "rankOf31": 2,
+    "timesStateAverage": 1.62,
+    "shareOfStateEconomyPct": 5.3,
+    "economyBySectorPct": {
+     "agriculture": 6.8,
+     "industry": 37.4,
+     "services": 55.8
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 6.69,
+     "2019-21": 1.71
+    }
+   }
+  },
+  {
+   "districtId": "29-569",
+   "name": "Udupi",
+   "regionId": "karavali",
+   "searchNames": [
+    "udupi"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 600683.0,
+    "rankOf31": 3,
+    "timesStateAverage": 1.56,
+    "shareOfStateEconomyPct": 2.6,
+    "economyBySectorPct": {
+     "agriculture": 13.7,
+     "industry": 26.3,
+     "services": 60.0
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 10.32,
+     "2019-21": 4.13
+    }
+   }
+  },
+  {
+   "districtId": "29-563",
+   "name": "Uttara Kannada",
+   "regionId": "karavali",
+   "searchNames": [
+    "uttara kannada",
+    "uttar kannada",
+    "karwar",
+    "sirsi"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 295116.0,
+    "rankOf31": 15,
+    "timesStateAverage": 0.76,
+    "shareOfStateEconomyPct": 1.7,
+    "economyBySectorPct": {
+     "agriculture": 16.6,
+     "industry": 20.5,
+     "services": 62.9
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 13.21,
+     "2019-21": 4.59
+    }
+   }
+  },
+  {
+   "districtId": "29-556",
+   "name": "Bagalkote",
+   "regionId": "kitturu-karnataka",
+   "searchNames": [
+    "bagalkot",
+    "bagalkote"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 279919.0,
+    "rankOf31": 16,
+    "timesStateAverage": 0.72,
+    "shareOfStateEconomyPct": 2.3,
+    "economyBySectorPct": {
+     "agriculture": 16.2,
+     "industry": 27.7,
+     "services": 56.2
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 19.94,
+     "2019-21": 10.85
+    }
+   }
+  },
+  {
+   "districtId": "29-555",
+   "name": "Belagavi",
+   "regionId": "kitturu-karnataka",
+   "searchNames": [
+    "belagavi",
+    "belgaum"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 183217.0,
+    "rankOf31": 27,
+    "timesStateAverage": 0.47,
+    "shareOfStateEconomyPct": 3.8,
+    "economyBySectorPct": {
+     "agriculture": 19.5,
+     "industry": 22.8,
+     "services": 57.7
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 12.26,
+     "2019-21": 9.41
+    }
+   }
+  },
+  {
+   "districtId": "29-562",
+   "name": "Dharwad",
+   "regionId": "kitturu-karnataka",
+   "searchNames": [
+    "dharwad",
+    "hubballi",
+    "hubli"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 300627.0,
+    "rankOf31": 14,
+    "timesStateAverage": 0.78,
+    "shareOfStateEconomyPct": 2.4,
+    "economyBySectorPct": {
+     "agriculture": 8.1,
+     "industry": 23.5,
+     "services": 68.4
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 9.53,
+     "2019-21": 5.71
+    }
+   }
+  },
+  {
+   "districtId": "29-561",
+   "name": "Gadag",
+   "regionId": "kitturu-karnataka",
+   "searchNames": [
+    "gadag"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 224073.0,
+    "rankOf31": 22,
+    "timesStateAverage": 0.58,
+    "shareOfStateEconomyPct": 1.0,
+    "economyBySectorPct": {
+     "agriculture": 13.9,
+     "industry": 19.3,
+     "services": 66.8
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 19.5,
+     "2019-21": 15.32
+    }
+   }
+  },
+  {
+   "districtId": "29-564",
+   "name": "Haveri",
+   "regionId": "kitturu-karnataka",
+   "searchNames": [
+    "haveri"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 203257.0,
+    "rankOf31": 23,
+    "timesStateAverage": 0.53,
+    "shareOfStateEconomyPct": 1.4,
+    "economyBySectorPct": {
+     "agriculture": 18.0,
+     "industry": 17.5,
+     "services": 64.4
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 15.28,
+     "2019-21": 11.38
+    }
+   }
+  },
+  {
+   "districtId": "29-557",
+   "name": "Vijayapura",
+   "regionId": "kitturu-karnataka",
+   "searchNames": [
+    "vijayapura",
+    "bijapur"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 187429.0,
+    "rankOf31": 25,
+    "timesStateAverage": 0.49,
+    "shareOfStateEconomyPct": 1.9,
+    "economyBySectorPct": {
+     "agriculture": 28.8,
+     "industry": 19.0,
+     "services": 52.2
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 21.9,
+     "2019-21": 16.3
+    }
+   }
+  },
+  {
+   "districtId": "29-570",
+   "name": "Chikkamagaluru",
+   "regionId": "malnad",
+   "searchNames": [
+    "chikkamagaluru",
+    "chikmagalur",
+    "chikkamagalur"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 494787.0,
+    "rankOf31": 4,
+    "timesStateAverage": 1.28,
+    "shareOfStateEconomyPct": 2.1,
+    "economyBySectorPct": {
+     "agriculture": 14.7,
+     "industry": 30.5,
+     "services": 54.7
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 9.98,
+     "2019-21": 3.74
+    }
+   }
+  },
+  {
+   "districtId": "29-574",
+   "name": "Hassan",
+   "regionId": "malnad",
+   "searchNames": [
+    "hassan"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 338877.0,
+    "rankOf31": 9,
+    "timesStateAverage": 0.88,
+    "shareOfStateEconomyPct": 2.3,
+    "economyBySectorPct": {
+     "agriculture": 19.7,
+     "industry": 16.2,
+     "services": 64.1
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 6.33,
+     "2019-21": 2.43
+    }
+   }
+  },
+  {
+   "districtId": "29-576",
+   "name": "Kodagu",
+   "regionId": "malnad",
+   "searchNames": [
+    "kodagu",
+    "coorg",
+    "madikeri"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 353701.0,
+    "rankOf31": 6,
+    "timesStateAverage": 0.92,
+    "shareOfStateEconomyPct": 0.7,
+    "economyBySectorPct": {
+     "agriculture": 41.0,
+     "industry": 13.2,
+     "services": 45.8
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 8.64,
+     "2019-21": 4.67
+    }
+   }
+  },
+  {
+   "districtId": "29-568",
+   "name": "Shivamogga",
+   "regionId": "malnad",
+   "searchNames": [
+    "shivamogga",
+    "shimoga"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 389743.0,
+    "rankOf31": 5,
+    "timesStateAverage": 1.01,
+    "shareOfStateEconomyPct": 2.7,
+    "economyBySectorPct": {
+     "agriculture": 20.0,
+     "industry": 23.1,
+     "services": 56.9
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 12.64,
+     "2019-21": 3.39
+    }
+   }
+  },
+  {
+   "districtId": "29-583",
+   "name": "Bengaluru Rural",
+   "regionId": "old-mysuru",
+   "searchNames": [
+    "bengaluru rural",
+    "bangalore rural",
+    "devanahalli",
+    "doddaballapur"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 349559.0,
+    "rankOf31": 7,
+    "timesStateAverage": 0.91,
+    "shareOfStateEconomyPct": 1.5,
+    "economyBySectorPct": {
+     "agriculture": 15.5,
+     "industry": 27.6,
+     "services": 56.9
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 7.03,
+     "2019-21": 0.99
+    }
+   }
+  },
+  {
+   "districtId": "29-572",
+   "name": "Bengaluru Urban",
+   "regionId": "old-mysuru",
+   "searchNames": [
+    "bengaluru urban",
+    "bengaluru",
+    "bangalore"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 855960.0,
+    "rankOf31": 1,
+    "timesStateAverage": 2.22,
+    "shareOfStateEconomyPct": 40.4,
+    "economyBySectorPct": {
+     "agriculture": 1.5,
+     "industry": 13.9,
+     "services": 84.5
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 2.05,
+     "2019-21": 1.47
+    }
+   }
+  },
+  {
+   "districtId": "29-578",
+   "name": "Chamarajanagara",
+   "regionId": "old-mysuru",
+   "searchNames": [
+    "chamarajanagar",
+    "chamarajanagara",
+    "chamrajnagar"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 304040.0,
+    "rankOf31": 13,
+    "timesStateAverage": 0.79,
+    "shareOfStateEconomyPct": 1.2,
+    "economyBySectorPct": {
+     "agriculture": 28.7,
+     "industry": 17.9,
+     "services": 53.3
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 18.45,
+     "2019-21": 5.15
+    }
+   }
+  },
+  {
+   "districtId": "29-573",
+   "name": "Mandya",
+   "regionId": "old-mysuru",
+   "searchNames": [
+    "mandya"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 341159.0,
+    "rankOf31": 8,
+    "timesStateAverage": 0.88,
+    "shareOfStateEconomyPct": 2.3,
+    "economyBySectorPct": {
+     "agriculture": 14.7,
+     "industry": 21.9,
+     "services": 63.4
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 6.3,
+     "2019-21": 2.47
+    }
+   }
+  },
+  {
+   "districtId": "29-577",
+   "name": "Mysuru",
+   "regionId": "old-mysuru",
+   "searchNames": [
+    "mysuru",
+    "mysore"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 269333.0,
+    "rankOf31": 17,
+    "timesStateAverage": 0.7,
+    "shareOfStateEconomyPct": 3.4,
+    "economyBySectorPct": {
+     "agriculture": 16.2,
+     "industry": 16.5,
+     "services": 67.3
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 7.79,
+     "2019-21": 2.3
+    }
+   }
+  },
+  {
+   "districtId": "29-584",
+   "name": "Ramanagara",
+   "regionId": "old-mysuru",
+   "searchNames": [
+    "ramanagara",
+    "ramanagar",
+    "channapatna",
+    "kanakapura",
+    "bengaluru south district"
+   ],
+   "official": {
+    "perCapitaIncome2024_25_rs": 319088.0,
+    "rankOf31": 12,
+    "timesStateAverage": 0.83,
+    "shareOfStateEconomyPct": 1.5,
+    "economyBySectorPct": {
+     "agriculture": 17.9,
+     "industry": 29.7,
+     "services": 52.5
+    },
+    "multidimensionallyPoorPct": {
+     "2015-16": 8.73,
+     "2019-21": 0.88
+    }
+   }
+  }
+ ]
+}

@@ -59,3 +59,7 @@ dist/
 scripts/chat_eval/contexts.json
 scripts/chat_eval/results.json
 docs/stunting-research/.page_cache/
+
+# income media research: agent drafts (contain verbatim quotes) and page cache
+docs/income-research/candidates/
+docs/income-research/.page_cache/

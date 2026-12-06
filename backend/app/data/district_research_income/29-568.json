@@ -1,0 +1,257 @@
+{
+  "districtId": "29-568",
+  "name": "Shivamogga",
+  "regionId": "malnad",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Shivamogga's income rests on areca plantations and a Bhadravathi steel town, but disease, weak insurance and the steel plant's closure drive leave both under strain.",
+  "summary": "Local reporting points to two pillars: areca-nut plantations in the Malnad belt and the Bhadravathi steel plant (VISL). Both are under pressure. Areca farmers face yellow leaf and leaf spot disease, heavy rain and faulty crop insurance, while VISL has been slated for closure, putting thousands of families at risk. Efforts to diversify, an IT park, an airport and a revival plan for VISL, have had mixed results. The sources do not explain the district's relatively high official income rank directly.",
+  "reasons": [
+    {
+      "factor": "Areca disease and heavy rain",
+      "category": "farm-dependence",
+      "detail": "Areca farmers, mainly in the Shivamogga region, report massive yield losses from yellow leaf and leaf spot diseases, made worse by continuous heavy rain since May 2025.",
+      "sources": [
+        1,
+        7
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Faulty weather-based crop insurance",
+      "category": "governance-funds",
+      "detail": "Many rain gauges in the district do not work and backup stations lie far away, so farmers were denied compensation for Kharif 2024-25 losses.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Steel plant closure at Bhadravathi",
+      "category": "industry-jobs",
+      "detail": "The century-old VISL steel plant was slated for closure; its MP said about 10000 families depend on it, so its decline hits local industry jobs.",
+      "sources": [
+        3,
+        5
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Weak IT and services pull",
+      "category": "services-it",
+      "detail": "The IT park built in Shivamogga drew a lukewarm response from software firms; only part of its space was let, mostly to BPO companies.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Small-town industrial base",
+      "category": "industry-jobs",
+      "detail": "A minister argued industry must come up in district headquarters and taluks, not only Bengaluru, to give local employment and keep youths from leaving.",
+      "sources": [
+        8
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "VISL permanent employees (2023)",
+      "value": "about 280",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "VISL contract labourers (2023)",
+      "value": "1340",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Families dependent on VISL (2023)",
+      "value": "10000",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Shivamogga airport passengers, 2025",
+      "value": "1.10 lakh",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "label": "Areca leaf spot area, Malnad region, coast, Shivamogga",
+      "value": "nearly 90000 hectares",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "label": "Shivamogga IT park cost (2015)",
+      "value": "Rs 12.73-crore",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Lower yields, ‘carcinogenic’ tag & high insurance premium—Karnataka Arecanut farmers are struggling",
+      "outlet": "theprint.in",
+      "date": "2026-01-29",
+      "url": "https://theprint.in/india/lower-yields-carcinogenic-tag-high-insurance-premium-karnataka-arecanut-farmers-are-struggling/2839745",
+      "takeaway": "Arecanut growers across Karnataka, including Shivamogga, struggle with disease, insurance and image problems (January 2026)."
+    },
+    {
+      "title": "Shivamogga MP BY Raghavendra urges Centre to provide relief to areca nut farmers in Karnataka",
+      "outlet": "Deccan Herald",
+      "date": "2025-12-04",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fshivamogga-mp-by-raghavendra-urges-centre-to-provide-relief-to-areca-nut-farmers-in-karnataka-3820059",
+      "takeaway": "Shivamogga MP asks the Centre for a relief package for areca growers hit by leaf diseases and heavy rain (December 2025)."
+    },
+    {
+      "title": "Rs 4,000 crore DPR to revive Bhadravati steel plant ready, says H D Kumaraswamy",
+      "outlet": "Deccan Herald",
+      "date": "2025-12-01",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Frs-4000-crore-dpr-to-revive-bhadravati-steel-plant-ready-says-h-d-kumaraswamy-3815366",
+      "takeaway": "Union minister says a revival plan for the Bhadravati steel plant is ready, promising SAIL investment (December 2025)."
+    },
+    {
+      "title": "Steps to start night flight operations Shivamogga airport in next 4 months: KSIIDC chairman Nanjayanamath",
+      "outlet": "Deccan Herald",
+      "date": "2025-10-08",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fsteps-to-start-night-flight-operations-shivamogga-airport-in-next-4-months-ksiidc-chairman-nanjayanamath-3756747",
+      "takeaway": "Shivamogga airport to get night flights; passenger numbers have grown each year (October 2025)."
+    },
+    {
+      "title": "VISL employees, families worried as India's first alloy steel plant faces closure",
+      "outlet": "The South First",
+      "date": "2023-01-24",
+      "url": "https://thesouthfirst.com/karnataka/visl-employees-families-worried-as-indias-first-alloy-steel-plant-faces-closure/",
+      "takeaway": "VISL employees and families worry as the century-old alloy steel plant faces closure (January 2023)."
+    }
+  ],
+  "responses": [
+    {
+      "text": "SAIL to invest in reviving the VISL Bhadravati plant, aimed at railway and defence demand, per the Union steel minister.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "text": "Keonics and the district chamber of commerce are courting insurance and banking firms for the Shivamogga IT park after IT firms stayed away.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "text": "KSIIDC plans night flight operations at Shivamogga airport and has completed tenders for night-landing works.",
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fshivamogga-mp-by-raghavendra-urges-centre-to-provide-relief-to-areca-nut-farmers-in-karnataka-3820059",
+      "title": "Shivamogga MP BY Raghavendra urges Centre to provide relief to areca nut farmers in Karnataka",
+      "date": "2025-12-04",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/state/snubbed-by-software-firms-shivamogga-it-park-to-woo-insurance-banking-cos-439990.html",
+      "title": "Snubbed by software firms, Shivamogga IT park to woo insurance, banking cos",
+      "date": "2015-02-02",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/india/karnataka/shivamogga-mp-urges-sail-to-stop-closure-of-visl-bhadravathi-plant-1227517.html",
+      "title": "Shivamogga MP urges SAIL to stop closure of VISL Bhadravathi plant",
+      "date": "2023-06-13",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Frs-4000-crore-dpr-to-revive-bhadravati-steel-plant-ready-says-h-d-kumaraswamy-3815366",
+      "title": "Rs 4,000 crore DPR to revive Bhadravati steel plant ready, says H D Kumaraswamy",
+      "date": "2025-12-01",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://thesouthfirst.com/karnataka/visl-employees-families-worried-as-indias-first-alloy-steel-plant-faces-closure/",
+      "title": "VISL employees, families worried as India's first alloy steel plant faces closure",
+      "date": "2023-01-24",
+      "outlet": "The South First",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fsteps-to-start-night-flight-operations-shivamogga-airport-in-next-4-months-ksiidc-chairman-nanjayanamath-3756747",
+      "title": "Steps to start night flight operations Shivamogga airport in next 4 months: KSIIDC chairman Nanjayanamath",
+      "date": "2025-10-08",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://theprint.in/india/lower-yields-carcinogenic-tag-high-insurance-premium-karnataka-arecanut-farmers-are-struggling/2839745",
+      "title": "Lower yields, ‘carcinogenic’ tag & high insurance premium—Karnataka Arecanut farmers are struggling",
+      "date": "2026-01-29",
+      "outlet": "theprint.in",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://www.deccanherald.com/india/karnataka/industrial-sector-must-become-more-2031020",
+      "title": "Industrial sector must become more active: Kagodu",
+      "date": "2017-10-30",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources show a mixed base of plantations and a steel town, with an unrealised IT park. They describe stress in both pillars but do not explain the district's high income rank.",
+    "proof": [
+      {
+        "claim": "Dependence on the Bhadravathi steel plant, with thousands of families tied to it, shows industry matters to local livelihoods.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "claim": "Areca farming in the Shivamogga region is hit by disease and rain, a risk to the farm-based income.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No recent MGNREGA, wage, unemployment or migration figures for Shivamogga found in readable pages; no explanation of why income ranks fifth of 31.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 8,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 21,
+    "claimsDropped": 0,
+    "quotesFound": 21,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

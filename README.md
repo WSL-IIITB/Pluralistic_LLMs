@@ -92,6 +92,25 @@ A man and a woman for every district, kept independent of the dropout study
 the persona — and shows how far they differ. Generating, saving and asking need the backend; the
 static site shows the library read-only (`public/data/persona-library.json`).
 
+## District income gap (use case)
+
+The third use case, beside dropout and stunting, uses official data only:
+
+- **Economic Survey of Karnataka 2025-26** (Directorate of Economics and Statistics): district GDDP, NDDP and per
+  capita income for 2024-25 (Appendix 1.6, Tables 1.8-1.9), district per capita income since 1960-61 (Appendix 1.7),
+  and the 14-state comparison (Table 1.7).
+- **National Multidimensional Poverty Index: A Progress Review 2023** (NITI Aayog): each district's share of people in
+  multidimensional poverty, 2015-16 and 2019-21.
+
+`scripts/import_district_income.py <survey.pdf> <mpi.pdf>` (needs `pypdf`) parses both PDFs, cross-checks the tables
+against each other and writes `backend/app/data/district_income/karnataka.json` (served at `/api/district-income`,
+snapshot in `public/data/district-income.json`). Vijayanagara shares Ballari's map area, so it is listed under Ballari
+and the area also gets a combined figure. Media research per district (economy, jobs, poverty, migration) was gathered by research agents following
+`docs/income-research/BRIEF.md` and kept only where `scripts/verify_income_research.py` could re-fetch every cited page
+and find each figure on it next to the district's name (`backend/app/data/district_research_income/`, served at
+`/api/district-income/research`). Persona answers use the figures and this research as evidence. There is no analysis
+run or chat coverage for this use case yet.
+
 ## District profiles (outside context)
 
 Every district sheet, in both topics, has a **Profile** tab with that district's background from

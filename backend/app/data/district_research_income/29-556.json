@@ -1,0 +1,220 @@
+{
+  "districtId": "29-556",
+  "name": "Bagalkote",
+  "regionId": "kitturu-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Bagalkote's economy leans on sugarcane and the struggling Ilkal weaving trade, with droughts and floods repeatedly hitting farm incomes.",
+  "summary": "Local sources describe a district tied to sugarcane (14 sugar factories) and to the Ilkal saree weaving cluster, where weavers are shifting from handloom to powerloom amid marketing and credit problems. Crops depend on Ghataprabha and Malaprabha water, so drought in 2023 and floods in 2024 caused heavy losses. New industrial projects, including a Rs 2000 crore Nirani Sugars plant, are announced but not yet delivered.",
+  "reasons": [
+    {
+      "factor": "Sugarcane-dependent farm economy",
+      "category": "farm-dependence",
+      "detail": "Sugar factories anchor the district's farm economy, so cane price disputes can idle harvesting, transport workers and incomes, as in the 2025 crushing delay in Mudhol, Jamkhandi and Bilagi.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Drought and river-water shortfall",
+      "category": "drought-irrigation",
+      "detail": "All taluks were drought-hit in 2023; with rains short, Ghataprabha and Malaprabha ran low and sugarcane, tur, chilli and sunflower suffered.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Recurring Ghataprabha floods",
+      "category": "infrastructure",
+      "detail": "Floods in 2024 hit hundreds of villages, damaged crops and displaced families; residents say encroachment and flooding remain unresolved annual problems.",
+      "sources": [
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Ilkal weaving trade squeezed",
+      "category": "industry-jobs",
+      "detail": "Weavers cite higher production cost, low returns, limited subsidised loans and seasonal demand; many have shifted from handloom to powerloom.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Seasonal saree demand",
+      "category": "services-it",
+      "detail": "Per a weavers' representative, demand for Ilkal sarees clusters around festival and wedding seasons, leaving little business the rest of the year.",
+      "sources": [
+        1
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Sugar factories in the district, 2025",
+      "value": "14 sugar factories",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Rainfall deficit in 2023 drought",
+      "value": "34%",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Flood-affected villages, 2024",
+      "value": "over 203 villages",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Farm crop area damaged by 2024 floods",
+      "value": "15455 hectares of agriculture",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Planned Nirani PLA plant investment",
+      "value": "Rs 2000 crore",
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Sugarcane crushing begins, farmers breathe sigh of relief",
+      "outlet": "Deccan Herald",
+      "date": "2025-11-15",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fsugarcane-crushing-begins-farmers-breathe-sigh-of-relief-3799556",
+      "takeaway": "Cane crushing in Bagalkot's sugar factories started late in 2025 after price protests, leaving farmers and transport workers idle."
+    },
+    {
+      "title": "Karnataka floods: Over 6,000 families displaced in Belagavi, Bagalkot; Upset citizens demand permanent solution",
+      "outlet": "The South First",
+      "date": "2024-08-06",
+      "url": "https://thesouthfirst.com/news/karnataka-floods-over-6000-families-displaced-in-belagavi-bagalkot-upset-villagers-seek-permanent-solution-for-encroachment",
+      "takeaway": "Floods in 2024 swamped villages along the Ghataprabha in Bagalkot, damaging crops and displacing families."
+    },
+    {
+      "title": "Cup of miseries brims over for farmers in Karnataka's 'sugar bowl'",
+      "outlet": "Deccan Herald",
+      "date": "2023-09-25",
+      "url": "https://www.deccanherald.com/india/karnataka/cup-of-miseries-brims-over-for-farmers-in-state-s-sugar-bowl-2699258",
+      "takeaway": "Drought in 2023 cut Ghataprabha and Malaprabha flows and hurt Bagalkot's sugarcane and pulse crops."
+    },
+    {
+      "title": "Ilkal saree weavers' woes fall on deaf ears as AAP and Independent enter the fray in Karnataka",
+      "outlet": "theprint.in",
+      "date": "2023-05-03",
+      "url": "https://theprint.in/india/ilkal-saree-weavers-woes-fall-on-deaf-ears-as-aap-and-independent-enter-the-fray-in-karnataka/1552661/",
+      "takeaway": "Ilkal weavers' concerns on loans, costs and marketing were raised in the 2023 election, as handloom gives way to powerloom."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Nirani Sugars agreed with the state to build a polylactic acid plant in Bagalkot; the company expects 600 to 800 direct jobs and operations in 3-5 years.",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "text": "The state single-window committee cleared new industry and investment projects in March 2026 across 13 districts including Bagalkot.",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://theprint.in/india/ilkal-saree-weavers-woes-fall-on-deaf-ears-as-aap-and-independent-enter-the-fray-in-karnataka/1552661/",
+      "title": "Ilkal saree weavers' woes fall on deaf ears as AAP and Independent enter the fray in Karnataka",
+      "date": "2023-05-03",
+      "outlet": "theprint.in",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fsugarcane-crushing-begins-farmers-breathe-sigh-of-relief-3799556",
+      "title": "Sugarcane crushing begins, farmers breathe sigh of relief",
+      "date": "2025-11-15",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/india/karnataka/cup-of-miseries-brims-over-for-farmers-in-state-s-sugar-bowl-2699258",
+      "title": "Cup of miseries brims over for farmers in Karnataka's 'sugar bowl'",
+      "date": "2023-09-25",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://thesouthfirst.com/news/karnataka-floods-over-6000-families-displaced-in-belagavi-bagalkot-upset-villagers-seek-permanent-solution-for-encroachment",
+      "title": "Karnataka floods: Over 6,000 families displaced in Belagavi, Bagalkot; Upset citizens demand permanent solution",
+      "date": "2024-08-06",
+      "outlet": "The South First",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/india/karnataka/karnataka-government-nod-for-industrial-investments-of-rs-4824-crore-3932163",
+      "title": "Karnataka government nod for industrial investments of Rs 4,824 crore",
+      "date": "2026-03-15",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.devdiscourse.com/article/business/3262341-nirani-sugars-launches-eco-friendly-manufacturing-hub-in-bagalkot",
+      "title": "Nirani Sugars Launches Eco-Friendly Manufacturing Hub in Bagalkot",
+      "date": "2025-02-12",
+      "outlet": "devdiscourse.com",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Reports show a district reliant on sugarcane, with drought and flood shocks and a weakening weaving trade, which fits a below-average income; none ties these directly to the district's income rank.",
+    "proof": [
+      {
+        "claim": "Drought and flooding in successive years damaged crops across the district.",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "claim": "Weavers in the Ilkal cluster are moving from handloom to powerloom amid credit and market difficulties.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No recent district-level data on unemployment, wages or migration counts; no pages on Upper Krishna Project rehabilitation or industrial estates that could be cited with figures.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 6,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 18,
+    "claimsDropped": 0,
+    "quotesFound": 18,
+    "quotesMissing": 0
+  },
+  "searches": 5
+}

@@ -1,0 +1,271 @@
+{
+  "districtId": "29-571",
+  "name": "Tumakuru",
+  "regionId": "bayaluseeme",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Tumakuru pairs a drought-prone, rain-fed farm base with a fast-building Bengaluru-fringe industrial belt at Vasanthanarasapura, much of it still projected rather than delivered.",
+  "summary": "Local reporting describes a district whose farmers face repeated drought and crop failure, especially in Pavagada and Gubbi, with distress migration to cities and Andhra Pradesh. Alongside this, the Vasanthanarasapura industrial area on the Bengaluru-Mumbai highway is being scaled up through a corridor township, a machine tool park and a planned integrated township. Job and investment figures are mostly official projections, so the sources explain the farm-side drag better than the industrial lift.",
+  "reasons": [
+    {
+      "factor": "Drought-prone arid taluks",
+      "category": "drought-irrigation",
+      "detail": "Pavagada has been declared drought-hit repeatedly, and the wider district's taluks are described as arid and drought-prone, keeping dryland farm incomes low.",
+      "sources": [
+        8,
+        9
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Crop failure and water scarcity",
+      "category": "farm-dependence",
+      "detail": "Rain-fed crops such as ragi and pulses wither when rains fail; Gubbi farmers faced debts and falling water tables, and coconut, ragi and vegetable growers lost heavily in the 2026 deficit.",
+      "sources": [
+        2,
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Distress migration for labour",
+      "category": "migration",
+      "detail": "Pavagada farmers, even landowners, have gone to Andhra Pradesh for low-paid work, and Gubbi farmers were reported likely to move to big cities.",
+      "sources": [
+        3,
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Bengaluru-fringe industrial belt",
+      "category": "industry-jobs",
+      "detail": "Vasanthanarasapura on the Bengaluru-Mumbai highway is a corridor node with a machine tool park and a large township, pulling manufacturing toward the district.",
+      "sources": [
+        5,
+        7
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Thin infrastructure for workers",
+      "category": "infrastructure",
+      "detail": "The existing industrial area lacked food, accommodation, fire safety and security, so workers lived in nearby villages, limiting the benefit of the factories.",
+      "sources": [
+        6
+      ],
+      "evidence": "thin"
+    },
+    {
+      "factor": "Solar park lease income",
+      "category": "other",
+      "detail": "Pavagada farmers leased land to a solar park for 28 years at a fixed annual rate, giving landowners a steady but modest income.",
+      "sources": [
+        8
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Pavagada drought declarations, last 60 years",
+      "value": "54 times",
+      "sources": [
+        8
+      ]
+    },
+    {
+      "label": "Tumakuru Industrial Township area (NICDC)",
+      "value": "8484 acres",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "Tumakuru township employment potential",
+      "value": "88500 jobs",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "Tumakuru node investment projected (2018)",
+      "value": "about Rs 50000 crore",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "label": "Machine tool park plots, Vasanthanarasapura (2021)",
+      "value": "158",
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "BJP's Vijayendra demands Rs 10,000 cr relief package for drought",
+      "outlet": "theprint.in",
+      "date": "2026-08-04",
+      "url": "https://theprint.in/india/bjps-vijayendra-demands-rs-10000-cr-relief-package-for-drought-hit-farmers-in-ktaka/3005194/",
+      "takeaway": "BJP leader demands all 10 Tumakuru taluks be declared drought-hit as rainfall deficit hits coconut, ragi and vegetable growers."
+    },
+    {
+      "title": "500-acre township to come up near Tumakuru: B S Suresha",
+      "outlet": "Deccan Herald",
+      "date": "2024-06-13",
+      "url": "https://www.deccanherald.com/india/karnataka/500-acre-township-to-come-up-near-tumakuru-b-s-suresha-3064305",
+      "takeaway": "State directs work on a 500-acre integrated township near Vasanthanarasapura Industrial Area in Tumakuru."
+    },
+    {
+      "title": "India’s first machine tool park ready for investors in Karnataka",
+      "outlet": "Deccan Herald",
+      "date": "2021-02-28",
+      "url": "https://www.deccanherald.com/business/india-s-first-machine-tool-park-ready-for-investors-in-karnataka-956526.html",
+      "takeaway": "India's first integrated machine tool park, at Vasanthanarasapura in Tumakuru, declared ready for investors."
+    },
+    {
+      "title": "50 years of severe drought in Pavagada, where even landlords work as labourers",
+      "outlet": "newsable.asianetnews.com",
+      "date": "2017-09-04",
+      "url": "https://newsable.asianetnews.com/karnataka/50-years-of-severe-drought-in-pavagada-where-even-landlords-go-to-coolie",
+      "takeaway": "Pavagada's long drought pushes even landowners into labour work in Andhra Pradesh."
+    },
+    {
+      "title": "Karnataka: Penniless landlords in hapless Gubbi taluk of Tumakuru | Karnataka: Penniless landlords in hapless Gubbi taluk of Tumakuru",
+      "outlet": "deccanchronicle.com",
+      "date": "2016-09-26",
+      "url": "https://deccanchronicle.com/nation/current-affairs/260916/karnataka-penniless-landlords-in-hapless-gubbi-taluk-of-tumakuru.html",
+      "takeaway": "Gubbi taluk farmers in debt and facing failed crops; Tumakuru farmers may migrate to cities."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Tumakuru Industrial Township under the Chennai-Bengaluru Industrial Corridor; foundation stone laid 6 February 2023, in three phases.",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "text": "Budget 2024-25 announced integrated townships including one at Vasanthanarasapura (Tumakuru); the minister ordered preparatory work on a 500-acre site.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "text": "Machine tool park set up as a state-central special purpose vehicle with serviced plots ready for occupation.",
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanherald.com/india/karnataka/500-acre-township-to-come-up-near-tumakuru-b-s-suresha-3064305",
+      "title": "500-acre township to come up near Tumakuru: B S Suresha",
+      "date": "2024-06-13",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://theprint.in/india/bjps-vijayendra-demands-rs-10000-cr-relief-package-for-drought-hit-farmers-in-ktaka/3005194/",
+      "title": "BJP's Vijayendra demands Rs 10,000 cr relief package for drought",
+      "date": "2026-08-04",
+      "outlet": "theprint.in",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://deccanchronicle.com/nation/current-affairs/260916/karnataka-penniless-landlords-in-hapless-gubbi-taluk-of-tumakuru.html",
+      "title": "Karnataka: Penniless landlords in hapless Gubbi taluk of Tumakuru | Karnataka: Penniless landlords in hapless Gubbi taluk of Tumakuru",
+      "date": "2016-09-26",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://newsable.asianetnews.com/karnataka/50-years-of-severe-drought-in-pavagada-where-even-landlords-go-to-coolie",
+      "title": "50 years of severe drought in Pavagada, where even landlords work as labourers",
+      "date": "2017-09-04",
+      "outlet": "newsable.asianetnews.com",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://nicdc.in/projects/4-projects-nearing-completion/tumakuru-industrial-area-karnataka",
+      "title": "Tumakuru Industrial Area Karnataka",
+      "date": "2025-08-05",
+      "outlet": "nicdc.in",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/india/karnataka/vasanthanarasapur-be-part-b-679511.html",
+      "title": "Vasanthanarasapur to be part of B’luru",
+      "date": "2018-07-06",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://www.deccanherald.com/business/india-s-first-machine-tool-park-ready-for-investors-in-karnataka-956526.html",
+      "title": "India’s first machine tool park ready for investors in Karnataka",
+      "date": "2021-02-28",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://scroll.in/article/1017437/in-karnatakas-pavagada-villagers-who-gave-their-land-for-solar-energy-continue-to-face-power-cuts",
+      "title": "In Karnataka’s Pavagada, villagers who gave their land for solar energy continue to face power cuts",
+      "date": "2022-02-18",
+      "outlet": "Scroll",
+      "type": "news"
+    },
+    {
+      "id": 9,
+      "url": "https://www.thenewsminute.com/karnataka/towards-uncertain-future-why-farmers-are-unhappy-karnataka-s-big-bet-solar-93992",
+      "title": "Towards an uncertain future: Why farmers are unhappy with Karnataka’s big bet on solar",
+      "date": "2019-01-01",
+      "outlet": "thenewsminute.com",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources explain the farm drag (drought, crop failure, migration in Pavagada and Gubbi) and show industrial build-up at Vasanthanarasapura, but give no district income data or evidence that the new industry has yet lifted per-person income.",
+    "proof": [
+      {
+        "claim": "Pavagada taluk has been repeatedly declared drought-hit, keeping farm incomes modest.",
+        "sources": [
+          8
+        ]
+      },
+      {
+        "claim": "Tumakuru is being developed as an industrial node with large projected investment and jobs.",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No district-level figures on unemployment, MGNREGA demand, wages or actual jobs created in the industrial area; migration evidence is dated (2016-2017) and industrial figures are mostly projections.",
+  "verificationNotes": [
+    "dropped fact (figure 13000 not attributable to Tumakuru): Pavagada solar park leased land 13000 acres"
+  ],
+  "verification": {
+    "pagesCited": 9,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 21,
+    "claimsDropped": 1,
+    "quotesFound": 21,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

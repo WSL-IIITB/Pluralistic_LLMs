@@ -1,0 +1,250 @@
+{
+  "districtId": "29-572",
+  "name": "Bengaluru Urban",
+  "regionId": "old-mysuru",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Bengaluru Urban's income lead rests on concentrated IT, finance and global capability centres, built on decades of public investment in education and infrastructure.",
+  "summary": "Sources describe Bengaluru Urban as the state's growth engine. High-value services such as IT, finance and start-ups are overwhelmingly concentrated in the capital region, helped by decades of public investment in education, research and infrastructure. More than 1000 global capability centres have chosen Bengaluru, and the city draws migrants from poorer districts such as Kalaburagi. The gains are uneven: daily-wage migrants work in informal labour stands, and 2026 reports flag tech layoffs and rising costs.",
+  "reasons": [
+    {
+      "factor": "High-value services concentrated in Bengaluru",
+      "category": "services-it",
+      "detail": "Deccan Herald says IT, finance, professional services and start-ups are overwhelmingly concentrated in the capital region, while northern and interior districts rely on agriculture, informal work and low-value manufacturing.",
+      "sources": [
+        3
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Global capability centres and tech hub",
+      "category": "services-it",
+      "detail": "The Chief Minister said more than 1000 global capability centres have chosen Bengaluru as their base, and a 2026 report finds the city dominates senior AI job postings.",
+      "sources": [
+        5,
+        6
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Decades of public investment in education",
+      "category": "education-skills",
+      "detail": "Bengaluru's tech and services lead is traced to long public investment in higher education, research and urban infrastructure, which created a skilled labour base that attracted private capital.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Industry concentration and infrastructure",
+      "category": "infrastructure",
+      "detail": "The state Economic Survey, as reported by ThePrint, puts the gap with other districts down to major industries and developed infrastructure being concentrated in Bengaluru Urban.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "In-migration from poorer districts",
+      "category": "migration",
+      "detail": "Migrants are about half of Bengaluru's population and many daily-wage construction workers come from Kalyana Karnataka districts, so the city's income also rests on low-paid informal labour.",
+      "sources": [
+        4
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Bengaluru Urban population, 2023 report",
+      "value": "approximately 96 lakh",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Bengaluru Urban economic activity, 2021-22",
+      "value": "Rs 7 lakh crore",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Bengaluru share of India's senior AI GCC postings, 2026",
+      "value": "44%",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "Migrants in Bengaluru city's population, 2022",
+      "value": "about 50%",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Statewide: Karnataka global capability centres, 2026",
+      "value": "1088",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "Visa job cuts at Bengaluru centre, 2026",
+      "value": "some 500 roles",
+      "sources": [
+        8
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk",
+      "outlet": "businesstoday.in",
+      "date": "2026-12-04",
+      "url": "https://www.businesstoday.in/technology/news/story/tech-layoffs-in-india-in-2026-ai-push-and-restructuring-have-put-over-18000-jobs-at-risk-571087-2026-12-03",
+      "takeaway": "2026 tech layoffs reach Bengaluru, with Visa reportedly cutting jobs at its centre there; figures are mixed reported and planned cuts."
+    },
+    {
+      "title": "Karnataka emerges as India's GCC powerhouse with 1,088 centres, says Kharge",
+      "outlet": "yourstory.com",
+      "date": "2026-11-19",
+      "url": "https://yourstory.com/2026/11/karnataka-accounts-for-51-of-indias-gccs-says-new-report",
+      "takeaway": "A 2026 report says Karnataka hosts about half of India's GCCs and Bengaluru leads on senior AI talent."
+    },
+    {
+      "title": "Karnataka Aims To Emerge As Global Hub For AI, Deep Tech And Semiconductor Manufacturing: Shivakumar",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-11-17",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-aims-to-emerge-as-global-hub-for-ai-deep-tech-and-semiconductor-manufacturing-shivakumar-2005308",
+      "takeaway": "The Chief Minister told the 2026 Bengaluru Tech Summit that more than 1000 GCCs have chosen Bengaluru and the state aims to expand in AI and semiconductors."
+    },
+    {
+      "title": "Layoffs, AI, rising cost of living: Why Bengaluru’s techies are feeling insecure",
+      "outlet": "Deccan Herald",
+      "date": "2026-05-03",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/newsalert-layoffs-ai-rising-cost-of-living-why-bengalurus-techies-are-feeling-insecure-3988516",
+      "takeaway": "Bengaluru's tech workers, once seen as secure, face AI pressure, rising living costs and constant reskilling, and some have taken to protest."
+    },
+    {
+      "title": "Growth at the cost of parity",
+      "outlet": "Deccan Herald",
+      "date": "2025-12-25",
+      "url": "https://www.deccanherald.com/opinion/growth-at-the-cost-of-parity-3842061",
+      "takeaway": "A December 2025 opinion piece argues Bengaluru's lead is a spatially narrow, decades-old divergence and urges capital spending in the poorest districts."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Karnataka's GCC Policy and IT Policy 2025-30 aim to strengthen AI capability and, via Beyond Bengaluru, extend opportunities to other regions.",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "text": "Commentary urges capital spending to favour the lowest-income districts rather than staying spatially neutral, as Bengaluru's share dominates.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://theprint.in/india/karnatakas-economic-survey-lays-bare-a-500-income-gulf-between-its-richest-and-poorest-districts/2874071",
+      "title": "Karnataka’s economic survey lays bare a 500% income gulf between its richest and poorest districts",
+      "date": "2026-03-10",
+      "outlet": "theprint.in",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://theprint.in/economy/glittering-gdp-high-poverty-the-paradox-of-karnatakas-unequal-growth/1562492",
+      "title": "Glittering GDP, high poverty: The paradox of Karnataka's unequal growth",
+      "date": "2023-05-09",
+      "outlet": "theprint.in",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/opinion/growth-at-the-cost-of-parity-3842061",
+      "title": "Growth at the cost of parity",
+      "date": "2025-12-25",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://citizenmatters.in/labour-stands-bengaluru-migrant-workers-80579",
+      "title": "Bengaluru’s Labour Stands present a highly exploitative and informal hiring market",
+      "date": "2022-05-19",
+      "outlet": "citizenmatters.in",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://yourstory.com/2026/11/karnataka-accounts-for-51-of-indias-gccs-says-new-report",
+      "title": "Karnataka emerges as India's GCC powerhouse with 1,088 centres, says Kharge",
+      "date": "2026-11-19",
+      "outlet": "yourstory.com",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-aims-to-emerge-as-global-hub-for-ai-deep-tech-and-semiconductor-manufacturing-shivakumar-2005308",
+      "title": "Karnataka Aims To Emerge As Global Hub For AI, Deep Tech And Semiconductor Manufacturing: Shivakumar",
+      "date": "2026-11-17",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/newsalert-layoffs-ai-rising-cost-of-living-why-bengalurus-techies-are-feeling-insecure-3988516",
+      "title": "Layoffs, AI, rising cost of living: Why Bengaluru’s techies are feeling insecure",
+      "date": "2026-05-03",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://www.businesstoday.in/technology/news/story/tech-layoffs-in-india-in-2026-ai-push-and-restructuring-have-put-over-18000-jobs-at-risk-571087-2026-12-03",
+      "title": "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk",
+      "date": "2026-12-04",
+      "outlet": "businesstoday.in",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "supported",
+    "why": "Local reporting explains the top rank: IT, finance and start-ups cluster in Bengaluru, the state survey cites concentrated industry and infrastructure, and decades of education investment built the talent base. Sources do not test how migrants or commuters affect the per-person figure.",
+    "proof": [
+      {
+        "claim": "High-value services such as IT, finance and start-ups are overwhelmingly concentrated in the capital region.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "claim": "The state Economic Survey ties the disparity to concentrated major industries and developed infrastructure in Bengaluru Urban.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No official Bengaluru jobs, wage or unemployment series found; no readable source examines how commuters, migrants or population denominators affect the per-person income figure.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 8,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 20,
+    "claimsDropped": 0,
+    "quotesFound": 20,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

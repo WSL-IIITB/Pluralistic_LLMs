@@ -112,6 +112,13 @@ export const STUDY_TOPICS = [
     sdg: "SDG 2 · Zero Hunger",
     detail: "Why children under five are too short for their age, district by district",
   },
+  {
+    id: "income",
+    label: "District Income Gap",
+    short: "Income",
+    sdg: "SDG 10 · Reduced Inequalities",
+    detail: "How far apart districts are in income per person, and where poverty is concentrated",
+  },
 ] as const;
 export type StudyTopic = (typeof STUDY_TOPICS)[number]["id"];
 

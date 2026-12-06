@@ -1,0 +1,243 @@
+{
+  "districtId": "29-564",
+  "name": "Haveri",
+  "regionId": "kitturu-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Haveri is a rain-fed, farm-dependent district with few large industries; drought, chilli price swings and scant jobs push people to Hubballi, Pune and Bengaluru.",
+  "summary": "Reports portray Haveri as an agrarian district where most farmland is rain-fed and crops fail in weak monsoons (2023 and again in 2026). Its signature crop, Byadgi chilli, brings large market volumes but violent price swings. Residents say large and medium industry offers little work, so people go to Hubballi, Pune and Bengaluru. A youth-opportunity index puts few young workers in good jobs. Officials point to industrial land and river-linking plans as remedies.",
+  "reasons": [
+    {
+      "factor": "Rain-fed farming, repeated crop failure",
+      "category": "drought-irrigation",
+      "detail": "Most farmland in Haveri, Dharwad and Gadag is rain-fed; weak rain in 2023 meant crop failure and all taluks declared severely drought-hit, and dry spells again hurt crops in 2026.",
+      "sources": [
+        1,
+        2
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Few large and medium industries",
+      "category": "industry-jobs",
+      "detail": "A 2024 ground report says scant industry jobs push many people to seek work in Hubballi, Pune and Bengaluru.",
+      "sources": [
+        6
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Chilli price volatility",
+      "category": "farm-dependence",
+      "detail": "Byadgi chilli, grown mainly in Haveri, Dharwad and Gadag, saw record prices then sharp crashes and protests, leaving growers with uncertain incomes.",
+      "sources": [
+        4,
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Irrigation and market gaps",
+      "category": "infrastructure",
+      "detail": "Agriculture is the backbone of the economy but the region struggles with irrigation infrastructure and market access, and farmers say aid after drought losses is lacking.",
+      "sources": [
+        6
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Few good jobs for youth",
+      "category": "education-skills",
+      "detail": "A youth-opportunity analysis finds only a small share of Haveri's young workers hold good jobs, far below the state figure, with over half of workers in agriculture.",
+      "sources": [
+        7
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Young workers in good jobs, Haveri (YouthPOWER)",
+      "value": "4%",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "label": "Workers in agriculture, forestry or fishing",
+      "value": "52.6%",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "label": "Byadgi chilli arrivals, December to February 2025",
+      "value": "3.61 lakh quintals",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Dry chilli price drop in a week, March 2024",
+      "value": "₹12000",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Severe crisis if rainfall deficit persists: Minister",
+      "outlet": "Deccan Herald",
+      "date": "2026-07-04",
+      "url": "https://www.deccanherald.com/india/karnataka/severe-crisis-if-rainfall-deficit-persists-minister-4061528",
+      "takeaway": "In July 2026 the district in-charge minister warned of a major crisis within two months, including drinking water and fodder shortages, if rain stays weak."
+    },
+    {
+      "title": "Karnataka Farmer Destroys 11-Acre Maize Crop After Monsoon Failure, Suffers ₹2 Lakh Loss",
+      "outlet": "newsable.asianetnews.com",
+      "date": "2026-06-23",
+      "url": "https://newsable.asianetnews.com/karnataka-news/karnataka-farmer-destroys-11-acre-maize-crop-monsoon-failure-suffers-2-lakh-loss-articleshow-gahn5qi",
+      "takeaway": "A Haveri farmer ploughed under an 11-acre maize crop in June 2026 as the monsoon failed; other parts of the district also lost crops."
+    },
+    {
+      "title": "Falling prices of Byadgi chilli take spice out of farmers’ lives",
+      "outlet": "Deccan Herald",
+      "date": "2025-02-27",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Ffalling-prices-of-byadgi-chilli-take-spice-out-of-farmers-lives-3423364",
+      "takeaway": "Byadgi chilli prices fell in 2025 to under half of the previous season's early rates amid unsold stock and disease-hit produce."
+    },
+    {
+      "title": "Byadgi farmer protest over dry chilli prices turns fiery; Karnataka CM seeks report",
+      "outlet": "The South First",
+      "date": "2024-03-12",
+      "url": "https://thesouthfirst.com/karnataka/byadagi-farmer-protest-over-dry-chilli-prices-fiery-karnataka-cm-seeks-report/",
+      "takeaway": "Farmers set vehicles ablaze at the Byadgi market in March 2024 after dry chilli prices crashed; the CM sought a report."
+    },
+    {
+      "title": "After kharif crop failure, undivided Dharwad district in Karnataka staring at rabi loss",
+      "outlet": "Deccan Herald",
+      "date": "2023-10-14",
+      "url": "https://www.deccanherald.com/india/karnataka/after-kharif-crop-failure-undivided-dharwad-district-in-karnataka-staring-at-rabi-loss-2726370",
+      "takeaway": "In 2023 all taluks of Dharwad, Gadag and Haveri districts were declared severely drought-hit after kharif crop failure."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Minister sought an update on the Bedti-Varada river linking project and a list of sites for new barrages in the district.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "text": "Former CM and MP Bommai said an industrial township of 400 acres has been developed in Haveri to offer jobs to youth (a political claim).",
+      "sources": [
+        8
+      ]
+    },
+    {
+      "text": "District officials were asked to speed crop insurance compensation, delayed by data discrepancies and registration irregularities.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanherald.com/india/karnataka/after-kharif-crop-failure-undivided-dharwad-district-in-karnataka-staring-at-rabi-loss-2726370",
+      "title": "After kharif crop failure, undivided Dharwad district in Karnataka staring at rabi loss",
+      "date": "2023-10-14",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://newsable.asianetnews.com/karnataka-news/karnataka-farmer-destroys-11-acre-maize-crop-monsoon-failure-suffers-2-lakh-loss-articleshow-gahn5qi",
+      "title": "Karnataka Farmer Destroys 11-Acre Maize Crop After Monsoon Failure, Suffers ₹2 Lakh Loss",
+      "date": "2026-06-23",
+      "outlet": "newsable.asianetnews.com",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/india/karnataka/severe-crisis-if-rainfall-deficit-persists-minister-4061528",
+      "title": "Severe crisis if rainfall deficit persists: Minister",
+      "date": "2026-07-04",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Ffalling-prices-of-byadgi-chilli-take-spice-out-of-farmers-lives-3423364",
+      "title": "Falling prices of Byadgi chilli take spice out of farmers’ lives",
+      "date": "2025-02-27",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://thesouthfirst.com/karnataka/byadagi-farmer-protest-over-dry-chilli-prices-fiery-karnataka-cm-seeks-report/",
+      "title": "Byadgi farmer protest over dry chilli prices turns fiery; Karnataka CM seeks report",
+      "date": "2024-03-12",
+      "outlet": "The South First",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://thesouthfirst.com/karnataka/ground-report-corruption-marketing-woes-irrigation-neglect-grip-haveri-gadag-ahead-of-lok-sabha-elections",
+      "title": "Ground Report: Ex-CM Basavaraj Bommai’s popularity is up against Congress’ guarantees in Haveri",
+      "date": "2024-05-05",
+      "outlet": "The South First",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://youthpower.in/district/karnataka/haveri",
+      "title": "Haveri Snapshot — Economy, Jobs, Education",
+      "date": "",
+      "outlet": "youthpower.in",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://www.magzter.com/en/stories/newspaper/The-New-Indian-Express-Hubballi/HAVERI-SUITABLE-FOR-STARTING-INDUSTRIES-BOMMAI",
+      "title": "Haveri Suitable for Starting Industries: Bommai | The New Indian Express Hubballi - newspaper",
+      "date": "2025-04-06",
+      "outlet": "magzter.com",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources describe heavy dependence on rain-fed farming, drought, volatile chilli prices and weak industrial job supply, which is consistent with a low rank, but no source links these directly to the income figure.",
+    "proof": [
+      {
+        "claim": "Most farmland in Haveri is rain-fed and drought struck all taluks in 2023.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "Weak large and medium industry pushes job seekers to other cities.",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No readable district-level unemployment, wage, MGNREGA or migration counts; industrial investment outcomes for Haveri not found; the youth-index page is undated and a third-party analysis.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 8,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 19,
+    "claimsDropped": 0,
+    "quotesFound": 19,
+    "quotesMissing": 0
+  },
+  "searches": 4
+}

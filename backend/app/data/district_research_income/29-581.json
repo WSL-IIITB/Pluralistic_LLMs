@@ -1,0 +1,252 @@
+{
+  "districtId": "29-581",
+  "name": "Kolar",
+  "regionId": "bayaluseeme",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Kolar's income is held back by borewell-dependent farming, tomato price swings and the end of gold mining, with new Narasapura electronics jobs a partial offset.",
+  "summary": "Sources describe Kolar as a drought-prone district that relies on groundwater and horticulture, with the Kolar APMC tomato market central to farm income and prone to price crashes. Groundwater is heavily over-exploited, and treated Bengaluru wastewater is being used to refill lakes. The 2001 closure of the gold mines left Kolar Gold Fields jobless and commuting to Bengaluru. New industry, notably Wistron's Narasapura plant, adds jobs, though student workers complained of pay.",
+  "reasons": [
+    {
+      "factor": "Groundwater over-use and drought",
+      "category": "drought-irrigation",
+      "detail": "Kolar farmers depend on borewells; a national assessment put the district's groundwater extraction far above recharge, and 2026 reporting says the district faces drought-like conditions.",
+      "sources": [
+        4,
+        2
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Tomato price crashes",
+      "category": "farm-dependence",
+      "detail": "Tomato growers around the Kolar APMC repeatedly face price collapses when arrivals surge, leaving some unable to recover costs and uprooting plants.",
+      "sources": [
+        2,
+        3
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Gold mine closure at KGF",
+      "category": "mining-resources",
+      "detail": "Kolar Gold Fields mining closed in 2001, leaving thousands jobless; residents became dependent on Bengaluru for work, and ThePrint reported poverty and unemployment there in 2018.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "New electronics jobs at Narasapura",
+      "category": "industry-jobs",
+      "detail": "Wistron's iPhone plant at Narasapura planned to hire thousands of ITI and diploma holders in 2020, adding formal industrial work, though its record on pay drew complaints.",
+      "sources": [
+        5,
+        6
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Share of new industrial jobs",
+      "category": "industry-jobs",
+      "detail": "Kolar ranked third among districts for jobs from new state-cleared industrial projects since 2020, well behind Bengaluru Rural.",
+      "sources": [
+        8
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "KGF residents commuting to Bengaluru, 2018",
+      "value": "25000",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Kolar groundwater extraction, 2024 report",
+      "value": "199%",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Kolar farmers growing tomato, 2022",
+      "value": "Over 3500 farmers",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Kolar APMC tomato arrivals one day, 2026",
+      "value": "34350 quintals",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Kolar jobs in new industrial projects since 2020",
+      "value": "12811",
+      "sources": [
+        8
+      ]
+    },
+    {
+      "label": "Wistron Narasapura investment, 2020",
+      "value": "close to Rs 3000 crore",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Tomato glut sours farmers' fortunes in Karnataka's Kolar",
+      "outlet": "Deccan Herald",
+      "date": "2026-07-29",
+      "url": "https://deccanherald.com/india/karnataka/tomato-glut-sours-farmers-fortunes-in-karnatakas-kolar-4090868",
+      "takeaway": "A July 2026 tomato glut at Kolar APMC cut prices, leaving growers uprooting plants amid drought-like conditions."
+    },
+    {
+      "title": "New industrial projects in Karnataka created 1.5 lakh jobs in five years",
+      "outlet": "Deccan Herald",
+      "date": "2025-08-24",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fnew-industrial-projects-in-karnataka-created-15-lakh-jobs-in-five-years-3694583",
+      "takeaway": "A 2025 report says efforts to spread industry beyond Bengaluru districts have fallen short; Kolar is a distant third in new-project jobs."
+    },
+    {
+      "title": "Bengaluru stares at insipid food table as water table dips in Kolar, Chikkaballapur",
+      "outlet": "Deccan Herald",
+      "date": "2024-03-18",
+      "url": "https://deccanherald.com/amp/story/india%2Fkarnataka%2Fb-luru-stares-at-insipid-food-table-as-water-table-dips-in-kolar-cb-pur-2940726",
+      "takeaway": "A 2024 report warned that dipping groundwater in Kolar and Chikkaballapur threatens farming and Bengaluru's vegetable supply."
+    },
+    {
+      "title": "Many students on Wistron rolls",
+      "outlet": "Deccan Herald",
+      "date": "2020-12-23",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fmany-students-on-wistron-rolls-930496.html",
+      "takeaway": "In 2020, student workers at Wistron's Narasapura plant said pay and hours were worse than promised; the firm admitted payment gaps."
+    },
+    {
+      "title": "Once India's gold mine, this dejected Karnataka town is only remembered in election season",
+      "outlet": "theprint.in",
+      "date": "2018-05-05",
+      "url": "https://theprint.in/politics/once-indias-golden-town-kolar-loses-glitter-due-to-poverty-lack-of-jobs/54297",
+      "takeaway": "KGF residents say parties promise to reopen mines each election but never deliver, leaving poverty and unemployment."
+    }
+  ],
+  "responses": [
+    {
+      "text": "The Koramangala-Challaghatta Valley project sends treated Bengaluru wastewater to refill Kolar lakes and recharge groundwater for farmers.",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "text": "Wistron set up an iPhone plant at Narasapura and planned to hire thousands of ITI and diploma holders.",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://theprint.in/politics/once-indias-golden-town-kolar-loses-glitter-due-to-poverty-lack-of-jobs/54297",
+      "title": "Once India's gold mine, this dejected Karnataka town is only remembered in election season",
+      "date": "2018-05-05",
+      "outlet": "theprint.in",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://deccanherald.com/india/karnataka/tomato-glut-sours-farmers-fortunes-in-karnatakas-kolar-4090868",
+      "title": "Tomato glut sours farmers' fortunes in Karnataka's Kolar",
+      "date": "2026-07-29",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/india/karnataka/price-fall-leaves-tomato-growers-of-kolar-in-doldrums-1167221.html",
+      "title": "Price fall leaves tomato growers of Kolar in doldrums",
+      "date": "2022-11-30",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://deccanherald.com/amp/story/india%2Fkarnataka%2Fb-luru-stares-at-insipid-food-table-as-water-table-dips-in-kolar-cb-pur-2940726",
+      "title": "Bengaluru stares at insipid food table as water table dips in Kolar, Chikkaballapur",
+      "date": "2024-03-18",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/business/wistron-to-start-iphone-production-at-narasapura-soon-to-hire-5000-workers-867611.html",
+      "title": "Wistron to start iPhone production at Narasapura soon; to hire 5,000 workers",
+      "date": "2020-07-30",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fmany-students-on-wistron-rolls-930496.html",
+      "title": "Many students on Wistron rolls",
+      "date": "2020-12-23",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://scroll.in/article/944539/why-domestic-wastewater-from-bengaluru-is-being-sent-to-kolar-and-chikkaballapur",
+      "title": "Why domestic wastewater from Bengaluru is being sent to Kolar and Chikkaballapur",
+      "date": "2019-11-24",
+      "outlet": "Scroll",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fnew-industrial-projects-in-karnataka-created-15-lakh-jobs-in-five-years-3694583",
+      "title": "New industrial projects in Karnataka created 1.5 lakh jobs in five years",
+      "date": "2025-08-24",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Reporting supports a below-average income: borewell-dependent farming under groundwater stress, tomato price swings and the loss of mining jobs. Sources do not show the effect on income per person, and industrial jobs at Narasapura only partly offset this.",
+    "proof": [
+      {
+        "claim": "Kolar's groundwater extraction was assessed far above sustainable levels, and farmers there rely on borewells.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "claim": "Mine closure left thousands jobless and dependent on Bengaluru for work.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No district-level wage, MGNREGA, migration-count or poverty analysis found; Tata-era employment at Narasapura and silk or dairy income were not found in readable pages.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 8,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 20,
+    "claimsDropped": 0,
+    "quotesFound": 20,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

@@ -110,6 +110,32 @@ def district_mocha() -> dict:
         return json.load(fh)
 
 
+@app.get("/api/district-income/research")
+def district_income_research() -> dict:
+    """Every district's income media research (data/district_research_income/, gathered by research agents and
+    page-verified by scripts/verify_income_research.py), keyed by district id."""
+    import glob
+    import json
+    import os
+
+    from .config import DATA_DIR
+
+    out: dict[str, dict] = {}
+    for path in sorted(glob.glob(os.path.join(DATA_DIR, "district_research_income", "29-*.json"))):
+        with open(path, encoding="utf-8") as fh:
+            out[os.path.basename(path)[:-5]] = json.load(fh)
+    return out
+
+
+@app.get("/api/district-income")
+def district_income() -> dict:
+    """The District Income Gap use case: official district income (Economic Survey of Karnataka 2025-26) and
+    district poverty (NITI Aayog, National MPI 2023), keyed by district id (see scripts/import_district_income.py)."""
+    from .income import data
+
+    return data()
+
+
 @app.get("/api/karnataka/districts-research")
 def karnataka_districts_research() -> dict:
     """Every district's research file, keyed by district id -- embedded into each

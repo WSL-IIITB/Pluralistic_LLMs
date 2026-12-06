@@ -378,6 +378,12 @@ export function AskPanel() {
           </p>
         ) : messages.length === 0 ? (
           <div>
+            {topic === "income" && (
+              <p className="mb-3 rounded-xl border border-panel-border bg-secondary/30 px-3.5 py-2.5 text-[12px] leading-snug text-muted-foreground">
+                The chat answers from the dropout and stunting studies. It has no district income
+                data yet; for income, use the Map tab and the district sheets.
+              </p>
+            )}
             <p className="text-[12.5px] leading-relaxed text-muted-foreground">
               Ask about a district or region, why students leave school, the UIDAI/NITI check, or
               the personas. Try one:

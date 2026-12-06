@@ -1,0 +1,221 @@
+{
+  "districtId": "29-573",
+  "name": "Mandya",
+  "regionId": "old-mysuru",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Mandya's income rests on Cauvery-irrigated sugarcane and paddy under water stress, with Bengaluru connectivity pulling young people into white-collar jobs and little local industry.",
+  "summary": "Local and research reporting shows Mandya as an irrigated farm district: canal water from the KRS and Hemavathy dams built a sugarcane and paddy economy, but shrinking water, debt and mill problems have strained farmers. Good links to Bengaluru let youngsters leave for white-collar work, and hired labour fills farm jobs. Local industry is thin, with MySugar still described as the farmers' lifeline; new industrial hubs and food-processing units are proposed but at an early stage.",
+  "reasons": [
+    {
+      "factor": "Water-dependent irrigated farming",
+      "category": "drought-irrigation",
+      "detail": "Canal irrigation from the KRS and Hemavathy dams built the paddy and sugarcane economy; as water releases fell, paddy area has almost halved, and rainfall deficits and Cauvery sharing disputes keep farmers under stress.",
+      "sources": [
+        1,
+        3
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Farm debt and distress",
+      "category": "farm-dependence",
+      "detail": "Debt-ridden sugarcane farmers borrowed heavily for inputs; reporting called Mandya the suicide capital of rural Karnataka as water shrank. Reporting is from 2016.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Bengaluru links draw youth away",
+      "category": "migration",
+      "detail": "A Mandya legislator says the district is well connected to Bengaluru and youngsters are migrating for white-collar jobs, with no young person joining agriculture since 2000.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Farm labour shortage",
+      "category": "farm-dependence",
+      "detail": "Local youth rarely take MGNREGS or farm jobs; fields are run by hired labour from North Karnataka, and labour shortages are pushing paddy farmers toward horticulture.",
+      "sources": [
+        3
+      ],
+      "evidence": "thin"
+    },
+    {
+      "factor": "Thin local industrial base",
+      "category": "industry-jobs",
+      "detail": "MySugar is still described as the farmers' lifeline, while a large industrial hub with an ARAI centre is only proposed and land is still being identified.",
+      "sources": [
+        4,
+        6
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Land under paddy in Mandya, 2023",
+      "value": "Over 68000 hectares",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Paddy area shrink, 1960s to 2019",
+      "value": "1.3 lakh hectares in the 1960s to 60000 hectares in 2019",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Farmer suicides in Mandya in one year, 2016",
+      "value": "over 135",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Proposed Mandya industrial park size, 2026",
+      "value": "at least 500 acres",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Approved Akshayakalpa unit in KR Pete, 2026",
+      "value": "Rs 165.24 crore and 300 jobs",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Karnataka clears industrial projects worth Rs 6,825.93 cr; 18,600 jobs expected",
+      "outlet": "theprint.in",
+      "date": "2026-11-09",
+      "url": "https://theprint.in/india/karnataka-clears-industrial-projects-worth-rs-6825-93-cr-18600-jobs-expected/3094410/",
+      "takeaway": "The state cleared an organic dairy and food-processing unit in Mandya's KR Pete taluk with 300 jobs."
+    },
+    {
+      "title": "Karnataka: Sugarcane crushing launched at MySugar factory for 2026",
+      "outlet": "Deccan Herald",
+      "date": "2026-07-08",
+      "url": "https://www.deccanherald.com/india/karnataka/karnataka-sugarcane-crushing-launched-at-mysugar-factory-for-2026-27-4066937",
+      "takeaway": "MySugar began its 2026-27 crushing activities, with farmers who supplied cane last year given an incentive of Rs 50 per tonne."
+    },
+    {
+      "title": "Karnataka proposes 500-acre industrial hub alongside ARAI centre in Mandya; talks underway",
+      "outlet": "theprint.in",
+      "date": "2026-04-13",
+      "url": "https://theprint.in/india/karnataka-proposes-500-acre-industrial-hub-alongside-arai-centre-in-mandya-talks-underway/2903785",
+      "takeaway": "Karnataka and the Union government discussed a 500-acre industrial hub with an ARAI vehicle-testing centre in Mandya."
+    },
+    {
+      "title": "Cauvery turmoil: Karnataka farmers seek alternatives to water",
+      "outlet": "Down To Earth",
+      "date": "2023-10-09",
+      "url": "https://www.downtoearth.org.in/amp/story/agriculture/cauvery-turmoil-karnataka-farmers-seek-alternatives-to-water-intensive-crops-92195",
+      "takeaway": "Cauvery water shortage in 2023 pushed Mandya paddy farmers toward horticulture and plantation crops as labour and water ran short."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Karnataka asked the Special Deputy Commissioner to identify land in Mandya for an industrial hub of at least 500 acres with an ARAI centre.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "text": "The state approved a greenfield organic dairy and food-processing unit at Bannenahalli, KR Pete taluk.",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.thenewsminute.com/karnataka/how-farmers-mandya-are-faring-aftermath-covid-19-and-lockdown-134311",
+      "title": "How farmers in Mandya are faring in the aftermath of COVID",
+      "date": "2020-10-01",
+      "outlet": "thenewsminute.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://openthemagazine.com/society/bitter-harvest",
+      "title": "Bitter Harvest",
+      "date": "2016-09-28",
+      "outlet": "openthemagazine.com",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.downtoearth.org.in/amp/story/agriculture/cauvery-turmoil-karnataka-farmers-seek-alternatives-to-water-intensive-crops-92195",
+      "title": "Cauvery turmoil: Karnataka farmers seek alternatives to water",
+      "date": "2023-10-09",
+      "outlet": "Down To Earth",
+      "type": "ngo"
+    },
+    {
+      "id": 4,
+      "url": "https://theprint.in/india/karnataka-proposes-500-acre-industrial-hub-alongside-arai-centre-in-mandya-talks-underway/2903785",
+      "title": "Karnataka proposes 500-acre industrial hub alongside ARAI centre in Mandya; talks underway",
+      "date": "2026-04-13",
+      "outlet": "theprint.in",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://theprint.in/india/karnataka-clears-industrial-projects-worth-rs-6825-93-cr-18600-jobs-expected/3094410/",
+      "title": "Karnataka clears industrial projects worth Rs 6,825.93 cr; 18,600 jobs expected",
+      "date": "2026-11-09",
+      "outlet": "theprint.in",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/india/karnataka/karnataka-sugarcane-crushing-launched-at-mysugar-factory-for-2026-27-4066937",
+      "title": "Karnataka: Sugarcane crushing launched at MySugar factory for 2026",
+      "date": "2026-07-08",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources show an irrigated farm economy under water stress and debt, with limited local industry, which fits an income below the state average. They also show Bengaluru links and migration to white-collar jobs, which may help explain a mid-high rank, but none addresses the rank directly.",
+    "proof": [
+      {
+        "claim": "Mandya is closely connected to Bengaluru, and young people migrate for white-collar jobs.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "claim": "Irrigated paddy area has shrunk sharply as water releases declined.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No current Mandya-specific wage, unemployment or migration counts; no source on the district's service-sector or garment employment; most distress reporting is from 2016-2023.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 6,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 18,
+    "claimsDropped": 0,
+    "quotesFound": 18,
+    "quotesMissing": 0
+  },
+  "searches": 5
+}

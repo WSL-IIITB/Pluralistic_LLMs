@@ -1,0 +1,236 @@
+{
+  "districtId": "29-561",
+  "name": "Gadag",
+  "regionId": "kitturu-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Gadag's rain-fed farming suffers repeated drought and crop loss, with few local industries pushing youth and workers to migrate for jobs.",
+  "summary": "Local reporting links Gadag's modest incomes to rain-fed agriculture hit by drought and, more recently, excess rain and price slumps, combined with an absence of local industry. A planned POSCO steel plant never materialised, villagers describe youth leaving for cities, Goa and coastal Karnataka, and rural job-scheme demand in Gadag topped the state in 2023. Officials point to the scheme and welfare guarantees as cushions.",
+  "reasons": [
+    {
+      "factor": "No local industry",
+      "category": "industry-jobs",
+      "detail": "A 2024 report says the absence of industries leaves villagers idle and drives youth to cities; a planned POSCO steel plant was abandoned and villagers now seek KIADB support.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Recurrent drought and crop loss",
+      "category": "drought-irrigation",
+      "detail": "Drought has repeatedly caused crop loss, drinking water and fodder shortages; in 2026 farmers again asked for the remaining taluks to be declared drought-hit.",
+      "sources": [
+        2,
+        6
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Migration to Goa and coast",
+      "category": "migration",
+      "detail": "Villagers regularly work in Goa, Mangaluru and Kerala, and drought has pushed farmers and school-leavers to distant jobs.",
+      "sources": [
+        2,
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Dependence on rural job scheme",
+      "category": "other",
+      "detail": "In 2023 Gadag generated the most MGNREGS person days against target among all districts, showing reliance on public works when farm work fails.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Rain damage and price slumps",
+      "category": "farm-dependence",
+      "detail": "In 2025 heavy rains destroyed much of Gadag's onion crop and prices crashed, leaving farmers unable to recover costs.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Chronic poverty among farm families",
+      "category": "social-structure",
+      "detail": "Two consecutive years of crop loss left parents in chronic poverty, pushing teenagers to take construction and farm jobs in coastal districts.",
+      "sources": [
+        4
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "MGNREGS person days, Gadag, to Oct 2023",
+      "value": "32.80 lakh person days against the target of 24.19 lakh",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Onion area grown and lost, 2025",
+      "value": "14000 hectares grown, 4000 hectares lost",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "Jobs from abandoned POSCO steel plant",
+      "value": "over 10000 jobs",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Land offered by Halligudi farmers for industry",
+      "value": "1500 acres",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Teen farm and construction wage, 2017",
+      "value": "Rs 350 a day",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "CM Walks The Fields, Hears Gadag Farmers’ Drought Woes",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-09-01",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/cm-walks-the-fields-hears-gadag-farmers-drought-woes-1984096",
+      "takeaway": "The Chief Minister toured drought-hit Gadag fields in 2026 as farmers asked for more taluks to be declared drought-hit."
+    },
+    {
+      "title": "Heavy rains, price slump push onion growers in Karnataka to the brink",
+      "outlet": "Deccan Herald",
+      "date": "2025-10-06",
+      "url": "https://www.deccanherald.com/india/karnataka/heavy-rains-price-slump-push-onion-growers-to-the-brink-3753716",
+      "takeaway": "Heavy rains and a price crash left Gadag onion growers unable to recover costs in 2025."
+    },
+    {
+      "title": "Gadag Villages Struggle with Migration and Employment Challenges",
+      "outlet": "newskarnataka.com",
+      "date": "2024-09-17",
+      "url": "https://newskarnataka.com/karnataka/gadag/gadag-villages-struggle-with-migration-and-employment-challenges/17092024/",
+      "takeaway": "Gadag villages are emptying of youth and able-bodied men who migrate for urban jobs amid a lack of local industry."
+    },
+    {
+      "title": "Drought pushes up demand for MGNREGS work",
+      "outlet": "Deccan Herald",
+      "date": "2023-11-04",
+      "url": "https://www.deccanherald.com/india/karnataka/drought-pushes-up-demand-for-mgnregs-work-2756414",
+      "takeaway": "Drought lifted rural job-scheme demand in 2023, with Gadag the highest in the state."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Halligudi villagers appealed to KIADB and other authorities to support industrial development after a POSCO steel plant plan was abandoned; no outcome reported.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "text": "Officials said drought relief in Gadag included fodder banks and MGNREGS works, and the Deputy Commissioner said migration of farmers was limited.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "text": "The state said it would assess drought in Gadag and report to the Centre; guarantee schemes help families when farm work is scarce.",
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://newskarnataka.com/karnataka/gadag/gadag-villages-struggle-with-migration-and-employment-challenges/17092024/",
+      "title": "Gadag Villages Struggle with Migration and Employment Challenges",
+      "date": "2024-09-17",
+      "outlet": "newskarnataka.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/india/karnataka/gadag-drought-adds-farmers-to-migration-team-733884.html",
+      "title": "Gadag: Drought adds farmers to ‘migration’ team",
+      "date": "2019-05-15",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/india/karnataka/drought-pushes-up-demand-for-mgnregs-work-2756414",
+      "title": "Drought pushes up demand for MGNREGS work",
+      "date": "2023-11-04",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanchronicle.com/nation/current-affairs/240417/its-drought-in-gadag-teens-rush-to-coastal-towns.html",
+      "title": "It",
+      "date": "2017-04-24",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/india/karnataka/heavy-rains-price-slump-push-onion-growers-to-the-brink-3753716",
+      "title": "Heavy rains, price slump push onion growers in Karnataka to the brink",
+      "date": "2025-10-06",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/cm-walks-the-fields-hears-gadag-farmers-drought-woes-1984096",
+      "title": "CM Walks The Fields, Hears Gadag Farmers’ Drought Woes",
+      "date": "2026-09-01",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Reports point to rain-fed farming hit by drought, thin local industry and out-migration, which fits a below-average income, but do not link these directly to Gadag's income rank.",
+    "proof": [
+      {
+        "claim": "Lack of local industry and failed projects leave villagers idle and push youth to migrate.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "Recurrent drought has forced farmers and workers to seek jobs far from Gadag.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No current district-wide migration counts, wage data, or reporting on Kappatagudda mining jobs or Betageri industrial area that could be cited with the district named alongside figures.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 6,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 20,
+    "claimsDropped": 0,
+    "quotesFound": 20,
+    "quotesMissing": 0
+  },
+  "searches": 4
+}

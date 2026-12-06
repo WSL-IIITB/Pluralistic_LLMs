@@ -1,0 +1,259 @@
+{
+  "districtId": "29-575",
+  "name": "Dakshina Kannada",
+  "regionId": "karavali",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Coastal banking heritage, education, enterprise and a port-industrial base underpin high income, while local job gaps still push youth to migrate.",
+  "summary": "Sources attribute the district's prosperity, shared with Udupi, to institutions and history: a banking tradition built on savings, strong education and an entrepreneurial culture, plus port-linked industry, cashew and tile processing. Services and a young IT cluster are growing. Weak points include a stressed cashew sector, limited local jobs that send youth to Saudi Arabia, Mumbai and Bengaluru, and the need for infrastructure and land to keep graduates at home.",
+  "reasons": [
+    {
+      "factor": "Banking heritage and savings culture",
+      "category": "other",
+      "detail": "Banks founded around Mangaluru and Udupi prospered without big businesses by nudging people, especially women, to save, building a financial base and enterprise culture.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Institutions and education focus",
+      "category": "education-skills",
+      "detail": "The coast's development is attributed largely to the quality of institutions and a focus on education, which improved human capital and produced engineers and professionals.",
+      "sources": [
+        1,
+        4
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Port-linked cashew industry",
+      "category": "industry-jobs",
+      "detail": "Mangaluru is hailed as the cashew capital, importing raw nuts via New Mangalore Port; the sector supports factory jobs but faced crisis and underemployment.",
+      "sources": [
+        6
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Factory wages beat MGNREGA",
+      "category": "industry-jobs",
+      "detail": "Officials reported rural workers shunned MGNREGA because construction, cashew and tile factory work paid more, indicating a local non-farm labour market.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Growing IT and services cluster",
+      "category": "services-it",
+      "detail": "Infosys, Cognizant, Robosoft and others operate in Mangaluru, and Deloitte opened an office; the tech cluster is small but broadening the economic base.",
+      "sources": [
+        2,
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Local jobs gap drives out-migration",
+      "category": "migration",
+      "detail": "Leaders say youth migrate to Saudi Arabia, Mumbai and Bengaluru for jobs, and that local employment must be prioritised; coastal talent has long left for larger cities.",
+      "sources": [
+        7,
+        2
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Dakshina Kannada and Udupi per capita NSDP, 2022-23",
+      "value": "close to ₹4.5 lakh",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Deloitte Mangaluru office initial staff",
+      "value": "around 250 professionals",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Tech companies and startups in region",
+      "value": "more than 300",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Engineering colleges in Mangaluru region",
+      "value": "around 25",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Coastal cashew industry size, 2019",
+      "value": "Rs 3000-crore",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "label": "MGNREGA job cards issued in DK, 2013",
+      "value": "70835",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Can Coastal Karnataka Turn Its Talent Pool Into a Technology Economy?",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-11-28",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/can-coastal-karnataka-turn-its-talent-pool-into-a-technology-economy-2008806",
+      "takeaway": "Mangaluru-Udupi region tries to build a tech ecosystem to bring back professionals who left for other cities."
+    },
+    {
+      "title": "Dakshina Kannada Is Karnataka’s Second-Largest Contributor To State GDP; Kharge Pitches Mangaluru As The Next Tech Hub",
+      "outlet": "outlookindia.com",
+      "date": "2026-11-25",
+      "url": "https://www.outlookindia.com/announcements/news-media-wire/dakshina-kannada-is-karnatakas-second-largest-contributor-to-state-gdp-kharge-pitches-mangaluru-as-the-next-tech-hub",
+      "takeaway": "Minister urges industry to build Mangaluru into a tech hub to bridge Karnataka's regional development gap."
+    },
+    {
+      "title": "Mangaluru Has Potential to Emerge as Major Tech, Business Hub: LK Atheeq",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-09-23",
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/mangaluru-has-potential-to-emerge-as-major-tech-business-hub-lk-atheeq-1989971",
+      "takeaway": "Government adviser says Mangaluru has the ingredients for a tech and business hub but needs infrastructure."
+    },
+    {
+      "title": "Govt mulls separate tourism policy in Dakshina Kannada: Dy CM D K Shivakumar",
+      "outlet": "Deccan Herald",
+      "date": "2024-11-02",
+      "url": "https://www.deccanherald.com/india/karnataka/need-to-create-jobs-to-restore-peace-among-communities-in-dakshina-kannada-d-k-shivakumar-3259946",
+      "takeaway": "Deputy CM says youth jobs are needed in Dakshina Kannada and a separate coastal tourism policy is being considered."
+    },
+    {
+      "title": "Cash-strapped labour caught in cashew industry blues",
+      "outlet": "Deccan Herald",
+      "date": "2019-09-14",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fcash-strapped-labour-caught-in-cashew-industry-blues-761483.html",
+      "takeaway": "Cashew industry crisis brought seasonal employment and underemployment to Mangaluru's factories in 2019."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Beyond Bengaluru initiative aims to take opportunities to where talent already exists, with Mangaluru promoted as a tech hub.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "text": "KIADB issued final notification for a 350-acre industrial estate at Balkunje, with a possible 100-acre IT park.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "text": "State considering a separate tourism policy for the coastal region to create jobs.",
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.business-standard.com/opinion/columns/banks-beaches-and-rapid-growth-126090901664_1.html",
+      "title": "Banks, beaches, and rapid growth",
+      "date": "2026-09-09",
+      "outlet": "business-standard.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/can-coastal-karnataka-turn-its-talent-pool-into-a-technology-economy-2008806",
+      "title": "Can Coastal Karnataka Turn Its Talent Pool Into a Technology Economy?",
+      "date": "2026-11-28",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.outlookindia.com/announcements/news-media-wire/dakshina-kannada-is-karnatakas-second-largest-contributor-to-state-gdp-kharge-pitches-mangaluru-as-the-next-tech-hub",
+      "title": "Dakshina Kannada Is Karnataka’s Second-Largest Contributor To State GDP; Kharge Pitches Mangaluru As The Next Tech Hub",
+      "date": "2026-11-25",
+      "outlet": "outlookindia.com",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/mangaluru-has-potential-to-emerge-as-major-tech-business-hub-lk-atheeq-1989971",
+      "title": "Mangaluru Has Potential to Emerge as Major Tech, Business Hub: LK Atheeq",
+      "date": "2026-09-23",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fno-takers-mgnregs-7-gps-2246898",
+      "title": "No takers for MGNREGS in 7 GPs in DK district",
+      "date": "2013-03-06",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fcash-strapped-labour-caught-in-cashew-industry-blues-761483.html",
+      "title": "Cash-strapped labour caught in cashew industry blues",
+      "date": "2019-09-14",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://www.deccanherald.com/india/karnataka/need-to-create-jobs-to-restore-peace-among-communities-in-dakshina-kannada-d-k-shivakumar-3259946",
+      "title": "Govt mulls separate tourism policy in Dakshina Kannada: Dy CM D K Shivakumar",
+      "date": "2024-11-02",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "supported",
+    "why": "Local and economic commentary explains the high ranking through banking and education institutions, enterprise culture, port-linked industry and a growing services base, though evidence is qualitative.",
+    "proof": [
+      {
+        "claim": "Prosperity of the coastal districts is attributed to institutions, banking and education.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "Mangaluru has an IT presence and educational base broadening the economy.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "Little on current unemployment, wages, or Gulf remittance data specific to the district; the pages found are mostly commentary, with few district-level statistics.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 7,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 22,
+    "claimsDropped": 0,
+    "quotesFound": 22,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

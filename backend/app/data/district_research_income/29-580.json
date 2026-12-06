@@ -1,0 +1,223 @@
+{
+  "districtId": "29-580",
+  "name": "Yadgir",
+  "regionId": "kalyana-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Rain-fed farming, recurring drought and flood, weak schooling and heavy out-migration for construction work mark Yadgir's economy; local industry plans remain largely on paper.",
+  "summary": "Press reports describe a district where small, mostly rain-fed farms fail in drought years and are hit by Bhima floods in wet years, pushing labourers and even small farmers to cities such as Bengaluru. Schooling outcomes are among the state's weakest, with teacher shortages, which limits skills. Industrial parks (textile, bulk drug) were announced over the years, but the sources reviewed show promises rather than delivered jobs. Yadgir was also ranked low among aspirational districts and last in contribution to the state economy.",
+  "reasons": [
+    {
+      "factor": "Rain-fed farms, drought and distress migration",
+      "category": "drought-irrigation",
+      "detail": "Small rain-fed landholdings fail when rains fail; labourers and small farmers leave for construction and other work in big cities, so local earnings stay low.",
+      "sources": [
+        1,
+        2
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Low-wage construction migration",
+      "category": "migration",
+      "detail": "Landowning families from villages near Yadgir town worked as construction labourers in Bengaluru after drought and farm loans, on low daily wages.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Weak schooling and teacher shortage",
+      "category": "education-skills",
+      "detail": "Yadgir sits at the bottom of state exam results; activists cite teacher shortages and absenteeism, which hold back skills and later earnings.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Poor health and nutrition base",
+      "category": "social-structure",
+      "detail": "Yadgir was selected among India's most backward districts; reported child stunting and irregular labour work add to household poverty.",
+      "sources": [
+        3,
+        4
+      ],
+      "evidence": "thin"
+    },
+    {
+      "factor": "Very small district economy",
+      "category": "other",
+      "detail": "South First reports Yadgir was at the bottom for contribution to the state's GSDP in 2022-23, reflecting its thin non-farm base.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Unbuilt industry promises",
+      "category": "industry-jobs",
+      "detail": "A textile park for Yadgir was agreed in 2013 as part of efforts for backward Hyderabad-Karnataka; the reviewed sources do not show it delivering jobs.",
+      "sources": [
+        5
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Daily wage, Yadgir migrants in Bengaluru, 2012",
+      "value": "Men earn Rs 230 and women Rs 150",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "SSLC pass percentage, Yadgir, 2024-25",
+      "value": "51.6 percent",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "PUC 2 pass percentage, Yadgir, 2024-25",
+      "value": "48.45 percent",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "NITI Aayog aspirational ranking, Yadgir, 2018",
+      "value": "39th",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Flood evacuees, Kalaburagi and Yadgir, Sept 2025",
+      "value": "More than 8000 people",
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Karnataka: As Monsoon Fails Kalyana Karnataka, Crop Loss And Migration Deepen Farm Distress",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-07-27",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-as-monsoon-fails-kalyana-karnataka-crop-loss-and-migration-deepen-farm-distress-1974384",
+      "takeaway": "Farm leaders say drought has triggered migration from Yadgir, Raichur and Ballari, and that small and medium farmers are now leaving too."
+    },
+    {
+      "title": "Flood fury continues unabated in Bhima basin districts of Karnataka",
+      "outlet": "Deccan Herald",
+      "date": "2025-09-29",
+      "url": "https://www.deccanherald.com/india/karnataka/flood-fury-continues-unabated-in-bhima-basin-districts-of-karnataka-3746380",
+      "takeaway": "Bhima floods in September 2025 cut roads and displaced villagers in Yadgir."
+    },
+    {
+      "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+      "outlet": "The South First",
+      "date": "2025-05-10",
+      "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+      "takeaway": "South First: Yadgir tops the state for poor exam results, linked to teacher shortages."
+    }
+  ],
+  "responses": [
+    {
+      "text": "The Union Textiles Ministry agreed in 2013 to start a new textile park in Yadgir; later progress is not shown in this source.",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "text": "Yadgir was included in NITI Aayog's aspirational districts ranking to spur improvement in the most backward districts.",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-as-monsoon-fails-kalyana-karnataka-crop-loss-and-migration-deepen-farm-distress-1974384",
+      "title": "Karnataka: As Monsoon Fails Kalyana Karnataka, Crop Loss And Migration Deepen Farm Distress",
+      "date": "2026-07-27",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/these-labourers-landowners-back-home-2345732",
+      "title": "These labourers are landowners back home",
+      "date": "2012-07-05",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+      "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+      "date": "2025-05-10",
+      "outlet": "The South First",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/state/raichur-stands-12th-yadgir-677950.html",
+      "title": "Raichur stands 12th, Yadgir 39th in aspirational dists",
+      "date": "2018-06-29",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/state/bellary-yadgir-to-get-textile-parks-348795.html",
+      "title": "Bellary, Yadgir to  get textile parks",
+      "date": "2013-09-24",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/india/karnataka/flood-fury-continues-unabated-in-bhima-basin-districts-of-karnataka-3746380",
+      "title": "Flood fury continues unabated in Bhima basin districts of Karnataka",
+      "date": "2025-09-29",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Reports on drought-driven migration, low-wage migrant work, weak schooling and a tiny share of state output are consistent with a very low income per person, but no source directly explains the income rank.",
+    "proof": [
+      {
+        "claim": "Yadgir ranks at the bottom for contribution to the state economy, with schooling and labour-insecurity problems cited.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "claim": "Drought and failed rains push Yadgir farm families into low-paid construction work elsewhere.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No usable page on Kadechur-Badiyal bulk drug park jobs, Yadgir MGNREGA figures or current industrial investment; several district-level sources were unreadable or lacked the district name.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 6,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 18,
+    "claimsDropped": 0,
+    "quotesFound": 18,
+    "quotesMissing": 0
+  },
+  "searches": 9
+}

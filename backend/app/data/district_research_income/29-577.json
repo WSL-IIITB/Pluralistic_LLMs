@@ -1,0 +1,227 @@
+{
+  "districtId": "29-577",
+  "name": "Mysuru",
+  "regionId": "old-mysuru",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Mysuru's economy leans on services and a still-emerging IT cluster, held back by exhausted industrial land, connectivity gaps and distressed farming in its rural taluks.",
+  "summary": "Local reporting describes Mysuru as a services-led tier-2 city trying to grow into Karnataka's second technology hub. Talent is not the problem; connectivity, slow land allocation and exhausted industrial land are. Rural taluks such as HD Kote show farm distress and small holdings, and the state leans on MGNREGA and anti-migration campaigns for rural jobs. Big plans (a digital cluster, semiconductor and aerospace parks) are mostly still prospective, so they do not yet explain current income.",
+  "reasons": [
+    {
+      "factor": "Nascent IT and services cluster",
+      "category": "services-it",
+      "detail": "Mysuru is being positioned as a tier-2 technology hub (IT/ITeS, electronics, GCCs, startups), with IBM and Infosys present, but the cluster is still small relative to its ambitions.",
+      "sources": [
+        1,
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Connectivity and airport gaps",
+      "category": "infrastructure",
+      "detail": "Industry leaders say weak links to Bengaluru and the lack of an international airport hold back sustained investment, even though talent is rated highly.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Slow industrial land allocation",
+      "category": "industry-jobs",
+      "detail": "An anchor entrepreneur found KIADB land hard to get in Mysuru, and officials say industrial land in Mysuru is exhausted, constraining new factories and jobs.",
+      "sources": [
+        3,
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Unused cluster development funds",
+      "category": "governance-funds",
+      "detail": "The Mysuru Industries Association says central funds for cluster development are returned unused every year, which it links to missing industrial infrastructure and lost local jobs.",
+      "sources": [
+        4
+      ],
+      "evidence": "thin"
+    },
+    {
+      "factor": "Rural farm distress, small plots",
+      "category": "farm-dependence",
+      "detail": "In HD Kote taluk, shifting rainfall and heavy chemical use made farming unsustainable; resettled tribal families with small holdings still work on other farms.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Reliance on rural job scheme",
+      "category": "migration",
+      "detail": "The Zilla Panchayat credits MGNREGA work and a 'Why Migrate' campaign with keeping rural people from migrating, indicating limited alternative village jobs.",
+      "sources": [
+        2
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "MGNREGA person-days achieved, 2024-25",
+      "value": "2443834 person-days (101.83 per cent of target)",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Taluks beating MGNREGA target, 2024-25",
+      "value": "six out of the nine taluks",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Statewide: MGNREGA wage rise, 2025-26",
+      "value": "Rs 349 in 2024-25 to Rs 370 in 2025-26",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "KDEM digital jobs target for Mysuru, 2030",
+      "value": "over 150000 digital jobs",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Mysuru Has Tech Talent and Temper. So What’s Stopping It?",
+      "outlet": "analyticsindiamag.com",
+      "date": "2026-07-29",
+      "url": "https://analyticsindiamag.com/ai-features/mysuru-has-tech-talent-and-temper-so-whats-stopping-it",
+      "takeaway": "At the 2026 Mysuru Big Tech Show, officials promised infrastructure and skilling while industry flagged connectivity and land hurdles."
+    },
+    {
+      "title": "Aerospace, Defence Parks for Mysuru, Chamarajanagar",
+      "outlet": "Star of Mysore",
+      "date": "2025-11-14",
+      "url": "https://starofmysore.com/aerospace-defence-parks-for-mysuru-chamarajanagar/amp",
+      "takeaway": "The state plans aerospace and defence parks in Mysuru and Chamarajanagar to create skilled jobs, since industrial land is exhausted."
+    },
+    {
+      "title": "KDEM envisages $10 billion digital economy in Mysuru by 2030",
+      "outlet": "Deccan Herald",
+      "date": "2025-07-07",
+      "url": "https://www.deccanherald.com/amp/story/india/karnataka/kdem-envisages-10-billion-digital-economy-in-mysuru-by-2030-3618188",
+      "takeaway": "KDEM's vision document aims to build Mysuru into a $10 billion digital economy by 2030."
+    },
+    {
+      "title": "Mysuru ZP achieves over 100% target in person",
+      "outlet": "Deccan Herald",
+      "date": "2025-04-16",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fmysuru-zp-achieves-over-100-target-in-person-days-under-mnrega-scheme-3497296",
+      "takeaway": "Mysuru ZP beat its 2024-25 MGNREGA person-days target, with officials saying it curbed migration."
+    }
+  ],
+  "responses": [
+    {
+      "text": "KDEM's Mysuru cluster vision and the Mysuru Big Tech Show push IT/ITeS, ESDM, GCCs and startups under Beyond Bengaluru.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "text": "A semiconductor park is being set up at Kadakola, Nanjangud, and aerospace and defence parks are planned for Mysuru and Chamarajanagar.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "text": "The state's Nipuna programme funds part of skilling costs so firms can hire and train local talent in Mysuru.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanherald.com/amp/story/india/karnataka/kdem-envisages-10-billion-digital-economy-in-mysuru-by-2030-3618188",
+      "title": "KDEM envisages $10 billion digital economy in Mysuru by 2030",
+      "date": "2025-07-07",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fmysuru-zp-achieves-over-100-target-in-person-days-under-mnrega-scheme-3497296",
+      "title": "Mysuru ZP achieves over 100% target in person",
+      "date": "2025-04-16",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://analyticsindiamag.com/ai-features/mysuru-has-tech-talent-and-temper-so-whats-stopping-it",
+      "title": "Mysuru Has Tech Talent and Temper. So What’s Stopping It?",
+      "date": "2026-07-29",
+      "outlet": "analyticsindiamag.com",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://starofmysore.com/aerospace-defence-parks-for-mysuru-chamarajanagar/amp",
+      "title": "Aerospace, Defence Parks for Mysuru, Chamarajanagar",
+      "date": "2025-11-14",
+      "outlet": "Star of Mysore",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.downtoearth.org.in/agriculture/in-mysuru-s-hd-kotte-farmers-in-distress-over-falling-yield-69432",
+      "title": "In Mysuru's HD Kotte, farmers in distress over falling yield",
+      "date": "2020-02-24",
+      "outlet": "Down To Earth",
+      "type": "ngo"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources show a services-heavy economy with a young IT cluster, infrastructure and land constraints, and distressed rural taluks, which fits a mid-table, below-average income. None explains the rank directly, and most big projects are still prospective.",
+    "proof": [
+      {
+        "claim": "Mysuru is still trying to become a tech hub; connectivity and land are cited obstacles.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "claim": "Industrial land in Mysuru is exhausted, limiting factory growth.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "claim": "Rural taluk farming is under strain.",
+        "sources": [
+          5
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No Mysuru-specific data on wages, unemployment or out-migration counts; no source tying the district's income rank directly to causes; tourism and Nanjangud manufacturing pages were unreadable or lacked verifiable text.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 5,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 20,
+    "claimsDropped": 0,
+    "quotesFound": 20,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

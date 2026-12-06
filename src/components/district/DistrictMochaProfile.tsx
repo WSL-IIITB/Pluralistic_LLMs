@@ -13,6 +13,8 @@ import { useDistrictMocha, useExplorerStore, type MochaProfile } from "@/lib/wor
 const TOPIC_WORDS: Record<string, RegExp> = {
   dropout:
     /school|literacy|literate|educat|dropout|girls?\b|child labou?r|migrat|student|teacher|enrol|college|skill/i,
+  income:
+    /income|gddp|gdp|per capita|econom|industr|employ|jobs?\b|wage|invest|poverty|livelihood|msme|agricultur|irrigat|migrat/i,
   stunting:
     /nutri|stunt|anaemi|anemi|health|anganwadi|matern|child|infant|sanitation|drinking water|water supply|fluoride|hospital|ration|food|poverty/i,
 };
@@ -229,7 +231,12 @@ export function DistrictMochaProfile({ districtId }: { districtId: string }) {
           topic
         </span>{" "}
         mention something tied to{" "}
-        {topic === "stunting" ? "child nutrition and health" : "schooling"}.
+        {topic === "stunting"
+          ? "child nutrition and health"
+          : topic === "income"
+            ? "incomes, jobs and the local economy"
+            : "schooling"}
+        .
       </div>
 
       {profiles.length > 1 && (

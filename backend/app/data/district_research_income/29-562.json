@@ -1,0 +1,264 @@
+{
+  "districtId": "29-562",
+  "name": "Dharwad",
+  "regionId": "kitturu-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Hubballi-Dharwad is an MSME-based hub still waiting for large industry, with rain-fed farming exposed to weather shocks and big investment plans only partly delivered.",
+  "summary": "Local reporting describes a twin-city economy of micro, small and medium enterprises that has long waited for large manufacturers to anchor jobs. Investment announcements (FMCG, electronics, an industrial corridor node) are large, but reports say follow-through lagged, though Dharwad has since ranked second in the state for new-project jobs. Skills mismatch and a reluctance to move for work are flagged by officials. Farming is rain-fed and repeatedly hit by excess or deficient rain.",
+  "reasons": [
+    {
+      "factor": "MSME-heavy, few large industries",
+      "category": "industry-jobs",
+      "detail": "Most industry in the twin cities is micro, small and medium; local industry and officials say large manufacturers are needed so MSMEs can grow and create more jobs for locals.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Big investment promises slow to land",
+      "category": "industry-jobs",
+      "detail": "Large MoUs from the 2020 investors' meet were stalled by Covid, leaving the region's job and prosperity hopes unfulfilled at the time; later data shows new projects creating jobs.",
+      "sources": [
+        3,
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Skills mismatch, reluctance to relocate",
+      "category": "education-skills",
+      "detail": "Officials and ITI staff at a 2025 jobs workshop said trainees often do not match industry needs, and some refuse to take jobs outside the twin cities.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Rain-fed farming hit by weather swings",
+      "category": "farm-dependence",
+      "detail": "Dharwad suffered the largest area of crop loss in the state from heavy rain in 2021, and in 2026 farmers sought a drought declaration after a monsoon deficit.",
+      "sources": [
+        9,
+        8
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Industrial corridor and clusters as strategy",
+      "category": "infrastructure",
+      "detail": "The Centre named Dharwad a priority node of the Bengaluru-Mumbai corridor, citing road, rail and airport links, to build an industrial base near the twin city.",
+      "sources": [
+        6
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "New-project jobs in Dharwad (five years to 2025)",
+      "value": "22259",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "New industries operating in Dharwad, 2025",
+      "value": "13 commenced, work under way on 154 others",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "2020 MoU investment proposed in Dharwad district",
+      "value": "Rs 62000 crore",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Hubballi-Dharwad electronics cluster, approved 2023",
+      "value": "Rs 1500 crore investment and 18000 jobs expected",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Dharwad monsoon rainfall deficit, 2026",
+      "value": "35%",
+      "sources": [
+        8
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Rain deficit: Demand to declare Dharwad drought",
+      "outlet": "Deccan Herald",
+      "date": "2026-08-03",
+      "url": "https://deccanherald.com/india/karnataka/deficit-rain-demand-to-declare-karnatakas-dharwad-drought-hit-grows-louder-4096809",
+      "takeaway": "Farmer groups demanded Dharwad be declared drought-hit in August 2026 after the monsoon failed."
+    },
+    {
+      "title": "INSIDE HUBBALLI",
+      "outlet": "magzter.com",
+      "date": "2025-10-06",
+      "url": "https://www.magzter.com/en/stories/newspaper/Mint-Ahmedabad/INSIDE-HUBBALLIDHARWADS-BLUE-DOT-EXPERIMENT",
+      "takeaway": "A 2025 workshop in Dharwad on jobs and skills highlighted a mismatch between trainees and industry needs."
+    },
+    {
+      "title": "New industrial projects in Karnataka created 1.5 lakh jobs in five years",
+      "outlet": "Deccan Herald",
+      "date": "2025-08-24",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fnew-industrial-projects-in-karnataka-created-15-lakh-jobs-in-five-years-3694583",
+      "takeaway": "Dharwad ranked a distant second to Bengaluru Rural for jobs from new industrial projects over five years."
+    },
+    {
+      "title": "Karnataka | Union minister Pralhad Joshi announces Special Economic Zone tag for Dharwad's CEDG cluster",
+      "outlet": "Deccan Herald",
+      "date": "2025-08-13",
+      "url": "https://www.deccanherald.com/amp/story/india/karnataka/karnataka-union-minister-pralhad-joshi-announces-special-economic-zone-tag-for-dharwads-cedg-cluster-3679706",
+      "takeaway": "A 28-acre Ittigatti area near Dharwad was notified as an SEZ for consumer electronics and durables in August 2025."
+    },
+    {
+      "title": "Wait continues for more major industries in twin cities Hubballi",
+      "outlet": "Deccan Herald",
+      "date": "2020-10-04",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fwait-continues-for-more-major-industries-in-twin-cities-hubballi-dharwad-897018.html",
+      "takeaway": "Investor MoUs for Hubballi-Dharwad were delayed by Covid and the region still awaited large industries in 2020."
+    }
+  ],
+  "responses": [
+    {
+      "text": "FMCG cluster for Hubballi-Dharwad proposed in 2020, with local-hire targets and three phases of investment.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "text": "Dharwad node of the Bengaluru-Mumbai Industrial Corridor being developed jointly by NICDIT and KIADB.",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "text": "Electronic manufacturing cluster at Hubballi-Dharwad cleared in 2023 with central assistance.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "text": "Union government notified an SEZ for consumer electronics and durables goods at Ittigatti, Dharwad, in 2025.",
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fnew-industrial-projects-in-karnataka-created-15-lakh-jobs-in-five-years-3694583",
+      "title": "New industrial projects in Karnataka created 1.5 lakh jobs in five years",
+      "date": "2025-08-24",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/india/karnataka/dharwad-fmcg-cluster-to-create-five-lakh-jobs-jagadish-shettar-896300.html",
+      "title": "Dharwad FMCG cluster to create five lakh jobs: Jagadish Shettar",
+      "date": "2020-10-02",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fwait-continues-for-more-major-industries-in-twin-cities-hubballi-dharwad-897018.html",
+      "title": "Wait continues for more major industries in twin cities Hubballi",
+      "date": "2020-10-04",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/india/karnataka/centre-clears-electronic-manufacturing-cluster-at-hubballi-dharwad-1203281.html",
+      "title": "Centre clears electronic manufacturing cluster at Hubballi",
+      "date": "2023-03-24",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.magzter.com/en/stories/newspaper/Mint-Ahmedabad/INSIDE-HUBBALLIDHARWADS-BLUE-DOT-EXPERIMENT",
+      "title": "INSIDE HUBBALLI",
+      "date": "2025-10-06",
+      "outlet": "magzter.com",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1775265",
+      "title": "Development of Dharwad Industrial Area in Karnataka under Bengaluru-Mumbai Industrial Corridor (BMIC) Project",
+      "date": "2021-11-26",
+      "outlet": "PIB",
+      "type": "government"
+    },
+    {
+      "id": 7,
+      "url": "https://www.deccanherald.com/amp/story/india/karnataka/karnataka-union-minister-pralhad-joshi-announces-special-economic-zone-tag-for-dharwads-cedg-cluster-3679706",
+      "title": "Karnataka | Union minister Pralhad Joshi announces Special Economic Zone tag for Dharwad's CEDG cluster",
+      "date": "2025-08-13",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://deccanherald.com/india/karnataka/deficit-rain-demand-to-declare-karnatakas-dharwad-drought-hit-grows-louder-4096809",
+      "title": "Rain deficit: Demand to declare Dharwad drought",
+      "date": "2026-08-03",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 9,
+      "url": "https://www.deccanherald.com/india/karnataka/dharwad-tops-karnataka-with-maximum-area-wise-crop-loss-1062614.html",
+      "title": "Dharwad tops Karnataka with maximum area",
+      "date": "2021-12-19",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources describe a trade and MSME-based economy with limited large industry and skills gaps, which fits a mid-table rank, but none explain the district's specific income level directly.",
+    "proof": [
+      {
+        "claim": "Industry in the twin cities is mainly micro, small and medium enterprises awaiting large manufacturers.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "claim": "Officials say trainees do not always match industry needs and some will not move for work.",
+        "sources": [
+          5
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No district-level unemployment, wage, migration count or MGNREGA data found on readable pages; no source explains the income rank directly.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 9,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 21,
+    "claimsDropped": 0,
+    "quotesFound": 21,
+    "quotesMissing": 0
+  },
+  "searches": 4
+}

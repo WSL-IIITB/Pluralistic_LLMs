@@ -1,0 +1,242 @@
+{
+  "districtId": "29-560",
+  "name": "Koppal",
+  "regionId": "kalyana-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Koppal has industry (sponge iron, steel plans, a toy cluster) but low district output, rain-fed and canal farming hit by drought, and pollution that harms farm incomes.",
+  "summary": "Press and commentary describe Koppal as a district at the periphery of Karnataka's growth, with low investment and a small district economy. Heavy industry, mainly sponge iron, is concentrated near villages and is accused of damaging crops, livestock and health, while a Rs 54000 crore steel plant was put on hold. A toy cluster was announced to bring jobs. Farming is repeatedly hit: in 2026 all seven taluks were declared drought-affected, with migration for work a worry.",
+  "reasons": [
+    {
+      "factor": "Low investment, small district economy",
+      "category": "governance-funds",
+      "detail": "A commentator says Koppal stayed at the periphery of Karnataka's growth and still lags on development indicators despite Article 371J's board and resource-sharing promise.",
+      "sources": [
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Drought and rainfall deficit",
+      "category": "drought-irrigation",
+      "detail": "Koppal had a 45 per cent monsoon rainfall deficit in 2026; crop loss was heavy and all seven taluks were declared drought-affected.",
+      "sources": [
+        2
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Polluting industry harms farming",
+      "category": "industry-jobs",
+      "detail": "Dense sponge-iron clusters near villages are blamed for dust damaging crops, fodder and livestock, reducing farm earnings in the villages around them.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Big steel plan stalled",
+      "category": "industry-jobs",
+      "detail": "A Rs 54000 crore steel investment announced in 2025 was put on hold after local opposition, so promised industrial growth has not arrived.",
+      "sources": [
+        1,
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Paddy economy tied to dam water",
+      "category": "farm-dependence",
+      "detail": "Rice mills, farm labour and market workers in Koppal and neighbouring districts depend on Tungabhadra canal water for the second paddy crop.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Teacher shortage in region",
+      "category": "education-skills",
+      "detail": "An education activist said the highest teacher shortage is in Kalyana Karnataka districts including Koppal, which limits skills.",
+      "sources": [
+        6
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Koppal GDDP, 2015-16",
+      "value": "Rs 7941 crore",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Rainfall deficit in Koppal, monsoon 2026",
+      "value": "45 per cent",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Koppal estimated crop loss, 2026",
+      "value": "Rs 2174.55 crore",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Employment-guarantee person-days, Koppal, Jul-Sep 2026",
+      "value": "12.69 lakh person-days",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Rise in farmers selling livestock, Koppal, 2026",
+      "value": "34.56 per cent",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "People living amid industrial dust, Koppal taluk, 2026",
+      "value": "More than 50000 people in over 20 villages",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Karnataka: All seven taluks in Koppal declared drought-affected; Parameshwara chairs review meeting",
+      "outlet": "devdiscourse.com",
+      "date": "2026-10-08",
+      "url": "https://www.devdiscourse.com/article/headlines/3989242-karnataka-all-seven-taluks-in-koppal-declared-drought-affected-parameshwara-chairs-review-meeting",
+      "takeaway": "All seven Koppal taluks declared drought-affected in October 2026; officials told to create local jobs to stop distress migration."
+    },
+    {
+      "title": "Smoke, dust and neglect: Karnataka's Koppal chokes from industrial pollution",
+      "outlet": "Deccan Herald",
+      "date": "2026-05-17",
+      "url": "https://www.deccanherald.com/amp/story/india/karnataka/smoke-dust-and-neglect-koppal-chokes-from-industrial-pollution-4005757",
+      "takeaway": "Residents of Koppal villages say sponge iron industry dust is ruining crops, livestock and health."
+    },
+    {
+      "title": "Smoke, dust and neglect: Karnataka's Koppal chokes from industrial pollution",
+      "outlet": "Deccan Herald",
+      "date": "2026-05-17",
+      "url": "https://www.deccanherald.com/amp/story/india/karnataka/smoke-dust-and-neglect-koppal-chokes-from-industrial-pollution-4005757",
+      "takeaway": "Baldota's Rs 54000 crore steel investment announced in 2025 has been put on hold."
+    },
+    {
+      "title": "Koppal’s call for inclusive growth",
+      "outlet": "Deccan Herald",
+      "date": "2025-03-27",
+      "url": "https://www.deccanherald.com/amp/story/opinion%2Fkoppal-s-call-for-inclusive-growth-3464358",
+      "takeaway": "Commentary says Koppal remained on the periphery of growth with low investment and poor infrastructure."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Koppal toy cluster: a 400-acre toy SEZ was announced in 2020, with the state hoping to attract Rs 5000 crore investment; later progress is not reported here.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "text": "Officials were directed to create rural employment locally, including under VB-G RAM G, so that people are not forced to migrate during drought.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "text": "Koppal's toy cluster was pitched as bringing jobs to one of the most backward regions of Karnataka.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanherald.com/amp/story/india/karnataka/smoke-dust-and-neglect-koppal-chokes-from-industrial-pollution-4005757",
+      "title": "Smoke, dust and neglect: Karnataka's Koppal chokes from industrial pollution",
+      "date": "2026-05-17",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.devdiscourse.com/article/headlines/3989242-karnataka-all-seven-taluks-in-koppal-declared-drought-affected-parameshwara-chairs-review-meeting",
+      "title": "Karnataka: All seven taluks in Koppal declared drought-affected; Parameshwara chairs review meeting",
+      "date": "2026-10-08",
+      "outlet": "devdiscourse.com",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/business/karnataka-ups-its-game-with-koppal-toy-cluster-877846.html",
+      "title": "Karnataka ups its game with Koppal toy cluster",
+      "date": "2020-08-26",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/amp/story/opinion%2Fkoppal-s-call-for-inclusive-growth-3464358",
+      "title": "Koppal’s call for inclusive growth",
+      "date": "2025-03-27",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fwork-on-tungabhadra-dams-new-gates-may-rob-paddy-farmers-of-rabi-crop-in-karnataka-3805153",
+      "title": "Work on Tungabhadra dam's new gates may rob paddy farmers of rabi crop in Karnataka",
+      "date": "2025-11-21",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+      "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+      "date": "2025-05-10",
+      "outlet": "The South First",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Local reporting points to a small district economy, drought-hit farming and polluting industry that damages farm output, with promised big investments stalled, which fits a low income rank, though no source gives a direct income explanation.",
+    "proof": [
+      {
+        "claim": "Koppal's GDDP was only a small share of the state economy in 2015-16 despite Article 371J.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "claim": "Drought in 2026 caused heavy crop loss and a rise in livestock sales in Koppal.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "Found no readable page on the toy cluster's current status, steel or sponge-iron employment numbers, wages, or Koppal migration counts; the Tungabhadra gate-repair article covers Koppal only in passing.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 6,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 21,
+    "claimsDropped": 0,
+    "quotesFound": 21,
+    "quotesMissing": 0
+  },
+  "searches": 5
+}

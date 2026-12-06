@@ -1,0 +1,209 @@
+{
+  "districtId": "29-570",
+  "name": "Chikkamagaluru",
+  "regionId": "malnad",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Coffee and spice plantations plus hill tourism drive Chikkamagaluru's income, but weather shocks, labour costs and dry eastern taluks make it uneven.",
+  "summary": "Sources describe Chikkamagaluru as Karnataka's coffee land, with pepper and other spices, and a growing hill and homestay tourism trade. Plantation income is exposed to heavy rain, floods and disease, and to harvest labour shortages in which contractors capture much of the gain. The drier Kadur and Tarikere side depends on the Upper Bhadra irrigation project, which is delayed. Large-scale industry is thin, so growth rests on plantations, tourism and planned industrial areas.",
+  "reasons": [
+    {
+      "factor": "Coffee and spice plantations",
+      "category": "tourism-plantation",
+      "detail": "The district is described as Karnataka's coffee land, also growing pepper, cardamom, ginger and turmeric, giving a high-value plantation base.",
+      "sources": [
+        4
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Rising coffee prices",
+      "category": "tourism-plantation",
+      "detail": "Robusta and Arabica fetched high prices in early 2025 after crop losses in Vietnam and Brazil, lifting grower incomes and prompting a rush to harvest.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Harvest labour shortage, contractor gains",
+      "category": "migration",
+      "detail": "Local labour is scarce and growers rely on migrant workers from Madhya Pradesh and Assam; contractors capture much of the rising wage bill.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Weather shocks to plantations",
+      "category": "farm-dependence",
+      "detail": "Heavy rain, floods, landslides and rot have repeatedly damaged coffee and pepper in Chikkamagaluru and neighbouring Malnad districts, leaving growers with losses and debt.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Dry taluks await irrigation",
+      "category": "drought-irrigation",
+      "detail": "Upper Bhadra aims to irrigate drought-prone areas including Chikkamagaluru, in regions described as trapped in crop failure and distress migration, but the Centre's funding is contested.",
+      "sources": [
+        3
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Robusta coffee price, January 2025",
+      "value": "around Rs 410 per kg",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Coffee harvest labour rate per kg, 2025",
+      "value": "from Rs 4 last year to Rs 7 this year",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Harvest labourer daily earnings, 2025",
+      "value": "around Rs 400 per day",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Kadur industrial area size",
+      "value": "236.38 acres",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Chikkamagaluru annual rainfall",
+      "value": "2278 mm",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Upper Bhadra and a promise on hold",
+      "outlet": "Deccan Herald",
+      "date": "2025-12-23",
+      "url": "https://www.deccanherald.com/amp/story/opinion%2Feditorial%2Fupper-bhadra-and-a-promise-on-hold-3839826",
+      "takeaway": "Editorial says the Centre has retreated on funding the Upper Bhadra irrigation project covering Chikkamagaluru."
+    },
+    {
+      "title": "Labour shortage hampering coffee harvesting in Chikkamagaluru",
+      "outlet": "Deccan Herald",
+      "date": "2025-01-19",
+      "url": "https://www.deccanherald.com/india/karnataka/labour-shortage-hampering-coffee-harvesting-in-chikkamagaluru-3363008",
+      "takeaway": "Coffee growers face a severe harvest labour shortage as contractors and migrant workers push up wage costs."
+    },
+    {
+      "title": "Loss of crops: Coffee growers in distress",
+      "outlet": "Deccan Herald",
+      "date": "2019-09-16",
+      "url": "https://www.deccanherald.com/india/karnataka/loss-of-crops-coffee-growers-in-distress-761840.html",
+      "takeaway": "Heavy rain and floods hurt coffee and pepper growers across Malnad districts including Chikkamagaluru in 2019."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Cabinet approved an eco-retreat at Ravoor in Chikkamagaluru district as part of coastal and Malnad tourism projects.",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "text": "Invest Karnataka lists an ongoing Kadur industrial area at Nagadiyath Kaval and a planned KIADB area near Chikkamagaluru.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "text": "Upper Bhadra project aims to provide irrigation, drinking water and groundwater recharge across Chikkamagaluru and other districts.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanherald.com/india/karnataka/labour-shortage-hampering-coffee-harvesting-in-chikkamagaluru-3363008",
+      "title": "Labour shortage hampering coffee harvesting in Chikkamagaluru",
+      "date": "2025-01-19",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/india/karnataka/loss-of-crops-coffee-growers-in-distress-761840.html",
+      "title": "Loss of crops: Coffee growers in distress",
+      "date": "2019-09-16",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/amp/story/opinion%2Feditorial%2Fupper-bhadra-and-a-promise-on-hold-3839826",
+      "title": "Upper Bhadra and a promise on hold",
+      "date": "2025-12-23",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.investkarnataka.co.in/districts/chikkamagaluru",
+      "title": "Chikkamagaluru",
+      "date": "2025-01-28",
+      "outlet": "investkarnataka.co.in",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/major-infrastructure-tourism-and-fisheries-projects-get-cabinet-nod-1988651",
+      "title": "Major Infrastructure, Tourism And Fisheries Projects Get Cabinet Nod",
+      "date": "2026-09-19",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Local reporting supports a plantation and tourism economy with high-value coffee, but gives no figures linking these to district income, and shows risks from weather, labour costs and weak industry.",
+    "proof": [
+      {
+        "claim": "Chikkamagaluru's economy is built on coffee and spice plantations.",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "coverage": "thin",
+  "gaps": "No readable pages with district wage, poverty, migration counts or industry employment; Upper Bhadra pages mostly lacked the district's name; Kudremukh closure and homestay income figures not found.",
+  "verificationNotes": [
+    "page does not name Chikkamagaluru or is off-topic: https://www.deccanherald.com/india/karnataka/tourists-flock-to-soak-in-cozy-weather-at-chikkamagalur",
+    "dropped reason (no verifiable source): Hill tourism and homestays: Long weekends bring thousands of visitors to Mullayyanagiri, K",
+    "dropped headline (no verifiable source): Long-weekend tourist surge filled homestays and resorts across Chikkamagaluru despite belo",
+    "dropped official-why proof (no verifiable source): Tourism fills homestays and resorts across the district."
+  ],
+  "verification": {
+    "pagesCited": 6,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 1,
+    "claimsKept": 17,
+    "claimsDropped": 3,
+    "quotesFound": 17,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

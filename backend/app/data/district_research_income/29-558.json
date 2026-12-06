@@ -1,0 +1,253 @@
+{
+  "districtId": "29-558",
+  "name": "Bidar",
+  "regionId": "kalyana-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Bidar is described as a farm-dependent district starved of large industry, with a lost industrial zone, drought-prone crops and graduates leaving for Bengaluru and Hyderabad.",
+  "summary": "Local press describes Bidar as a district long criticised for lack of industrial growth, so jobs are scarce and engineering, diploma and ITI graduates migrate to Bengaluru and Hyderabad. A 2013 in-principle approval for an investment and manufacturing zone never materialised in Karnataka. Agriculture is exposed to weak rain: in 2026 most green gram and black gram crops were damaged. The long-delayed Karanja irrigation project and sugar mills with dues or closures add to rural strain.",
+  "reasons": [
+    {
+      "factor": "Little large-scale industry",
+      "category": "industry-jobs",
+      "detail": "Bidar is described as a district long criticised for lack of industrial growth; absence of major industries has meant decades of unemployment.",
+      "sources": [
+        2
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Industrial zone never materialised",
+      "category": "governance-funds",
+      "detail": "A National Investment and Manufacturing Zone approved in principle in 2013 had land identified in Bidar and Bhalki taluks but shifted to Telangana; a helicopter unit went to Tumakuru.",
+      "sources": [
+        2
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Graduates leave for other cities",
+      "category": "migration",
+      "detail": "Engineering, diploma, ITI and technical graduates migrate yearly to Bengaluru and Hyderabad for work, taking skills out of the district.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Rain failure hits crops",
+      "category": "drought-irrigation",
+      "detail": "Inadequate June and July rain in 2026 damaged nearly all green gram and black gram and about half of soybean and pigeon pea in the district.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Karanja irrigation long delayed",
+      "category": "drought-irrigation",
+      "detail": "The decades-old Karanja project meant to irrigate parched land in Bidar was delayed by low catchment yield, so canal water fell short (2017 report).",
+      "sources": [
+        6
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Sugar mills in distress",
+      "category": "farm-dependence",
+      "detail": "The cooperative sugar factory at Hallikhed, once a key agro-industrial hub, has been shut and lobbying for revival; other mills have owed cane dues to farmers.",
+      "sources": [
+        5,
+        4
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Green/black gram damaged, 2026 monsoon failure",
+      "value": "Nearly 95 per cent",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Bidar per capita income reported in 2023",
+      "value": "Rs 1.33 lakh",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Karanja project spend by 2017",
+      "value": "over Rs 635 crore",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "label": "Cane dues owed by Bidar Kissan mill, 2024",
+      "value": "Rs 3.40 crore",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Karnataka: Drought List Sparks Protests As North Karnataka Seeks Wider Coverage",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-08-31",
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/karnataka-drought-list-sparks-protests-as-north-karnataka-seeks-wider-coverage-1983782",
+      "takeaway": "Farmers in Bidar's Bhalki and Sirwar-area taluks demanded inclusion in the drought list in 2026."
+    },
+    {
+      "title": "Karnataka: Govt Stands With Farmers, Ready To Tackle Drought: Khandre",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-08-11",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-govt-stands-with-farmers-ready-to-tackle-drought-khandre-1978391",
+      "takeaway": "Failed monsoon left crops across Bidar damaged and the minister promised drought measures and compensation."
+    },
+    {
+      "title": "Zaheerabad smart city puts neglected Bidar back on the map",
+      "outlet": "siasat.com",
+      "date": "2026-05-22",
+      "url": "https://www.siasat.com/zaheerabad-smart-city-puts-neglected-bidar-back-on-the-map-3475281/",
+      "takeaway": "Zaheerabad industrial smart city in Telangana raises hopes among Bidar youth, reviving talk of projects Bidar lost."
+    },
+    {
+      "title": "Bidar Chamber of Commerce and Industry urges Karnataka CM to reopen BSSK sugar factory",
+      "outlet": "chinimandi.com",
+      "date": "2025-08-09",
+      "url": "https://www.chinimandi.com/?p=337700",
+      "takeaway": "Bidar chamber of commerce asks the Chief Minister to restart the idle Hallikhed cooperative sugar factory through private lease."
+    },
+    {
+      "title": "Minister Urges Mega Skill Centre for Kalyana Karnataka Youth",
+      "outlet": "deccanchronicle.com",
+      "date": "2024-06-14",
+      "url": "https://deccanchronicle.com/news/minister-urges-mega-skill-centre-for-kalyana-karnataka-youth-898978",
+      "takeaway": "Bidar's in-charge minister sought a separate Kalyana Karnataka industrial policy and a mega skill centre; he also flagged ended civil flights to Bidar."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Government is providing work under the VBG-RAM-G scheme in Bidar to limit migration, with works taken up and more funds promised.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "text": "Minister asked for a mega skill development centre and a separate industrial policy for Kalyana Karnataka; no outcome reported on the page.",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "text": "Bidar chamber of commerce says a 40-year private lease (LROT) plan for the Hallikhed sugar factory has a state order but is delayed.",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-govt-stands-with-farmers-ready-to-tackle-drought-khandre-1978391",
+      "title": "Karnataka: Govt Stands With Farmers, Ready To Tackle Drought: Khandre",
+      "date": "2026-08-11",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.siasat.com/zaheerabad-smart-city-puts-neglected-bidar-back-on-the-map-3475281/",
+      "title": "Zaheerabad smart city puts neglected Bidar back on the map",
+      "date": "2026-05-22",
+      "outlet": "siasat.com",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2F10-yrs-after-devpt-board-kalyana-ktakas-per-capita-income-lowest-1196673.html",
+      "title": "10 yrs after devpt board, Kalyana K'taka's per",
+      "date": "2023-03-02",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-minister-khandre-urges-action-on-sugar-factories-pending-dues-1814313",
+      "title": "Karnataka: Minister Khandre Urges Action on Sugar Factories Pending Dues",
+      "date": "2024-08-04",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.chinimandi.com/?p=337700",
+      "title": "Bidar Chamber of Commerce and Industry urges Karnataka CM to reopen BSSK sugar factory",
+      "date": "2025-08-09",
+      "outlet": "chinimandi.com",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://daijiworld.com/news/newsDisplay?newsID=433018",
+      "title": "Two Lift Irrigation projects across Majra river mooted to complete Karanja Project",
+      "date": "2017-01-17",
+      "outlet": "Daijiworld",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://deccanchronicle.com/news/minister-urges-mega-skill-centre-for-kalyana-karnataka-youth-898978",
+      "title": "Minister Urges Mega Skill Centre for Kalyana Karnataka Youth",
+      "date": "2024-06-14",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/karnataka-drought-list-sparks-protests-as-north-karnataka-seeks-wider-coverage-1983782",
+      "title": "Karnataka: Drought List Sparks Protests As North Karnataka Seeks Wider Coverage",
+      "date": "2026-08-31",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Local reporting supports a low-income picture through scarce industry, a lost industrial zone, graduate out-migration and weather-exposed farming, but no source explains Bidar's rank directly or quantifies the gap.",
+    "proof": [
+      {
+        "claim": "Bidar's lack of major industry has produced decades of unemployment, and technical graduates leave for Bengaluru and Hyderabad.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "claim": "Bidar was among the lowest per capita income districts of Kalyana Karnataka in 2023 reporting.",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No recent Bidar-specific wage, MGNREGA demand or district-level migration counts found; most industry data is old or from PDFs the verifier cannot check.",
+  "verificationNotes": [
+    "dropped fact (figure 30000 not attributable to Bidar): People given VBG-RAM-G work to curb migration, 2026 around 30000 people"
+  ],
+  "verification": {
+    "pagesCited": 8,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 20,
+    "claimsDropped": 1,
+    "quotesFound": 20,
+    "quotesMissing": 0
+  },
+  "searches": 8
+}

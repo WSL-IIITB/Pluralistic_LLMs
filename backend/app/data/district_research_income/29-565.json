@@ -1,0 +1,243 @@
+{
+  "districtId": "29-565",
+  "name": "Ballari (incl. Vijayanagara)",
+  "regionId": "kalyana-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Ballari's income rests on steel and mining; Vijayanagara (Hosapete) is more rain- and canal-dependent, with drought-driven migration, and ex-miners in Ballari still lack jobs.",
+  "summary": "Sources describe two economies on one map area. Ballari district (Sandur, Toranagallu) is anchored by the JSW steel plant and iron ore mining, and in 2023 it had the best per capita income in Kalyana Karnataka. The 2011 mining ban left about 25000 residents jobless in Ballari, and renewables have not absorbed them. Vijayanagara district, carved out of Ballari, is exposed to monsoon failure, with hundreds of families migrating, and Tungabhadra gate problems that threaten crops.",
+  "reasons": [
+    {
+      "factor": "Steel plant anchors Ballari jobs",
+      "category": "industry-jobs",
+      "detail": "Ballari district (Ballari): the JSW steel plant at Toranagallu is cited as employing 25000 people, and locals say people largely depend on it for livelihood (2019).",
+      "sources": [
+        3
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Ballari-Vijayanagara steel belt",
+      "category": "mining-resources",
+      "detail": "A 2026 letter calls the Ballari-Vijayanagara steel belt among the largest integrated steel clusters in the country, with abundant mineral resources and manufacturing facilities.",
+      "sources": [
+        7
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Monsoon failure drives migration",
+      "category": "migration",
+      "detail": "Vijayanagara district: failure of the southwest monsoon in 2026 triggered early migration, with hundreds of families leaving villages for daily wage work elsewhere.",
+      "sources": [
+        4
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Tungabhadra gate problems",
+      "category": "drought-irrigation",
+      "detail": "Damaged Tungabhadra reservoir gate at Hosapete left farmers in Vijayanagara and neighbouring districts unsure whether they could grow one or two crops (2025).",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "JSW steel plant employment, Ballari, 2019",
+      "value": "25000 people",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "JSW investment in Ballari plant, 2019",
+      "value": "Rs 62025 crore",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Ballari mine workers jobless after 2022 ban report",
+      "value": "about 24000 workers",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Ballari per capita income reported in 2023",
+      "value": "Rs 2.17 lakh",
+      "sources": [
+        8
+      ]
+    },
+    {
+      "label": "RPSG renewable investment in Vijayapura and Ballari",
+      "value": "Rs 10500 crore",
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Karnataka: Drought List Sparks Protests As North Karnataka Seeks Wider Coverage",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-08-31",
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/karnataka-drought-list-sparks-protests-as-north-karnataka-seeks-wider-coverage-1983782",
+      "takeaway": "Kudligi in Vijayanagara and Siruguppa in Ballari protested their exclusion from the 2026 first drought list."
+    },
+    {
+      "title": "Karnataka: BJP MP urges Centre to set up National Steel Research Centre in Ballari",
+      "outlet": "Deccan Herald",
+      "date": "2026-08-02",
+      "url": "https://www.deccanherald.com/amp/story/india/karnataka/karnataka-bjp-mp-urges-centre-to-set-up-national-steel-research-centre-in-ballari-vijayanagara-region-4096677",
+      "takeaway": "A BJP MP urged a national steel research centre in the Ballari-Vijayanagara region to build skills and jobs across Kalyana Karnataka."
+    },
+    {
+      "title": "Karnataka: Families migrate as drought hits livelihoods",
+      "outlet": "siasat.com",
+      "date": "2026-07-06",
+      "url": "https://www.siasat.com/karnataka-families-migrate-as-drought-hits-livelihoods-3502084/",
+      "takeaway": "Vijayanagara district: monsoon failure triggered early migration of families from several villages in 2026."
+    },
+    {
+      "title": "RPSG Group to invest Rs 10,500 crore in Vijayapura and Ballari",
+      "outlet": "Deccan Herald",
+      "date": "2026-01-23",
+      "url": "https://www.deccanherald.com/amp/story/business%2Frpsg-group-to-invest-rs-10-500-cr-in-vijayapura-and-ballari-3871614",
+      "takeaway": "RPSG Group announced a renewable-energy investment plan covering Vijayapura and Ballari districts in January 2026."
+    },
+    {
+      "title": "India's displaced mine workers look for jobs in emerging renewable sector",
+      "outlet": "eco-business.com",
+      "date": "2023-06-14",
+      "url": "https://eco-business.com/news/indias-displaced-mine-workers-look-for-jobs-in-emerging-renewable-sector",
+      "takeaway": "Ballari: ex-miners in Sandur say new solar and wind projects have not created enough jobs."
+    }
+  ],
+  "responses": [
+    {
+      "text": "A Ballari-Vijayanagara steel research and green steel centre has been sought from the Centre (a request, not a decision).",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "text": "Ballari mine workers say fine money collected from mining firms has not been used effectively to create livelihoods.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://eco-business.com/news/indias-displaced-mine-workers-look-for-jobs-in-emerging-renewable-sector",
+      "title": "India's displaced mine workers look for jobs in emerging renewable sector",
+      "date": "2023-06-14",
+      "outlet": "eco-business.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Ffor-mining-ravaged-lives-in-ballari-normal-life-is-still-too-far-1153323.html",
+      "title": "For mining-ravaged lives in Ballari, ‘normal’ life is still too far",
+      "date": "2022-10-13",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://deccanchronicle.com/nation/current-affairs/090619/ballari-depends-on-jsw-plant-for-livelihood-a-chartered-accountant.html",
+      "title": "Ballari depends on JSW plant for livelihood | Ballari depends on JSW plant for livelihood",
+      "date": "2019-06-09",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.siasat.com/karnataka-families-migrate-as-drought-hits-livelihoods-3502084/",
+      "title": "Karnataka: Families migrate as drought hits livelihoods",
+      "date": "2026-07-06",
+      "outlet": "siasat.com",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://thesouthfirst.com/karnataka/monsoon-is-here-but-damaged-tungabhadra-reservoir-gate-yet-to-be-replaced-farmers-worried",
+      "title": "Monsoon is here but damaged Tungabhadra reservoir gate yet to be replaced, farmers worried",
+      "date": "2025-05-31",
+      "outlet": "The South First",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/amp/story/business%2Frpsg-group-to-invest-rs-10-500-cr-in-vijayapura-and-ballari-3871614",
+      "title": "RPSG Group to invest Rs 10,500 crore in Vijayapura and Ballari",
+      "date": "2026-01-23",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://www.deccanherald.com/amp/story/india/karnataka/karnataka-bjp-mp-urges-centre-to-set-up-national-steel-research-centre-in-ballari-vijayanagara-region-4096677",
+      "title": "Karnataka: BJP MP urges Centre to set up National Steel Research Centre in Ballari",
+      "date": "2026-08-02",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2F10-yrs-after-devpt-board-kalyana-ktakas-per-capita-income-lowest-1196673.html",
+      "title": "10 yrs after devpt board, Kalyana K'taka's per",
+      "date": "2023-03-02",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 9,
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/karnataka-drought-list-sparks-protests-as-north-karnataka-seeks-wider-coverage-1983782",
+      "title": "Karnataka: Drought List Sparks Protests As North Karnataka Seeks Wider Coverage",
+      "date": "2026-08-31",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Press supports Ballari's relatively better income through its JSW steel plant and mining base, while Vijayanagara reporting shows rain and canal dependence plus migration. No source compares the two districts or explains their ranks directly.",
+    "proof": [
+      {
+        "claim": "Ballari had a relatively better per capita income than other Kalyana Karnataka districts in 2023 reporting.",
+        "sources": [
+          8
+        ]
+      },
+      {
+        "claim": "Vijayanagara families migrate for daily wage work when rains fail.",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "Little Vijayanagara-specific economic coverage (Hosapete industry, wages, MGNREGA) and no current Ballari workforce figures; official-style district reports were PDFs or unreadable.",
+  "verificationNotes": [
+    "dropped reason (figure 25000 not attributable to Ballari (incl. Vijayanagara)): 2011 mining ban cut jobs: Ballari district (Sandur): after the Supreme Court's 2011 mining"
+  ],
+  "verification": {
+    "pagesCited": 9,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 18,
+    "claimsDropped": 1,
+    "quotesFound": 18,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

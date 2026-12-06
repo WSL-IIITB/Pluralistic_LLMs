@@ -1,0 +1,218 @@
+{
+  "districtId": "29-578",
+  "name": "Chamarajanagara",
+  "regionId": "old-mysuru",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Local press calls Chamarajanagara one of Karnataka's most backward districts: few industries, a largely idle industrial park and recurring drought, with IT and textile hopes still early.",
+  "summary": "Reporting describes Chamarajanagara as a border district that has struggled to attract industry: a 1520-acre industrial park remains mostly unused, water and road links are inadequate, and students go to Mysuru for higher education. Farming is exposed to drought, as the September 2026 crop-loss inspections show. Responses include a KDEM-backed small IT cluster, a large textile unit announced in 2018 and planned aerospace and defence parks, but their delivery is not confirmed in the sources.",
+  "reasons": [
+    {
+      "factor": "Few industries, idle industrial park",
+      "category": "industry-jobs",
+      "detail": "The state set up a 1520-acre industrial park, but investors stayed away and most of the land lies vacant, so the district has far fewer industries and jobs than others.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Weak industrial infrastructure",
+      "category": "infrastructure",
+      "detail": "The small industrialists' association says Kabini water supply is inadequate for industrial units because of insufficient pipelines, and links to the national highways need upgrading.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Long neglect and governance gaps",
+      "category": "governance-funds",
+      "detail": "A former legislator and local association say successive governments failed to build industry and jobs or promote local produce; the district is still treated as a jinxed backward town.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Higher education found in Mysuru",
+      "category": "education-skills",
+      "detail": "Students still travel to Mysuru for higher education, according to the small industries association president, pointing to gaps in local education and skills provision.",
+      "sources": [
+        2
+      ],
+      "evidence": "thin"
+    },
+    {
+      "factor": "Drought-exposed farming",
+      "category": "drought-irrigation",
+      "detail": "Deficient rainfall caused severe crop damage and fodder shortage in Gundlupet and Chamarajanagar taluks in 2026, with the Deputy CM calling the drought more severe than last year.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Industrial park land in Chamarajanagara",
+      "value": "1520-acre",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Share of park used by small industries, 2022",
+      "value": "30-40 percent",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "KDEM IT hiring in Chamarajanagar, 2023",
+      "value": "hired 100 people with a target of 300",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Planned Sutlej textile unit jobs, 2018",
+      "value": "about 1800 skilled youth",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Karnataka: Dy CM Parameshwara inspects drought",
+      "outlet": "newsable.asianetnews.com",
+      "date": "2026-09-02",
+      "url": "https://newsable.asianetnews.com/india/karnataka-dy-cm-parameshwara-inspects-drought-hit-chamarajanagar-articleshow-t7rhwd6",
+      "takeaway": "In September 2026 the Deputy CM inspected drought-hit Gundlupet and Chamarajanagar taluks, reviewing crop damage, fodder and employment works."
+    },
+    {
+      "title": "Karnataka govt treads firmly to develop most backward district as IT hub",
+      "outlet": "thenewsminute.com",
+      "date": "2023-12-03",
+      "url": "https://www.thenewsminute.com/karnataka/karnataka-govt-treads-firmly-to-develop-most-backward-district-as-it-hub",
+      "takeaway": "KDEM is working to turn Chamarajanagar into an IT hub; two firms have begun hiring locally."
+    },
+    {
+      "title": "'Jinxed' Chamarajanagara remains backward even after 25 years of formation",
+      "outlet": "thehansindia.com",
+      "date": "2022-08-26",
+      "url": "https://thehansindia.com/karnataka/jinxed-chamarajanagara-remains-backward-even-after-25-years-of-formation-759302",
+      "takeaway": "Twenty-five years after formation, the district is still seen as backward, with local leaders blaming neglect of industry and jobs."
+    },
+    {
+      "title": "Industrialists shy away from backward Chamarajanagar",
+      "outlet": "assets.thehansindia.com",
+      "date": "2022-02-05",
+      "url": "https://assets.thehansindia.com/karnataka/industrialists-shy-away-from-backward-chamarajanagar-727806",
+      "takeaway": "Despite state efforts over the years, investors have not come to set up industries in backward Chamarajanagar."
+    }
+  ],
+  "responses": [
+    {
+      "text": "KDEM has set up IT operations (RProcess, Forefront Technologies) in Chamarajanagar as part of its push to spread IT beyond Bengaluru.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "text": "In 2018 the state promised to assist Sutlej Textiles' Rs 786 crore unit at Badanaguppe and Kallambahalli; later delivery is not confirmed in the source.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "text": "The Chief Minister has announced aerospace and defence parks in Mysuru and Chamarajanagar districts.",
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://assets.thehansindia.com/karnataka/industrialists-shy-away-from-backward-chamarajanagar-727806",
+      "title": "Industrialists shy away from backward Chamarajanagar",
+      "date": "2022-02-05",
+      "outlet": "assets.thehansindia.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://thehansindia.com/karnataka/jinxed-chamarajanagara-remains-backward-even-after-25-years-of-formation-759302",
+      "title": "'Jinxed' Chamarajanagara remains backward even after 25 years of formation",
+      "date": "2022-08-26",
+      "outlet": "thehansindia.com",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.thenewsminute.com/karnataka/karnataka-govt-treads-firmly-to-develop-most-backward-district-as-it-hub",
+      "title": "Karnataka govt treads firmly to develop most backward district as IT hub",
+      "date": "2023-12-03",
+      "outlet": "thenewsminute.com",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.thenewsminute.com/karnataka/rs-786-cr-textile-unit-coming-ktakas-chamarajanagar-state-govt-assist-85281",
+      "title": "Rs 786 cr textile unit coming up in K'taka's Chamarajanagar, state govt to assist",
+      "date": "2018-07-24",
+      "outlet": "thenewsminute.com",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://newsable.asianetnews.com/india/karnataka-dy-cm-parameshwara-inspects-drought-hit-chamarajanagar-articleshow-t7rhwd6",
+      "title": "Karnataka: Dy CM Parameshwara inspects drought",
+      "date": "2026-09-02",
+      "outlet": "newsable.asianetnews.com",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://starofmysore.com/aerospace-defence-parks-for-mysuru-chamarajanagar/amp",
+      "title": "Aerospace, Defence Parks for Mysuru, Chamarajanagar",
+      "date": "2025-11-14",
+      "outlet": "Star of Mysore",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources consistently describe the district as backward, with few industries and unused industrial land, which fits below-average income. But the official rank of 13 of 31 is mid-table, which the sources do not explain.",
+    "proof": [
+      {
+        "claim": "Efforts to attract industry to this backward district have not borne fruit.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "Local leaders say governments failed to build industry and jobs.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No current district-specific wage, unemployment, MGNREGA or out-migration figures; unclear whether the Sutlej unit and IT jobs materialised; Soliga/forest livelihood and food-security pages were unreadable.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 6,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 18,
+    "claimsDropped": 0,
+    "quotesFound": 18,
+    "quotesMissing": 0
+  },
+  "searches": 3
+}

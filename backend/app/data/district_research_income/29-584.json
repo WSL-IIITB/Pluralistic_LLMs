@@ -1,0 +1,232 @@
+{
+  "districtId": "29-584",
+  "name": "Ramanagara",
+  "regionId": "old-mysuru",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Ramanagara, now Bengaluru South, mixes rain-fed farming and silk with Bidadi industry, and its Bengaluru proximity and expressway drive growth, though jobs remain limited.",
+  "summary": "Sources describe a district long reliant on rain-fed farming and sericulture, with limited employment, now pulled by Bengaluru. Bidadi became an industrial hub after Toyota arrived in 1997, and the Bengaluru-Mysuru Expressway is lifting property prices. Silk farmers face disease, stagnant prices and Chinese imports, and Channapatna toymakers report falling demand. Land is being acquired for a Bidadi township, with farmers protesting and displaced households often ending in informal jobs.",
+  "reasons": [
+    {
+      "factor": "Rain-fed farming, limited local jobs",
+      "category": "farm-dependence",
+      "detail": "The News Minute describes a district known for rain-fed agriculture and sericulture that has traditionally struggled with limited employment opportunities, though proximity to Bengaluru gives it growth prospects.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Bidadi industrial hub near Bengaluru",
+      "category": "industry-jobs",
+      "detail": "Toyota's arrival in 1997 turned Bidadi into an industrial hub drawing ancillary units and migrant labour, with a Bosch plant added later, though recent growth is described as less inclusive.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Bengaluru-Mysuru Expressway and proximity",
+      "category": "infrastructure",
+      "detail": "Developers say the expressway is already helping the district, with Mysuru Road and Kanakapura Road areas seeing higher property prices; critics doubt renaming alone brings development.",
+      "sources": [
+        4,
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Silk sector under pressure",
+      "category": "farm-dependence",
+      "detail": "Farmers in Ramanagara, home to a major cocoon market, report mulberry diseases, labour shortages, stagnant cocoon prices and Chinese silk competition, and many have left sericulture.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Farmland acquired for township",
+      "category": "other",
+      "detail": "Around 9640 acres of agricultural land is being acquired for the Bidadi township, farmers are protesting, and displaced households often end up in precarious informal jobs in Bengaluru.",
+      "sources": [
+        2,
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Channapatna toy craft losing demand",
+      "category": "industry-jobs",
+      "detail": "Toymakers in Channapatna report falling demand, citing cheap Chinese toys, and artisans leaving the trade. The report is from 2015, so it may not reflect the current position.",
+      "sources": [
+        6
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Farmland approved for Bidadi township, 2026",
+      "value": "around 9640 acres",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Bidadi milk sent daily to Bengaluru via KMF",
+      "value": "nearly six lakh litres",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Statewide: Karnataka share of India's raw silk, 2023-24",
+      "value": "40%",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "From resting place to industrial hub: The changing face of Bidadi",
+      "outlet": "citizenmatters.in",
+      "date": "2026-07-22",
+      "url": "https://citizenmatters.in/from-resting-place-to-industrial-hub-the-changing-face-of-bidadi/",
+      "takeaway": "Bidadi's shift from farmland to industry and township leaves displaced farmers facing lost livelihoods and informal work."
+    },
+    {
+      "title": "Bidadi Township Project: How Karnataka Farmers are Paying the Price for Bengaluru Urbans Expansion",
+      "outlet": "The Wire",
+      "date": "2026-06-12",
+      "url": "https://m.thewire.in/article/economy/bidadi-township-project-how-karnataka-farmers-are-paying-the-price-for-bengaluru-urbans-expansion",
+      "takeaway": "Farmers in Ramanagar district have protested for over a year against land acquisition for the Bidadi Integrated Satellite Township."
+    },
+    {
+      "title": "Karnataka: Silk output drops as pests force farmers to switch crops",
+      "outlet": "Deccan Herald",
+      "date": "2025-04-27",
+      "url": "https://www.deccanherald.com/india/karnataka/karnataka-silk-output-drops-as-pests-force-farmers-to-switch-crops-3512637",
+      "takeaway": "Sericulture farmers in Ramanagara report mulberry disease and falling margins, with many moving to fruits, flowers and vegetables."
+    },
+    {
+      "title": "Karnataka Cabinet approves renaming of Ramanagara as Bengaluru South",
+      "outlet": "thenewsminute.com",
+      "date": "2024-07-26",
+      "url": "https://www.thenewsminute.com/karnataka/karnataka-cabinet-approves-renaming-of-ramanagara-as-bengaluru-south",
+      "takeaway": "Cabinet approved renaming Ramanagara as Bengaluru South in July 2024, a move critics say may lift real estate prices more than overall development."
+    },
+    {
+      "title": "Proposed Bengaluru South district:\nSo who exactly does it benefit?",
+      "outlet": "Deccan Herald",
+      "date": "2024-07-12",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/proposed-b-luru-south-district-so-who-exactly-does-it-benefit-3102277",
+      "takeaway": "Urban experts say the Bengaluru South demand is driven mainly by real estate gains, while developers cite the expressway."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Karnataka approved acquiring land for the Bidadi Integrated Satellite Township; farmers continue to protest, and the project has been revived after earlier stalls.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "text": "The Cabinet renamed Ramanagara district as Bengaluru South to integrate it with Bengaluru's economy; opposition leaders contest the move.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "text": "A Crafts Park with common-facility machinery was set up in Channapatna in the late 2000s, though toymakers say the machinery suits carpenters more than toymakers.",
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://citizenmatters.in/from-resting-place-to-industrial-hub-the-changing-face-of-bidadi/",
+      "title": "From resting place to industrial hub: The changing face of Bidadi",
+      "date": "2026-07-22",
+      "outlet": "citizenmatters.in",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://m.thewire.in/article/economy/bidadi-township-project-how-karnataka-farmers-are-paying-the-price-for-bengaluru-urbans-expansion",
+      "title": "Bidadi Township Project: How Karnataka Farmers are Paying the Price for Bengaluru Urbans Expansion",
+      "date": "2026-06-12",
+      "outlet": "The Wire",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.thenewsminute.com/karnataka/karnataka-cabinet-approves-renaming-of-ramanagara-as-bengaluru-south",
+      "title": "Karnataka Cabinet approves renaming of Ramanagara as Bengaluru South",
+      "date": "2024-07-26",
+      "outlet": "thenewsminute.com",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/proposed-b-luru-south-district-so-who-exactly-does-it-benefit-3102277",
+      "title": "Proposed Bengaluru South district:\nSo who exactly does it benefit?",
+      "date": "2024-07-12",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/india/karnataka/karnataka-silk-output-drops-as-pests-force-farmers-to-switch-crops-3512637",
+      "title": "Karnataka: Silk output drops as pests force farmers to switch crops",
+      "date": "2025-04-27",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.thenewsminute.com/features/tragedy-channapatna-land-wooden-toys-india-32444",
+      "title": "Tragedy of Channapatna, the land of wooden toys in India",
+      "date": "2015-05-28",
+      "outlet": "thenewsminute.com",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources explain a mid-table, Bengaluru-linked economy: Bidadi industry, the expressway and proximity to the capital, offset by rain-fed farming, a struggling silk sector and limited jobs. None explains the district's rank or its poverty decline directly.",
+    "proof": [
+      {
+        "claim": "The district is described as rain-fed and sericulture-based with limited jobs, but well placed for growth because of Bengaluru.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "claim": "Toyota's 1997 arrival made Bidadi, in present-day Ramanagara district, an industrial hub.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No district-level wage, unemployment or MGNREGA data found; nothing explaining the fall in poverty; Toyota and 2026 E-Drive investment pages did not name the district so were not cited.",
+  "verificationNotes": [
+    "dropped fact (figure 3500 not attributable to Ramanagara): Farmers objecting to Bidadi land acquisition, 2025 more than 3500",
+    "dropped fact (figure 6267, 20000 not attributable to Ramanagara): Bidadi population, 2001 to 2015 6267 to over 20000"
+  ],
+  "verification": {
+    "pagesCited": 6,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 19,
+    "claimsDropped": 2,
+    "quotesFound": 19,
+    "quotesMissing": 0
+  },
+  "searches": 7
+}

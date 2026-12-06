@@ -1,0 +1,193 @@
+{
+  "districtId": "29-576",
+  "name": "Kodagu",
+  "regionId": "malnad",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Kodagu's income hangs on coffee and tourism, both repeatedly hit by floods, rain, labour shortages and debt.",
+  "summary": "Sources describe Kodagu as an economy that rests almost entirely on plantation crops, mainly coffee, and tourism. Floods and landslides in 2018 destroyed large coffee areas and hit tourism, erratic rain keeps damaging crops, and estates depend on migrant labour from other states, with shortages when workers leave. Growers also report losses, debt and falling prices. The sources point to concentration and vulnerability rather than industry, which is consistent with the small industrial share of the district's economy.",
+  "reasons": [
+    {
+      "factor": "Economy tied to coffee and tourism",
+      "category": "farm-dependence",
+      "detail": "Reporting says Kodagu's economy solely depends on agricultural produce, mainly plantation and cash crops, and tourism, so shocks to either hit the whole district.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Floods and landslides destroyed estates",
+      "category": "tourism-plantation",
+      "detail": "After the 2018 floods and landslides, over 41526 hectares of coffee plantations were reported destroyed in Kodagu, with topsoil lost.",
+      "sources": [
+        2,
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Reliance on migrant estate labour",
+      "category": "migration",
+      "detail": "Plantations depend on workers from North India and other states; when labourers from the North East did not return after Covid-19 lockdown, the district faced acute shortage.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Erratic rain, losses and debt",
+      "category": "drought-irrigation",
+      "detail": "Coffee growers in Kodagu report losses from scanty rain one year and heavy rain the next, with high input costs; a Coffee Board member cited debt notices from banks.",
+      "sources": [
+        5,
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Tourism hit by monsoon damage",
+      "category": "tourism-plantation",
+      "detail": "Rain damage in 2018 disrupted resorts and homestays; tourism is described as the only other source of income for the district's residents.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Kodagu coffee area, share of state (2018)",
+      "value": "107089 hectares of the 244785 hectares",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Kodagu coffee plantations destroyed (2018)",
+      "value": "over 41526 hectares",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Coffee loss in Chikkamagaluru, Hassan, Kodagu (2015)",
+      "value": "Rs 1500 crore",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Cup of woes brims over for those who toil to fill our morning cuppa",
+      "outlet": "Deccan Herald",
+      "date": "2024-07-28",
+      "url": "https://www.deccanherald.com/india/karnataka/cup-of-woes-brims-over-for-those-who-toil-to-fill-our-morning-cuppa-2-3125346",
+      "takeaway": "Coffee growers in Kodagu face rain damage after a drought-hit previous year, with high input costs (July 2024)."
+    },
+    {
+      "title": "Plight of migrant labourers in Kodagu evokes sympathy",
+      "outlet": "Deccan Herald",
+      "date": "2021-02-09",
+      "url": "https://www.deccanherald.com/india/karnataka/plight-of-migrant-labourers-in-kodagu-evokes-sympathy-949133.html",
+      "takeaway": "Kodagu faces an acute labour shortage as North East workers did not return after the Covid-19 lockdown (February 2021)."
+    },
+    {
+      "title": "Migrant workers, tribals stare at bleak future in Kodagu",
+      "outlet": "Star of Mysore",
+      "date": "2018-09-23",
+      "url": "https://starofmysore.com/migrant-workers-tribals-stare-at-bleak-future-in-kodagu/amp",
+      "takeaway": "After the 2018 floods, landless labourers, tribals and migrant workers in Kodagu faced a bleak future (September 2018)."
+    },
+    {
+      "title": "Rain washes away tourism, trade in coffee bowl",
+      "outlet": "Deccan Herald",
+      "date": "2018-08-22",
+      "url": "https://www.deccanherald.com/india/karnataka/rain-washes-away-tourism-trade-688870.html",
+      "takeaway": "Three spells of rain crippled Kodagu's tourism and trade in the coffee bowl (August 2018)."
+    }
+  ],
+  "responses": [
+    {
+      "text": "A Coffee Board member urged the Union Government to rescue growers in Chikkamagaluru, Hassan and Kodagu, as banks issued recovery notices (2015).",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanherald.com/india/karnataka/rain-washes-away-tourism-trade-688870.html",
+      "title": "Rain washes away tourism, trade in coffee bowl",
+      "date": "2018-08-22",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://starofmysore.com/migrant-workers-tribals-stare-at-bleak-future-in-kodagu/amp",
+      "title": "Migrant workers, tribals stare at bleak future in Kodagu",
+      "date": "2018-09-23",
+      "outlet": "Star of Mysore",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/india/karnataka/plight-of-migrant-labourers-in-kodagu-evokes-sympathy-949133.html",
+      "title": "Plight of migrant labourers in Kodagu evokes sympathy",
+      "date": "2021-02-09",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/india/karnataka/coffee-growers-incur-loss-rs-2162514",
+      "title": "Coffee growers incur loss of  Rs 1,500 cr in three districts",
+      "date": "2015-11-25",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/india/karnataka/cup-of-woes-brims-over-for-those-who-toil-to-fill-our-morning-cuppa-2-3125346",
+      "title": "Cup of woes brims over for those who toil to fill our morning cuppa",
+      "date": "2024-07-28",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources show a narrow plantation and tourism base prone to shocks, matching the large agriculture share, but do not explain Kodagu's rank of sixth directly.",
+    "proof": [
+      {
+        "claim": "Kodagu's economy is described as solely dependent on agricultural produce and tourism.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "Kodagu holds a large share of Karnataka's coffee area, making coffee central to local income.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No recent official figures on wages, MGNREGA, unemployment or tourism income for Kodagu; no source explains the district's income rank; most reporting dates from 2018-2021.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 6,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 15,
+    "claimsDropped": 0,
+    "quotesFound": 15,
+    "quotesMissing": 0
+  },
+  "searches": 3
+}

@@ -1,0 +1,279 @@
+{
+  "districtId": "29-579",
+  "name": "Kalaburagi",
+  "regionId": "kalyana-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Kalaburagi, the tur bowl, depends on failing rain-fed farming, has few industries and sees heavy seasonal migration, which press and the state survey link to its last-place income.",
+  "summary": "Press and the state Economic Survey point to a narrow economy. Tur farming dominates sown area and has been hit repeatedly by drought, excess rain and wilt, driving debt and distress. Little industry or services has arrived, the airport and textile and solar parks have not yet produced jobs, and workers migrate for months each year or queue for MGNREGS work. A PM MITRA textile park is the main announced remedy, still at the planning stage.",
+  "reasons": [
+    {
+      "factor": "Near-total dependence on farming",
+      "category": "farm-dependence",
+      "detail": "Local reporting says the tur-dal bowl has no other income source, and tur alone covers most of the district's sown area, so income tracks one rain-sensitive crop.",
+      "sources": [
+        1,
+        5
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Repeated drought and excess-rain crop losses",
+      "category": "drought-irrigation",
+      "detail": "All 11 taluks were declared drought-hit in 2023, then heavy rain damaged tur in 2024, and by 2026 sowing again failed on deficit rainfall, leaving farmers in debt.",
+      "sources": [
+        3,
+        4,
+        5
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Few industries and services",
+      "category": "industry-jobs",
+      "detail": "The state Economic Survey attributes lower income in Kalyana Karnataka largely to limited industry and services. Asianet adds that no new industry has set up in seven years despite the airport.",
+      "sources": [
+        1,
+        8
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Seasonal and distress migration",
+      "category": "migration",
+      "detail": "Workers leave for months because there are no local jobs, and in 2026 failed sowing pushed landless and small farmers to cities, with some villages half-emptied.",
+      "sources": [
+        1,
+        2
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Big projects stuck on paper",
+      "category": "governance-funds",
+      "detail": "Asianet says textile and solar parks exist only on paper and the airport brought no investors. The PM MITRA park was sanctioned in 2023 but was still at DPR revision in 2026.",
+      "sources": [
+        1,
+        7,
+        10
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Tur share of Kalaburagi sown area, 2023",
+      "value": "69%",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "Debt-ridden tur growers' suicides, Jun-Sep 2023",
+      "value": "29",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "Rainfall deficit in August 2023",
+      "value": "82 per cent",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Landless labourers on MGNREGS in one village, 2023",
+      "value": "more than 850",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "label": "Residents migrated from Chandranagar village, 2026",
+      "value": "as much as 50%",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "New industries since airport opened in 2019",
+      "value": "not one in seven years",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Karnataka: As Monsoon Fails Kalyana Karnataka, Crop Loss And Migration Deepen Farm Distress",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-07-27",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-as-monsoon-fails-kalyana-karnataka-crop-loss-and-migration-deepen-farm-distress-1974384",
+      "takeaway": "A failing 2026 monsoon has farmers and labourers leaving for Bengaluru, Hyderabad and Pune, and unions want drought declared."
+    },
+    {
+      "title": "As rain fails, distress migration surges in Kalyana Karnataka",
+      "outlet": "Deccan Herald",
+      "date": "2026-07-10",
+      "url": "https://www.deccanherald.com/india/karnataka/as-rain-fails-distress-migration-surges-in-kalyana-karnataka-4068454",
+      "takeaway": "Failed sowing and doubt over rural job scheme work are pushing small and landless farmers from Kalyana Karnataka to cities."
+    },
+    {
+      "title": "KIADB To Develop First Phase of Kalaburagi PM MITRA Textile Park: MB Patil",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-05-23",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/kiadb-to-develop-first-phase-of-kalaburagi-pm-mitra-textile-park-mb-patil-1958530",
+      "takeaway": "The PM MITRA textile park's first phase will go through KIADB, with a revised project report being prepared."
+    },
+    {
+      "title": "Kalaburagi Economy Hit: Per Capita Income Drops, District Ranks Last in Karnataka",
+      "outlet": "newsable.asianetnews.com",
+      "date": "2026-03-18",
+      "url": "https://newsable.asianetnews.com/amp/gallery/karnataka-news/kalaburagi-per-capita-income-shows-negative-growth-for-first-time-in-history-7tv5gpg",
+      "takeaway": "Kalaburagi's per capita income fell for the first time and ranks last in Karnataka, with crop failure, few industries and migration blamed."
+    },
+    {
+      "title": "Heavy rains wash away Kalaburagi farmers' hopes of good tur yield",
+      "outlet": "Deccan Herald",
+      "date": "2024-09-23",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/heavy-rains-wash-away-kalaburagi-farmers-hopes-of-good-tur-yield-3201958",
+      "takeaway": "Above-normal rain damaged tur in Kalaburagi in 2024, a year after drought."
+    }
+  ],
+  "responses": [
+    {
+      "text": "PM MITRA mega textile park sanctioned for Kalaburagi in 2023; in May 2026 the minister said KIADB will build the first phase.",
+      "sources": [
+        10,
+        7
+      ]
+    },
+    {
+      "text": "KKRDB chair promises an industrial policy and a tourism policy favouring north Karnataka to raise the region's share of the state economy.",
+      "sources": [
+        8
+      ]
+    },
+    {
+      "text": "MGNREGS work is cushioning drought: officials said it reduced migration to an extent in 2023.",
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://newsable.asianetnews.com/amp/gallery/karnataka-news/kalaburagi-per-capita-income-shows-negative-growth-for-first-time-in-history-7tv5gpg",
+      "title": "Kalaburagi Economy Hit: Per Capita Income Drops, District Ranks Last in Karnataka",
+      "date": "2026-03-18",
+      "outlet": "newsable.asianetnews.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/india/karnataka/as-rain-fails-distress-migration-surges-in-kalyana-karnataka-4068454",
+      "title": "As rain fails, distress migration surges in Kalyana Karnataka",
+      "date": "2026-07-10",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/heavy-rains-wash-away-kalaburagi-farmers-hopes-of-good-tur-yield-3201958",
+      "title": "Heavy rains wash away Kalaburagi farmers' hopes of good tur yield",
+      "date": "2024-09-23",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/india/karnataka/erratic-rainfall-leaves-farmers-of-tur-belt-in-dire-straits-2688774",
+      "title": "Erratic rainfall leaves farmers of tur belt in dire straits",
+      "date": "2023-09-16",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/india/karnataka/crop-loss-drives-farmers-to-suicide-in-tur-belt-2714825",
+      "title": "Crop loss drives farmers to suicide in Karnataka's tur belt",
+      "date": "2023-10-06",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/india/karnataka/drought-pushes-up-demand-for-mgnregs-work-2756414",
+      "title": "Drought pushes up demand for MGNREGS work",
+      "date": "2023-11-04",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/kiadb-to-develop-first-phase-of-kalaburagi-pm-mitra-textile-park-mb-patil-1958530",
+      "title": "KIADB To Develop First Phase of Kalaburagi PM MITRA Textile Park: MB Patil",
+      "date": "2026-05-23",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://theprint.in/india/karnatakas-economic-survey-lays-bare-a-500-income-gulf-between-its-richest-and-poorest-districts/2874071",
+      "title": "Karnataka’s economic survey lays bare a 500% income gulf between its richest and poorest districts",
+      "date": "2026-03-10",
+      "outlet": "theprint.in",
+      "type": "news"
+    },
+    {
+      "id": 9,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-as-monsoon-fails-kalyana-karnataka-crop-loss-and-migration-deepen-farm-distress-1974384",
+      "title": "Karnataka: As Monsoon Fails Kalyana Karnataka, Crop Loss And Migration Deepen Farm Distress",
+      "date": "2026-07-27",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 10,
+      "url": "https://www.deccanherald.com/state/kalaburagi/centre-sanctions-mega-textile-park-to-kalaburagi-1201135.html",
+      "title": "Centre sanctions mega textile park to Kalaburagi",
+      "date": "2023-03-17",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "supported",
+    "why": "Press reports and the state Economic Survey explain last place through dependence on rain-fed tur farming, repeated crop failure, few industries and services, and out-migration for work. The Asianet list of causes is journalistic, not an official finding.",
+    "proof": [
+      {
+        "claim": "Lack of big industries and total dependence on farming are given as key reasons the district is last in per capita income.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "The state Economic Survey ties lower income in Kalyana Karnataka to limited industry and services activity.",
+        "sources": [
+          8
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No wage, factory-closure or irrigation-coverage figures specific to Kalaburagi found; cement-sector local hiring and PM MITRA job numbers could not be cited from readable pages.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 10,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 21,
+    "claimsDropped": 0,
+    "quotesFound": 21,
+    "quotesMissing": 0
+  },
+  "searches": 5
+}

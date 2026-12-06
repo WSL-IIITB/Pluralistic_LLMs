@@ -1,0 +1,260 @@
+{
+  "districtId": "29-569",
+  "name": "Udupi",
+  "regionId": "karavali",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Udupi's high income rests on a banking and education legacy, fisheries and enterprise, while limited local industry keeps pushing skilled youth to migrate.",
+  "summary": "Sources link Udupi's prosperity, shared with Dakshina Kannada, to institutions: a banking tradition, a focus on education and a culture of migrating entrepreneurs, notably Udupi restaurateurs. Fisheries are a major, volatile earner, with catches swinging sharply between seasons. Industry is modest, so the district administration is pushing new industrial areas and skilling to curb youth migration, while the state backs coastal tourism, a shipbuilding yard and marine biotechnology.",
+  "reasons": [
+    {
+      "factor": "Banking and savings tradition",
+      "category": "other",
+      "detail": "Corporation Bank, Canara, Syndicate and Vijaya Bank grew in and around Udupi and Mangaluru by encouraging savings, especially among women, building a financial base despite no big businesses.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Education and human capital",
+      "category": "education-skills",
+      "detail": "A focus on education improved human capital; Manipal hosted the country's first self-financing private medical college, and the Mangaluru-Udupi-Manipal belt has many engineering institutions.",
+      "sources": [
+        1,
+        2
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Entrepreneurial migration tradition",
+      "category": "migration",
+      "detail": "Temple culture and culinary skill, with high population density, pushed skilled people to migrate across India to open Udupi restaurants, a historic route to income.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Volatile but large fisheries",
+      "category": "other",
+      "detail": "Fish catch swings sharply: value fell in 2024-25 then partly recovered, and a weak monsoon in 2026 hit traditional fishermen, so the sector adds income but also instability.",
+      "sources": [
+        3,
+        4
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Modest local industry",
+      "category": "industry-jobs",
+      "detail": "The district has only a limited set of industrial units, and officials say more industrial areas and skilling are needed to stop skilled youth leaving for jobs elsewhere.",
+      "sources": [
+        5,
+        6
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Talent leaves for big cities",
+      "category": "services-it",
+      "detail": "Young people from Mangaluru and Udupi have long moved to Bengaluru, Hyderabad, Pune and overseas; a nascent regional tech cluster hopes to bring them back.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Udupi fish catch, 2023-24 season",
+      "value": "3.73 lakh tonnes of fish worth Rs 4670.86 crore",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Udupi fish catch, 2025-26 season",
+      "value": "3.52 lakh tonnes valued at Rs 3596.66 crore",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Industrial units in Udupi, 2026",
+      "value": "92 industrial units",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "label": "Kannadigas employed in Udupi industry, 2026",
+      "value": "19572",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "label": "Mechanized boats at Malpe harbour, 2026",
+      "value": "more than 1800",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Can Coastal Karnataka Turn Its Talent Pool Into a Technology Economy?",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-11-28",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/can-coastal-karnataka-turn-its-talent-pool-into-a-technology-economy-2008806",
+      "takeaway": "Mangaluru-Udupi region seeks to build a technology ecosystem to lure back professionals who left."
+    },
+    {
+      "title": "Udupi DC directs officials to expedite four industrial areas",
+      "outlet": "newskarnataka.com",
+      "date": "2026-10-25",
+      "url": "https://newskarnataka.com/udupi/udupi-dc-directs-officials-to-expedite-four-industrial-areas/25102026/",
+      "takeaway": "Deputy Commissioner orders faster land acquisition for four new industrial areas to attract investment and jobs."
+    },
+    {
+      "title": "Weak monsoon leaves Udupi fishermen struggling as fish catch declines",
+      "outlet": "newskarnataka.com",
+      "date": "2026-06-24",
+      "url": "https://newskarnataka.com/udupi/weak-monsoon-leaves-udupi-fishermen-struggling-as-fish-catch-declines/24062026/",
+      "takeaway": "Delayed, below-normal monsoon sharply cut fish availability, leaving thousands of traditional Udupi fishermen in financial hardship."
+    },
+    {
+      "title": "Udupi DC directs skill training to boost local industrial employment",
+      "outlet": "newskarnataka.com",
+      "date": "2026-06-17",
+      "url": "https://newskarnataka.com/udupi/udupi-dc-directs-skill-training-to-boost-local-industrial-employment/17062026/",
+      "takeaway": "Udupi administration wants industry-linked skilling to create local jobs and reduce youth migration."
+    },
+    {
+      "title": "Coastal fishing season ends on a positive note",
+      "outlet": "newskarnataka.com",
+      "date": "2026-05-28",
+      "url": "https://newskarnataka.com/mangaluru/coastal-fishing-season-ends-on-a-positive-note/28052026/",
+      "takeaway": "Udupi's fish catch value rebounded in 2025-26 after a steep fall the previous season."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Four new industrial areas proposed at Shivapura, Kerebettu, Nitte and Uppur, with officials told to expedite land acquisition.",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "text": "Cabinet approved a greenfield shipbuilding yard at Gangolli in Udupi district under a public-private partnership.",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "text": "Cabinet approved eco-tourism projects at Ayaba, Daria Bahadur Gad and Malpe under a 30-year lease model.",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "text": "A marine biotechnology and blue economy institute with laboratories and an incubation centre is planned in Udupi.",
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.business-standard.com/opinion/columns/banks-beaches-and-rapid-growth-126090901664_1.html",
+      "title": "Banks, beaches, and rapid growth",
+      "date": "2026-09-09",
+      "outlet": "business-standard.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/can-coastal-karnataka-turn-its-talent-pool-into-a-technology-economy-2008806",
+      "title": "Can Coastal Karnataka Turn Its Talent Pool Into a Technology Economy?",
+      "date": "2026-11-28",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://newskarnataka.com/mangaluru/coastal-fishing-season-ends-on-a-positive-note/28052026/",
+      "title": "Coastal fishing season ends on a positive note",
+      "date": "2026-05-28",
+      "outlet": "newskarnataka.com",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://newskarnataka.com/udupi/weak-monsoon-leaves-udupi-fishermen-struggling-as-fish-catch-declines/24062026/",
+      "title": "Weak monsoon leaves Udupi fishermen struggling as fish catch declines",
+      "date": "2026-06-24",
+      "outlet": "newskarnataka.com",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://newskarnataka.com/udupi/udupi-dc-directs-skill-training-to-boost-local-industrial-employment/17062026/",
+      "title": "Udupi DC directs skill training to boost local industrial employment",
+      "date": "2026-06-17",
+      "outlet": "newskarnataka.com",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://newskarnataka.com/udupi/udupi-dc-directs-officials-to-expedite-four-industrial-areas/25102026/",
+      "title": "Udupi DC directs officials to expedite four industrial areas",
+      "date": "2026-10-25",
+      "outlet": "newskarnataka.com",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/major-infrastructure-tourism-and-fisheries-projects-get-cabinet-nod-1988651",
+      "title": "Major Infrastructure, Tourism And Fisheries Projects Get Cabinet Nod",
+      "date": "2026-09-19",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Commentary explains Udupi's high ranking through banking, education and entrepreneurial migration, plus fisheries, but gives little district-level evidence on industry or wages; officials still cite youth migration for jobs.",
+    "proof": [
+      {
+        "claim": "Prosperity of Dakshina Kannada and Udupi is attributed to institutions rather than natural resources.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "Fisheries are a large earner in Udupi but vary sharply by season.",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No pages found with Udupi-specific wage, poverty or remittance figures; Gulf migration studies were unreadable or PDFs; no solid data on Manipal education sector's income share.",
+  "verificationNotes": [
+    "dropped fact (figure 2.32, 2910.97 not attributable to Udupi): Udupi fish catch, 2024-25 season 2.32 lakh tonnes valued at Rs 2910.97 crore"
+  ],
+  "verification": {
+    "pagesCited": 7,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 22,
+    "claimsDropped": 1,
+    "quotesFound": 22,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

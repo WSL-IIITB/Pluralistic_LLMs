@@ -43,6 +43,8 @@ export * from "./personaLibrary";
 export * from "./stunting";
 export * from "./stuntingResearch";
 export * from "./districtMocha";
+export * from "./districtIncome";
+export * from "./incomeResearch";
 export * from "./districtResearch";
 export * from "./nitiData";
 export * from "./newsVsData";

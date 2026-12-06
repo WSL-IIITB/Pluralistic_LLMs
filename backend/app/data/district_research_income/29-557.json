@@ -1,0 +1,241 @@
+{
+  "districtId": "29-557",
+  "name": "Vijayapura",
+  "regionId": "kitturu-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Vijayapura is described as a rain-dependent, drought-prone district where industry has been slow to arrive; large investment proposals were announced in 2025-26 but jobs are still pending.",
+  "summary": "Press describes Vijayapura as a farming district with recurrent drought: in 2026 the in-charge minister said rain-dependent agriculture had become increasingly difficult. Groundwater and river-water stress has driven tanker use among fruit growers, and summer migration to Goa and Maharashtra was reported in 2019. Industry has lagged, and the government is now promoting investment proposals, such as a Campa Cola plant, and irrigation under the Upper Krishna Project. Sources show plans rather than results, so impact on incomes is unproven.",
+  "reasons": [
+    {
+      "factor": "Rain-dependent farming",
+      "category": "farm-dependence",
+      "detail": "In 2026 the district's in-charge minister said rain-dependent agriculture had become increasingly difficult, with moisture stress hurting tur, cotton, sunflower and sugarcane.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Water scarcity and falling groundwater",
+      "category": "drought-irrigation",
+      "detail": "In 2019 the Krishna dried up and groundwater fell; grape, lemon and pomegranate growers in Indi, Tikota and Sindgi bought tanker water to keep crops alive.",
+      "sources": [
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Arid-district label and irrigation gaps",
+      "category": "drought-irrigation",
+      "detail": "The Deputy CM said efforts were on to remove Vijayapura's arid district tag, and the Upper Krishna Project is still being pushed with disputes over works.",
+      "sources": [
+        2,
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Industry slow to arrive",
+      "category": "industry-jobs",
+      "detail": "Investment proposals were only now being approved in 2025, when Campa Cola's bottling plant was approved and several companies came forward for the district.",
+      "sources": [
+        3
+      ],
+      "evidence": "thin"
+    },
+    {
+      "factor": "Seasonal migration to other states",
+      "category": "migration",
+      "detail": "A 2019 report on Vijayapura and neighbouring Belagavi said summer migration had turned into settling in Goa and Maharashtra.",
+      "sources": [
+        4
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Campa Cola plant investment approved, 2025",
+      "value": "Rs 1622 crore",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Direct jobs promised by Campa Cola project, 2025",
+      "value": "1200 direct jobs",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Investment proposals for Vijayapura, 2025",
+      "value": "Rs 17000 crore",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Development works launched in district, January 2026",
+      "value": "over Rs 800 crore",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "Groundwater depth in Indi, Tikota, Sindgi in 2019",
+      "value": "1200 feet",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Karnataka: Drought List Sparks Protests As North Karnataka Seeks Wider Coverage",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-08-31",
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/karnataka-drought-list-sparks-protests-as-north-karnataka-seeks-wider-coverage-1983782",
+      "takeaway": "Sindagi in Vijayapura was among taluks demanding inclusion in the first 2026 drought list."
+    },
+    {
+      "title": "MB Patil Seeks Scientific Report On Crop Damage In Vijayapura",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-08-11",
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/mb-patil-seeks-scientific-report-on-crop-damage-in-vijayapura-1978219",
+      "takeaway": "Deficient rain left crops under moisture stress across Vijayapura; the minister ordered a photo-backed crop damage report in August 2026."
+    },
+    {
+      "title": "RPSG Group to invest Rs 10,500 crore in Vijayapura and Ballari",
+      "outlet": "Deccan Herald",
+      "date": "2026-01-23",
+      "url": "https://www.deccanherald.com/amp/story/business%2Frpsg-group-to-invest-rs-10-500-cr-in-vijayapura-and-ballari-3871614",
+      "takeaway": "RPSG Group plans renewable-energy investment in Vijayapura and Ballari districts over three years, announced from Davos in January 2026."
+    },
+    {
+      "title": "CM Assures Govt Medical College, Flyover For Vijayapura; DCM Announces Major Irrigation Push",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-01-10",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/cm-assures-govt-medical-college-flyover-for-vijayapura-dcm-announces-major-irrigation-push-1929506",
+      "takeaway": "The Deputy CM announced irrigation investments and better compensation for Upper Krishna Project submergence victims in Vijayapura."
+    },
+    {
+      "title": "Karnataka govt approves Campa Cola’s Rs 1,622 crore project in Vijayapura",
+      "outlet": "Deccan Herald",
+      "date": "2025-08-05",
+      "url": "https://www.deccanherald.com/business/karnataka-govt-approves-campa-colas-rs-1622-crore-project-in-vijayapura-3665483",
+      "takeaway": "Karnataka approved Reliance's Campa Cola plant in Vijayapura and said several firms were interested, including wind blade and solar wafer makers."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Karnataka is promoting industrial investment in Vijayapura, with Campa Cola's plant to be allotted land at Mulawada Industrial Area Phase 2.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "text": "Deputy CM announced large irrigation investments and improved compensation for Upper Krishna Project submergence victims in January 2026.",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "text": "Drinking-water allocation for drought response in Vijayapura was raised to Rs 12 crore in 2026.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/mb-patil-seeks-scientific-report-on-crop-damage-in-vijayapura-1978219",
+      "title": "MB Patil Seeks Scientific Report On Crop Damage In Vijayapura",
+      "date": "2026-08-11",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fcentre-not-cooperating-on-upper-krishna-project-neighbouring-states-blocking-works-d-k-shivakumar-3857251",
+      "title": "Centre not cooperating on Upper Krishna project, neighbouring states blocking works: D K Shivakumar",
+      "date": "2026-01-10",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/business/karnataka-govt-approves-campa-colas-rs-1622-crore-project-in-vijayapura-3665483",
+      "title": "Karnataka govt approves Campa Cola’s Rs 1,622 crore project in Vijayapura",
+      "date": "2025-08-05",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/india/karnataka/depleting-krishna-leads-to-distress-733882.html",
+      "title": "Depleting Krishna leads to distress",
+      "date": "2019-05-15",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/cm-assures-govt-medical-college-flyover-for-vijayapura-dcm-announces-major-irrigation-push-1929506",
+      "title": "CM Assures Govt Medical College, Flyover For Vijayapura; DCM Announces Major Irrigation Push",
+      "date": "2026-01-10",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/amp/story/business%2Frpsg-group-to-invest-rs-10-500-cr-in-vijayapura-and-ballari-3871614",
+      "title": "RPSG Group to invest Rs 10,500 crore in Vijayapura and Ballari",
+      "date": "2026-01-23",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://www.deccanchronicle.com/amp/southern-states/karnataka/karnataka-drought-list-sparks-protests-as-north-karnataka-seeks-wider-coverage-1983782",
+      "title": "Karnataka: Drought List Sparks Protests As North Karnataka Seeks Wider Coverage",
+      "date": "2026-08-31",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Reporting shows a rain-dependent, drought-prone farm economy with water stress and a late start on industry, which fits a low rank. No source ties these to Vijayapura's income ranking, and migration evidence is old.",
+    "proof": [
+      {
+        "claim": "Vijayapura's in-charge minister said rain-dependent agriculture had become increasingly difficult in 2026.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "The Deputy CM said efforts were on to remove Vijayapura's arid district tag and generate employment.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "coverage": "thin",
+  "gaps": "No recent Vijayapura-specific migration counts, MGNREGA demand, wages or unemployment data found; the best industry detail is investment announcements, not delivered jobs. Several pages were old, undated or unreadable.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 7,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 20,
+    "claimsDropped": 0,
+    "quotesFound": 20,
+    "quotesMissing": 0
+  },
+  "searches": 5
+}

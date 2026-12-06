@@ -1,0 +1,265 @@
+{
+  "districtId": "29-566",
+  "name": "Chitradurga",
+  "regionId": "bayaluseeme",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Chitradurga is one of Karnataka's driest, almost wholly rain-fed districts, where repeated drought, failed borewells and labour migration weigh on incomes while irrigation and industry projects lag.",
+  "summary": "Reporting describes Chitradurga as chronically drought-hit and entirely rain-fed, with failed groundnut and areca crops, dried borewells, tanker water and villages emptied by labour migration. Wind farms and the DRDO test range at Challakere have brought little local employment. The long-awaited Upper Bhadra irrigation project and a Hiriyur industrial area are the main hoped-for fixes, but funding and delivery are repeatedly reported as delayed or incomplete.",
+  "reasons": [
+    {
+      "factor": "Entirely rain-fed, chronic drought",
+      "category": "drought-irrigation",
+      "detail": "Chitradurga is described as an entirely rain-fed district depending on one old reservoir, with drought declared repeatedly and borewells failing, so farm output and incomes are unreliable.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Water-hungry areca on arid land",
+      "category": "farm-dependence",
+      "detail": "Farmers shifting to areca plantations in an arid area raised water stress and cut labour demand, pushing farm workers to migrate.",
+      "sources": [
+        2,
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Labour migration from villages",
+      "category": "migration",
+      "detail": "In Obannanahalli village most houses were locked as families left for urban work for lack of water and jobs.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Wind farms gave few local jobs",
+      "category": "industry-jobs",
+      "detail": "Wind farms set up in Chitradurga district are reported to provide little lasting employment to nearby villagers.",
+      "sources": [
+        4
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Upper Bhadra irrigation delayed",
+      "category": "governance-funds",
+      "detail": "The Upper Bhadra project, meant to irrigate Chitradurga and neighbouring districts long trapped in crop failure and distress migration, has been held back by funding disputes with the Centre.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Herders hit by fodder shortage",
+      "category": "farm-dependence",
+      "detail": "Drought has left farming and herding communities in distress, with scarce water and fodder in hilly areas.",
+      "sources": [
+        3
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Water tankers serving Chitradurga villages (2019)",
+      "value": "132 villages",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Obannanahalli houses locked, 2019",
+      "value": "148 of 172",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Chitradurga foodgrain output, 2025-26",
+      "value": "48682 tonne",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "label": "Upper Bhadra drip irrigation area, Chitradurga taluks",
+      "value": "73946 hectares",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "label": "Metikurke Industrial Area, Hiriyur taluk",
+      "value": "467.938 hectares",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "label": "Challakere DRDO test range land (2017)",
+      "value": "4290 acres",
+      "sources": [
+        8
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Minister commits to water release from Upper Bhadra project, industrial growth in Chitradurga",
+      "outlet": "projectstoday.com",
+      "date": "2026-01-28",
+      "url": "https://www.projectstoday.com/News/Minister-commits-to-water-release-from-Upper-Bhadra-project-industrial-growth-in-Chitradurga",
+      "takeaway": "Minister promises Upper Bhadra water to Gonur Lake on trial basis by early 2026 and an industrial corridor near Metikurki in Hiriyur taluk."
+    },
+    {
+      "title": "Upper Bhadra and a promise on hold",
+      "outlet": "Deccan Herald",
+      "date": "2025-12-23",
+      "url": "https://www.deccanherald.com/opinion/editorial/upper-bhadra-and-a-promise-on-hold-3839826",
+      "takeaway": "Editorial says the Centre has retreated on Upper Bhadra funding, leaving drought-prone Chitradurga and neighbours waiting."
+    },
+    {
+      "title": "Drought in Chitradurga leaves herders struggling for livelihood",
+      "outlet": "thehansindia.com",
+      "date": "2023-10-29",
+      "url": "https://www.thehansindia.com/karnataka/drought-in-chitradurga-leaves-herders-struggling-for-livelihood-833290",
+      "takeaway": "Severe drought leaves Chitradurga's herders and farmers short of water and fodder."
+    },
+    {
+      "title": "At The Mercy Of Rain God, Chitradurga On Lifeline Again",
+      "outlet": "outlookindia.com",
+      "date": "2019-05-13",
+      "url": "https://www.outlookindia.com/national/india-news-at-the-mercy-of-rain-god-chitradurga-on-lifeline-again-news-301574",
+      "takeaway": "Chitradurga described as one of the driest regions of Karnataka, with goshalas feeding cattle during drought."
+    },
+    {
+      "title": "There’s no wind beneath their wings",
+      "outlet": "dnaindia.com",
+      "date": "2013-11-19",
+      "url": "https://www.dnaindia.com/bangalore/report-there-s-no-wind-beneath-their-wings-1317493",
+      "takeaway": "Wind farms in Chitradurga have not made much impact on villagers' lives."
+    }
+  ],
+  "responses": [
+    {
+      "text": "Upper Bhadra project to bring drip irrigation to four Chitradurga district taluks; tendering completed and Rs 200 crore announced for pending work (Jan 2026).",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "text": "KIADB is establishing the Metikurke Industrial Area in Hiriyur taluk for medium and small-scale industries.",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "text": "DRDO Aeronautical Test Range set up at Challakere taluk on state-provided land and inaugurated in May 2017.",
+      "sources": [
+        8
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.outlookindia.com/national/india-news-at-the-mercy-of-rain-god-chitradurga-on-lifeline-again-news-301574",
+      "title": "At The Mercy Of Rain God, Chitradurga On Lifeline Again",
+      "date": "2019-05-13",
+      "outlet": "outlookindia.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/specials/insight/silted-lakes-water-intensive-crops-worsen-the-crisis-737611.html",
+      "title": "Silted lakes, water",
+      "date": "2019-06-01",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.thehansindia.com/karnataka/drought-in-chitradurga-leaves-herders-struggling-for-livelihood-833290",
+      "title": "Drought in Chitradurga leaves herders struggling for livelihood",
+      "date": "2023-10-29",
+      "outlet": "thehansindia.com",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.dnaindia.com/bangalore/report-there-s-no-wind-beneath-their-wings-1317493",
+      "title": "There’s no wind beneath their wings",
+      "date": "2013-11-19",
+      "outlet": "dnaindia.com",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.deccanherald.com/opinion/editorial/upper-bhadra-and-a-promise-on-hold-3839826",
+      "title": "Upper Bhadra and a promise on hold",
+      "date": "2025-12-23",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.projectstoday.com/News/Minister-commits-to-water-release-from-Upper-Bhadra-project-industrial-growth-in-Chitradurga",
+      "title": "Minister commits to water release from Upper Bhadra project, industrial growth in Chitradurga",
+      "date": "2026-01-28",
+      "outlet": "projectstoday.com",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://mysuruinfrahub.com/kiadb-to-develop-metikurke-industrial-area-in-chitradurga/",
+      "title": "KIADB to develop Metikurke Industrial Area in Chitradurga",
+      "date": "2023-09-09",
+      "outlet": "mysuruinfrahub.com",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://www.deccanherald.com/opinion/challakere-prime-military-base-future-2006545",
+      "title": "Challakere: prime military base of future",
+      "date": "2017-05-27",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "supported",
+    "why": "Several outlets describe Chitradurga as chronically drought-hit and rain-fed, with failed crops, dried borewells and village out-migration, and note that wind and defence projects added few local jobs. This is consistent with a lower-middle income rank.",
+    "proof": [
+      {
+        "claim": "Chitradurga is an entirely rain-fed district depending on one reservoir.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "Villagers migrate for lack of water and work; most houses in one village were locked.",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No district unemployment, wage or MGNREGA figures; no confirmed count of jobs from the Challakere test range; recent news on Metikurke and Upper Bhadra delivery is sparse; much drought reporting is from 2019.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 8,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 22,
+    "claimsDropped": 0,
+    "quotesFound": 22,
+    "quotesMissing": 0
+  },
+  "searches": 4
+}

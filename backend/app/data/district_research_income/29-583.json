@@ -1,0 +1,256 @@
+{
+  "districtId": "29-583",
+  "name": "Bengaluru Rural",
+  "regionId": "old-mysuru",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Bengaluru Rural's income rests on industry and electronics jobs around Devanahalli and Doddaballapur, while farming, weaving and groundwater stress hold back much of its rural base.",
+  "summary": "Press reports show Bengaluru Rural drawing the state's largest share of new industrial projects and jobs, with Foxconn's Devanahalli iPhone plant the latest large employer. Farmers resisted land acquisition for an aerospace park, and Doddaballapur's powerloom weavers faced distress. Groundwater is over-exploited. Local complaints say few jobs reach Doddaballapur residents, so industry gains may not be shared evenly. No source explains the district's income figure directly.",
+  "reasons": [
+    {
+      "factor": "Large share of new industrial jobs",
+      "category": "industry-jobs",
+      "detail": "Deccan Herald reports most jobs from new state-cleared industrial projects since 2020 were in Bengaluru Rural, with industries concentrating at Nelamangala, Doddabalappura, Hoskote and Devanahalli.",
+      "sources": [
+        1
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Many industries cleared by state",
+      "category": "industry-jobs",
+      "detail": "In a 2023 legislative reply, the district topped all districts in large and medium industries cleared and listed as the top employment generator, though not in investment value.",
+      "sources": [
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Foxconn iPhone plant at Devanahalli",
+      "category": "industry-jobs",
+      "detail": "Foxconn's Devanahalli plant, commissioned in 2025, reportedly created many jobs quickly, most held by women, and exports most of its output. Its payroll adds to local formal employment.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Local residents may miss out",
+      "category": "migration",
+      "detail": "Doddaballapur's BJP MLA said Foxconn mostly employs people from other states and few locals have jobs. This is a political claim, not verified data.",
+      "sources": [
+        4
+      ],
+      "evidence": "thin"
+    },
+    {
+      "factor": "Distressed powerloom silk weaving",
+      "category": "industry-jobs",
+      "detail": "Doddaballapur's powerloom sector, a large employer, was hit by demand falls, GST and the end of a power subsidy; many export units at its textile park shut in 2021.",
+      "sources": [
+        6
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Over-exploited groundwater limits farming",
+      "category": "drought-irrigation",
+      "detail": "A national assessment reported by Deccan Herald found Bengaluru Rural's groundwater extraction well above recharge, as in neighbouring Kolar and Chikkaballapur, which strains borewell-based farming.",
+      "sources": [
+        7
+      ],
+      "evidence": "moderate"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Jobs in new industrial projects since 2020",
+      "value": "74193",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Large and medium industries cleared, three years to 2023",
+      "value": "291",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Bengaluru Rural jobs from cleared industries, 2023",
+      "value": "153783 jobs",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "label": "Foxconn Devanahalli investment, 2025",
+      "value": "Rs 20000 crore",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Doddaballapur weavers, 2021",
+      "value": "some 50000 weavers",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "label": "Bengaluru Rural groundwater extraction, 2024 report",
+      "value": "137%",
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Foxconn hires 30,000 workers in eight months at Devanahalli plant",
+      "outlet": "Deccan Herald",
+      "date": "2025-12-22",
+      "url": "https://www.deccanherald.com/business/companies/foxconn-hires-30000-workers-in-eight-months-at-devanahalli-plant-3839766",
+      "takeaway": "Foxconn's Devanahalli iPhone plant reportedly added 30000 jobs in eight months, about 80 per cent held by women, with a 2026 target of 50000."
+    },
+    {
+      "title": "New industrial projects in Karnataka created 1.5 lakh jobs in five years",
+      "outlet": "Deccan Herald",
+      "date": "2025-08-24",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fnew-industrial-projects-in-karnataka-created-15-lakh-jobs-in-five-years-3694583",
+      "takeaway": "State efforts to attract industry beyond Bengaluru's districts have had limited results, with most new industry still around Devanahalli and Doddaballapur."
+    },
+    {
+      "title": "Karnataka withdraws plan to acquire land near Bengaluru airport after farmers’ protest",
+      "outlet": "Scroll",
+      "date": "2025-07-16",
+      "url": "https://scroll.in/latest/1084573/karnataka-withdraws-plan-to-acquire-land-near-bengaluru-airport-after-farmers-protest",
+      "takeaway": "Karnataka dropped plans to acquire farmland near the airport for an aerospace park after a long farmers' protest."
+    },
+    {
+      "title": "Foxconn not giving jobs to locals: Karnataka BJP MLA",
+      "outlet": "Deccan Herald",
+      "date": "2025-03-19",
+      "url": "https://www.deccanherald.com/india/karnataka/foxconn-not-giving-jobs-to-locals-karnataka-bjp-mla-3453188",
+      "takeaway": "Doddaballapur's MLA told the Assembly that local people and land-losing farmers are not getting Foxconn jobs; the claim is his own."
+    },
+    {
+      "title": "Karnataka weavers caught in the web of distress",
+      "outlet": "Deccan Herald",
+      "date": "2021-03-07",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka-weavers-caught-in-the-web-of-distress-959051.html",
+      "takeaway": "Doddaballapur's powerloom weavers faced falling demand and shuttered export units, with a young generation preferring factory work."
+    }
+  ],
+  "responses": [
+    {
+      "text": "The 2025-26 state Budget gave Foxconn an incentive for its Devanahalli plant.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "text": "After the protest, the state said it would acquire land only from willing farmers, with enhanced compensation.",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "text": "Officials say they are trying to divert investment to other districts beyond Bengaluru's neighbourhood.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fnew-industrial-projects-in-karnataka-created-15-lakh-jobs-in-five-years-3694583",
+      "title": "New industrial projects in Karnataka created 1.5 lakh jobs in five years",
+      "date": "2025-08-24",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-rural-district-got-more-industries-in-last-three-years-1191278.html",
+      "title": "Bengaluru Rural district got more industries in last three years",
+      "date": "2023-02-14",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/business/companies/foxconn-hires-30000-workers-in-eight-months-at-devanahalli-plant-3839766",
+      "title": "Foxconn hires 30,000 workers in eight months at Devanahalli plant",
+      "date": "2025-12-22",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/india/karnataka/foxconn-not-giving-jobs-to-locals-karnataka-bjp-mla-3453188",
+      "title": "Foxconn not giving jobs to locals: Karnataka BJP MLA",
+      "date": "2025-03-19",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://scroll.in/latest/1084573/karnataka-withdraws-plan-to-acquire-land-near-bengaluru-airport-after-farmers-protest",
+      "title": "Karnataka withdraws plan to acquire land near Bengaluru airport after farmers’ protest",
+      "date": "2025-07-16",
+      "outlet": "Scroll",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka-weavers-caught-in-the-web-of-distress-959051.html",
+      "title": "Karnataka weavers caught in the web of distress",
+      "date": "2021-03-07",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://deccanherald.com/amp/story/india%2Fkarnataka%2Fb-luru-stares-at-insipid-food-table-as-water-table-dips-in-kolar-cb-pur-2940726",
+      "title": "Bengaluru stares at insipid food table as water table dips in Kolar, Chikkaballapur",
+      "date": "2024-03-18",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Reports show heavy industrial investment and job creation in the district, which fits a high rank. But the reports do not link this to income per person, and the Foxconn plant opened only in 2025. Farming and weaving distress points the other way.",
+    "proof": [
+      {
+        "claim": "Bengaluru Rural got the most jobs from new state-cleared industrial projects since 2020.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "claim": "Doddaballapur's powerloom sector, a large local employer, was in distress in 2021.",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No source linking district per capita income, poverty or commuting to Bengaluru city directly; little on dairy, floriculture, or wages; no recent migration counts.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 8,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 22,
+    "claimsDropped": 0,
+    "quotesFound": 22,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

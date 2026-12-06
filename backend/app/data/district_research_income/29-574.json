@@ -1,0 +1,207 @@
+{
+  "districtId": "29-574",
+  "name": "Hassan",
+  "regionId": "malnad",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Hassan relies on coffee and other plantations hit by weather, elephants and debt, while its large industrial land has struggled to draw investors.",
+  "summary": "Sources describe Hassan as a plantation and farm district, with coffee at its core, in the Malnad belt. Growers report crop loss, debt and bank auctions, and wild elephants destroy coffee, pepper, banana and paddy. On industry, reports say Hassan had thousands of acres earmarked for industry but struggled to attract investors, with officials blaming the lack of an airport and highways. A 2025 food park agreement and the nearing airport raise hopes of more jobs.",
+  "reasons": [
+    {
+      "factor": "Coffee growers' crop loss and debt",
+      "category": "farm-dependence",
+      "detail": "A Sakleshpur coffee grower in Hassan district said crop loss over three years turned his bank loan bad, and the bank auctioned his estate; coffee growers get no crop-loss insurance.",
+      "sources": [
+        1
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Elephant damage to plantations",
+      "category": "farm-dependence",
+      "detail": "Farmers in Hassan say elephants straying from forests destroy coffee, pepper, banana and paddy in Malnad villages, and they sought compensation and an elephant corridor.",
+      "sources": [
+        2,
+        6
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Weather and flood losses in coffee",
+      "category": "drought-irrigation",
+      "detail": "A report on coffee found drought and heavy rain repeatedly damaged crops; Hassan was among the coffee districts with flood-affected taluks in 2019.",
+      "sources": [
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Industrial land without investors",
+      "category": "industry-jobs",
+      "detail": "Hassan had land earmarked for industry with infrastructure in place but did not attract investors; officials blamed the missing airport and incomplete highway.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Infrastructure gaps",
+      "category": "infrastructure",
+      "detail": "KIADB officials said investors may come only if Hassan gets an airport and the Mangalore-Hassan four-lane highway is completed; a 2025 report says the airport is nearing completion.",
+      "sources": [
+        3,
+        4
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Land earmarked for industry in Hassan (2011)",
+      "value": "over 2300 acre",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "label": "Hassan food park agreement (2025)",
+      "value": "Rs 720 crore",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Coffee grower compensation under NDRF (2023)",
+      "value": "Rs 56000",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Hassan Set for Rs 720 Crore Food Park, Eyes Industrial Growth",
+      "outlet": "newskarnataka.com",
+      "date": "2025-02-20",
+      "url": "https://newskarnataka.com/hassan/hassan-set-for-rs-720-crore-food-park-eyes-industrial-growth/20022025/",
+      "takeaway": "Hassan set for a food park agreed at Invest Karnataka, with the nearing airport raising hopes of industrial activity (February 2025)."
+    },
+    {
+      "title": "Vagaries of nature, lack of political will haunt coffee growers in Karnataka",
+      "outlet": "Deccan Herald",
+      "date": "2023-04-10",
+      "url": "https://deccanherald.com/india/karnataka/vagaries-of-nature-lack-of-political-will-haunt-coffee-growers-in-karnataka-1208411.html",
+      "takeaway": "Coffee growers in Hassan, Chikkamagaluru and Kodagu are angry at elected representatives over unaddressed losses (April 2023)."
+    },
+    {
+      "title": "Wild elephants destroy coffee plantations in Hassan district",
+      "outlet": "Deccan Herald",
+      "date": "2021-07-11",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fwild-elephants-destroy-coffee-plantations-in-hassan-district-1007497.html",
+      "takeaway": "Wild elephants destroyed coffee plantations in Sakleshpur taluk, causing losses of lakhs of rupees (July 2021)."
+    },
+    {
+      "title": "Indl prospects bleak in Hassan",
+      "outlet": "Deccan Herald",
+      "date": "2011-06-28",
+      "url": "https://www.deccanherald.com/content/172246/indl-prospects-bleak-hassan.html",
+      "takeaway": "Hassan failed to attract industrialists despite land and rail links (June 2011)."
+    }
+  ],
+  "responses": [
+    {
+      "text": "A food park agreement was signed at Invest Karnataka, and the Hassan MLA said subsidised industrial land would go to entrepreneurs, with unused plots reallocated.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "text": "Plans for an IT park in Hassan are progressing, with Union Minister H D Kumaraswamy pledging support.",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://deccanherald.com/india/karnataka/vagaries-of-nature-lack-of-political-will-haunt-coffee-growers-in-karnataka-1208411.html",
+      "title": "Vagaries of nature, lack of political will haunt coffee growers in Karnataka",
+      "date": "2023-04-10",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/india/karnataka/farmers-hold-protest-seeking-elephant-2002541",
+      "title": "Farmers hold protest seeking elephant corridor, compensation",
+      "date": "2017-05-03",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/content/172246/indl-prospects-bleak-hassan.html",
+      "title": "Indl prospects bleak in Hassan",
+      "date": "2011-06-28",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://newskarnataka.com/hassan/hassan-set-for-rs-720-crore-food-park-eyes-industrial-growth/20022025/",
+      "title": "Hassan Set for Rs 720 Crore Food Park, Eyes Industrial Growth",
+      "date": "2025-02-20",
+      "outlet": "newskarnataka.com",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.downtoearth.org.in/amp/story/agriculture/karnataka-coffee-farmers-selling-estates-killing-themselves-report-68324",
+      "title": "Karnataka coffee farmers selling estates, killing themselves: Report",
+      "date": "2019-12-06",
+      "outlet": "Down To Earth",
+      "type": "ngo"
+    },
+    {
+      "id": 6,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fwild-elephants-destroy-coffee-plantations-in-hassan-district-1007497.html",
+      "title": "Wild elephants destroy coffee plantations in Hassan district",
+      "date": "2021-07-11",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources show a plantation economy under pressure and weak industrial uptake, which fits a below-average income, but do not directly explain the district's ninth rank.",
+    "proof": [
+      {
+        "claim": "Industry has not taken off in Hassan despite land, so the economy leans on plantations and services.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "claim": "Coffee growers in Hassan report crop loss and debt, depressing farm incomes.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "coverage": "thin",
+  "gaps": "No recent Hassan figures on migration, MGNREGA, wages or unemployment found on readable pages; industry pieces are old; no source explains the district's income rank.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 6,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 16,
+    "claimsDropped": 0,
+    "quotesFound": 16,
+    "quotesMissing": 0
+  },
+  "searches": 5
+}

@@ -1,0 +1,253 @@
+{
+  "districtId": "29-559",
+  "name": "Raichur",
+  "regionId": "kalyana-karnataka",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "Raichur depends on canal-fed paddy and cotton trade; drought, tail-end water shortages and thin local gains from power and mining push families to migrate.",
+  "summary": "Press reports show an economy built on Tungabhadra and Narayanpur canal irrigation, paddy and cotton. Tail-end farmers often get no water, rainfall deficits bring drought declarations, and villagers migrate for work. Large projects such as the Yeramarus power plant drew protests over unfulfilled job and compensation promises. Raichur has a big cotton market and a gold mine, but a textile park and logistics hub were still proposals in 2023. Schooling gaps and weak basic infrastructure add to the picture.",
+  "reasons": [
+    {
+      "factor": "Tail-end canal water shortage",
+      "category": "drought-irrigation",
+      "detail": "Canal-dependent farmers in Raichur, Sindhanur and Manvi tail-ends did not sow because Narayanapur and Tungabhadra canal water did not reach them, and rain was below normal.",
+      "sources": [
+        4
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Paddy economy exposed to dam repairs",
+      "category": "farm-dependence",
+      "detail": "Raichur's rice belt, with mills, labour and APMC work tied to paddy, faces losses when canal water for the second crop is stopped for dam repairs.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Drought-driven village out-migration",
+      "category": "migration",
+      "detail": "Raichur villagers, including small farmers, leave for jobs elsewhere when rains fail and rural work shrinks.",
+      "sources": [
+        1,
+        2
+      ],
+      "evidence": "strong"
+    },
+    {
+      "factor": "Power plant jobs missed locals",
+      "category": "industry-jobs",
+      "detail": "Villagers displaced by the Yeramarus thermal plant protested for jobs and compensation, so a large industry delivered limited local income.",
+      "sources": [
+        6
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Weak basic infrastructure",
+      "category": "infrastructure",
+      "detail": "NITI Aayog officials said Raichur lagged in basic infrastructure such as drinking water and roads, even as its health ranking improved.",
+      "sources": [
+        7
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Teacher shortages in region",
+      "category": "education-skills",
+      "detail": "An education activist said the shortage of teachers is highest in Kalyana Karnataka districts including Raichur, weighing on skills.",
+      "sources": [
+        8
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Kharif sowing recorded in Raichur, Aug 2019",
+      "value": "Only 59% of sowing",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Raichur taluks declared drought-hit, June 2019",
+      "value": "Raichur, Sindhanur, Manvi, Devdurg and Lingsugur",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "label": "Ginning units in Raichur, 2023",
+      "value": "over 120",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "label": "NITI aspirational ranking, Raichur, 2018",
+      "value": "12th",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "label": "Hutti Gold Mines profit, 2025",
+      "value": "Rs 440 crore",
+      "sources": [
+        9
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Karnataka: As Monsoon Fails Kalyana Karnataka, Crop Loss And Migration Deepen Farm Distress",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-07-27",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-as-monsoon-fails-kalyana-karnataka-crop-loss-and-migration-deepen-farm-distress-1974384",
+      "takeaway": "Farm leader says villagers in Raichur are leaving as local jobs shrink after monsoon failure."
+    },
+    {
+      "title": "As rain fails, distress migration surges in Kalyana Karnataka",
+      "outlet": "Deccan Herald",
+      "date": "2026-07-10",
+      "url": "https://www.deccanherald.com/india/karnataka/as-rain-fails-distress-migration-surges-in-kalyana-karnataka-4068454",
+      "takeaway": "A Sindhanur farmer migrated to Tumakuru after the rural jobs safety net went missing in the 2026 drought."
+    },
+    {
+      "title": "Work on Tungabhadra dam's new gates may rob paddy farmers of rabi crop in Karnataka",
+      "outlet": "Deccan Herald",
+      "date": "2025-11-21",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fwork-on-tungabhadra-dams-new-gates-may-rob-paddy-farmers-of-rabi-crop-in-karnataka-3805153",
+      "takeaway": "Stopping Tungabhadra water for a second crop threatens the rice economy of Raichur and neighbouring districts."
+    },
+    {
+      "title": "Thermal plant fallout: Two years on, Raichur villagers await jobs, compensation for land acquisition",
+      "outlet": "thenewsminute.com",
+      "date": "2016-11-15",
+      "url": "https://www.thenewsminute.com/karnataka/thermal-plant-fallout-two-years-raichur-villagers-await-jobs-compensation-land-acquisition",
+      "takeaway": "Villagers near the Yeramarus power plant protested over unfilled promises of jobs and compensation."
+    }
+  ],
+  "responses": [
+    {
+      "text": "In 2023 the industries minister announced a logistics hub for Raichur and asked for a textile park proposal; later status is not reported here.",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "text": "Raichur was ranked among NITI Aayog's aspirational districts to spur improvement in backward districts.",
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-as-monsoon-fails-kalyana-karnataka-crop-loss-and-migration-deepen-farm-distress-1974384",
+      "title": "Karnataka: As Monsoon Fails Kalyana Karnataka, Crop Loss And Migration Deepen Farm Distress",
+      "date": "2026-07-27",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/india/karnataka/as-rain-fails-distress-migration-surges-in-kalyana-karnataka-4068454",
+      "title": "As rain fails, distress migration surges in Kalyana Karnataka",
+      "date": "2026-07-10",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fwork-on-tungabhadra-dams-new-gates-may-rob-paddy-farmers-of-rabi-crop-in-karnataka-3805153",
+      "title": "Work on Tungabhadra dam's new gates may rob paddy farmers of rabi crop in Karnataka",
+      "date": "2025-11-21",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fafter-devastating-flood-raichur-farmers-face-drought-757751.html",
+      "title": "After devastating flood, Raichur farmers face drought",
+      "date": "2019-08-29",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://www.maritimegateway.com/logistics-hub-announced-in-raichur/",
+      "title": "Logistics hub announced in Raichur",
+      "date": "2023-08-12",
+      "outlet": "maritimegateway.com",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://www.thenewsminute.com/karnataka/thermal-plant-fallout-two-years-raichur-villagers-await-jobs-compensation-land-acquisition",
+      "title": "Thermal plant fallout: Two years on, Raichur villagers await jobs, compensation for land acquisition",
+      "date": "2016-11-15",
+      "outlet": "thenewsminute.com",
+      "type": "news"
+    },
+    {
+      "id": 7,
+      "url": "https://www.deccanherald.com/state/raichur-stands-12th-yadgir-677950.html",
+      "title": "Raichur stands 12th, Yadgir 39th in aspirational dists",
+      "date": "2018-06-29",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 8,
+      "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+      "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+      "date": "2025-05-10",
+      "outlet": "The South First",
+      "type": "news"
+    },
+    {
+      "id": 9,
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fkarnatakas-hutti-gold-mines-earns-rs-440-crore-profit-3726894",
+      "title": "Karnataka's Hutti Gold Mines earns Rs 440 crore profit",
+      "date": "2025-09-14",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Local reporting explains weak farm incomes (tail-end water, drought, canal dependence), out-migration and unfilled industrial promises, consistent with a low rank, but no source directly addresses income per person.",
+    "proof": [
+      {
+        "claim": "Canal water not reaching tail-end farmers left many Raichur-area fields unsown in 2019.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "claim": "Villagers displaced for the Yeramarus power plant demanded the jobs and compensation promised to them.",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No readable page found on Raichur MGNREGA demand, wages, current industrial investment or cotton-trade employment; The Wire canal article was unreadable.",
+  "verificationNotes": [],
+  "verification": {
+    "pagesCited": 9,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 0,
+    "claimsKept": 19,
+    "claimsDropped": 0,
+    "quotesFound": 19,
+    "quotesMissing": 0
+  },
+  "searches": 6
+}

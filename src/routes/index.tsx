@@ -9,6 +9,7 @@ import { DataViewPanels } from "@/components/dataview/DataViewPanels";
 import { DivergenceView } from "@/components/divergence/DivergenceView";
 import { NitiPanel } from "@/components/niti/NitiPanel";
 import { RunTopicNote, StuntingPanel } from "@/components/stunting/StuntingViews";
+import { IncomePanel } from "@/components/income/IncomeViews";
 import { HistoryPanel } from "@/components/dashboard/HistoryPanel";
 import { OverviewPanel } from "@/components/dashboard/OverviewPanel";
 import { QueryBar } from "@/components/dashboard/QueryBar";
@@ -145,7 +146,9 @@ function Index() {
         )}
         {activeTab === "Map" &&
           !SHOW_QUERY_CONTROLS &&
-          (stunting ? (
+          (topic === "income" ? (
+            <IncomePanel />
+          ) : stunting ? (
             <StuntingPanel onRun={runStunting} isStreaming={isStreaming} />
           ) : (
             <OverviewPanel />
@@ -154,7 +157,9 @@ function Index() {
         {activeTab === "Personas" && <PersonasPanel />}
         {activeTab === "Divergence" && <DivergenceView />}
         {activeTab === "UIDAI / NITI" &&
-          (stunting ? (
+          (topic === "income" ? (
+            <IncomePanel />
+          ) : stunting ? (
             <StuntingPanel onRun={runStunting} isStreaming={isStreaming} />
           ) : (
             <NitiPanel />

@@ -1,0 +1,231 @@
+{
+  "districtId": "29-563",
+  "name": "Uttara Kannada",
+  "regionId": "karavali",
+  "topic": "income",
+  "researchedOn": "2026-12-06",
+  "method": "research agents (web search, pages read) + page verification (scripts/verify_income_research.py)",
+  "headline": "A coastal and Western Ghats district with untapped tourism, contested port expansion and hazard-hit plantations; officials cite youth out-migration and distant healthcare.",
+  "summary": "Local reporting shows an economy built on fishing, plantations such as arecanut and tourism, with a large unrealised tourism potential. Port expansion at Karwar has been contested by fisherfolk over jobs and fish catch. Floods, drought, landslides and crop disease hit farmers, and residents have long travelled to Goa, Udupi and Mangaluru for advanced healthcare. The Deputy CM linked tourism policy to preventing youth migration. A youth-opportunity index shows few young workers in good jobs.",
+  "reasons": [
+    {
+      "factor": "Tourism potential not fully used",
+      "category": "tourism-plantation",
+      "detail": "The district has coast, forests and falls, yet some argue it has not used its tourism potential fully, while others resist unchecked development; the Deputy CM tied a coastal tourism policy to jobs.",
+      "sources": [
+        4,
+        5
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Contested port expansion",
+      "category": "industry-jobs",
+      "detail": "Karwar port expansion under Sagarmala drew protests from fisherfolk who fear for jobs and fisheries; fisheries dependants around the Karwar harbour are numerous.",
+      "sources": [
+        1,
+        2
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Floods, drought and crop disease",
+      "category": "drought-irrigation",
+      "detail": "In 2026 a minister said farmers suffered large losses from both heavy rain and drought, and arecanut plantations faced leaf spot and fruit rot.",
+      "sources": [
+        3
+      ],
+      "evidence": "moderate"
+    },
+    {
+      "factor": "Distant advanced healthcare, youth leaving",
+      "category": "migration",
+      "detail": "Residents often travel to Goa, Udupi and Mangaluru for advanced treatment; the Deputy CM said a tourism policy would aim to stop youth migrating for jobs.",
+      "sources": [
+        5
+      ],
+      "evidence": "thin"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": "Fisherfolk depending on Karwar harbour (estimate)",
+      "value": "10000",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Karwar port expansion cost, 2020",
+      "value": "Rs 1993.54 crore",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "label": "Young workers in good jobs, Uttara Kannada (YouthPOWER)",
+      "value": "6%",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "label": "Workers in agriculture, forestry or fishing",
+      "value": "38.3%",
+      "sources": [
+        7
+      ]
+    },
+    {
+      "label": "Karwar super speciality hospital, 2026-27 budget",
+      "value": "₹100 crore",
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "headlines": [
+    {
+      "title": "Minister Savadi Reviews Flood-Drought Damage, Assures Action on Harawada Sea Erosion",
+      "outlet": "deccanchronicle.com",
+      "date": "2026-08-07",
+      "url": "https://www.deccanchronicle.com/nation/minister-savadi-reviews-flood-drought-damage-assures-action-on-harawada-sea-erosion-1977202",
+      "takeaway": "In August 2026 a minister ordered a review of flood and drought damage in Uttara Kannada and promised relief for farmers and expert help on arecanut disease."
+    },
+    {
+      "title": "Karnataka Budget Announces ₹100-crore Super Specialty Hospital for Karwar, Focus on Coastal Development",
+      "outlet": "sahilonline.org",
+      "date": "2026-03-07",
+      "url": "https://sahilonline.org/karnataka-budget-announces-rs100-crore-super-specialty-hospital-for-karwar-focus-on-coastal-development",
+      "takeaway": "The 2026-27 state budget announced a Rs 100 crore super speciality hospital for Karwar, a long-standing local demand."
+    },
+    {
+      "title": "DK Shivakumar promises multi-specialty hospital for Uttara Kannada district",
+      "outlet": "bhatkallys.com",
+      "date": "2025-12-28",
+      "url": "https://bhatkallys.com/news/read/dk-shivakumar-promises-multi-specialty-h",
+      "takeaway": "Deputy CM promised a coastal tourism policy to create jobs and curb youth migration."
+    },
+    {
+      "title": "Sagarmala project: Do we really need more ports?",
+      "outlet": "Deccan Herald",
+      "date": "2022-06-11",
+      "url": "https://www.deccanherald.com/india/sagarmala-project-do-we-really-need-more-ports-1117395.html",
+      "takeaway": "Fishing communities in Uttara Kannada fear Sagarmala port projects will harm coastal ecosystems and livelihoods."
+    }
+  ],
+  "responses": [
+    {
+      "text": "A separate tourism policy for the coastal belt was promised in December 2025 to generate jobs and curb youth migration.",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "text": "The 2026-27 budget announced a super speciality hospital in Karwar and tourism infrastructure in the Tadri area of Uttara Kannada.",
+      "sources": [
+        6
+      ]
+    },
+    {
+      "text": "A minister promised a district-wide flood and drought damage review and expert consultation on arecanut leaf spot and fruit rot.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://indiaspend.com/as-karwars-port-expansion-threatens-jobs-fisheries-fisherfolk-question-development",
+      "title": "As Karwar",
+      "date": "2020-06-15",
+      "outlet": "IndiaSpend",
+      "type": "news"
+    },
+    {
+      "id": 2,
+      "url": "https://www.deccanherald.com/india/sagarmala-project-do-we-really-need-more-ports-1117395.html",
+      "title": "Sagarmala project: Do we really need more ports?",
+      "date": "2022-06-11",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 3,
+      "url": "https://www.deccanchronicle.com/nation/minister-savadi-reviews-flood-drought-damage-assures-action-on-harawada-sea-erosion-1977202",
+      "title": "Minister Savadi Reviews Flood-Drought Damage, Assures Action on Harawada Sea Erosion",
+      "date": "2026-08-07",
+      "outlet": "deccanchronicle.com",
+      "type": "news"
+    },
+    {
+      "id": 4,
+      "url": "https://www.deccanherald.com/india/karnataka/a-gem-on-karnataka-s-coast-3463986",
+      "title": "A gem on Karnataka’s coast",
+      "date": "2025-03-27",
+      "outlet": "Deccan Herald",
+      "type": "news"
+    },
+    {
+      "id": 5,
+      "url": "https://bhatkallys.com/news/read/dk-shivakumar-promises-multi-specialty-h",
+      "title": "DK Shivakumar promises multi-specialty hospital for Uttara Kannada district",
+      "date": "2025-12-28",
+      "outlet": "bhatkallys.com",
+      "type": "news"
+    },
+    {
+      "id": 6,
+      "url": "https://sahilonline.org/karnataka-budget-announces-rs100-crore-super-specialty-hospital-for-karwar-focus-on-coastal-development",
+      "title": "Karnataka Budget Announces ₹100-crore Super Specialty Hospital for Karwar, Focus on Coastal Development",
+      "date": "2026-03-07",
+      "outlet": "sahilonline.org",
+      "type": "ngo"
+    },
+    {
+      "id": 7,
+      "url": "https://youthpower.in/district/karnataka/uttara-kannada",
+      "title": "Uttara Kannada Snapshot — Economy, Jobs, Education",
+      "date": "",
+      "outlet": "youthpower.in",
+      "type": "news"
+    }
+  ],
+  "officialWhy": {
+    "verdict": "partly",
+    "why": "Sources show a services-and-coast economy with unrealised tourism, contested port growth and farm hazards, plausible for a mid-table rank, but none explain the income level directly.",
+    "proof": [
+      {
+        "claim": "Commentators say the district has not fully used its tourism potential.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "claim": "Port expansion at Karwar is contested by fisherfolk over livelihoods.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "coverage": "moderate",
+  "gaps": "No readable district unemployment, wage or MGNREGA data; Kaiga and Sirsi-specific economic reporting and a working Mongabay port article not found; YouthPOWER page is undated.",
+  "verificationNotes": [
+    "page does not name Uttara Kannada or is off-topic: https://www.deccanherald.com/india/karnataka/uttara-kannadas-landslide-mitigation-proposal-receives-",
+    "dropped reason (no verifiable source): Landslide-prone terrain: Many landslide-vulnerable spots threaten homes, schools and the h",
+    "dropped fact (no verifiable source): Landslide-vulnerable spots in district, 2025 439",
+    "dropped headline (no verifiable source): Landslides hit Uttara Kannada in June 2025 while a mitigation proposal for 98 priority spo"
+  ],
+  "verification": {
+    "pagesCited": 8,
+    "pagesUnreachable": 0,
+    "pagesOffTopic": 1,
+    "claimsKept": 18,
+    "claimsDropped": 3,
+    "quotesFound": 18,
+    "quotesMissing": 0
+  },
+  "searches": 4
+}

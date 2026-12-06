@@ -1036,6 +1036,7 @@ function PersonaView({ persona, onFineTune }: { persona: LibraryPersona; onFineT
           color={region.color}
         />
       ) : (
+        topic === "dropout" &&
         lens &&
         ref && (
           <StudyLensSection card={card} lens={lens} regionId={ref.regionId} color={region.color} />

@@ -577,7 +577,7 @@ async def _answer(llm: Any, question: str, persona_prompt: str | None, evidence:
     return {"answer": answer, "points": points}
 
 
-TOPICS_EVIDENCE = ("dropout", "stunting")
+TOPICS_EVIDENCE = ("dropout", "stunting", "income")
 
 
 def topic_evidence(topic: str, district_id: str) -> dict | None:
@@ -586,6 +586,10 @@ def topic_evidence(topic: str, district_id: str) -> dict | None:
         from .stunting import district_evidence as stunting_evidence
 
         return stunting_evidence(district_id)
+    if topic == "income":
+        from .income import district_evidence as income_evidence
+
+        return income_evidence(district_id)
     return district_evidence(district_id)
 
 
@@ -594,6 +598,8 @@ async def ask(llm: Any, record: dict, question: str, *, use_evidence: bool, topi
     from .connectors.llm import _local_semantic_embed
 
     evidence = topic_evidence(topic, record["districtId"]) if use_evidence else None
+    if evidence and topic == "income" and record.get("districtName"):
+        evidence["district"] = record["districtName"]  # the data file keys districts by an internal spelling
     generic, persona = await asyncio.gather(
         _answer(llm, question, None, evidence),
         _answer(llm, question, build_prompt(record), evidence),

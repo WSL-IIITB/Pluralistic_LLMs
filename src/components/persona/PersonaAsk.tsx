@@ -16,9 +16,10 @@ import {
   type AskResult,
   type LibraryPersona,
   type RGBAColor,
+  type StudyTopic,
 } from "@/lib/worldview";
 
-const EXAMPLES: Record<"dropout" | "stunting", string[]> = {
+const EXAMPLES: Record<StudyTopic, string[]> = {
   dropout: [
     "What is the reason for dropouts?",
     "What should the government do about water?",
@@ -29,12 +30,18 @@ const EXAMPLES: Record<"dropout" | "stunting", string[]> = {
     "What would help mothers and babies eat better?",
     "What should anganwadis do differently?",
   ],
+  income: [
+    "Why do people here earn so much less than in Bengaluru?",
+    "What work would keep young people from migrating?",
+    "What should the government invest in here?",
+  ],
 };
 
 /** What the shared evidence is, per topic. */
 const EVIDENCE_LABEL = {
   dropout: "dropout research",
   stunting: "stunting data (NFHS-6, NITI model)",
+  income: "income data (Economic Survey 2025-26, NITI poverty index)",
 } as const;
 
 function AnswerCard({
