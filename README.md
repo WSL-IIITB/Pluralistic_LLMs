@@ -109,7 +109,14 @@ and the area also gets a combined figure. Media research per district (economy, 
 `docs/income-research/BRIEF.md` and kept only where `scripts/verify_income_research.py` could re-fetch every cited page
 and find each figure on it next to the district's name (`backend/app/data/district_research_income/`, served at
 `/api/district-income/research`). Persona answers use the figures and this research as evidence. There is no analysis
-run or chat coverage for this use case yet.
+run for this use case yet.
+
+The Ask chat covers it too: `scripts/build_knowledge_pack.py` writes an `INCOME` section (state comparison, the district
+ranking, how the gap opened, poverty, research tallies) and an `INCOME DISTRICT` section per district (official figures
+plus the verified research). The router sends them for income words (per capita, poverty, inequality…) or, on the
+income use case, for any question that does not mention school; CAVEATS rule 12 holds the income rules (output per
+person, Karnataka 3rd of 14 states, no rupee growth across decades). The chat eval has income questions
+(`scripts/chat_eval/questions.json`, ids `income-*`).
 
 ## District profiles (outside context)
 

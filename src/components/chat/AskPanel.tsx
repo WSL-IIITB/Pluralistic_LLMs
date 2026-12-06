@@ -22,6 +22,13 @@ const STUNTING_SUGGESTIONS = [
   "Where is there local evidence for the stunting model's factors?",
 ];
 
+const INCOME_SUGGESTIONS = [
+  "Why is Kalaburagi's per capita income so low?",
+  "How does Karnataka compare with other states on income?",
+  "How has the gap between Bengaluru Urban and the rest grown?",
+  "What does local reporting say about Yadgir's economy?",
+];
+
 const SUGGESTIONS = [
   "What are the main reasons students leave school across Karnataka?",
   "Which region has the highest average dropout rate?",
@@ -131,7 +138,7 @@ function useRenderer(pack: KnowledgePack | null) {
       const text = rawText
         .replace(/\s*\((?:DISTRICT|GENERAL|REASONING)\)/g, "")
         .replace(
-          /\s*\[(?:DIGEST|CAVEATS|STUNTING DISTRICT|STUNTING|UIDAI|NEWS VS DATA|NITI PRESCRIPTIVE|ANALYSIS|PERSONAS|REGION|DISTRICT|SYNTHESIS|GENERAL|STATEWIDE|REGIONAL|PERSONA|REASONING|SOURCES)[^\]]*\]/g,
+          /\s*\[(?:DIGEST|CAVEATS|STUNTING DISTRICT|STUNTING|INCOME DISTRICT|INCOME|UIDAI|NEWS VS DATA|NITI PRESCRIPTIVE|ANALYSIS|PERSONAS|REGION|DISTRICT|SYNTHESIS|GENERAL|STATEWIDE|REGIONAL|PERSONA|REASONING|SOURCES)[^\]]*\]/g,
           "",
         );
       const blocks: ReactNode[] = [];
@@ -293,7 +300,7 @@ export function AskPanel() {
   const ask = (q: string) => {
     if (!pack) return;
     setDraft("");
-    void send(q, pack, { districtId, regionId });
+    void send(q, pack, { districtId, regionId }, topic);
   };
   // A question queued from another tab (an Ask button): sent as soon as the chat is unlocked and idle.
   const pending = useChatStore((s) => s.pending);
@@ -301,8 +308,8 @@ export function AskPanel() {
   useEffect(() => {
     if (!pending || !pack || busy || !passphrase) return;
     const q = takePending();
-    if (q) void send(q, pack, { districtId, regionId });
-  }, [pending, pack, busy, passphrase, takePending, send, districtId, regionId]);
+    if (q) void send(q, pack, { districtId, regionId }, topic);
+  }, [pending, pack, busy, passphrase, takePending, send, districtId, regionId, topic]);
 
   const lastAnswer = [...messages]
     .reverse()
@@ -378,18 +385,18 @@ export function AskPanel() {
           </p>
         ) : messages.length === 0 ? (
           <div>
-            {topic === "income" && (
-              <p className="mb-3 rounded-xl border border-panel-border bg-secondary/30 px-3.5 py-2.5 text-[12px] leading-snug text-muted-foreground">
-                The chat answers from the dropout and stunting studies. It has no district income
-                data yet; for income, use the Map tab and the district sheets.
-              </p>
-            )}
             <p className="text-[12.5px] leading-relaxed text-muted-foreground">
-              Ask about a district or region, why students leave school, the UIDAI/NITI check, or
-              the personas. Try one:
+              {topic === "income"
+                ? "Ask about a district's income, how Karnataka compares with other states, poverty, or what local reporting says. Try one:"
+                : "Ask about a district or region, why students leave school, the UIDAI/NITI check, or the personas. Try one:"}
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
-              {(topic === "stunting" ? STUNTING_SUGGESTIONS : SUGGESTIONS).map((s) => (
+              {(topic === "stunting"
+                ? STUNTING_SUGGESTIONS
+                : topic === "income"
+                  ? INCOME_SUGGESTIONS
+                  : SUGGESTIONS
+              ).map((s) => (
                 <button
                   key={s}
                   type="button"

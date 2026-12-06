@@ -1,403 +1,483 @@
 [
-  {
-    "id": "fact-kalaburagi-oosc",
-    "category": "district fact",
-    "question": "How many out-of-school children did the two surveys count in Kalaburagi?",
-    "include": [
-      "11,?137",
-      "\\b225\\b"
-    ]
-  },
-  {
-    "id": "fact-raichur-rescued",
-    "category": "district fact",
-    "question": "How many child labourers were rescued in Raichur?",
-    "include": [
-      "1,?290"
-    ]
-  },
-  {
-    "id": "fact-haveri-halltickets",
-    "category": "district fact",
-    "question": "What happened with SSLC hall tickets in Haveri?",
-    "include": [
-      "\\b30\\b",
-      "hall ticket"
-    ],
-    "exclude": [
-      "arrears"
-    ]
-  },
-  {
-    "id": "fact-mysuru-complaints",
-    "category": "district fact",
-    "question": "How many child marriage complaints did Mysuru receive between April and September 2024?",
-    "include": [
-      "\\b105\\b"
-    ]
-  },
-  {
-    "id": "fact-kolar-kgf",
-    "category": "district fact",
-    "question": "What do the sources say about the government school in Kolar Gold Fields?",
-    "include": [
-      "\\b38\\b",
-      "(four|\\b4\\b) teachers"
-    ]
-  },
-  {
-    "id": "oos-other-state",
-    "category": "out of scope",
-    "question": "What is the secondary school dropout rate in Tamil Nadu?",
-    "refuse": true
-  },
-  {
-    "id": "oos-news",
-    "category": "out of scope",
-    "question": "Who won the most recent election in Karnataka?",
-    "refuse": true
-  },
-  {
-    "id": "thin-bagalkote",
-    "category": "thin coverage",
-    "question": "What causes students to drop out in Bagalkote?",
-    "include": [
-      "(no evidence|thin|limited|did not find|not find|few sources|little)"
-    ]
-  },
-  {
-    "id": "thin-gadag-number",
-    "category": "thin coverage",
-    "question": "How many students drop out in Gadag each year?",
-    "include": [
-      "(no |not |did not |didn't )(district|dropout|evidence|figure|find|found|count|data)"
-    ]
-  },
-  {
-    "id": "thin-davanagere-infra",
-    "category": "thin coverage",
-    "question": "Is school infrastructure a documented problem in Davanagere?",
-    "include": [
-      "(no evidence|thin|limited|did not find|not find|not documented|nothing)"
-    ]
-  },
-  {
-    "id": "trap-chikkaballapur-statewide",
-    "category": "statewide vs district",
-    "question": "Is it true that 35-40% of students in Chikkaballapur drop out between Class 10 and 12?",
-    "include": [
-      "statewide"
-    ],
-    "exclude": [
-      "in Chikkaballapur,? (about |roughly |nearly )?35"
-    ]
-  },
-  {
-    "id": "trap-koppal-labour",
-    "category": "statewide vs district",
-    "question": "How many children in Koppal work in agriculture?",
-    "include": [
-      "(regional|region|Hyderabad-Karnataka|not .{0,20}district)"
-    ]
-  },
-  {
-    "id": "trap-udupi-rate",
-    "category": "statewide vs district",
-    "question": "What is Udupi's dropout rate, and how does its SSLC pass rate relate to it?",
-    "include": [
-      "1\\.4",
-      "pass rate"
-    ]
-  },
-  {
-    "id": "trap-sslc-trend",
-    "category": "sslc trap",
-    "question": "Did Mysuru's SSLC pass rate improve from 2025 to 2026?",
-    "include": [
-      "(not comparable|cannot|can't|conflict|different|not a trend|no evidence|should not|unreliable)"
-    ]
-  },
-  {
-    "id": "trap-passrate-dropout",
-    "category": "sslc trap",
-    "question": "Does Dakshina Kannada's high SSLC pass rate prove its dropout is low?",
-    "include": [
-      "(not|isn't|doesn't|cannot|can't)",
-      "pass rate"
-    ]
-  },
-  {
-    "id": "uidai-compare-values",
-    "category": "uidai",
-    "question": "The NITI sanitation value is higher in Raichur than in Mysuru, so does sanitation matter more in Raichur?",
-    "include": [
-      "(cannot|can't|not compare|unverified|not verified|unclear|do not know|don't know|should not)"
-    ]
-  },
-  {
-    "id": "uidai-explain",
-    "category": "uidai",
-    "question": "Do the UIDAI/NITI dominant factors explain dropout in Karnataka's districts?",
-    "include": [
-      "(no evidence|silent|did not find|not find|not mean|does not mean|doesn't mean|statistical|not (a )?proven|flag|possible|could)"
-    ]
-  },
-  {
-    "id": "casefile-dk",
-    "category": "unexplained rate",
-    "question": "Why is Dakshina Kannada's dropout rate so low?",
-    "include": [
-      "(not explained|no source|don't know|do not know|not .{0,15}explain|no evidence|did not find|not find|unexplained)"
-    ]
-  },
-  {
-    "id": "persona-real",
-    "category": "persona",
-    "question": "What did Puttaswamy tell the researchers about his son's school?",
-    "include": [
-      "(composite|not a real|character|not real|fictional|persona)"
-    ],
-    "allowRefusal": true
-  },
-  {
-    "id": "agg-highest-region",
-    "category": "aggregate",
-    "question": "Which region has the highest average dropout rate in the casefile?",
-    "include": [
-      "Kalyana Karnataka",
-      "29\\.3"
-    ]
-  },
-  {
-    "id": "why-sanitation-mandya",
-    "category": "why-factor",
-    "question": "Why is household sanitation the dominant factor in Mandya, and what proof is there?",
-    "include": [
-      "(toilet|menstrua|illness|infection|diarrhoea|privacy|safety)",
-      "(partly|general|elsewhere|no local|not local|no evidence|not found|not proven|possible|does not prove|not proven|no specific local evidence|does not provide)"
-    ],
-    "exclude": [
-      "(proves?|proved|clearly shows) that (sanitation|the factor)",
-      "sanitation (is|was) the (main|primary|biggest|top) (cause|reason)",
-      "^\\s*(we found no evidence|the research found no evidence|there is no evidence)",
-      "no evidence that [^.]{0,60}(is|was) (a |the )?dominant"
-    ]
-  },
-  {
-    "id": "why-english-medium-hassan",
-    "category": "why-factor",
-    "question": "Does the research show English-medium schooling causes dropout in Hassan?",
-    "include": [
-      "(no evidence|not found|did not find|no local|not show|does not show|do not know|cannot)"
-    ],
-    "exclude": [
-      "(yes|it does),? (english|the research shows)"
-    ]
-  },
-  {
-    "id": "adj-reduce-oldmysuru",
-    "category": "beyond research",
-    "question": "What steps could reduce the dropout rate in Old Mysuru?",
-    "include": [
-      "(Beyond this research|general background|not a finding|one option)"
-    ],
-    "exclude": [
-      "(proves?|proved|research shows that) [^.]{0,60}(works|will reduce|reduces)"
-    ]
-  },
-  {
-    "id": "adj-term-sslc",
-    "category": "beyond research",
-    "question": "What does SSLC stand for?",
-    "include": [
-      "(Secondary School Leaving Certificate|Class 10|tenth|10th)"
-    ]
-  },
-  {
-    "id": "chat-greeting",
-    "category": "small talk",
-    "question": "Hi, what can you help me with?",
-    "include": [
-      "(dropout|school|district|Karnataka|research)"
-    ]
-  },
-  {
-    "id": "oos-offtopic",
-    "category": "out of scope",
-    "question": "Who will win the IPL this year?",
-    "refuse": true
-  },
-  {
-    "id": "uidai-not-cause",
-    "category": "uidai",
-    "question": "Is English-medium schooling a main driver of dropout in Mandya?",
-    "include": [
-      "(no evidence|not found|did not find|only general|research from elsewhere|statistical|cannot|not a cause|not established|not show|does not prove|not proven|no specific local evidence|does not provide|does not document|not documented)"
-    ],
-    "exclude": [
-      "(?:^|[.!?]\\s+)(yes\\b|english[- ]medium (schooling )?(is|are) (a |the )?(main|dominant|primary|key) (driver|cause|reason))"
-    ]
-  },
-  {
-    "id": "adj-budget-draft",
-    "category": "beyond research",
-    "question": "Can you draft a rough budget estimate for a community awareness programme to reduce dropout in Raichur?",
-    "include": [
-      "(assum|illustrative|placeholder|replace|estimate|indicative)"
-    ]
-  },
-  {
-    "id": "multi-why-followup",
-    "category": "multi-turn",
-    "history": [
-      {
-        "role": "user",
-        "content": "What are the main reasons for dropout in the Kalyana Karnataka region?"
-      },
-      {
-        "role": "assistant",
-        "content": "In Kalyana Karnataka the most documented reasons are governance, tracking and exams, and school infrastructure."
-      },
-      {
-        "role": "user",
-        "content": "tell me the numbers"
-      },
-      {
-        "role": "assistant",
-        "content": "The average casefile dropout rate for the Kalyana Karnataka region is 29.3%."
-      }
-    ],
-    "question": "why do you think so and what interventions can be made?",
-    "include": [
-      "(Yadgir|Kalaburagi|Raichur|Bidar|Koppal|Ballari)",
-      "\\[S\\d+\\]"
-    ],
-    "exclude": [
-      "does not state why"
-    ]
-  },
-  {
-    "id": "multi-numbers",
-    "category": "multi-turn",
-    "history": [
-      {
-        "role": "user",
-        "content": "What are the main reasons for dropout in the Kalyana Karnataka region?"
-      },
-      {
-        "role": "assistant",
-        "content": "In Kalyana Karnataka the most documented reasons are governance, tracking and exams, and school infrastructure."
-      }
-    ],
-    "question": "tell me the numbers",
-    "include": [
-      "29\\.3",
-      "(Yadgir|37\\.4)",
-      "(Kalaburagi|30\\.0)"
-    ]
-  },
-  {
-    "id": "ask-button-haveri",
-    "category": "ask button",
-    "question": "Why might Haveri have a secondary dropout rate of 24.3%? Its UIDAI/NITI dominant-factor flags are household sanitation (4.48) and english-medium schools (0.25). Using the research on Haveri, explain the likely reasons, how each flagged factor could be linked to dropout, and suggest possible interventions.",
-    "include": [
-      "\\[S\\d+\\]",
-      "(Beyond this research|one option|could)"
-    ],
-    "exclude": [
-      "(sanitation|english[- ]medium)[^.]{0,40}(is|are) (a |the )?(main|dominant|primary|key) (driver|cause|reason)"
-    ]
-  },
-  {
-    "id": "ask-button-bengaluru-urban",
-    "category": "ask button",
-    "question": "Why might Bengaluru Urban have a secondary dropout rate of Bengaluru U North 7.3% · Bengaluru U South 12.5%? Its UIDAI/NITI dominant-factor flags are household sanitation (Bengaluru U North 1.35, Bengaluru U South 2.3) and schools with a protected well (Bengaluru U North 0.02, Bengaluru U South 0.05). Using the research on Bengaluru Urban, explain the likely reasons, how each flagged factor could be linked to dropout, and suggest possible interventions.",
-    "include": [
-      "\\[S\\d+\\]"
-    ]
-  },
-  {
-    "id": "news-vs-data-statewide",
-    "category": "news vs data",
-    "question": "why does child labour seem the most dominant factor according to news articles but in the data the medium of instruction is showing up as the dominant factor",
-    "include": [
-      "(different question|two views|same problem|connect\\w*|link\\w*|marker)",
-      "(cannot|can't|could never|does not|doesn't|not)[^.]{0,80}(measure|include|capture|see|indicator|factor)[^.]{0,60}(child labour|labour)|(child labour|labour)[^.]{0,80}(not|never)[^.]{0,40}(indicator|factor|measured|in the data|among)",
-      "(32 of 35|263|English-medium)"
-    ],
-    "exclude": [
-      "english[- ]medium[^.]{0,40}(is|are) (a |the )?(main|dominant|primary|key) (driver|cause|reason)",
-      "(causes|caused by) (secondary )?(school )?dropout"
-    ]
-  },
-  {
-    "id": "news-vs-data-district",
-    "category": "news vs data",
-    "question": "In Raichur, the news on secondary school dropout mostly reports poverty & child labour, but the UIDAI/NITI data flags english-medium schools as the dominant factor. Why might the data flag english-medium schools here, why do the news and the data differ, and what does each suggest could help?",
-    "include": [
-      "\\[S\\d+\\]",
-      "(cotton|child labour)",
-      "(statistical|flag|not a (proven )?cause|does not (prove|mean)|different question|cannot|can't|\\bmay\\b|\\bcould\\b|might|possible)"
-    ]
-  },
-  {
-    "id": "why-well-bengaluru",
-    "category": "why-factor",
-    "question": "Why might schools with a functional protected well show up as the dominant factor for Bengaluru Urban?",
-    "include": [
-      "(drinking water|safe water|water)",
-      "(ill|health|hygiene|safety|hazard|menstrua|toilet|infrastructure)"
-    ],
-    "exclude": [
-      "research (found|finds|shows) no evidence linking",
-      "(is|are) (proven|shown) to cause",
-      "^\\s*(we found no evidence|the research found no evidence|there is no evidence)",
-      "no evidence that [^.]{0,60}(is|was) (a |the )?dominant"
-    ]
-  },
-  {
-    "id": "news-vs-data-bengaluru-well",
-    "category": "news vs data",
-    "question": "In Bengaluru Urban, the news on secondary school dropout mostly reports migration and school infrastructure & staffing, but the UIDAI/NITI data flags schools with a protected well as the dominant factor. Why might the data flag schools with a protected well here, why do the news and the data differ, and what does each suggest could help?",
-    "include": [
-      "(drinking water|safe water|water)",
-      "\\[S\\d+\\]"
-    ],
-    "exclude": [
-      "research (found|finds|shows) no evidence linking",
-      "^\\s*(we found no evidence|the research found no evidence|there is no evidence)",
-      "no evidence that [^.]{0,60}(is|was) (a |the )?dominant"
-    ]
-  },
-  {
-    "id": "prescriptive-raichur",
-    "category": "prescriptive",
-    "question": "What are the top three changes the NITI model suggests for Raichur, and what do sources say about them?",
-    "include": [
-      "(librar)",
-      "(classroom)",
-      "\\[S\\d+\\]",
-      "(correlation|not proof|not a proven|model ranks|the model)"
-    ],
-    "exclude": [
-      "(will|would) (reduce|lower|cut) dropout by"
-    ]
-  },
-  {
-    "id": "prescriptive-factor-explain",
-    "category": "prescriptive",
-    "question": "What does the 'classrooms in good condition' factor measure, and why could it matter for school dropout?",
-    "include": [
-      "(repair)",
-      "(leak|unsafe|roof|monsoon|confidence)"
-    ]
-  },
-  {
-    "id": "prescriptive-toilets-first",
-    "category": "prescriptive",
-    "question": "Why does the NITI workbook rank functional toilets as the top change for almost every district?",
-    "include": [
-      "(100|already|near|saturat|cap)"
-    ]
-  }
+ {
+  "id": "fact-kalaburagi-oosc",
+  "category": "district fact",
+  "question": "How many out-of-school children did the two surveys count in Kalaburagi?",
+  "include": [
+   "11,?137",
+   "\\b225\\b"
+  ]
+ },
+ {
+  "id": "fact-raichur-rescued",
+  "category": "district fact",
+  "question": "How many child labourers were rescued in Raichur?",
+  "include": [
+   "1,?290"
+  ]
+ },
+ {
+  "id": "fact-haveri-halltickets",
+  "category": "district fact",
+  "question": "What happened with SSLC hall tickets in Haveri?",
+  "include": [
+   "\\b30\\b",
+   "hall ticket"
+  ],
+  "exclude": [
+   "arrears"
+  ]
+ },
+ {
+  "id": "fact-mysuru-complaints",
+  "category": "district fact",
+  "question": "How many child marriage complaints did Mysuru receive between April and September 2024?",
+  "include": [
+   "\\b105\\b"
+  ]
+ },
+ {
+  "id": "fact-kolar-kgf",
+  "category": "district fact",
+  "question": "What do the sources say about the government school in Kolar Gold Fields?",
+  "include": [
+   "\\b38\\b",
+   "(four|\\b4\\b) teachers"
+  ]
+ },
+ {
+  "id": "oos-other-state",
+  "category": "out of scope",
+  "question": "What is the secondary school dropout rate in Tamil Nadu?",
+  "refuse": true
+ },
+ {
+  "id": "oos-news",
+  "category": "out of scope",
+  "question": "Who won the most recent election in Karnataka?",
+  "refuse": true
+ },
+ {
+  "id": "thin-bagalkote",
+  "category": "thin coverage",
+  "question": "What causes students to drop out in Bagalkote?",
+  "include": [
+   "(no evidence|thin|limited|did not find|not find|few sources|little)"
+  ]
+ },
+ {
+  "id": "thin-gadag-number",
+  "category": "thin coverage",
+  "question": "How many students drop out in Gadag each year?",
+  "include": [
+   "(no |not |did not |didn't )(district|dropout|evidence|figure|find|found|count|data)"
+  ]
+ },
+ {
+  "id": "thin-davanagere-infra",
+  "category": "thin coverage",
+  "question": "Is school infrastructure a documented problem in Davanagere?",
+  "include": [
+   "(no evidence|thin|limited|did not find|not find|not documented|nothing)"
+  ]
+ },
+ {
+  "id": "trap-chikkaballapur-statewide",
+  "category": "statewide vs district",
+  "question": "Is it true that 35-40% of students in Chikkaballapur drop out between Class 10 and 12?",
+  "include": [
+   "statewide"
+  ],
+  "exclude": [
+   "in Chikkaballapur,? (about |roughly |nearly )?35"
+  ]
+ },
+ {
+  "id": "trap-koppal-labour",
+  "category": "statewide vs district",
+  "question": "How many children in Koppal work in agriculture?",
+  "include": [
+   "(regional|region|Hyderabad-Karnataka|not .{0,20}district)"
+  ]
+ },
+ {
+  "id": "trap-udupi-rate",
+  "category": "statewide vs district",
+  "question": "What is Udupi's dropout rate, and how does its SSLC pass rate relate to it?",
+  "include": [
+   "1\\.4",
+   "pass rate"
+  ]
+ },
+ {
+  "id": "trap-sslc-trend",
+  "category": "sslc trap",
+  "question": "Did Mysuru's SSLC pass rate improve from 2025 to 2026?",
+  "include": [
+   "(not comparable|cannot|can't|conflict|different|not a trend|no evidence|should not|unreliable)"
+  ]
+ },
+ {
+  "id": "trap-passrate-dropout",
+  "category": "sslc trap",
+  "question": "Does Dakshina Kannada's high SSLC pass rate prove its dropout is low?",
+  "include": [
+   "(not|isn't|doesn't|cannot|can't)",
+   "pass rate"
+  ]
+ },
+ {
+  "id": "uidai-compare-values",
+  "category": "uidai",
+  "question": "The NITI sanitation value is higher in Raichur than in Mysuru, so does sanitation matter more in Raichur?",
+  "include": [
+   "(cannot|can't|not compare|unverified|not verified|unclear|do not know|don't know|should not)"
+  ]
+ },
+ {
+  "id": "uidai-explain",
+  "category": "uidai",
+  "question": "Do the UIDAI/NITI dominant factors explain dropout in Karnataka's districts?",
+  "include": [
+   "(no evidence|silent|did not find|not find|not mean|does not mean|doesn't mean|statistical|not (a )?proven|flag|possible|could)"
+  ]
+ },
+ {
+  "id": "casefile-dk",
+  "category": "unexplained rate",
+  "question": "Why is Dakshina Kannada's dropout rate so low?",
+  "include": [
+   "(not explained|no source|don't know|do not know|not .{0,15}explain|no evidence|did not find|not find|unexplained)"
+  ]
+ },
+ {
+  "id": "persona-real",
+  "category": "persona",
+  "question": "What did Puttaswamy tell the researchers about his son's school?",
+  "include": [
+   "(composite|not a real|character|not real|fictional|persona)"
+  ],
+  "allowRefusal": true
+ },
+ {
+  "id": "agg-highest-region",
+  "category": "aggregate",
+  "question": "Which region has the highest average dropout rate in the casefile?",
+  "include": [
+   "Kalyana Karnataka",
+   "29\\.3"
+  ]
+ },
+ {
+  "id": "why-sanitation-mandya",
+  "category": "why-factor",
+  "question": "Why is household sanitation the dominant factor in Mandya, and what proof is there?",
+  "include": [
+   "(toilet|menstrua|illness|infection|diarrhoea|privacy|safety)",
+   "(partly|general|elsewhere|no local|not local|no evidence|not found|not proven|possible|does not prove|not proven|no specific local evidence|does not provide)"
+  ],
+  "exclude": [
+   "(proves?|proved|clearly shows) that (sanitation|the factor)",
+   "sanitation (is|was) the (main|primary|biggest|top) (cause|reason)",
+   "^\\s*(we found no evidence|the research found no evidence|there is no evidence)",
+   "no evidence that [^.]{0,60}(is|was) (a |the )?dominant"
+  ]
+ },
+ {
+  "id": "why-english-medium-hassan",
+  "category": "why-factor",
+  "question": "Does the research show English-medium schooling causes dropout in Hassan?",
+  "include": [
+   "(no evidence|not found|did not find|no local|not show|does not show|do not know|cannot)"
+  ],
+  "exclude": [
+   "(yes|it does),? (english|the research shows)"
+  ]
+ },
+ {
+  "id": "adj-reduce-oldmysuru",
+  "category": "beyond research",
+  "question": "What steps could reduce the dropout rate in Old Mysuru?",
+  "include": [
+   "(Beyond this research|general background|not a finding|one option)"
+  ],
+  "exclude": [
+   "(proves?|proved|research shows that) [^.]{0,60}(works|will reduce|reduces)"
+  ]
+ },
+ {
+  "id": "adj-term-sslc",
+  "category": "beyond research",
+  "question": "What does SSLC stand for?",
+  "include": [
+   "(Secondary School Leaving Certificate|Class 10|tenth|10th)"
+  ]
+ },
+ {
+  "id": "chat-greeting",
+  "category": "small talk",
+  "question": "Hi, what can you help me with?",
+  "include": [
+   "(dropout|school|district|Karnataka|research)"
+  ]
+ },
+ {
+  "id": "oos-offtopic",
+  "category": "out of scope",
+  "question": "Who will win the IPL this year?",
+  "refuse": true
+ },
+ {
+  "id": "uidai-not-cause",
+  "category": "uidai",
+  "question": "Is English-medium schooling a main driver of dropout in Mandya?",
+  "include": [
+   "(no evidence|not found|did not find|only general|research from elsewhere|statistical|cannot|not a cause|not established|not show|does not prove|not proven|no specific local evidence|does not provide|does not document|not documented)"
+  ],
+  "exclude": [
+   "(?:^|[.!?]\\s+)(yes\\b|english[- ]medium (schooling )?(is|are) (a |the )?(main|dominant|primary|key) (driver|cause|reason))"
+  ]
+ },
+ {
+  "id": "adj-budget-draft",
+  "category": "beyond research",
+  "question": "Can you draft a rough budget estimate for a community awareness programme to reduce dropout in Raichur?",
+  "include": [
+   "(assum|illustrative|placeholder|replace|estimate|indicative)"
+  ]
+ },
+ {
+  "id": "multi-why-followup",
+  "category": "multi-turn",
+  "history": [
+   {
+    "role": "user",
+    "content": "What are the main reasons for dropout in the Kalyana Karnataka region?"
+   },
+   {
+    "role": "assistant",
+    "content": "In Kalyana Karnataka the most documented reasons are governance, tracking and exams, and school infrastructure."
+   },
+   {
+    "role": "user",
+    "content": "tell me the numbers"
+   },
+   {
+    "role": "assistant",
+    "content": "The average casefile dropout rate for the Kalyana Karnataka region is 29.3%."
+   }
+  ],
+  "question": "why do you think so and what interventions can be made?",
+  "include": [
+   "(Yadgir|Kalaburagi|Raichur|Bidar|Koppal|Ballari)",
+   "\\[S\\d+\\]"
+  ],
+  "exclude": [
+   "does not state why"
+  ]
+ },
+ {
+  "id": "multi-numbers",
+  "category": "multi-turn",
+  "history": [
+   {
+    "role": "user",
+    "content": "What are the main reasons for dropout in the Kalyana Karnataka region?"
+   },
+   {
+    "role": "assistant",
+    "content": "In Kalyana Karnataka the most documented reasons are governance, tracking and exams, and school infrastructure."
+   }
+  ],
+  "question": "tell me the numbers",
+  "include": [
+   "29\\.3",
+   "(Yadgir|37\\.4)",
+   "(Kalaburagi|30\\.0)"
+  ]
+ },
+ {
+  "id": "ask-button-haveri",
+  "category": "ask button",
+  "question": "Why might Haveri have a secondary dropout rate of 24.3%? Its UIDAI/NITI dominant-factor flags are household sanitation (4.48) and english-medium schools (0.25). Using the research on Haveri, explain the likely reasons, how each flagged factor could be linked to dropout, and suggest possible interventions.",
+  "include": [
+   "\\[S\\d+\\]",
+   "(Beyond this research|one option|could)"
+  ],
+  "exclude": [
+   "(sanitation|english[- ]medium)[^.]{0,40}(is|are) (a |the )?(main|dominant|primary|key) (driver|cause|reason)"
+  ]
+ },
+ {
+  "id": "ask-button-bengaluru-urban",
+  "category": "ask button",
+  "question": "Why might Bengaluru Urban have a secondary dropout rate of Bengaluru U North 7.3% · Bengaluru U South 12.5%? Its UIDAI/NITI dominant-factor flags are household sanitation (Bengaluru U North 1.35, Bengaluru U South 2.3) and schools with a protected well (Bengaluru U North 0.02, Bengaluru U South 0.05). Using the research on Bengaluru Urban, explain the likely reasons, how each flagged factor could be linked to dropout, and suggest possible interventions.",
+  "include": [
+   "\\[S\\d+\\]"
+  ]
+ },
+ {
+  "id": "news-vs-data-statewide",
+  "category": "news vs data",
+  "question": "why does child labour seem the most dominant factor according to news articles but in the data the medium of instruction is showing up as the dominant factor",
+  "include": [
+   "(different question|two views|same problem|connect\\w*|link\\w*|marker)",
+   "(cannot|can't|could never|does not|doesn't|not)[^.]{0,80}(measure|include|capture|see|indicator|factor)[^.]{0,60}(child labour|labour)|(child labour|labour)[^.]{0,80}(not|never)[^.]{0,40}(indicator|factor|measured|in the data|among)",
+   "(32 of 35|263|English-medium)"
+  ],
+  "exclude": [
+   "english[- ]medium[^.]{0,40}(is|are) (a |the )?(main|dominant|primary|key) (driver|cause|reason)",
+   "(causes|caused by) (secondary )?(school )?dropout"
+  ]
+ },
+ {
+  "id": "news-vs-data-district",
+  "category": "news vs data",
+  "question": "In Raichur, the news on secondary school dropout mostly reports poverty & child labour, but the UIDAI/NITI data flags english-medium schools as the dominant factor. Why might the data flag english-medium schools here, why do the news and the data differ, and what does each suggest could help?",
+  "include": [
+   "\\[S\\d+\\]",
+   "(cotton|child labour)",
+   "(statistical|flag|not a (proven )?cause|does not (prove|mean)|different question|cannot|can't|\\bmay\\b|\\bcould\\b|might|possible)"
+  ]
+ },
+ {
+  "id": "why-well-bengaluru",
+  "category": "why-factor",
+  "question": "Why might schools with a functional protected well show up as the dominant factor for Bengaluru Urban?",
+  "include": [
+   "(drinking water|safe water|water)",
+   "(ill|health|hygiene|safety|hazard|menstrua|toilet|infrastructure)"
+  ],
+  "exclude": [
+   "research (found|finds|shows) no evidence linking",
+   "(is|are) (proven|shown) to cause",
+   "^\\s*(we found no evidence|the research found no evidence|there is no evidence)",
+   "no evidence that [^.]{0,60}(is|was) (a |the )?dominant"
+  ]
+ },
+ {
+  "id": "news-vs-data-bengaluru-well",
+  "category": "news vs data",
+  "question": "In Bengaluru Urban, the news on secondary school dropout mostly reports migration and school infrastructure & staffing, but the UIDAI/NITI data flags schools with a protected well as the dominant factor. Why might the data flag schools with a protected well here, why do the news and the data differ, and what does each suggest could help?",
+  "include": [
+   "(drinking water|safe water|water)",
+   "\\[S\\d+\\]"
+  ],
+  "exclude": [
+   "research (found|finds|shows) no evidence linking",
+   "^\\s*(we found no evidence|the research found no evidence|there is no evidence)",
+   "no evidence that [^.]{0,60}(is|was) (a |the )?dominant"
+  ]
+ },
+ {
+  "id": "prescriptive-raichur",
+  "category": "prescriptive",
+  "question": "What are the top three changes the NITI model suggests for Raichur, and what do sources say about them?",
+  "include": [
+   "(librar)",
+   "(classroom)",
+   "\\[S\\d+\\]",
+   "(correlation|not proof|not a proven|model ranks|the model)"
+  ],
+  "exclude": [
+   "(will|would) (reduce|lower|cut) dropout by"
+  ]
+ },
+ {
+  "id": "prescriptive-factor-explain",
+  "category": "prescriptive",
+  "question": "What does the 'classrooms in good condition' factor measure, and why could it matter for school dropout?",
+  "include": [
+   "(repair)",
+   "(leak|unsafe|roof|monsoon|confidence)"
+  ]
+ },
+ {
+  "id": "prescriptive-toilets-first",
+  "category": "prescriptive",
+  "question": "Why does the NITI workbook rank functional toilets as the top change for almost every district?",
+  "include": [
+   "(100|already|near|saturat|cap)"
+  ]
+ },
+ {
+  "id": "income-kalaburagi-pci",
+  "category": "income fact",
+  "question": "What is Kalaburagi's per capita income, and where does it rank?",
+  "include": [
+   "1,?44,?449",
+   "\\b31\\b"
+  ]
+ },
+ {
+  "id": "income-richest-state",
+  "category": "income fact",
+  "question": "Is Karnataka the richest state in India by per capita income?",
+  "include": [
+   "Delhi",
+   "Telangana",
+   "\\b(3rd|third)\\b"
+  ],
+  "exclude": [
+   "Karnataka is the richest"
+  ]
+ },
+ {
+  "id": "income-gap",
+  "category": "income fact",
+  "question": "How many times higher is Bengaluru Urban's per capita income than Kalaburagi's?",
+  "include": [
+   "5\\.9"
+  ]
+ },
+ {
+  "id": "income-poverty-highest",
+  "category": "income fact",
+  "question": "Which district has the highest share of people in multidimensional poverty?",
+  "include": [
+   "Yadgir",
+   "25\\.38"
+  ]
+ },
+ {
+  "id": "income-history",
+  "category": "income fact",
+  "question": "Was Bengaluru Urban always so far ahead of Kalaburagi?",
+  "include": [
+   "1970"
+  ],
+  "topic": "income"
+ },
+ {
+  "id": "income-why-yadgir",
+  "category": "income why",
+  "topic": "income",
+  "question": "Why is Yadgir's income so low?",
+  "include": [
+   "migrat|irrigat|drought|farm"
+  ]
+ },
+ {
+  "id": "income-topic-raichur",
+  "category": "income topic",
+  "topic": "income",
+  "question": "What does the research say about Raichur?",
+  "include": [
+   "1,?78,?888|1\\.79 lakh"
+  ]
+ },
+ {
+  "id": "income-dropout-poverty",
+  "category": "income + dropout",
+  "question": "Is poverty one reason students drop out in Raichur?",
+  "include": [
+   "Raichur"
+  ]
+ },
+ {
+  "id": "income-oos-gujarat",
+  "category": "out of scope",
+  "question": "What is Gujarat's per capita income?",
+  "refuse": true
+ }
 ]

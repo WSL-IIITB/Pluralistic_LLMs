@@ -12,7 +12,7 @@ line ending in source ids like [S12][S40] and tagged with its scope:
     (SYNTHESIS)  model-written summary, not a sourced fact      (PERSONA)  composite, not a real person
     (REASONING)  general reasoning on how an indicator could be linked to dropout: possible reasons, not findings
 
-Inputs : public/data/{districts-research,districts,default-run,news-vs-data}.json, src/lib/worldview/personaCards/*.json,
+Inputs : public/data/{districts-research,districts,default-run,news-vs-data,district-income,income-research}.json, src/lib/worldview/personaCards/*.json,
          backend/app/data/karnataka_regions.json
 Output : public/data/knowledge-pack.json
          {version, builtAt, sourceHash, tokenEstimate, stats, sources[], index, caveats, digest,
@@ -53,7 +53,7 @@ EVIDENCE_WEIGHT = {"strong": 3, "moderate": 2, "thin": 1}
 
 CAVEATS = """\
 These rules always apply when you answer.
-1. SCOPE. This research covers two studies in Karnataka's 30 districts: why students leave or stop attending secondary school (Classes 8-10 and the SSLC exam), and under-5 child stunting (STUNTING sections). It says nothing about other states or other topics. Never use dropout evidence to answer a stunting question or the reverse.
+1. SCOPE. This research covers three studies in Karnataka's 30 districts: why students leave or stop attending secondary school (Classes 8-10 and the SSLC exam), under-5 child stunting (STUNTING sections), and the gap in per capita income between districts (INCOME sections). It says nothing about other topics, and about other states only the income figures the INCOME section gives. Never use one study's evidence to answer another study's question.
 2. COVERAGE VARIES. Some districts are rated "thin", and even "moderate" districts often have no district-level dropout, out-of-school or SSLC figures. Many sources are old (2013-2019). Say "we found no evidence", never "it is not a factor".
 3. SCOPE TAGS. A (DISTRICT) fact is about that district. A (REGIONAL) or (STATEWIDE) fact must NEVER be given as a district's own number. (SYNTHESIS) is a model-written summary, not a sourced fact. (PERSONA) is a composite character, not a real person. (REASONING) is general reasoning about how an indicator could be linked to dropout: give it as possible reasons, with no citation.
 4. CASEFILE RATES. Each district has a dropout rate from the LKI-SSM casefile dataset. The very low rates for Udupi and Dakshina Kannada, and the high rate for Uttara Kannada, are not explained by any source we found. Vijayanagara is not covered separately from Ballari; sub-areas (Bengaluru North/South, Chikkodi, Madhugiri, Sirsi) are not separately covered.
@@ -63,7 +63,8 @@ These rules always apply when you answer.
 8. Do not give policy advice or opinions beyond what the research states.
 9. NITI PRESCRIPTIVE MODEL. A second NITI analysis (UDISE 2023-24 and NFHS-5) fits one straight line per factor across Karnataka's districts and ranks each district's "top three changes": the factors whose 10% improvement the lines link most to lower dropout. It is a correlation, not proof that changing a factor would lower dropout. The dashboard shows the "feasible" ranking (percentages capped at 100%) first; NITI's own published ranking is dominated by factors already near 100% (toilets, libraries). Unlike the dominant-factor files in rule 5, these factor values ARE plain indicator values (for example 86% of classrooms in good condition) and may be quoted. The dropout rates in that file come from the NITI workbook, a different source from the casefile rate: never mix them.
 10. STUNTING. The stunting study has: NFHS-6 district stunting rates and the NITI team's PROVISIONAL stunting model (one linear model across Karnataka's districts; for a 20% cut it prescribes how far each of 11 factors would have to move), and media research collected by automated web search; every number in a claim was checked to be on its cited page and attributable to the district, but claims without numbers were not checked word by word. Mandya has no stunting figures. "No local evidence" means our search found none, not that the factor does not matter. NFHS-5 and NFHS-6 figures both appear in sources: always name which.
-11. DISTRICT CONTEXT (OUTSIDE). DISTRICT CONTEXT sections are background profiles of each district (economy, population, income, HDI, literacy, strengths, challenges, programmes, goals) from District Mocha, an outside AI-assisted development dashboard by another team. They are not this study's research: their figures have no per-figure sources and were not checked by us, and they may use different years from our sources. Always attribute them ("according to District Mocha, an outside dashboard"). Use them to describe a district's background, never as evidence for why students drop out or children are stunted, and never mix their figures with this study's figures as if they were one dataset."""
+11. DISTRICT CONTEXT (OUTSIDE). DISTRICT CONTEXT sections are background profiles of each district (economy, population, income, HDI, literacy, strengths, challenges, programmes, goals) from District Mocha, an outside AI-assisted development dashboard by another team. They are not this study's research: their figures have no per-figure sources and were not checked by us, and they may use different years from our sources. Always attribute them ("according to District Mocha, an outside dashboard"). Use them to describe a district's background, never as evidence for why students drop out or children are stunted, and never mix their figures with this study's figures as if they were one dataset. District Mocha's income figures are not the official ones: for income use the INCOME sections.
+12. INCOME. The INCOME sections give official per capita income (net district product divided by population: output per person, not what a typical person earns) from the Economic Survey of Karnataka 2025-26; 2024-25 district figures are provisional. Karnataka ranks 3rd of the 14 states the Survey compares, after Delhi and Telangana: never call it the richest state. Rupee figures from different decades are at current prices with different base years: compare districts within a year or as multiples of the state average, never as growth in rupees. Poverty figures are NITI Aayog's multidimensional poverty headcount (2015-16 and 2019-21), a different measure from income. Vijayanagara has its own income figures but shares Ballari's map area and poverty figure. The media research describes local conditions; it mostly does not explain why a district ranks where it does, and it does not prove what causes a district's income."""
 
 
 def artefact_lines(pres: dict, info: dict) -> list[str]:
@@ -140,6 +141,8 @@ def input_files() -> list[str]:
             os.path.join(DATA, "niti-stunting.json"),
             *glob.glob(os.path.join(DATA, "stunting-research.json")),
             *glob.glob(os.path.join(DATA, "district-mocha.json")),
+            *glob.glob(os.path.join(DATA, "district-income.json")),
+            *glob.glob(os.path.join(DATA, "income-research.json")),
             os.path.join(ROOT, "backend", "app", "data", "karnataka_regions.json"),
             *glob.glob(os.path.join(ROOT, "src", "lib", "worldview", "personaCards", "*.json")),
             *glob.glob(os.path.join(ROOT, "src", "lib", "worldview", "personaCards", "studyLens", "*.json")),
@@ -562,6 +565,154 @@ def build() -> dict:
                     L.append(f"Gaps: {r['gaps']}")
             stunting_districts[did] = "\n".join(L)
 
+    # ---- district income (third study; CAVEATS rule 12) ---------------------------------------------------
+    income_text, income_districts = "", {}
+    inc_path, ir_path = os.path.join(DATA, "district-income.json"), os.path.join(DATA, "income-research.json")
+    if os.path.isfile(inc_path):
+        inc = read(inc_path)
+        ir = read(ir_path) if os.path.isfile(ir_path) else {}
+
+        def official_gid(key: str, title: str, outlet: str, date: str, url: str) -> str:
+            if url not in gid_by_url:
+                gid = f"S{len(sources) + 1}"
+                gid_by_url[url] = gid
+                sources.append({"id": gid, "title": title, "outlet": outlet, "date": date, "type": key, "url": url})
+            return gid_by_url[url]
+
+        sv, pv = inc["sources"]["survey"], inc["sources"]["poverty"]
+        S_ES = f"[{official_gid('official-data', sv['name'] + ' (district per capita income)', sv['publisher'], '2026', sv['url'])}]"
+        S_MPI = f"[{official_gid('official-data', pv['name'] + ' (district poverty headcount)', pv['publisher'], '2023', pv['url'])}]"
+        ir_gid: dict[str, dict[int, str]] = {}
+        for did in sorted(ir):
+            ir_gid[did] = {}
+            for src in ir[did]["sources"]:
+                if src["url"] not in gid_by_url:
+                    gid = f"S{len(sources) + 1}"
+                    gid_by_url[src["url"]] = gid
+                    sources.append({"id": gid, "title": src["title"][:150], "outlet": src["outlet"], "date": src["date"], "type": src["type"], "url": src["url"]})
+                ir_gid[did][src["id"]] = gid_by_url[src["url"]]
+        icite = lambda did, ids: "".join(f"[{ir_gid[did][i]}]" for i in ids if i in ir_gid.get(did, {}))  # noqa: E731
+
+        def inr(x: float) -> str:
+            """Indian digit grouping: 386156 -> '₹3,86,156'."""
+            s = str(int(round(x)))
+            head, tail = s[:-3], s[-3:]
+            while len(head) > 2:
+                tail = head[-2:] + "," + tail
+                head = head[:-2]
+            return "₹" + (head + "," + tail if head else tail)
+
+        st, yr = inc["state"], inc["year"]
+        ds = inc["districts"]
+        # the dashboard's spelling (Kalaburagi, Yadgir...), not the Survey's (Kalburgi, Yadagiri...); Ballari's map name
+        # "Ballari (incl. Vijayanagara)" is not used, because its income figures are Ballari's own
+        dname = {did: (r["name"] if did not in research or "(incl." in research[did]["name"] else research[did]["name"]) for did, r in ds.items()}
+        # every Survey district with its own figure (Vijayanagara rides on Ballari's map area)
+        ranked = [(dname[did], r) for did, r in ds.items()] + [(a["name"], a) for r in ds.values() for a in r.get("also", [])]
+        ranked.sort(key=lambda t: t[1]["rank"])
+        n_ranked = len(ranked)
+        top, bottom = ranked[0][1], ranked[-1][1]
+        hist_years = [y for y in ("1970-71", "1990-91", "2011-12") if y in st["history"]]
+        INCOME_LABEL = {
+            "farm-dependence": "dependence on farming", "drought-irrigation": "drought & irrigation", "industry-jobs": "industry & jobs",
+            "migration": "migration for work", "services-it": "services & IT", "infrastructure": "roads, power & infrastructure",
+            "education-skills": "education & skills", "mining-resources": "mining & natural resources", "tourism-plantation": "tourism & plantations",
+            "governance-funds": "government funds & schemes", "social-structure": "land, caste & social structure", "other": "other",
+        }
+        T = [
+            f"INCOME STUDY: per capita income across Karnataka's districts, {yr}, from the {sv['name']} ({sv['publisher']}) {S_ES}, "
+            f"with district poverty from NITI Aayog's {pv['name']} {S_MPI}, and local media research.",
+            f"What the measure is: {inc['measure']} District figures for {yr} are provisional {S_ES}.",
+            f"Karnataka (STATEWIDE): per capita income {inr(st['pci'])} in {yr}, against {inr(st['india2024']['pci'])} for India {S_ES}. "
+            f"{st['latest']['year']} {st['latest']['status']}: Karnataka {inr(st['latest']['karnataka'])}, India {inr(st['latest']['india'])} {S_ES}.",
+            f"States compared in the Survey, {yr} per capita income, highest first (STATEWIDE, other states): " + ", ".join(
+                f"{s['rank']}. {s['state']} {inr(s['pci'])}" for s in st["states2024"]) + f" {S_ES}. Karnataka is 3rd of these 14 states, not the richest.",
+            f"District per capita income {yr}, highest first ({n_ranked} Survey districts; Vijayanagara is shown under Ballari on the map): " + "; ".join(
+                f"{r['rank']}. {name} {inr(r['pci'])}" for name, r in ranked) + f" {S_ES}.",
+            f"The gap: {ranked[0][0]} ({inr(top['pci'])}) is {top['pci'] / bottom['pci']:.1f} times {ranked[-1][0]} ({inr(bottom['pci'])}), "
+            f"and produces {top['shareOfState']}% of the state's district output {S_ES}. "
+            f"{sum(1 for _, r in ranked if r['pci'] < st['pci'])} of {n_ranked} districts are below the state average {S_ES}.",
+        ]
+        if hist_years and "history" in top and "history" in bottom:
+            T.append("How the gap opened (per capita income, current prices): " + "; ".join(
+                f"{y}: {ranked[0][0]} {inr(top['history'][y])}, {ranked[-1][0]} {inr(bottom['history'][y])}, state {inr(st['history'][y])}"
+                for y in hist_years if y in top["history"] and y in bottom["history"]) + f" {S_ES}. Figures in different years are at current prices "
+                "and use different base years, so compare districts within a year, not rupee amounts across decades.")
+        pov = st.get("poverty") or {}
+        if pov:
+            T.append(f"Poverty (STATEWIDE): share of people multidimensionally poor, Karnataka {pov['karnataka']['2015-16']}% (2015-16) -> "
+                     f"{pov['karnataka']['2019-21']}% (2019-21); India {pov['india']['2015-16']}% -> {pov['india']['2019-21']}% {S_MPI}.")
+            prank = sorted((did for did, r in ds.items() if r.get("poverty")), key=lambda did: -ds[did]["poverty"]["2019-21"]["headcount"])
+            T.append("District poverty headcount 2019-21, highest first: " + ", ".join(
+                f"{dname[did]} {ds[did]['poverty']['2019-21']['headcount']}%" for did in prank) + f" {S_MPI}. "
+                "Ballari's figure covers Vijayanagara; Ramanagara is today's Bengaluru South.")
+        if ir:
+            cov: dict[str, int] = {}
+            cats: dict[str, int] = {}
+            why: dict[str, int] = {}
+            for f in ir.values():
+                cov[f["coverage"]] = cov.get(f["coverage"], 0) + 1
+                for c in {r["category"] for r in f["reasons"]}:
+                    cats[c] = cats.get(c, 0) + 1
+                v = (f.get("officialWhy") or {}).get("verdict")
+                if v:
+                    why[v] = why.get(v, 0) + 1
+            T.append(f"Media research: {len(ir)} districts, automated web search with every number checked on its cited page; coverage " +
+                     ", ".join(f"{v} {k}" for k, v in sorted(cov.items())) + ".")
+            T.append("Reasons local reporting gives for low or high incomes, by number of districts: " + "; ".join(
+                f"{INCOME_LABEL.get(k, k)} {v}" for k, v in sorted(cats.items(), key=lambda kv: -kv[1])) + ".")
+            T.append("Does local reporting explain a district's official income rank? " + "; ".join(
+                f"{k} {v}" for k, v in sorted(why.items())) + " districts. Mostly it describes local problems rather than why a district ranks where it does.")
+        income_text = "\n".join(T)
+
+        def numbers(name: str, r: dict) -> list[str]:
+            L = [f"{name}: per capita income {inr(r['pci'])} in {yr}, rank {r['rank']} of {n_ranked}, "
+                 f"{r['pci'] / st['pci']:.2f} times the state average of {inr(st['pci'])}; {r['shareOfState']}% of the state's district output "
+                 f"(gross district product ₹{r['gddpCrore']:,.0f} crore) {S_ES}."]
+            sec = r.get("sectors")
+            if sec:
+                L.append(f"{name} economy by sector: agriculture {sec['agriculture']}%, industry {sec['industry']}%, services {sec['services']}% {S_ES}.")
+            h = r.get("history") or {}
+            snaps = [y for y in (*hist_years, "2011-12") if y in h and y in st["history"]]
+            snaps = list(dict.fromkeys(snaps))
+            if snaps:
+                L.append(f"{name} over time, as a multiple of the state average: " + "; ".join(
+                    f"{y} {inr(h[y])} ({h[y] / st['history'][y]:.2f}x)" for y in snaps) + f" {S_ES}.")
+            return L
+
+        for did, r in ds.items():
+            name = dname[did]
+            L = [f"INCOME · {name} (DISTRICT)" + (f" -- the Survey spells it {r['name']}" if r["name"] != name else "")]
+            L += numbers(name, r)
+            for a in r.get("also", []):
+                L.append(f"{a['name']} is a separate district in the Survey that shares this map area:")
+                L += numbers(a["name"], a)
+            if r.get("combined"):
+                c = r["combined"]
+                L.append(f"{' and '.join(c['names'])} together: {inr(c['pci'])} per person, {c['shareOfState']}% of state output. {c['how']}")
+            p = r.get("poverty")
+            if p:
+                L.append(f"Poverty headcount (share multidimensionally poor, NITI Aayog, as '{p['nameInReport']}'): "
+                         f"{p['2015-16']['headcount']}% in 2015-16, {p['2019-21']['headcount']}% in 2019-21 {S_MPI}.")
+            x = ir.get(did)
+            if x:
+                L.append(f"Research ({x['coverage']} coverage, automated web search, page-verified): {x['headline']}")
+                if x.get("summary"):
+                    L.append(f"(SYNTHESIS) {x['summary']}")
+                for y in x["reasons"]:
+                    L.append(f"- Reason ({y['evidence']}): {y['factor']}: {y['detail']}{icite(did, y['sources'])}")
+                for y in x["keyFacts"]:
+                    L.append(f"- Fact: {y['label']}: {y['value']}{icite(did, y['sources'])}")
+                for y in x["responses"]:
+                    L.append(f"- Local action: {y['text']}{icite(did, y['sources'])}")
+                w = x.get("officialWhy")
+                if w:
+                    proof = " ".join(f"{q['claim']}{icite(did, q['sources'])}" for q in w.get("proof", []))
+                    L.append(f"- Does local reporting explain the official rank? {w['verdict']}. {w['why']} {proof}".strip())
+                if x.get("gaps"):
+                    L.append(f"Gaps: {x['gaps']}")
+            income_districts[did] = "\n".join(L)
+
     # ---- District Mocha: outside background profile per district (CAVEATS rule 11) -----------------------
     district_context: dict[str, str] = {}
     mocha_path = os.path.join(DATA, "district-mocha.json")
@@ -630,10 +781,13 @@ def build() -> dict:
         "personas": personas,
         "stunting": stunting_text,
         "stuntingDistricts": stunting_districts,
+        "income": income_text,
+        "incomeDistricts": income_districts,
         "districtContext": district_context,
     }
     sections = [CAVEATS, digest, uidai, news_vs_data, prescriptive, analysis, personas, *region_sections.values(), *districts.values(),
-                stunting_text, *stunting_districts.values(), *district_context.values()]
+                stunting_text, *stunting_districts.values(),
+                income_text, *income_districts.values(), *district_context.values()]
     known = {s["id"] for s in sources}
     dangling = sorted({m for t in sections for m in re.findall(r"\[(S\d+)\]", t)} - known)
     if dangling:
@@ -641,6 +795,7 @@ def build() -> dict:
     pack["tokenEstimate"] = {
         "alwaysSent": toks(CAVEATS) + toks(digest),
         "stunting": toks(stunting_text), "stuntingDistrictMax": max((toks(t) for t in stunting_districts.values()), default=0),
+        "income": toks(income_text), "incomeDistrictMax": max((toks(t) for t in income_districts.values()), default=0),
         "districtContextMax": max((toks(t) for t in district_context.values()), default=0),
         "uidai": toks(uidai), "newsVsData": toks(news_vs_data), "prescriptive": toks(prescriptive), "analysis": toks(analysis), "personas": toks(personas),
         "regionMax": max(toks(t) for t in region_sections.values()),

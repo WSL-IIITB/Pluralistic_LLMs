@@ -30,6 +30,8 @@ export interface RouteOptions {
   focus?: { districtId?: string | null; regionId?: string | null };
   /** Token budget for the context (default 12,000). */
   maxTokens?: number;
+  /** The use case the dashboard is showing; on "income", a question that names no other study gets the income sections. */
+  topic?: "dropout" | "stunting" | "income" | undefined;
 }
 
 const UIDAI =
@@ -45,6 +47,12 @@ const PRESCRIPTIVE =
 // The second study: under-5 stunting and child nutrition.
 const STUNTING =
   /\b(stunt\w*|malnutri\w*|malnourish\w*|undernutri\w*|undernourish\w*|underweight|wasting|wasted|anaemi\w*|anemi\w*|nutrition\w*|anganwadi\w*|poshan|iron[- ]folic|ifa|low bmi|hepatitis|iodi[sz]ed|institutional deliver\w*|nfhs[- ]?6)\b/;
+// The third study: per capita income and poverty across districts.
+const INCOME =
+  /\b(income\w*|per[- ]capita|gddp|nddp|gdp|domestic product|wealth\w*|rich|richer|richest|poorer|poorest|poverty|mpi|multidimensional\w*|inequalit\w*|unequal|economic (gap|divide|disparit\w*)|regional (gap|divide|imbalance)|sdg ?10)\b/;
+// Words that point a question at the dropout study, so the income use case does not swallow it.
+const DROPOUT =
+  /\b(drop[- ]?outs?|dropping out|school\w*|students?|sslc|class(es)? \d+|out[- ]of[- ]school|enrol\w*|attendance|teachers?|kgbv|samagra)\b/;
 // A district's background (District Mocha's outside profile): economy, income, development, programmes.
 const CONTEXT =
   /\b(econom\w*|gddp|gdp|per[- ]capita|hdi|human development|population|industr\w*|tourism|airport|background|profile|overview|known for|strengths?|opportunit\w*|district mocha)\b/;
@@ -137,6 +145,20 @@ export function routeContext(
   ];
   const optional: { name: string; text: string }[] = [];
   const stunting = STUNTING.test(lower) && !!pack.stunting;
+  const dropout = DROPOUT.test(lower);
+  const income =
+    !!pack.income && !stunting && (INCOME.test(lower) || (opts.topic === "income" && !dropout));
+  // An income question gets the official income figures and the income media research per district. When it is
+  // also about school ("is poverty why students leave?"), the dropout casefiles come first and these after.
+  const incomeParts: { name: string; text: string }[] = [];
+  if (income) {
+    for (const id of districtIds.slice(0, MAX_DISTRICTS)) {
+      const t = pack.incomeDistricts?.[id];
+      if (t) incomeParts.push({ name: `INCOME DISTRICT ${id}`, text: t });
+    }
+    incomeParts.push({ name: "INCOME", text: pack.income! });
+  }
+  if (!dropout) optional.push(...incomeParts);
   if (stunting) {
     // A stunting question gets the stunting sections, not the dropout district casefiles.
     for (const id of districtIds.slice(0, MAX_DISTRICTS)) {
@@ -145,10 +167,12 @@ export function routeContext(
     }
     optional.push({ name: "STUNTING", text: pack.stunting! });
   }
-  for (const id of stunting ? [] : districtIds.slice(0, MAX_DISTRICTS)) {
+  // The dropout casefiles: not for a stunting question, nor for an income question that does not mention school.
+  for (const id of stunting || (income && !dropout) ? [] : districtIds.slice(0, MAX_DISTRICTS)) {
     const t = pack.districts[id];
     if (t) optional.push({ name: `DISTRICT ${id}`, text: t });
   }
+  if (dropout) optional.push(...incomeParts);
   if (pack.newsVsData && DATA.test(lower) && (NEWS.test(lower) || RECONCILE.test(lower)))
     optional.push({ name: "NEWS VS DATA", text: pack.newsVsData });
   // "…the other districts in its region" after a district question: bring in that district's region section.
@@ -169,7 +193,9 @@ export function routeContext(
   if (PERSONAS.test(lower)) optional.push({ name: "PERSONAS", text: pack.personas });
   // Outside background (CAVEATS rule 11), last so it is the first thing dropped when the budget is tight; only when
   // the question asks about a named district's background (economy, HDI, industries, profile...).
-  if (pack.districtContext && CONTEXT.test(lower)) {
+  // On an income question the INCOME sections carry the official figures; District Mocha's income figures would
+  // conflict, so its profile comes in only when asked for by name.
+  if (pack.districtContext && CONTEXT.test(lower) && (!income || /district mocha/.test(lower))) {
     for (const id of districtIds.slice(0, 3)) {
       const t = pack.districtContext[id];
       if (t) optional.push({ name: `DISTRICT CONTEXT ${id}`, text: t });

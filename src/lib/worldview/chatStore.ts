@@ -12,7 +12,7 @@ import {
   type ChatTurn,
 } from "./chat";
 import type { KnowledgePack } from "./knowledgePack";
-import { routeContext } from "./knowledgeRouter";
+import { routeContext, type RouteOptions } from "./knowledgeRouter";
 
 const PASS_KEY = "wv.chat.passphrase";
 const MAX_HISTORY = 5; // earlier turns sent along with the new question (the Worker allows 6 in total)
@@ -53,6 +53,7 @@ interface ChatStore {
     question: string,
     pack: KnowledgePack,
     focus: { districtId?: string | null; regionId?: string | null },
+    topic?: RouteOptions["topic"],
   ): Promise<void>;
 }
 
@@ -106,7 +107,7 @@ export const useChatStore = create<ChatStore>((set, get) => ({
   },
   stop: () => controller?.abort(),
 
-  send: async (question, pack, focus) => {
+  send: async (question, pack, focus, topic) => {
     const q = question.trim();
     const { busy, passphrase, messages } = get();
     if (!q || busy || !CHAT_URL) return;
@@ -121,7 +122,7 @@ export const useChatStore = create<ChatStore>((set, get) => ({
       .slice(-MAX_HISTORY)
       .map((m) => ({ role: m.role, content: m.content }));
     const turns: ChatTurn[] = [...history, { role: "user", content: q }];
-    const routed = routeContext(pack, turns, { focus });
+    const routed = routeContext(pack, turns, { focus, topic });
 
     const user: ChatMessage = {
       id: nextId(),

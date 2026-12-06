@@ -38,6 +38,10 @@ export interface KnowledgePack {
   stunting?: string;
   /** One stunting section per district id. */
   stuntingDistricts?: Record<string, string>;
+  /** The income study: official per capita income, the state comparison, poverty and research tallies. */
+  income?: string;
+  /** One income section per district id. */
+  incomeDistricts?: Record<string, string>;
   /** Outside background profile per district (District Mocha), keyed by district id. CAVEATS rule 11. */
   districtContext?: Record<string, string>;
   uidai: string;
