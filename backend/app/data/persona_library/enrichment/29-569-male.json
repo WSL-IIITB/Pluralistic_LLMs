@@ -1,0 +1,221 @@
+{
+  "personaId": "29-569-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "cf24d91368",
+      "evidenceItems": 15,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Vitthal lives with his wife Sumithra, their two children, and his widowed mother in a laterite-walled house in a village on the edge of Kundapura taluk."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Vitthal reports each morning before seven to a small coconut oil mill on the outskirts of Kundapura town"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Vitthal lives with his wife Sumithra, their two children, and his widowed mother in a laterite-walled house in a village on the edge of Kundapura taluk."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Vitthal belongs to the Billava community, one of Kundapura taluk's larger social groups, historically associated with toddy-tapping"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The family hopes she will complete her PUC and perhaps sit entrance examinations for a nursing or paramedical course at one of the colleges in Manipal or Udupi city."
+        },
+        "non_kannada_speaking_household": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Tulu is the language of daily exchange at home and at the mill, though Kannada handles official business."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:13+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "cf24d91368",
+      "evidenceItems": 7,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "Holds a ration card and receives subsidised rice via PDS; BPL card status not explicitly stated.",
+          "basis": "persona",
+          "quote": "He holds a ration card and receives subsidised rice through the public distribution system."
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "No indication of child marriage; daughter is 15 and in school. In their district, only 12 child marriage cases were reported over five years.",
+          "basis": "persona",
+          "quote": "Their elder child is a daughter of fifteen and their younger is a son of eleven."
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "Billava community, historically associated with toddy-tapping; not classified as SC/ST in the persona.",
+          "basis": "persona",
+          "quote": "Vitthal belongs to the Billava community, one of Kundapura taluk's larger social groups, historically associated with toddy-tapping"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:17+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "cf24d91368",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "industry-salary",
+          "basis": "persona",
+          "quote": "His daily wage, paid fortnightly, is modest and varies with the volume of copra arrivals"
+        },
+        "farm_irrigated": {
+          "value": "If the half-acre coconut holding relies on Kundapura's heavy monsoon rainfall with no mention of irrigation infrastructure, it is rain-fed.",
+          "basis": "conditional"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Vitthal's older brother left for the Gulf over a decade ago and sends remittances home to his own family in an adjacent village"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Vitthal studied up to the tenth standard at a Kannada-medium government high school near Kundapura and did not proceed to pre-university college"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, only 92 industrial units exist across Udupi as of 2026, suggesting limited industrial estates; Vitthal works at a mill on the outskirts of Kundapura town.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E9",
+            "E5"
+          ],
+          "claims": [
+            "Industrial units in Udupi, 2026: 92 industrial units",
+            "Modest local industry: The district has only a limited set of industrial units, and officials say more industrial areas and skilling are needed to stop skilled youth leaving for jobs elsewhere."
+          ],
+          "sources": [
+            {
+              "title": "Udupi DC directs officials to expedite four industrial areas",
+              "outlet": "newskarnataka.com",
+              "url": "https://newskarnataka.com/udupi/udupi-dc-directs-officials-to-expedite-four-industrial-areas/25102026/",
+              "date": "2026-10-25"
+            },
+            {
+              "title": "Udupi DC directs skill training to boost local industrial employment",
+              "outlet": "newskarnataka.com",
+              "url": "https://newskarnataka.com/udupi/udupi-dc-directs-skill-training-to-boost-local-industrial-employment/17062026/",
+              "date": "2026-06-17"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "he has spoken to him about the condition of the village road, which deteriorates badly each monsoon season, making the route to the main road difficult for two-wheelers"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He holds a ration card and receives subsidised rice through the public distribution system"
+        },
+        "land_holding": {
+          "value": "roughly half an acre of coconut palms, rain-fed family land",
+          "basis": "persona",
+          "quote": "He also tends roughly half an acre of coconut palms on family land a few kilometres away"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — coconut oil milling (copra expeller operation and quality sorting); wife does seasonal cashew processing",
+          "basis": "persona",
+          "quote": "His job spans two tasks: feeding dried copra through the expeller presses that extract oil, and hand-sorting incoming copra loads for moisture and quality before milling begins"
+        },
+        "non_farm_income": {
+          "value": "Fortnightly mill wages (primary); wife's seasonal cashew-sorting income during February–April peak months",
+          "basis": "persona",
+          "quote": "Sumithra takes on most of the childcare and handles the household accounts; she occasionally earns additional income sorting cashew at a nearby processing unit during the peak months of February to April"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:28+00:00"
+    }
+  }
+}

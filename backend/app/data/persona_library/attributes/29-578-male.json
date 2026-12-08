@@ -1,0 +1,100 @@
+{
+  "personaId": "29-578-male",
+  "version": "c4b0c775fc",
+  "attributes": {
+    "gender": {
+      "value": "Man",
+      "quote": "Girish is a composite portrait of a Soliga man living in a hamlet near the forested hills of Yelandur taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Hamlet near Yelandur taluk, Chamarajanagara district, Karnataka",
+      "quote": "a hamlet near the forested hills of Yelandur taluk, Chamarajanagara district, Karnataka",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Collects non-timber forest produce; casual agricultural labour",
+      "quote": "collecting honey, dried amla, nelli and other non-timber forest produce sanctioned under forest-rights provisions",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Soliga (Scheduled Tribe)",
+      "quote": "Girish belongs to the Soliga community, one of the principal forest-dwelling Scheduled Tribe groups of Chamarajanagara",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (forest deity traditions; Male Mahadeshwara pilgrimage)",
+      "quote": "Male Mahadeshwara at MM Hills is a shared sacred centre revered by both Soliga and broader Hindu communities of the region",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Soliga speech variety and Kannada",
+      "quote": "The Soliga have their own speech variety alongside Kannada",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife Kamala, two children, widowed mother",
+      "quote": "Girish lives with his wife Kamala, their two children, and his widowed mother in a small house at the edge of a Soliga settlement",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 12, son aged 8",
+      "quote": "The elder child, a daughter of twelve, helps at home in the evenings, and the younger, a son of eight",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Forest-rights patta under Forest Dwellers Act",
+      "quote": "His family holds a forest-rights patta issued under the Scheduled Tribes and Other Traditional Forest Dwellers Act",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Irregular; weather-dependent",
+      "quote": "Income is irregular and entirely weather-dependent; a dry spell that shrinks flowering reduces honey yield",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed primary; could not go beyond lower secondary",
+      "quote": "He completed his primary education there but could not go beyond the lower secondary level",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Small government-assisted house replacing thatch structure",
+      "quote": "The house was built with government assistance under a housing scheme and replaced the earlier thatch structure his parents occupied",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Hand-pump in the settlement",
+      "quote": "the settlement's hand-pump supply becomes unreliable",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walks forest paths; shared vehicle occasionally",
+      "quote": "occasionally hauls produce himself on a shared vehicle",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre in Yelandur town, eight kilometres away",
+      "quote": "The nearest primary health centre is in Yelandur town, roughly eight kilometres away, and Girish's family depends on it for routine care",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Yelandur taluk, Chamarajanagara, Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Chamarajanagar district",
+        "url": "https://en.wikipedia.org/wiki/Chamarajanagar_district",
+        "revid": 1389585952
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:48+00:00",
+  "studyFraming": []
+}

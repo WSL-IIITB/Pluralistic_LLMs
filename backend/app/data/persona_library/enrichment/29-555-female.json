@@ -1,0 +1,232 @@
+{
+  "personaId": "29-555-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5b158d5d50",
+      "evidenceItems": 15,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Suresh handles the cane plot and supplementary vegetable rows, while Sulochana manages the house and her piece-rate work simultaneously."
+        },
+        "girl_at_marriage_risk": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "She regards that as a lost opportunity and is determined that Pooja completes at least a PU and preferably a degree."
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sulochana lives in a joint household with her husband Suresh, who manages a small plot of irrigated land where they grow sugarcane under the Malaprabha canal command area."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sulochana lives in a joint household with her husband Suresh, who manages a small plot of irrigated land where they grow sugarcane under the Malaprabha canal command area, and his widowed mother."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sulochana belongs to the Digambara Jain community that has long had a trading and merchant presence in the Chikkodi-Athani belt of southern Belagavi."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sulochana completed her own schooling through SSLC at the Kannada-medium government high school in Athani town."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If Jain community norms in Athani restricted girls' mobility, Sulochana's active support for Pooja's daily commute and further education would indicate this does not apply here.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "parent_literate_and_values_schooling",
+          "value": "yes",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "Sulochana completed her own schooling through SSLC at the Kannada-medium government high school in Athani town and is determined that Pooja completes at least a PU and preferably a degree.",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:01:48+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5b158d5d50",
+      "evidenceItems": 8,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "yes – mild anaemia identified at an anganwadi-linked camp; takes iron tablets irregularly",
+          "basis": "persona",
+          "quote": "Sulochana herself has mild anaemia, identified during an anganwadi-linked camp, and she takes iron tablets irregularly."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Jolada rotti and shenga chutney are daily staples; Jain household, so no meat or eggs; pulse and vegetable availability not detailed",
+          "basis": "persona",
+          "quote": "Sulochana wakes before six, prepares jolada rotti and shenga chutney for the household"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "10",
+          "basis": "persona",
+          "quote": "Sulochana completed her own schooling through SSLC at the Kannada-medium government high school in Athani town and did not go on to PU college"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "no – belongs to Digambara Jain community, a trading minority; not SC/ST",
+          "basis": "persona",
+          "quote": "Sulochana belongs to the Digambara Jain community that has long had a trading and merchant presence in the Chikkodi-Athani belt of southern Belagavi."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:01:53+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5b158d5d50",
+      "evidenceItems": 11,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "self-employed",
+          "basis": "persona",
+          "quote": "she is seated on the floor of the rear room of her house, stitching Kolhapuri-style leather chappals. She works for a workshop owner in Athani town who supplies cut leather uppers and brass rivets; she returns finished pairs and is paid by the dozen."
+        },
+        "farm_irrigated": {
+          "value": "canal-irrigated",
+          "basis": "persona",
+          "quote": "her husband Suresh, who manages a small plot of irrigated land where they grow sugarcane under the Malaprabha canal command area"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sulochana lives in a joint household with her husband Suresh, who manages a small plot of irrigated land where they grow sugarcane under the Malaprabha canal command area, and his widowed mother"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Sulochana completed her own schooling through SSLC at the Kannada-medium government high school in Athani town and did not go on to PU college"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, large industrial units are few; the base is MSMEs in foundry and auto spare parts, with no major industrial estate noted near Athani.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3"
+          ],
+          "claims": [
+            "Few large industrial units: Lack of land and infrastructure limited entry of large industry; the base is MSMEs in foundry and auto spare parts."
+          ],
+          "sources": [
+            {
+              "title": "Belagavi Attracts ₹28,000 Crore Investment: 10 Companies Sign MoUs At Invest Karnataka 2025",
+              "outlet": "allaboutbelgaum.com",
+              "url": "https://allaboutbelgaum.com/news/belagavi-attracts-%e2%82%b928000-crore-investment-10-companies-sign-mous-at-invest-karnataka-2025",
+              "date": "2025-05-17"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "She worries most about cane price uncertainty and whether the workshop owner will find orders steady enough through the year."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "She wants a reliable road to Belagavi city, predictable cane payments, and for Pooja to have choices she herself did not."
+        },
+        "government_scheme_recipient": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "land_holding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — Kolhapuri-style leather chappal stitching (GI-tagged craft, piece-rate home production)",
+          "basis": "persona",
+          "quote": "she is seated on the floor of the rear room of her house, stitching Kolhapuri-style leather chappals."
+        },
+        "non_farm_income": {
+          "value": "Sulochana's piece-rate chappal stitching yields ₹1,200–₹1,500 on good weeks; no other non-farm income source is stated.",
+          "basis": "persona",
+          "quote": "On good weeks she completes four to five dozen pairs and earns between twelve hundred and fifteen hundred rupees; on slow weeks, when leather supplies are delayed or the workshop owner defers collection, income drops sharply."
+        }
+      },
+      "dropped": [
+        {
+          "key": "government_scheme_recipient",
+          "value": "yes",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "Sulochana received her Gruha Lakshmi transfers in the first several rounds but experienced delays in later instalments. She has an Ayushman Bharat-Arogya Karnataka card",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:01:53+00:00"
+    }
+  }
+}

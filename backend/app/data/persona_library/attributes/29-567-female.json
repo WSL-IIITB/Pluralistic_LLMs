@@ -1,0 +1,95 @@
+{
+  "personaId": "29-567-female",
+  "version": "ebc7b8b5b3",
+  "attributes": {
+    "gender": {
+      "value": "Woman",
+      "quote": "Sudha is a composite portrait of a Vokkaliga woman smallholder farming cotton and maize on rain-fed land in Channagiri taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Channagiri taluk, Davanagere district",
+      "quote": "Sudha is a composite portrait of a Vokkaliga woman smallholder farming cotton and maize on rain-fed land in Channagiri taluk, Davanagere district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer and dairy supplier",
+      "quote": "smallholder farming cotton and maize on rain-fed land in Channagiri taluk, Davanagere district, supplementing household income by supplying milk to a local collection point",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Sudha belongs to the Vokkaliga community, historically a landholding and cultivating jati across the southern and central Karnataka plain",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Sudha herself studied through SSLC at a government Kannada-medium school in Channagiri",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, mother-in-law, daughter, son",
+      "quote": "Sudha lives with her husband Prakasha, her mother-in-law, and two children — a daughter of fourteen and a son of ten",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 14, son aged 10",
+      "quote": "two children — a daughter of fourteen and a son of ten",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Just over two acres, rain-fed",
+      "quote": "The family farms just over two acres of rain-fed land, rotating cotton and maize across seasons",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Uneven; dairy, cotton, occasional wage labour",
+      "quote": "Between the dairy milk money, the cotton cheque, and occasional wage days, the household earns unevenly across the year",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied through SSLC, did not go further",
+      "quote": "Sudha herself studied through SSLC at a government Kannada-medium school in Channagiri and did not go further, as her parents felt the family farm needed her",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "House on edge of Channagiri town with shed",
+      "quote": "two buffaloes tethered in the small shed beside the family's house on the edge of Channagiri town",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Borewell",
+      "quote": "The borewell water the family drinks has never been tested; she has heard of fluoride problems in some taluks",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "KSRTC bus; walks locally",
+      "quote": "She also uses the Shakti free-bus scheme regularly, boarding the KSRTC service to Davanagere city for hospital visits and the occasional trip to the APMC",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC in Channagiri; KSRTC to Davanagere hospitals",
+      "quote": "The nearest government primary health centre is in Channagiri town, adequate for childhood fevers and routine ante-natal check-ups but limited in specialist capacity",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Channagiri taluk, Davanagere district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Davanagere district",
+        "url": "https://en.wikipedia.org/wiki/Davanagere_district",
+        "revid": 1389602711
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:48+00:00",
+  "studyFraming": []
+}

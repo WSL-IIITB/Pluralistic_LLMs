@@ -1,0 +1,228 @@
+{
+  "personaId": "29-562-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "04d22de9dc",
+      "evidenceItems": 14,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He grows cotton on two acres and jowar on one... a good cotton season at the Hubballi APMC might fetch him thirty to thirty-five thousand rupees per acre"
+        },
+        "girl_at_marriage_risk": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "His daughter attends the government girls' high school in Annigeri town and is in Class 11 at the PU college, studying science"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Virupaksha rises before five to check his three acres of black-soil land on the edge of Annigeri"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Virupaksha lives in a four-room house with his wife Savvabai, his elderly mother, and two children — a daughter of sixteen and a son of thirteen."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Virupaksha belongs to the Panchamasali sub-sect of the Lingayat community, the numerically dominant group in his part of Annigeri taluk."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He considers that incomplete education a persistent disadvantage when dealing with bank officers or government portals."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The son is in Class 8 at the Kannada-medium government school nearby."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:03:44+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "04d22de9dc",
+      "evidenceItems": 10,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Jowar and cotton-farming household; kitchen garden grows onions and chillies; no mention of pulses, milk, eggs or fruit for children.",
+          "basis": "persona",
+          "quote": "His mother, widowed twelve years ago, manages the kitchen and the small kitchen garden growing onions and chillies behind the house."
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "PHC is in Annigeri town, where Virupaksha lives; distance within town, effectively negligible but not given in km.",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is in Annigeri town, adequate for routine illness, but any serious matter — a complicated delivery, a surgery, a CT scan — means travelling to KIMS in Hubballi."
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "In their district, male members are documented to receive food preference over women and children in large families.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3"
+          ],
+          "claims": [
+            "Male food preference: In large families, male members always get preference in all aspects, including good food, disadvantaging women and children"
+          ],
+          "sources": [
+            {
+              "title": "20% kids malnourished in Dharwad dist",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/20-kids-malnourished-in-dharwad-dist-761244.html",
+              "date": "2019-09-13"
+            }
+          ]
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Panchamasali Lingayat, the numerically dominant community in Annigeri taluk, not an SC/ST group.",
+          "basis": "persona",
+          "quote": "Virupaksha belongs to the Panchamasali sub-sect of the Lingayat community, the numerically dominant group in his part of Annigeri taluk."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:03:50+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "04d22de9dc",
+      "evidenceItems": 12,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "He grows cotton on two acres and jowar on one, relying entirely on the southwest monsoon because the Malaprabha canal network does not reach his field."
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "relying entirely on the southwest monsoon because the Malaprabha canal network does not reach his field."
+        },
+        "has_migrant_member": {
+          "value": "yes-opportunity",
+          "basis": "persona",
+          "quote": "A younger brother of Virupaksha migrated to Pune seven years ago and works in a machine-parts warehouse; he sends a small remittance during lean months."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Virupaksha studied up to PUC at the government junior college in Annigeri, dropping commerce after his father's illness left him the sole earner, so he has twelve years of schooling but no degree."
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "Two weak monsoons and one devastating hailstorm in the past four years have taught him that three acres of dryland cotton is not a secure livelihood"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "He has approached the taluk panchayat office about an unpaved road connecting his field cluster to the main road; the work was sanctioned under MGNREGA two years ago but remains incomplete."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "His wife receives the Gruha Lakshmi cash transfer into her account, though there have been months when the instalment was delayed by several weeks."
+        },
+        "land_holding": {
+          "value": "3 acres, rain-fed black-soil (2 acres cotton, 1 acre jowar)",
+          "basis": "persona",
+          "quote": "He grows cotton on two acres and jowar on one, relying entirely on the southwest monsoon because the Malaprabha canal network does not reach his field."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — seed/agricultural input retail and informal produce aggregation/trading",
+          "basis": "persona",
+          "quote": "By seven he has opened a small seed-and-fertiliser stall near the Annigeri APMC yard, selling certified cotton seed and urea sachets to neighbouring farmers on market days."
+        },
+        "non_farm_income": {
+          "value": "Seed-and-fertiliser shop sales on market days; fees as informal produce aggregator hauling neighbours' crops to Hubballi APMC; small remittances from migrant brother in lean months",
+          "basis": "persona",
+          "quote": "He supplements earnings by acting as an informal aggregator, loading a hired tempo with neighbours' produce and hauling it to the Hubballi wholesale yard."
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "approximately 30 km (Hubballi-Dharwad industrial area/electronics cluster)",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E5",
+            "E9"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:03:59+00:00"
+    }
+  }
+}

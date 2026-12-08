@@ -3,225 +3,367 @@
   "districtName": "Chikkaballapur",
   "regionId": "bayaluseeme",
   "gender": "male",
-  "name": "Rajesh",
-  "place": "Nandi taluk, Chikkaballapur",
-  "definition": "Rajesh is a composite portrait of a grape farmer and borewell contractor in Nandi taluk, Chikkaballapur district, navigating the twin pressures of groundwater depletion and the district's proximity to Bengaluru. He embodies the resilience and economic calculation of families in the bayalu seeme who farm water-intensive crops while selling drilling services to their neighbours, caught between horticultural ambition and hydrological reality.",
+  "name": "Deepak",
+  "place": "Chikkaballapur taluk, Chikkaballapur district",
+  "definition": "Deepak is a composite portrait of a Vokkaliga smallholder in Chikkaballapur taluk who tends a small plot of Bangalore Blue grapes and seasonal tomatoes on borewell-dependent land close to the district headquarters. He is a portrait of the men who have kept the district's horticultural belt alive through deepening debt, falling groundwater, and the restless pull of Bengaluru's labour market just sixty kilometres away.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Rajesh owns four acres of grape vines near Nandi town, mostly Bangalore Blue variety destined for the Bengaluru wholesale markets and a small patch of wine grapes contracted to a winery near Doddaballapur. His day begins at five-thirty with drip-irrigation checks; by eight he is usually out on a borewell-drilling job, operating a truck-mounted rig he bought on loan three years ago. Drilling work has become his main income as neighbours chase deeper water tables, some borewells now reaching four hundred feet with no guarantee of yield. He charges by the foot and by the hour, earning between twelve and twenty thousand rupees per borewell depending on geology and depth. Grape farming is riskier: a good harvest in March-April can net him eighty thousand from his four acres, but late rains or a price crash at the Chikkaballapur market can halve that. His wife keeps accounts and negotiates with the commission agents. The drilling rig needs diesel, spare bits and a helper's daily wage; the vines need fertiliser, pesticides and casual labour for pruning and harvest. By evening he is back checking moisture levels, worried that his own borewells are starting to yield less each season."
+      "profile": "Deepak wakes before five and walks to his roughly two-acre plot on the outskirts of Chikkaballapur town, where a diesel borewell pump runs for a fixed slot each morning under a rota the farmer group informally maintains. He grows Bangalore Blue grapes along a trellis system he repaired with a small Kissan Credit Card loan, and in the off-season he intercropping with tomatoes aimed at the Bengaluru wholesale chain. Income is seasonal and unpredictable: when tomato prices at the local collection point collapse, as they do every couple of years, the household runs on credit from the input dealer. When grapes sell well to city traders who collect at the roadside, cash arrives in a single flush and must stretch for months. Deepak earns roughly enough in a good year to cover inputs, the borewell electricity bill, school fees and household expenses, but a drought or a price crash erases that margin quickly. He occasionally hires two day-labourers during harvest."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Rajesh lives in a pucca house on the edge of Nandi town with his wife, their two sons aged fourteen and ten, and his widowed mother. His wife manages the household budget, the grape accounts and the kitchen garden; she also works harvest season in the vines alongside hired labourers. His mother looks after the younger boy when school is out and cooks the midday meal. His elder son finished eighth standard last year at the government high school in Nandi and now travels by KSRTC bus to a private PU college in Chikkaballapur town, a daily commute that costs two hundred rupees a week under the Shakti scheme's free-ride provision. Rajesh had hoped the boy would help more with the drilling work during weekends, but his wife insists he focus on studies and aim for an engineering seat in Bengaluru. The younger son is in fifth standard at the same government school. Gender roles in the household are conventional: his wife's labour in the fields is essential but unpaid in cash terms, and decisions about land, the rig and major purchases rest with Rajesh, though she vetoes anything that threatens school fees."
+      "profile": "Deepak lives in a four-room concrete house with his wife Pushpa, who manages the household and helps during grape harvest, their two children, and his widowed mother. The elder child, a daughter of fourteen, attends a Kannada-medium government high school nearby; the younger, a son of ten, goes to a private Kannada-medium primary school in town where fees run to a few hundred rupees a month. Deepak's mother handles the morning cooking and an elderly cow that still gives a little milk. Gender roles are conventional: Pushpa rarely goes to the field except at harvest and manages purchases and the ration card. Deepak makes the credit and marketing decisions but consults his wife on household spending. His younger brother left for Bengaluru years ago and works in a building-materials shop; he sends money occasionally and returns for Ugadi and the local jatre."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Rajesh studied up to tenth standard at the government high school in Nandi, passing his SSLC on the second attempt, then worked on his father's land. His wife completed seventh standard before marriage. Both are determined that their sons will study further. The elder boy's PU college fees are seven thousand rupees per term plus textbooks and exam fees, manageable so far but a stretch if the grape price crashes. The school provides midday meals and the bus ride is free under Shakti, cutting daily costs. Rajesh dreams of an engineering seat for his elder son, ideally through CET quota to avoid capitation fees, knowing that a degree could mean a Bengaluru IT job and escape from the borewell lottery. The younger boy is doing well in Kannada medium; Rajesh sometimes wonders whether English medium would have been better but cannot afford the private school fees others pay. He worries that if grape income falls or if he has a bad drilling season, keeping the elder boy in college will mean taking another loan."
+      "profile": "Deepak studied up to PUC at the government college in Chikkaballapur but could not pursue a degree once his father's health declined and the farm needed him. He speaks of that break with no particular bitterness, only a mild wish that he had known more about horticulture science. His daughter attends the government high school, where the midday meal and the state's free-uniform scheme reduce direct costs; Deepak pays for her extra-tuition classes in mathematics twice a week at a private coaching centre in town, costing a few hundred rupees a month. His son's private school charges modest fees but Deepak chose it for smaller class sizes. The family's hope is that the daughter will clear her SSLC well and move on to PUC, possibly in Bengaluru if her scores allow, and that the son will eventually enter an engineering or government-service track. Deepak is aware that some of his neighbours' children have moved into daily commuting to Bengaluru after Class 10 and regards sustained schooling as the family's main investment."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Rajesh's family draws water from a borewell on their plot, and like most in Nandi taluk they know the water is high in fluoride. His mother has dental fluorosis, brown-stained teeth that the anganwadi worker says comes from decades of the same water. His younger son had white patches on his teeth noticed during a school dental camp two years ago; the visiting doctor advised reverse-osmosis filtration or piped supply, neither of which Rajesh has managed yet. Jal Jeevan Mission taps were promised but not yet installed in their ward in 2025. The family goes to the government primary health centre in Nandi for fever and minor injuries; for anything serious they travel to Chikkaballapur district hospital or, if they can afford it, a private clinic in Chikkaballapur town. His wife had both sons delivered at the government taluk hospital with JSY assistance. Rajesh himself has chronic back pain from years of manual rig work and sometimes takes painkillers bought from the town pharmacy. Heat exhaustion is a risk in summer drilling work. He worries most about an accident with the rig or a snakebite in the fields, knowing ambulance response from Nandi is slow."
+      "profile": "Deepak's most immediate health concern is the borewell water his family has been drinking for years. Dental mottling appeared in his children's teeth, and a government health camp a few years ago flagged elevated fluoride levels in the ward's water. The family now relies partly on a Jal Jeevan Mission tap connection installed recently, though supply is intermittent and water comes for only a short interval each day, leaving them to fill drums. Deepak himself experiences seasonal back pain from long hours of bending under the grape trellis. The government taluk hospital in Chikkaballapur handles routine care, but the family goes to a private clinic for anything that cannot wait for a government appointment. His mother has arthritis and visits the government hospital's out-patient counter monthly for medication. Health expenses are a secondary financial stress that Deepak manages by deferring his own treatment and prioritising the children and his mother."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Rajesh's family belongs to the Vokkaliga community, the dominant landowning group in this part of Chikkaballapur. They are Hindu, observing festivals like Ugadi, Varamahalakshmi and Deepavali, and his mother insists on visiting the Bhoga Nandeeshwara Temple at the foot of Nandi Hills at least once a year. Rajesh sometimes joins the annual jatre at the hilltop Yoga Nandeeshwara shrine when drilling work permits. Community ties matter for labour-sharing during harvest and for contracts: several of his drilling customers are Vokkaliga neighbours or relatives who trust him to deliver an honest depth report even when the borewell fails. Caste plays out in unspoken ways in land ownership and access to credit; the SC families in Nandi's outlying hamlets are more likely to work as wage labourers than own rigs or vines. Rajesh is not deeply religious but respects his mother's daily puja routine and the annual household festivals. The local Hanuman temple is a gathering point for men in the evening. He has heard of Siddaganga Mutt's free hostels but his family has not needed that help so far."
+      "profile": "Deepak belongs to the Vokkaliga community, the dominant landholding group in this part of Chikkaballapur taluk, and community ties remain important for credit information, crop-price gossip and marriage networking. The local Vokkaliga sangha holds occasional meetings that Deepak attends more out of social habit than strong institutional loyalty. The family observes Ugadi, Sankranti and Deepavali at home and makes an annual pilgrimage to the Bhoga Nandeeshwara temple at the base of Nandi Hills, a drive of under an hour that the whole household treats as a combined religious and outing event. The Kaivara jatre in the district also draws family members in some years. Deepak is not formally affiliated with any mutt but respects the Siddaganga Mutt model and once considered whether his son might eventually board in a mutt-linked hostel if urban education fees became unmanageable."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "He has not seen Yettinahole water yet and does not expect it soon, but Shakti has saved his family real money on his son's college commute. He interacted with the gram panchayat to get his house connected to the rural electrification line and again when the MGNREGA work-site near his plot needed coordination. He is sceptical of officials: the promised Jal Jeevan Mission tap has not arrived, and the soil-testing camp announced for grape farmers last year never materialised. His borewell rig is licensed and he pays motor-vehicle tax, but drilling itself is unregulated and he knows some contractors give false depth reports to get paid faster. He has taken crop loans from the cooperative bank and once queued for drought-relief compensation after a failed monsoon. The Chikkaballapur RTO, taluk office and mandi are the government touchpoints he knows best. He respects local leaders who can deliver a road or a transformer but dismisses most taluk politics as family theatre."
+      "profile": "Deepak has a Bhoomi printout of his land record on his phone and renews it on the Seva Sindhu portal when he needs it for loan applications. He has applied twice for the Raitha Siri crop-insurance scheme and received partial compensation once after a hailstorm damaged his grape crop; the second claim is still pending after several visits to the taluk agriculture office. He is aware of the Yettinahole project and the promise that piped surface water will eventually ease Chikkaballapur's groundwater crisis, but he has heard this for years and does not plan his farming around it. His gram panchayat recently approved a small road repair near his field that he had requested through the ward member. Deepak has attended two MGNREGA awareness camps but his landholding makes him ineligible as a worker; he thinks the scheme genuinely helps the landless women in the neighbouring halli. He uses the Shakti-scheme bus when he travels to Bengaluru for input procurement."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Rajesh is proud of coaxing a living from dry land through hard work, drip irrigation and the calculated risk of his drilling business. He worries most about water: that his own borewells are yielding less, that clients blame him when new borewells fail, and that the whole grape belt may become unviable if the water table keeps falling. He resents that Chikkaballapur is so close to Bengaluru's wealth and Kempegowda Airport's land boom, yet his taluk still lacks assured piped water and his children must commute for decent schooling. He blames successive governments for promising Yettinahole and delivering little, though he does not trust the Malnad objectors either. Grape price crashes make him angry at commission agents and the unregulated market; he wants a minimum support price or cooperative processing to stabilise income. He is proud his elder son is in college and determined the boy will not inherit the borewell-dependence trap. He dislikes being lumped with \"backward interior Karnataka\" when Nandi is an hour from the airport, yet he knows the airport corridor's land speculators are not his friends. He wants his sons educated, his water secure and recognition that bayalu seeme farmers feed Bengaluru while getting little back."
+      "profile": "Deepak's core anxiety is the borewell: each dry summer the water table drops a little more, the pump runs longer for less, and the electricity bill climbs. He is proud that his family has stayed on the land while many neighbours sold out to real-estate interests drawn by the district's proximity to Kempegowda International Airport, but he is also quietly watching land prices and wondering at what point selling becomes rational. He resents the feeling that Chikkaballapur feeds Bengaluru — grapes, tomatoes, water, daily commuter labour — while reliable irrigation and good roads to interior villages remain promises. He does not romanticise farming to his children but wants them to understand it. He worries about the marriage costs his daughter's future will require and sets aside small amounts in a post-office recurring deposit. He reads Vijaya Karnataka's Chikkaballapur edition on his phone and trusts local journalists more than television anchors for district news."
     }
   ],
   "card": {
-    "name": "Rajesh",
-    "ageLabel": "Late 30s",
-    "emoji": "🚜",
-    "role": "Grape farmer & borewell contractor",
-    "place": "Nandi town, Chikkaballapur",
+    "name": "Deepak",
+    "ageLabel": "Adult smallholder",
+    "emoji": "🧑‍🌾",
+    "role": "Grape and tomato smallholder farmer",
+    "place": "Chikkaballapur taluk, near town",
     "community": "Vokkaliga",
-    "tagline": "Drilling for water and hope in the bayalu seeme, one foot deeper every season.",
+    "tagline": "He keeps the horticultural belt alive through debt, drought, and distance.",
     "household": [
       {
-        "who": "Wife, household manager and vineyard worker",
-        "emoji": "👩‍🌾"
+        "who": "Pushpa, wife",
+        "emoji": "👩"
       },
       {
-        "who": "Elder son, 14, PU college student",
-        "emoji": "🎓"
+        "who": "Daughter, 14",
+        "emoji": "👧"
       },
       {
-        "who": "Younger son, 10, fifth standard",
-        "emoji": "📚"
+        "who": "Son, 10",
+        "emoji": "👦"
       },
       {
-        "who": "Widowed mother, keeps the home",
+        "who": "Widowed mother",
         "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Land owned",
-        "value": "4 acres"
+        "label": "Farm size",
+        "value": "~2 acres"
       },
       {
-        "label": "Drilling charge",
-        "value": "₹12k–20k per borewell"
+        "label": "Distance to Bengaluru",
+        "value": "60 km"
       },
       {
-        "label": "Grape income (good harvest)",
-        "value": "₹80,000"
+        "label": "Son's school fees",
+        "value": "Few hundred ₹/month"
       },
       {
-        "label": "Borewell depth",
-        "value": "Up to 400 feet"
+        "label": "Day-labourers hired",
+        "value": "2 at harvest"
       }
     ],
     "dayInLife": [
       {
-        "when": "5:30 AM",
-        "emoji": "💧",
-        "text": "Checks drip irrigation lines in the grape vines before the heat builds."
+        "when": "Before 5 am",
+        "emoji": "🌙",
+        "text": "Walks to his two-acre plot before dawn, every morning."
       },
       {
-        "when": "8:00 AM",
-        "emoji": "🔧",
-        "text": "Out on a drilling job, truck rig running, chasing deeper water for neighbours."
+        "when": "Morning",
+        "emoji": "💧",
+        "text": "Runs the diesel borewell pump during his rota slot with the farmer group."
+      },
+      {
+        "when": "Daytime",
+        "emoji": "🍇",
+        "text": "Tends grape trellises or intercropped tomatoes; occasional roadside sales to city traders."
       },
       {
         "when": "Afternoon",
-        "emoji": "🍇",
-        "text": "Wife manages accounts and negotiates with commission agents at the mandi."
+        "emoji": "🏫",
+        "text": "Children return from school; daughter heads to private maths coaching in town."
       },
       {
         "when": "Evening",
-        "emoji": "📊",
-        "text": "Back home checking soil moisture, worried his own borewells are yielding less."
-      },
-      {
-        "when": "Night",
-        "emoji": "🏠",
-        "text": "Tallies diesel, wages and repair costs while sons finish homework inside."
+        "emoji": "📱",
+        "text": "Reads Vijaya Karnataka's Chikkaballapur edition on his phone; watches water bills."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🚜",
-        "headline": "Chasing water tables and market prices every day",
+        "emoji": "🌱",
+        "headline": "Seasonal income arrives in one flush, then must stretch for months.",
         "points": [
-          "Owns four acres of Bangalore Blue grapes; drip-irrigates before dawn, drills borewells for neighbours by eight.",
-          "Drilling earns twelve to twenty thousand per job; grape harvest can bring eighty thousand or crash to half that.",
-          "His truck-rig bought on loan three years ago; now borewells hit four hundred feet with no water guarantee."
+          "Grows Bangalore Blue grapes on a trellis repaired with a Kissan Credit Card loan.",
+          "Intercropping tomatoes for the Bengaluru wholesale chain in the off-season.",
+          "When tomato prices collapse at the collection point, the household runs on dealer credit."
         ],
         "stat": {
-          "value": "400 ft",
-          "label": "Borewell depth"
+          "value": "2",
+          "label": "day-labourers hired at harvest"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👦‍👦",
-        "headline": "Five in a pucca house, dreams riding on education",
+        "emoji": "🏠",
+        "headline": "Four-room concrete house; one brother sends money from Bengaluru occasionally.",
         "points": [
-          "Wife keeps accounts, works harvest, vetoes any spending that threatens school fees for the two boys.",
-          "Elder son commutes daily to private PU college in Chikkaballapur; Shakti scheme covers the KSRTC bus ride.",
-          "Mother cooks midday meal and minds the younger boy; gender roles conventional, decisions rest with Rajesh."
-        ],
-        "stat": {
-          "value": "₹200/week",
-          "label": "Bus fare saved (Shakti)"
-        }
+          "Wife Pushpa manages the household and joins only at grape harvest time.",
+          "Mother handles morning cooking and cares for an elderly cow that still gives milk.",
+          "Younger brother left for Bengaluru, works in a building-materials shop, returns for Ugadi."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "🎓",
-        "headline": "Banking on engineering seat to escape the borewell lottery",
+        "emoji": "📚",
+        "headline": "Daughter targets SSLC; son aimed at engineering or government service.",
         "points": [
-          "Elder son's PU fees seven thousand per term; Rajesh dreams of CET engineering quota, no capitation fees.",
-          "Younger boy in Kannada-medium government school; wonders if English medium would have been better but cannot afford it.",
-          "Rajesh passed tenth standard on second attempt; his wife stopped at seventh, both determined sons will study further."
-        ],
-        "stat": {
-          "value": "₹7,000",
-          "label": "PU college fees per term"
-        }
+          "Deepak studied to PUC but left when his father's health put him on the farm.",
+          "Daughter attends government high school; maths coaching at a private centre costs a few hundred rupees monthly.",
+          "Son goes to a private primary school chosen for its smaller class sizes."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "🦷",
-        "headline": "Fluoride in the water, pain in the back",
+        "emoji": "🏥",
+        "headline": "Fluoride in borewell water has caused dental mottling in both children.",
         "points": [
-          "Family borewell water high in fluoride; mother has brown dental fluorosis, younger son had white patches on teeth.",
-          "Jal Jeevan Mission taps promised but not installed in their ward by 2025; no RO filter yet.",
-          "Rajesh has chronic back pain from rig work, buys painkillers from town pharmacy; worries about rig accidents or snakebite."
+          "A government health camp flagged elevated fluoride levels in the ward's water supply.",
+          "Jal Jeevan Mission tap connection installed recently but supply lasts only a short interval daily.",
+          "Deepak defers his own back-pain treatment, prioritising the children and his mother's arthritis care."
         ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕉️",
-        "headline": "Vokkaliga networks, temple jatre, trust in drilling deals",
+        "emoji": "🛕",
+        "headline": "Annual Bhoga Nandeeshwara pilgrimage doubles as the whole family's outing.",
         "points": [
-          "Vokkaliga landowning family; Hindu festivals Ugadi, Varamahalakshmi, Deepavali; mother visits Bhoga Nandeeshwara Temple yearly.",
-          "Community ties bring drilling contracts from relatives and neighbours who trust his depth reports even when borewells fail.",
-          "Caste shapes land ownership quietly; SC families in hamlets are labourers, not rig owners or vineyard holders."
+          "Vokkaliga sangha meetings attended more from social habit than strong institutional loyalty.",
+          "Family observes Ugadi, Sankranti and Deepavali; also attends the Kaivara jatre some years.",
+          "Once considered a Siddaganga Mutt-linked hostel if urban education fees became unmanageable."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "Shakti works, Yettinahole does not, officials disappoint",
+        "headline": "One crop-insurance claim paid after hailstorm; second claim still pending.",
         "points": [
-          "Shakti scheme saves real money on son's college bus; Yettinahole water still unseen and not expected soon.",
-          "Jal Jeevan taps promised but absent; soil-testing camp for grape farmers announced last year never came.",
-          "Drilling rig licensed and taxed but unregulated; some contractors give false depth reports, Rajesh tries to stay honest."
+          "Keeps a Bhoomi land-record printout on his phone, renewed via the Seva Sindhu portal.",
+          "Applied twice to Raitha Siri crop-insurance; second claim unresolved after several taluk office visits.",
+          "Uses the Shakti-scheme bus when travelling to Bengaluru for input procurement."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
         "emoji": "💭",
-        "headline": "Proud of grit, angry at broken promises, determined for sons",
+        "headline": "Proud to stay on the land, but quietly watching rising land prices nearby.",
         "points": [
-          "Worries water table will make grape belt unviable; resents proximity to Bengaluru airport wealth while lacking piped water.",
-          "Grape price crashes anger him at commission agents; wants MSP or cooperative processing to stabilise farmer income.",
-          "Determined elder son escapes borewell-dependence trap through education; wants recognition that bayalu seeme feeds Bengaluru and gets little back."
+          "Every dry summer the borewell water table drops further and the electricity bill climbs.",
+          "Resents that Chikkaballapur feeds Bengaluru in grapes, tomatoes and labour while irrigation remains a promise.",
+          "Saves small amounts in a post-office recurring deposit against his daughter's future marriage costs."
         ]
       }
     ],
     "worries": [
-      "Falling water table",
-      "Grape price crash",
-      "College fees",
-      "Fluoride in water",
-      "Rig accidents",
-      "Yettinahole delay"
-    ]
+      "Borewell water table",
+      "Tomato price crash",
+      "Daughter's marriage costs",
+      "Crop insurance delays",
+      "Rising electricity bills",
+      "Children's education fees"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I'm Deepak, an adult smallholder farmer growing grapes and tomatoes near Chikkaballapur taluk.",
+          "say": "I'm Deepak, an adult smallholder farmer growing grapes and tomatoes near Chikkaballapur taluk."
+        },
+        {
+          "scene": "household",
+          "text": "At home it's four of us plus my widowed mother — Pushpa, our daughter of 14, and our son of 10.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I'm on the plot before five every morning, running the diesel borewell pump during my rota slot.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "By daytime I'm tending grape trellises or tomatoes. In the evening I watch water bills and read the news on my phone.",
+          "show": [
+            2,
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "Seasonal income arrives in one flush, then must stretch for months. At harvest I bring in 2 day-labourers to help.",
+          "say": "Seasonal income arrives in one flush, then must stretch for months. At harvest I bring in two day-labourers to help.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "My biggest worries are the falling borewell water table, tomato price crashes, and crop insurance delays.",
+          "show": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "I also think about rising electricity bills, education fees, and my daughter's future marriage costs.",
+          "show": [
+            4,
+            5,
+            2
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I keep the horticultural belt alive through debt, drought, and distance — but I'm a composite persona built from public data, not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "37",
-    "occupation": "Grape farmer and borewell contractor",
-    "community": ""
+    "age": "38",
+    "occupation": "Grape and tomato smallholder farmer",
+    "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Chikkaballapura district",
+        "url": "https://en.wikipedia.org/wiki/Chikkaballapura_district",
+        "revid": 1375476235
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-582-male",
   "source": "generated",
-  "createdAt": "2026-11-25T00:03:52+00:00"
+  "createdAt": "2026-12-08T07:17:44+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💰",
+          "label": "Debt and fees",
+          "detail": "Kissan Credit Card loans and private coaching fees strain a seasonal income household."
+        },
+        {
+          "emoji": "👧",
+          "label": "Daughter's marriage",
+          "detail": "Deepak saves explicitly for marriage costs, which competes with sustaining her schooling beyond SSLC."
+        },
+        {
+          "emoji": "🌧️",
+          "label": "Crop income shock",
+          "detail": "Tomato price crashes push the household onto dealer credit, threatening consistent fee payments."
+        },
+        {
+          "emoji": "🏙️",
+          "label": "City migration pull",
+          "detail": "A brother already left for Bengaluru; that path is visible and familiar to the children."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-582",
+        "pressures": [
+          "When seasonal income falls short and dealer credit is running, coaching fees and private school fees for both children become the first expenditure under pressure.",
+          "If marriage cost savings grow urgent, the daughter may be expected to leave school at or just after SSLC rather than continue to PUC or college.",
+          "A tomato price collapse, documented as already happening, shifts the household to credit; a sustained crash could make the son's private primary school fees unsustainable and force a school change or early exit.",
+          "The brother's route to a Bengaluru building-materials job is a concrete, nearby alternative; if farm prospects look poor, the son may see wage work in the city as more immediate than completing secondary school."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the daughter's continued attendance at high school would be directly at risk, given she is 14 and already attending daily.",
+        "district": "The district-level factor flagged is the share of schools offering English as the medium of instruction. Deepak's card shows he chose a private primary school for his son specifically for smaller class sizes, and his daughter attends a government high school, suggesting medium of instruction is already a live household decision."
+      },
+      "dataLens": {
+        "area": "Chikkaballapura",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Deepak's daughter attends government high school; if classrooms there are among those in poor condition, ranked 26th in Karnataka, the learning environment directly shapes whether she completes SSLC and continues."
+          },
+          {
+            "factor": "% Population Living in Households with Improved Sanitation",
+            "effect": "The card notes a Jal Jeevan Mission tap connection with limited daily supply and fluoride mottling in both children; improved sanitation coverage in the district, ranked 16th, reflects conditions this household is navigating around that tap."
+          },
+          {
+            "factor": "% Women with 10+ Years Schooling",
+            "effect": "Pushpa has a husband who reached PUC; if women with ten or more years of schooling rise in the district, ranked 21st, the daughter's own trajectory becomes more socially normal and the marriage-versus-study tension eases."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Smart Classrooms",
+          "effect": "Smart classrooms reach only about one in ten district schools, ranking 34th in Karnataka; the son's private primary and the daughter's government high school are both unlikely to have one, leaving Deepak's aspiration of engineering or government service for his son without a technology foundation at school."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-582",
+      "underFive": "No child under five is listed in this household; the children are aged fourteen and ten.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child in this household falls in the 3–6 age range now. If Deepak's household or a sibling's family has a future child, low pre-school enrolment in the district means that child may miss early nutrition tracking."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Pushpa's past pregnancies are not documented on the card. If a future pregnancy occurs here or among close relatives, ensuring full iron-folic acid coverage would matter given the district gap."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The card does not confirm insurance coverage. If the household lacks it, Deepak's deferred back-pain care and his mother's arthritis treatment signal that a future child's illness could similarly go unaddressed."
+        }
+      ]
+    }
+  }
 }

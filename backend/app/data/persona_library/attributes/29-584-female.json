@@ -1,0 +1,105 @@
+{
+  "personaId": "29-584-female",
+  "version": "ccd1ba9ab3",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "Vimala is a composite portrait of a Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Vimala is a composite portrait of a Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village in Kanakapura taluk",
+      "quote": "Vimala tends roughly two acres of mulberry on the family's rainfed plot outside a village in Kanakapura taluk",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Silkworm farmer and self-help group leader",
+      "quote": "farms a small mulberry holding in Kanakapura taluk and leads her village self-help group",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Vimala belongs to the Vokkaliga community, numerically and socially influential across Kanakapura taluk",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (temple-going)",
+      "quote": "Vimala is a regular at the village temple and participates in the women's devotional singing group that meets on auspicious Fridays",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Vimala studied up to the tenth standard at the government Kannada-medium school in a nearby town",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, two children, widowed mother-in-law",
+      "quote": "Vimala lives with her husband Suresh … their two children, and her widowed mother-in-law",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 12, son aged 8",
+      "quote": "Her daughter, who is twelve, attends the government higher primary school in the village … Her son, who is eight",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly two acres of rainfed mulberry plot",
+      "quote": "Vimala tends roughly two acres of mulberry on the family's rainfed plot outside a village in Kanakapura taluk",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Irregular cocoon earnings plus SHG float; husband seasonal tractor income",
+      "quote": "Income arrives in pulses rather than steadily — a good rearing cycle every five to six weeks if moisture and leaf quality hold",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied to tenth standard (SSLC passed)",
+      "quote": "Vimala studied up to the tenth standard at the government Kannada-medium school in a nearby town, passing her SSLC",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "House with low silkworm-rearing shed attached",
+      "quote": "The silkworm rearing happens inside a low shed attached to the house",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Open well; Jal Jeevan Mission tap (unreliable)",
+      "quote": "Waterborne illness spikes in the monsoon when the open well becomes cloudy; the Jal Jeevan Mission connection to the village is promised but not yet fully reliable at the household tap",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Husband handles market transport; Shakti free-bus scheme mentioned",
+      "quote": "her husband handles market transport and tractor dealings",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre six kilometres away; serious cases Kanakapura or Ramanagara",
+      "quote": "The nearest primary health centre is about six kilometres away … serious illness means a longer trip toward Kanakapura town or, in emergencies, the journey to Ramanagara",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Kanakapura taluk, Bengaluru South",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bengaluru South district",
+        "url": "https://en.wikipedia.org/wiki/Bengaluru_South_district",
+        "revid": 1387982838
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:45:14+00:00",
+  "studyFraming": []
+}

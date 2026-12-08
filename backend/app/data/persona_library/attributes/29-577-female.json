@@ -1,0 +1,85 @@
+{
+  "personaId": "29-577-female",
+  "version": "19bf8be09b",
+  "attributes": {
+    "gender": {
+      "value": "Woman",
+      "quote": "Roopa is a composite portrait of a Vokkaliga woman smallholder who farms a Cauvery-fed plot near Tirumakudalu Narasipura",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Tirumakudalu Narasipura",
+      "quote": "farms a Cauvery-fed plot near Tirumakudalu Narasipura, managing bananas and mango trees alongside her husband",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer growing bananas and mangoes",
+      "quote": "growing Nendran and Robusta bananas for the Mysuru wholesale market and tending a small mango grove of about thirty Alphonso and Badami trees",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Roopa is a composite portrait of a Vokkaliga woman smallholder",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband Ravi, two children, and Ravi's widowed mother",
+      "quote": "Roopa lives in a four-room house with her husband Ravi, their two children, and Ravi's widowed mother, who is in her mid-sixties",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter aged 14, son aged 10",
+      "quote": "The older child, a daughter of fourteen, attends the government high school in the taluk town; the younger, a son of ten",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Owns roughly two acres, inherited from Ravi's father",
+      "quote": "The family owns the land they farm, inheriting it from Ravi's father",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed SSLC; did not pursue PU college",
+      "quote": "Roopa completed her SSLC at the government high school in Tirumakudalu Narasipura town, the first in her immediate family to do so",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Four-room house",
+      "quote": "Roopa lives in a four-room house with her husband Ravi, their two children, and Ravi's widowed mother",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Borewell",
+      "quote": "Drinking water comes from a borewell, and there is some family anxiety about its fluoride level",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Daughter uses KSRTC bus; husband makes trips to Mysuru",
+      "quote": "Her daughter commutes to the taluk high school on a KSRTC bus, now free under the Shakti scheme",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC in taluk; Mysore Medical College for specialists",
+      "quote": "She relies on a combination of a government primary health centre in the taluk for general care and an occasional trip to Mysuru city's Mysore Medical College hospital",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Tirumakudalu Narasipura, Mysuru district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Mysore district",
+        "url": "https://en.wikipedia.org/wiki/Mysore_district",
+        "revid": 1388036763
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:35+00:00",
+  "studyFraming": []
+}

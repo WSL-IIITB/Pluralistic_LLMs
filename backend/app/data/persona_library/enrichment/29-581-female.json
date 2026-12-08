@@ -1,0 +1,268 @@
+{
+  "personaId": "29-581-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "0bbb9e667b",
+      "evidenceItems": 12,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Income is sharply seasonal: a reasonable harvest month can cover school fees and a borewell repair, while a poor flowering year or a sudden price crash at the agent level wipes out months of expectation."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nandini attends the government high school in Srinivasapura town, travelling by the state bus whose fare is now covered under the Shakti scheme; she is in class nine."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, a government high school in KGF had only 4 teachers for 86 students with no Science or Hindi teachers, resulting in all 38 SSLC candidates failing in 2024.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E6",
+            "E7"
+          ],
+          "claims": [
+            "Teacher shortage and mass failure: A KGF government school had four teachers for 86 high-school students and no Science or Hindi teachers; all 38 candidates failed SSLC in 2024.",
+            "SSLC candidates who failed at the KGF school, 2024: 38",
+            "Teachers for 86 high-school students at the KGF school: 4"
+          ],
+          "sources": [
+            {
+              "title": "126 years old & forgotten: All 38 SSLC students of pioneer Karnataka school fail",
+              "outlet": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/bengaluru/126-years-old-forgotten-all-38-sslc-students-of-pioneer-karnataka-school-fail/articleshow/121006325.cms",
+              "date": "2025-05-08"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Shobha lives with her husband Ravi, who manages the lease negotiations and tractor hiring, her mother-in-law Chikkamma, and their two children."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Shobha belongs to the Vokkaliga community, the dominant landholding group in this part of Kolar."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "she can read Kannada fluently and does so for the household's official letters and ration-card updates... her mother quietly hopes she will clear the SSLC examination and try for a pre-university college in Kolar town."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Shobha studied until class nine at a Kannada-medium government school in a nearby village before her family's circumstances led to her marrying young; she can read Kannada fluently."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If Vokkaliga community norms in this area restrict adolescent girls' public mobility, travel for school would face social pressure; the persona does not confirm such restriction.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "girl_at_marriage_risk",
+          "value": "In their district, 93 child marriages were stopped in 2020-21 (up from 17 in 2018-19), and ~24% of girls aged 15-21 are out of education, indicating elevated risk for adolescent girls.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['24']",
+          "quote": "",
+          "evidence": [
+            "E3",
+            "E8",
+            "E10"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:08:08+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "0bbb9e667b",
+      "evidenceItems": 6,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "Married young after leaving school at class nine (approximately age 14–15)",
+          "basis": "persona",
+          "quote": "Shobha studied until class nine at a Kannada-medium government school in a nearby village before her family's circumstances led to her marrying young"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "In their district, pre-school Poshan/Anganwadi coverage stands at only 17.62% for ages 3–6, suggesting low enrolment rates.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E6"
+          ],
+          "claims": [
+            "Under-5 stunting in Kolar: 20.9% (NFHS-6). NITI model's largest prescribed changes: Iron-folic acid 180+ days now 62.9%; Pre-school, age 3-6 (Poshan) now 17.62%; Health insurance cover now 76.2%."
+          ],
+          "sources": [
+            {
+              "title": "NITI Aayog stunting model workbook (NFHS-6)",
+              "outlet": "NITI Aayog",
+              "url": "",
+              "date": ""
+            }
+          ]
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "4 km",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is about four kilometres away and Shobha uses it for Chetan's vaccinations and for fevers"
+        },
+        "household_below_poverty_line": {
+          "value": "No; holds NPHH ration card, indicating household is classified above poverty line",
+          "basis": "persona",
+          "quote": "Shobha has an Aadhaar card, a ration card under the NPHH category, and a PM Kisan account in her mother-in-law's name"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "Yes; Shobha herself was married young, before completing schooling at approximately class nine (age ~14–15)",
+          "basis": "persona",
+          "quote": "Shobha studied until class nine at a Kannada-medium government school in a nearby village before her family's circumstances led to her marrying young"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "9",
+          "basis": "persona",
+          "quote": "Shobha studied until class nine at a Kannada-medium government school in a nearby village"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; Shobha belongs to the Vokkaliga community, described as the dominant landholding group in this part of Kolar",
+          "basis": "persona",
+          "quote": "Shobha belongs to the Vokkaliga community, the dominant landholding group in this part of Kolar"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:08:09+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "0bbb9e667b",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Shobha rises before five and walks the red-laterite path to the two-acre Totapuri mango orchard her husband leases from a larger landowner near the Srinivasapura market road."
+        },
+        "farm_irrigated": {
+          "value": "borewell-irrigated",
+          "basis": "persona",
+          "quote": "during summer months the family falls back on the borewell — a worry given well-known fluoride contamination in many parts of Kolar."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Shobha lives with her husband Ravi, who manages the lease negotiations and tractor hiring, her mother-in-law Chikkamma, and their two children"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Shobha studied until class nine at a Kannada-medium government school in a nearby village before her family's circumstances led to her marrying young"
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-price-crash",
+          "basis": "persona",
+          "quote": "a poor flowering year or a sudden price crash at the agent level wipes out months of expectation."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Nandini attends the government high school in Srinivasapura town, travelling by the state bus whose fare is now covered under the Shakti scheme"
+        },
+        "government_scheme_recipient": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "land_holding": {
+          "value": "2 acres, leased Totapuri mango orchard (not owned); borewell-irrigated",
+          "basis": "persona",
+          "quote": "the two-acre Totapuri mango orchard her husband leases from a larger landowner near the Srinivasapura market road."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — mango orchard management, post-harvest grading, and artisanal pickle processing (avakaya-style mango pickles)",
+          "basis": "persona",
+          "quote": "she earns by preparing mango pickles — avakaya style with mustard and chilli — in clay-lined vessels at home, selling jars to neighbouring households"
+        },
+        "non_farm_income": {
+          "value": "Casual daily wages on ragi and groundnut plots in kharif season; small income from selling mango pickle jars locally",
+          "basis": "persona",
+          "quote": "She also takes casual labour on nearby ragi and groundnut plots in the kharif season when the orchard needs little attention, keeping the household afloat between mango cycles."
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, Narasapura industrial zone (Wistron plant, ~Rs 3000 crore investment) is in Kolar district; Srinivasapura to Narasapura is roughly 40–50 km.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['40', '50']",
+          "quote": "",
+          "evidence": [
+            "E4",
+            "E11"
+          ]
+        },
+        {
+          "key": "government_scheme_recipient",
+          "value": "yes",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "She has an Aadhaar card, a ration card under the NPHH category, and a PM Kisan account in her mother-in-law's name from before the orchard lease was formalised.",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:08:19+00:00"
+    }
+  }
+}

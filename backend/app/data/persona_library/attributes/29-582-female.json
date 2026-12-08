@@ -1,0 +1,98 @@
+{
+  "personaId": "29-582-female",
+  "version": "1f97f67c81",
+  "attributes": {
+    "age": {
+      "value": "About 34 years old",
+      "quote": "She is about 34 years old, married, with a son of about fifteen and a daughter of about fourteen.",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "This persona is an analytic composite of a woman engaged in mulberry-based sericulture and seasonal agricultural wage labour in Chintamani taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Chintamani taluk, Chikkaballapur district",
+      "quote": "sericulture and seasonal agricultural wage labour in Chintamani taluk, Chikkaballapur district, part of the Kolar-Chikkaballapur Telugu borderland",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "She and her family are Hindu, and her sense of community is anchored less in a single caste institution than in the shared, everyday networks of sericulture",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Telugu and Kannada (bilingual)",
+      "quote": "both Telugu and Kannada are spoken locally alongside Urdu in the town",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, son, daughter, and elderly mother-in-law",
+      "quote": "Her mother-in-law, who lives with them, helps with childcare and light domestic tasks but is now elderly and limited in what she can do.",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: son aged 15, daughter aged 14",
+      "quote": "a son of fifteen studying in a government high school and a daughter of fourteen who recently completed Class 8",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Landless; rents a small quarter-acre mulberry patch",
+      "quote": "renting a small mulberry patch rather than owning cultivable land",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Rs 6,000–10,000 per month averaged",
+      "quote": "typically in the range of Rs 6,000-10,000 a month when averaged across active rearing cycles, wage-labour days and her husband's migration earnings",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied to about Class 6",
+      "quote": "she studied only to about Class 6 before being needed at home to help her mother with younger siblings and domestic work",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Tap and borewell water (fluoride-affected groundwater)",
+      "quote": "she describes her family's concern about tap and borewell water as based on shared local experience — mottled teeth among some children in her village",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Government buses (free under Shakti scheme)",
+      "quote": "She is a direct beneficiary of the state's Shakti scheme, which since June 2023 has given women free travel on government buses",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Local primary health centre; R.L. Jalappa Hospital Kolar for referrals",
+      "quote": "the family relies on a local primary health centre; the nearest major referral hospital for anything serious is R.L. Jalappa Hospital in Tamaka, Kolar",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "occupation",
+      "value": "Sericulture worker and agricultural wage labourer",
+      "quote": "they rear silkworms on a small, rented mulberry patch and take daily wage work in tomato, grape and other vegetable fields"
+    }
+  ],
+  "placeCheck": {
+    "place": "Chintamani taluk, Chikkaballapur district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Chikkaballapura district",
+        "url": "https://en.wikipedia.org/wiki/Chikkaballapura_district",
+        "revid": 1375476235
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:09:52+00:00",
+  "studyFraming": [
+    "worry: Distant high school"
+  ]
+}

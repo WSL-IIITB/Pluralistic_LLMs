@@ -1,0 +1,244 @@
+{
+  "personaId": "29-572-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "c14f7b50bc",
+      "evidenceItems": 14,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sridhar lives in a concrete house on the edge of Anekal town with his wife Savitha, their two children, and his widowed mother."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sridhar wakes before four in the morning to reach the vegetable aggregation point near Anekal town, where growers from surrounding villages bring tomatoes, beans, greens and gourds."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "If the daughter attended a government school, in their district a 2023 High Court report found four Bengaluru South schools without toilets, but she attends private school.",
+          "basis": "conditional"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sridhar lives in a concrete house on the edge of Anekal town with his wife Savitha, their two children, and his widowed mother."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sridhar is a composite portrait of a mid-career Vokkaliga vegetable commission agent working the wholesale supply chain between Anekal taluk's peri-urban farming belt and Bengaluru's expanding city markets."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He and Savitha are determined she should sit the SSLC and go on to PU college, ideally in Bengaluru city if transport can be managed."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "he is acutely aware that the IT-corridor economy around Bengaluru now rewards engineering and management credentials he does not hold."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:51+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "c14f7b50bc",
+      "evidenceItems": 8,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "In their district, 35.6% of women are anaemic; no record of Savitha's status during pregnancy.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E5"
+          ],
+          "claims": [
+            "Maternal anaemia: 35.6% of women in Bengaluru Urban are anaemic, contributing to undernourished newborns and poor maternal health outcomes.",
+            "Maternal anaemia prevalence: 35.6% of women"
+          ],
+          "sources": [
+            {
+              "title": "PHC / CHC in Bengaluru Urban, Karnataka",
+              "outlet": "youthpower.in",
+              "url": "https://youthpower.in/institution/karnataka/bengaluru-urban/phc-chc",
+              "date": ""
+            }
+          ]
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household is Vokkaliga, an Other Backward Class community, not a Scheduled Tribe or Scheduled Caste.",
+          "basis": "persona",
+          "quote": "Sridhar identifies firmly as Vokkaliga and the household observes the customary ritual calendar"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:54+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "c14f7b50bc",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "self-employed",
+          "basis": "persona",
+          "quote": "As a commission agent he brokers between these farmers — many of them Vokkaliga smallholders whose land is steadily shrinking under real-estate pressure — and buyers from Bengaluru's wholesale markets"
+        },
+        "farm_irrigated": {
+          "value": "no-farm-land",
+          "basis": "persona",
+          "quote": "The family owns a small ancestral patch of land nearby that they currently lease to a vegetable farmer rather than cultivating themselves."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sridhar lives in a concrete house on the edge of Anekal town with his wife Savitha, their two children, and his widowed mother."
+        },
+        "highest_education_level": {
+          "value": "diploma-vocational",
+          "basis": "persona",
+          "quote": "Sridhar completed his PUC from a government college in Anekal and did not pursue a degree, entering the market trade in his early twenties alongside his father."
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, services dominate at 84.5% of output with IT and finance concentrated in the capital region; Anekal is on the city's south-eastern periphery near the Electronic City corridor.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E12",
+            "E1",
+            "E4"
+          ],
+          "claims": [
+            "Per capita income Bengaluru Urban 2024-25: Rs 855,960, rank 1 of 31 districts; state average Rs 386,156. Economy: agriculture 1.5%, industry 13.9%, services 84.5%.",
+            "High-value services concentrated in Bengaluru: Deccan Herald says IT, finance, professional services and start-ups are overwhelmingly concentrated in the capital region, while northern and interior districts rely on agriculture, informal work and low-value manufacturing.",
+            "Industry concentration and infrastructure: The state Economic Survey, as reported by ThePrint, puts the gap with other districts down to major industries and developed infrastructure being concentrated in Bengaluru Urban."
+          ],
+          "sources": [
+            {
+              "title": "Economic Survey of Karnataka 2025-26",
+              "outlet": "Directorate of Economics and Statistics, Government of Karnataka",
+              "url": "https://des.karnataka.gov.in/uploads/Economic_Survey_2025-26_English_FinalMpdf_1772796504.pdf",
+              "date": "2026"
+            },
+            {
+              "title": "Growth at the cost of parity",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/opinion/growth-at-the-cost-of-parity-3842061",
+              "date": "2025-12-25"
+            },
+            {
+              "title": "Karnataka’s economic survey lays bare a 500% income gulf between its richest and poorest districts",
+              "outlet": "theprint.in",
+              "url": "https://theprint.in/india/karnatakas-economic-survey-lays-bare-a-500-income-gulf-between-its-richest-and-poorest-districts/2874071",
+              "date": "2026-03-10"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-price-crash",
+          "basis": "persona",
+          "quote": "a sudden oversupply of tomatoes or a blocked road toward the city electronic city area crushes margins."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He benefited indirectly from a road-widening scheme that improved truck access from his aggregation yard to the main road."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He is registered under the state's farmer-linked procurement scheme as an agent but rarely engages with its paperwork directly."
+        },
+        "land_holding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — vegetable wholesale commission agency and APMC-regulated agricultural trade brokerage",
+          "basis": "persona",
+          "quote": "As a commission agent he brokers between these farmers — many of them Vokkaliga smallholders whose land is steadily shrinking under real-estate pressure — and buyers from Bengaluru's wholesale markets"
+        },
+        "non_farm_income": {
+          "value": "Commission earnings from brokering vegetable transactions between Anekal-area growers and Bengaluru wholesale/supermarket buyers; income is irregular and season-dependent.",
+          "basis": "persona",
+          "quote": "He earns a percentage on each transaction and handles the loading records himself, often in a mix of Kannada and broken Telugu with migrant porters."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:04+00:00"
+    }
+  }
+}

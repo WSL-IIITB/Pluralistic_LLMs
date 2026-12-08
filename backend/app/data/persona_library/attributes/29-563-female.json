@@ -1,0 +1,105 @@
+{
+  "personaId": "29-563-female",
+  "version": "93d8b5cafd",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "Rohini is a composite portrait of a Halakki Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Rohini is a composite portrait of a Halakki Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Small estuarine settlement near Honnavar",
+      "quote": "living in a small estuarine settlement near Honnavar, where the Sharavathi meets the sea",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Bivalve harvesting and salt-pan labour",
+      "quote": "harvesting bivalves and lending their labour to the salt-pan operations that persist along Uttara Kannada's narrow coastal strip",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Halakki Vokkaliga",
+      "quote": "Rohini is a composite portrait of a Halakki Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Local gram devata shrine worship",
+      "quote": "Religious life centres on the local gram devata shrine, and the annual village festival draws relatives from several surrounding settlements",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Rohini herself attended the Kannada-medium government school in her natal village",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, three children, widowed mother-in-law",
+      "quote": "Rohini lives with her husband Sudhakara... They have three children... Rohini's widowed mother-in-law, now in her mid-sixties and unwell",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Three children: daughter 14, son 11, daughter 7",
+      "quote": "They have three children: a daughter of fourteen, a son of eleven, and a younger daughter of seven",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Homestead plot only, no sale crop",
+      "quote": "The family does not own land beyond the homestead plot; they cultivate nothing on a scale that generates a sale crop",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Three to four hundred rupees on a good day",
+      "quote": "on a good day she earns three or four hundred rupees, on a bad day far less",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Attended government school through Class Seven",
+      "quote": "Rohini herself attended the Kannada-medium government school in her natal village through Class Seven before her family needed her labour at home",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Two-room laterite-walled house",
+      "quote": "the two-room laterite-walled house",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Piped tap outside house, runs dry in summer",
+      "quote": "a piped tap was installed outside the house three years ago but runs dry for weeks in summer, forcing water purchases",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Shakti free-bus pass mentioned for daughter; no own transport",
+      "quote": "she worries that the middlemen who buy her clam harvest set the price arbitrarily and that there is no alternative buyer she can reach without transport of her own",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Honnavar Primary Health Centre for routine needs",
+      "quote": "The Honnavar Primary Health Centre handles their routine needs; anything more serious is referred toward Karwar or beyond",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Honnavar taluk, Uttara Kannada",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Uttara Kannada",
+        "url": "https://en.wikipedia.org/wiki/Uttara_Kannada",
+        "revid": 1388515973
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:36+00:00",
+  "studyFraming": []
+}

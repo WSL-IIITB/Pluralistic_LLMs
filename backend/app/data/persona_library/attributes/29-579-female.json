@@ -1,0 +1,100 @@
+{
+  "personaId": "29-579-female",
+  "version": "fa7cec0f7d",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "Tabassum is a composite portrait of a Dakhni Urdu-speaking Muslim woman in her late thirties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "a composite portrait of a Dakhni Urdu-speaking Muslim woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Shahabad, a taluk town in Kalaburagi district",
+      "quote": "living in Shahabad, a taluk town in Kalaburagi district known for its limestone-based cement industry",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Dal-mill sorting work and home tailoring",
+      "quote": "piece together income from dal-mill sorting work and home tailoring",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Dakhni Urdu-speaking Muslim community",
+      "quote": "Tabassum belongs to Shahabad's established Dakhni Urdu-speaking Muslim community",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Muslim",
+      "quote": "a Dakhni Urdu-speaking Muslim woman in her late thirties",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Dakhni Urdu",
+      "quote": "she speaks Dakhni Urdu at home, switches to the local Kannada dialect at the market and mill",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, widowed mother-in-law, three children",
+      "quote": "Tabassum lives in a rented two-room house in Shahabad with her husband Imran... Tabassum's widowed mother-in-law lives with them",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Three children: aged 15, 12, and 7",
+      "quote": "a daughter aged fifteen... a son aged twelve... a younger daughter aged seven",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Modest combined household income, two streams",
+      "quote": "The two streams together bring in a modest combined household income.",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed schooling through Class Eight",
+      "quote": "Tabassum completed her schooling through Class Eight at an Urdu-medium madrasa-linked school in her natal village",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Rented two-room house",
+      "quote": "Tabassum lives in a rented two-room house in Shahabad",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Borewell network; boils drinking water",
+      "quote": "The town's water supply is from a borewell network; she does not entirely trust it and boils drinking water",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walks to mill; uses KKRTC bus with Shakti pass",
+      "quote": "walking fifteen minutes to a dal-processing shed... She uses the Shakti free-bus pass consistently",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC in Shahabad; district hospital in Kalaburagi",
+      "quote": "She visits the government primary health centre in Shahabad for routine matters, but serious consultations require a KKRTC bus journey to Kalaburagi city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Shahabad, Kalaburagi district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Kalaburagi district",
+        "url": "https://en.wikipedia.org/wiki/Kalaburagi_district",
+        "revid": 1388132391
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:49+00:00",
+  "studyFraming": []
+}

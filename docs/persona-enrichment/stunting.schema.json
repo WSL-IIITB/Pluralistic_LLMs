@@ -1,0 +1,159 @@
+{
+  "useCase": "stunting",
+  "label": "Children stunting (SDG 2)",
+  "outcome": "whether the household's children under five grow to a healthy height for their age (stunting)",
+  "status": "reviewed",
+  "note": "Proposed by the model from the district research digest, then reviewed: precise counts that persona profiles do not state were turned into descriptive fields.",
+  "proposedAt": "2026-12-08T07:16:13+00:00",
+  "districtsRead": 30,
+  "reasonCategories": {
+    "governance": 8,
+    "maternal-health": 20,
+    "economic": 17,
+    "nutrition-diet": 21,
+    "health-services": 18,
+    "social-norms": 15,
+    "water-sanitation": 1,
+    "other": 1
+  },
+  "attributes": [
+    {
+      "key": "maternal_anaemia_or_undernutrition",
+      "label": "Mother anaemic/undernourished",
+      "definition": "Record whether the mother was anaemic or undernourished during pregnancy or at the time of the child's birth, based on health records or self-report.",
+      "values": "yes / no / not stated",
+      "why": "Maternal anaemia and undernutrition directly restrict foetal growth and birth weight, raising the risk of stunting in the first 1000 days.",
+      "reasonCategories": [
+        "maternal-health"
+      ]
+    },
+    {
+      "key": "age_at_marriage_or_first_birth",
+      "label": "Age at marriage / first birth",
+      "definition": "Record how old the mother (or the woman of the household) was when she married or had her first child, as stated.",
+      "values": "age or age range as stated, e.g. 'married at 17'",
+      "why": "Teen pregnancies are associated with maternal physical immaturity and poor foetal nutrition, both strong drivers of child stunting.",
+      "reasonCategories": [
+        "maternal-health",
+        "social-norms"
+      ]
+    },
+    {
+      "key": "child_diet",
+      "label": "Young child's diet",
+      "definition": "Record what the household's young children usually eat: staples only, or also pulses, milk, eggs, meat, fruit or vegetables.",
+      "values": "short description, e.g. 'ragi and rice, pulses some days, rarely milk or eggs'",
+      "why": "Low dietary diversity signals micronutrient and protein deficits that cause stunting even when caloric intake is adequate.",
+      "reasonCategories": [
+        "nutrition-diet"
+      ]
+    },
+    {
+      "key": "anganwadi_access_quality",
+      "label": "Anganwadi use & quality",
+      "definition": "Record whether the household's child regularly attends an Anganwadi and whether supplementary food is reliably provided there, based on caregiver report.",
+      "values": "regular and adequate / irregular or poor quality / not enrolled / not stated",
+      "why": "Anganwadi services are the primary public nutrition delivery channel; disruptions or quality gaps directly reduce nutrient intake and stunting prevention.",
+      "reasonCategories": [
+        "nutrition-diet",
+        "health-services",
+        "governance"
+      ]
+    },
+    {
+      "key": "antenatal_care",
+      "label": "Antenatal care",
+      "definition": "Record whether the mother had check-ups during pregnancy and where (PHC, ASHA visits, private clinic), as stated.",
+      "values": "short description, e.g. 'regular PHC check-ups' or 'few or none'",
+      "why": "Inadequate antenatal care leaves maternal anaemia and growth restriction undetected and untreated, increasing stunting risk.",
+      "reasonCategories": [
+        "maternal-health",
+        "health-services"
+      ]
+    },
+    {
+      "key": "distance_to_primary_health_facility",
+      "label": "Distance to health facility",
+      "definition": "Record the distance in kilometres from the household to the nearest functioning primary health centre or equivalent facility.",
+      "values": "distance in km",
+      "why": "Greater distance reduces access to immunisation, growth monitoring, and treatment of diarrhoea—all of which influence stunting outcomes.",
+      "reasonCategories": [
+        "health-services",
+        "economic"
+      ]
+    },
+    {
+      "key": "household_below_poverty_line",
+      "label": "Household below poverty line",
+      "definition": "Record whether the household holds a BPL card or otherwise falls below the official poverty line, based on documentation or enumerator assessment.",
+      "values": "yes / no / not stated",
+      "why": "Poverty constrains food purchasing power, healthcare seeking, and sanitation investment, all of which elevate stunting risk.",
+      "reasonCategories": [
+        "economic"
+      ]
+    },
+    {
+      "key": "safe_water_and_sanitation",
+      "label": "Safe water & sanitation",
+      "definition": "Record whether the household has access to a protected drinking-water source and an individual or shared toilet facility.",
+      "values": "both / water only / sanitation only / neither",
+      "why": "Unsafe water and open defecation increase enteric infection and environmental enteropathy, key pathways to stunting.",
+      "reasonCategories": [
+        "water-sanitation",
+        "health-services"
+      ]
+    },
+    {
+      "key": "child_marriage_in_household",
+      "label": "Child marriage occurred",
+      "definition": "Record whether the mother or any female in the household was married before age 18.",
+      "values": "yes / no / not stated",
+      "why": "Child marriage leads to early pregnancy, compounding maternal undernutrition and directly increasing the probability of stunted offspring.",
+      "reasonCategories": [
+        "social-norms",
+        "maternal-health"
+      ]
+    },
+    {
+      "key": "male_food_preference_norm",
+      "label": "Gender food priority norm",
+      "definition": "Record whether the caregiver reports that adult males are served food first or that girls/mothers receive less food than male household members.",
+      "values": "yes / no / not stated",
+      "why": "Intra-household gender discrimination in food allocation reduces women's and young children's nutrient intake, contributing to maternal undernutrition and child stunting.",
+      "reasonCategories": [
+        "social-norms",
+        "nutrition-diet"
+      ]
+    },
+    {
+      "key": "mothers_education_years",
+      "label": "Mother's education years",
+      "definition": "Record the number of years of formal schooling completed by the child's primary caregiver (mother or female guardian).",
+      "values": "years of schooling (integer)",
+      "why": "Higher maternal education is linked to better nutrition knowledge, healthcare utilisation, and feeding practices, all of which reduce stunting risk.",
+      "reasonCategories": [
+        "social-norms",
+        "governance",
+        "nutrition-diet"
+      ]
+    },
+    {
+      "key": "scheduled_tribe_or_marginalised_group",
+      "label": "ST or marginalised group",
+      "definition": "Record whether the household belongs to a Scheduled Tribe, Scheduled Caste, or other officially recognised marginalised community.",
+      "values": "yes / no / not stated",
+      "why": "Tribal and other marginalised households face compounded disadvantages in programme reach, dietary access, and healthcare, making their children disproportionately vulnerable to stunting.",
+      "reasonCategories": [
+        "social-norms",
+        "economic",
+        "governance"
+      ]
+    }
+  ],
+  "reviewedAt": "2026-12-08T07:17:22+00:00",
+  "reviewChanges": [
+    "mother_age_at_first_birth -> age_at_marriage_or_first_birth",
+    "dietary_diversity_score -> child_diet",
+    "antenatal_care_visits -> antenatal_care"
+  ]
+}

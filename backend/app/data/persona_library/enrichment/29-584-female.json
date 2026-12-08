@@ -1,0 +1,261 @@
+{
+  "personaId": "29-584-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "ccd1ba9ab3",
+      "evidenceItems": 12,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The household is nuclear in practice though the extended family farm borders theirs. Her husband's tractor income is seasonal and unpredictable, so Vimala's cocoon earnings and the SHG float carry the household through lean months."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Vimala tends roughly two acres of mulberry on the family's rainfed plot outside a village in Kanakapura taluk, rising before dawn to water the cuttings and supervise leaf harvest."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "If",
+          "basis": "conditional"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Vimala lives with her husband Suresh — who drives a rented tractor for land preparation work across nearby farms — their two children, and her widowed mother-in-law."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Vimala belongs to the Vokkaliga community, numerically and socially influential across Kanakapura taluk and the broader district."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Vimala hopes to keep her in education through PU college and uses the Shakti free-bus scheme to see that the girl can travel to the taluk town school once she reaches that level without the journey becoming a barrier."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "She reads Kannada well and handles SHG paperwork without difficulty."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If transport to secondary school becomes unavailable or costly, Vokkaliga community norms around girls travelling unaccompanied could restrict her daughter's attendance.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "girl_at_marriage_risk",
+          "value": "In their district, 44 child marriages were recorded 2020–2023 and 68 cases over 2013–2016, withdrawing girls from school; Vimala's daughter is 12, below the 13–17 risk window currently.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['12', '17']",
+          "quote": "",
+          "evidence": [
+            "E1",
+            "E6",
+            "E7",
+            "E11"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:08:52+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "ccd1ba9ab3",
+      "evidenceItems": 7,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "Yes — Vimala reports episodes of anaemia she manages partly through diet.",
+          "basis": "persona",
+          "quote": "she has had episodes of anaemia that she manages partly through diet"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "Married in her early twenties, within the Vokkaliga community.",
+          "basis": "persona",
+          "quote": "Marriage was arranged within the Vokkaliga community in her early twenties"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "In their district, 99% institutional delivery coverage (NFHS) suggests strong antenatal service reach, with 159 ASHA workers active.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E3",
+            "E5"
+          ],
+          "claims": [
+            "Maternal health services: Ramanagara achieved 99% institutional delivery coverage in NFHS, the highest district rate in Karnataka.",
+            "Institutional delivery (NFHS): 99%",
+            "ASHA workers (2023): 159"
+          ],
+          "sources": [
+            {
+              "title": "In Karnataka, Implementation of Health Schemes Doesn’t Match Policy Aspirations",
+              "outlet": "The Wire",
+              "url": "https://science.thewire.in/health/in-karnataka-implementation-of-health-schemes-doesnt-match-policy-aspirations/",
+              "date": ""
+            },
+            {
+              "title": "Knowledge Assessment on High-Risk Pregnancies Among ASHA Workers in Magadi Taluk: An Interventional Study",
+              "outlet": "researchsquare.com",
+              "url": "https://www.researchsquare.com/article/rs-6940671/v1",
+              "date": ""
+            }
+          ]
+        },
+        "distance_to_primary_health_facility": {
+          "value": "Approximately six kilometres to the nearest primary health centre.",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is about six kilometres away on a road that becomes difficult in heavy rain"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "No; Vimala married in her early twenties, and no marriage before 18 is mentioned for any household female.",
+          "basis": "persona",
+          "quote": "Marriage was arranged within the Vokkaliga community in her early twenties"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "Ten years of formal schooling (up to SSLC/10th standard).",
+          "basis": "persona",
+          "quote": "Vimala studied up to the tenth standard at the government Kannada-medium school in a nearby town, passing her SSLC"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; Vimala belongs to the Vokkaliga community, described as numerically and socially influential in Kanakapura taluk.",
+          "basis": "persona",
+          "quote": "Vimala belongs to the Vokkaliga community, numerically and socially influential across Kanakapura taluk and the broader district"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:09:00+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "ccd1ba9ab3",
+      "evidenceItems": 11,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Vimala tends roughly two acres of mulberry on the family's rainfed plot outside a village in Kanakapura taluk"
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "Vimala tends roughly two acres of mulberry on the family's rainfed plot outside a village in Kanakapura taluk"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Vimala lives with her husband Suresh — who drives a rented tractor for land preparation work across nearby farms — their two children, and her widowed mother-in-law."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Vimala studied up to the tenth standard at the government Kannada-medium school in a nearby town, passing her SSLC but not continuing to PU college"
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "cocoon prices shift with demand from reeling units, and a poor monsoon tightens everything"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "She wants a tarmac road to the village and a reliable doctor at the PHC"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The household holds a ration card and receives rice and kerosene through the PDS; she checks the monthly allocation carefully."
+        },
+        "land_holding": {
+          "value": "2 acres, rain-fed mulberry plot",
+          "basis": "persona",
+          "quote": "Vimala tends roughly two acres of mulberry on the family's rainfed plot outside a village in Kanakapura taluk"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — sericulture (silkworm rearing, cocoon harvesting, mulberry cultivation)",
+          "basis": "persona",
+          "quote": "she manages the trays, monitors temperature and humidity, and times the cocoon harvest to bring the best-quality lot to the Ramanagara cocoon market"
+        },
+        "non_farm_income": {
+          "value": "Husband's seasonal tractor-driving wages; SHG float used to cover lean months",
+          "basis": "persona",
+          "quote": "Her husband's tractor income is seasonal and unpredictable, so Vimala's cocoon earnings and the SHG float carry the household through lean months."
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, Bidadi industrial hub (Toyota, Bosch) is the nearest major zone; Bidadi lies roughly 20–30 km from Kanakapura taluk.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['20', '30']",
+          "quote": "",
+          "evidence": [
+            "E2"
+          ]
+        },
+        {
+          "key": "farm_debt_outstanding",
+          "value": "yes",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "she worries most about cocoon price volatility and whether the next rearing cycle will cover the loan instalment she has taken from the taluk cooperative.",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:09:03+00:00"
+    }
+  }
+}

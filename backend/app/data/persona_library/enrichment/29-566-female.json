@@ -1,0 +1,224 @@
+{
+  "personaId": "29-566-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "27585a8083",
+      "evidenceItems": 15,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Income is thin and irregular. In a good-rainfall year the household clears enough to pay for seeds, fertiliser and a share of the diesel bill for the borewell; in a poor year expenses outrun earnings and they borrow from a self-help group."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The household consists of Triveni, her husband Chandrappa, their two children, and Chandrappa's widowed mother, who is in her mid-sixties."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Triveni is a composite portrait of a Bhovi-community woman in her late thirties farming a small rainfed holding in Holalkere taluk, Chitradurga district."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — Triveni studied to Class 7 and explicitly hopes daughter completes SSLC and enters ITI or nursing.",
+          "basis": "persona",
+          "quote": "She regards this as a gap she does not want repeated for her children. Her daughter attends the government high school in Holalkere, where fees are nominal but costs accumulate in notebooks, bus fare on rainy days."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Triveni herself studied up to class seven in a government Kannada-medium school before family circumstances led her to stay home and help on the farm."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If community or family pressure exists, daughter's daily travel to Holalkere after dark is a stated family anxiety.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "girl_at_marriage_risk",
+          "value": "yes — 14-year-old daughter in school; district records 201 child-marriage complaints in one year including Class 8 girls aged 13.",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E4",
+            "E14"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:04:33+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "27585a8083",
+      "evidenceItems": 7,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "yes – anaemic during second pregnancy, given iron supplements through anganwadi, still takes them irregularly",
+          "basis": "persona",
+          "quote": "Triveni herself suffered from anaemia during her second pregnancy and was given iron supplements through the anganwadi; she still takes them irregularly."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "7",
+          "basis": "persona",
+          "quote": "Triveni herself studied up to class seven in a government Kannada-medium school before family circumstances led her to stay home and help on the farm."
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "yes – belongs to Bhovi community, a recognised marginalised caste group associated with stonecutting and earthwork in Chitradurga",
+          "basis": "persona",
+          "quote": "Triveni is a composite portrait of a Bhovi-community woman in her late thirties farming a small rainfed holding in Holalkere taluk, Chitradurga district."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:04:39+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "27585a8083",
+      "evidenceItems": 14,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Triveni wakes before sunrise to begin the day's work on the roughly two-acre rainfed plot her household cultivates on the outskirts of a small halli near Holalkere town."
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "The main crops are ragi and sunflower, with a strip of groundnuts sown in years when the first monsoon showers arrive on time."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The household consists of Triveni, her husband Chandrappa, their two children, and Chandrappa's widowed mother, who is in her mid-sixties."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Her daughter attends the government high school in Holalkere, where fees are nominal but costs accumulate in notebooks, bus fare on rainy days, and the occasional private tuition for mathematics."
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "in a poor year expenses outrun earnings and they borrow from a self-help group."
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "a previous claim after a hailstorm yield loss took two seasons to process and paid less than expected."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "travelling by foot and occasionally by bus when she has the fare."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Triveni's household holds a ration card under NPHH and draws rice and ragi through the fair-price shop."
+        },
+        "land_holding": {
+          "value": "roughly two acres, rain-fed",
+          "basis": "persona",
+          "quote": "the roughly two-acre rainfed plot her household cultivates on the outskirts of a small halli near Holalkere town."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — traditional Bhovi stonecutting, well-digging and earthwork (husband); farm labour and SHG financial management (Triveni)",
+          "basis": "persona",
+          "quote": "Her husband also does occasional digging and earthwork labour, drawing on the Bhovi community's traditional stoneworking skills."
+        },
+        "non_farm_income": {
+          "value": "Casual agricultural wage labour (Triveni between harvests); husband's earthwork/digging wages and occasional MGNREGA work-orders; Gruha Lakshmi monthly transfer to Triveni's bank account",
+          "basis": "persona",
+          "quote": "Between harvests Triveni takes casual agricultural labour on neighbouring plots — weeding, threshing — for daily wages that help bridge the lean months."
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, the nearest documented operational industrial estate is Metikurke Industrial Area in Hiriyur taluk, roughly 40–60 km from Holalkere.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['40', '60']",
+          "quote": "",
+          "evidence": [
+            "E11"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:04:43+00:00"
+    }
+  }
+}

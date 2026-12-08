@@ -1,0 +1,241 @@
+{
+  "personaId": "29-583-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "9ef0fcc0e4",
+      "evidenceItems": 2,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Likely ragi (primary crop), seasonal vegetables from own field and kitchen garden; dairy milk available from household herd",
+          "basis": "persona",
+          "quote": "he rotates to tomatoes and leafy vegetables that his wife Shantha carries to the weekly sante, the local market. He keeps three crossbred cows"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "4 km to nearest primary health centre",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is about four kilometres from their home and is under-staffed, often without a resident doctor on weekdays."
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "No; mother Shantha married in her early twenties",
+          "basis": "persona",
+          "quote": "The couple married in their early twenties in a customary Vokkaliga ceremony at the local Grama Devata temple"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Vokkaliga community, described as numerically and socially dominant in Doddaballapura taluk",
+          "basis": "persona",
+          "quote": "Venkatesh belongs to the Vokkaliga community, which is numerically and socially dominant in Doddaballapura taluk and across Bengaluru Rural more broadly."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:08:47+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "9ef0fcc0e4",
+      "evidenceItems": 14,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Venkatesh rises before five each morning to water his ragi crop on roughly three acres of dryland on the outskirts of Doddaballapura town"
+        },
+        "farm_irrigated": {
+          "value": "borewell-irrigated",
+          "basis": "persona",
+          "quote": "Rising input costs — fertiliser, borewell electricity, tractor hire — eat steadily into what remains."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Venkatesh lives in a pucca house on the edge of Doddaballapura town with his wife Shantha, his aging mother Puttamma, and their two children"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Venkatesh himself studied through SSLC in a Kannada-medium government school in Doddaballapura and did not continue further"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, industrial estates at Doddaballapura and Devanahalli are nearby; Foxconn's Devanahalli plant commissioned 2025 with Rs 20,000 crore investment.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E3",
+            "E10"
+          ],
+          "claims": [
+            "Large share of new industrial jobs: Deccan Herald reports most jobs from new state-cleared industrial projects since 2020 were in Bengaluru Rural, with industries concentrating at Nelamangala, Doddabalappura, Hoskote and Devanahalli.",
+            "Foxconn iPhone plant at Devanahalli: Foxconn's Devanahalli plant, commissioned in 2025, reportedly created many jobs quickly, most held by women, and exports most of its output. Its payroll adds to local formal employment.",
+            "Foxconn Devanahalli investment, 2025: Rs 20000 crore"
+          ],
+          "sources": [
+            {
+              "title": "New industrial projects in Karnataka created 1.5 lakh jobs in five years",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fnew-industrial-projects-in-karnataka-created-15-lakh-jobs-in-five-years-3694583",
+              "date": "2025-08-24"
+            },
+            {
+              "title": "Foxconn hires 30,000 workers in eight months at Devanahalli plant",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/business/companies/foxconn-hires-30000-workers-in-eight-months-at-devanahalli-plant-3839766",
+              "date": "2025-12-22"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "the KSRTC Shakti scheme has made Nandita's bus commute to town free, which the family regards as a practical relief."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He applied under the PM-KISAN scheme and receives direct benefit transfers, though delays in Aadhaar-linked verification held up one instalment."
+        },
+        "land_holding": {
+          "value": "Roughly three acres, dryland (rain-fed with borewell supplement)",
+          "basis": "persona",
+          "quote": "Venkatesh rises before five each morning to water his ragi crop on roughly three acres of dryland on the outskirts of Doddaballapura town"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — dairy farming supplying KMF Nandini cooperative",
+          "basis": "persona",
+          "quote": "He keeps three crossbred cows whose milk goes daily to the KMF collection centre near the town, adding a modest but steadier income stream than crop sales alone provide."
+        },
+        "non_farm_income": {
+          "value": "Milk sales to KMF Nandini cooperative daily; Puttamma's modest agricultural scheme pension; occasional farm-labour hiring-out by Venkatesh",
+          "basis": "persona",
+          "quote": "He keeps three crossbred cows whose milk goes daily to the KMF collection centre near the town, adding a modest but steadier income stream than crop sales alone provide."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:08:51+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "9ef0fcc0e4",
+      "evidenceItems": 11,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no — household has pucca house, borewell, LPG, land, dairy income, and PM-KISAN transfers, though income is never comfortable",
+          "basis": "persona",
+          "quote": "His total household income across crops, milk and occasional farm-labour hiring-out hovers around moderate, never comfortable."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no — household is settled in Doddaballapura town; Venkatesh works his own land year-round with wife Shantha",
+          "basis": "persona",
+          "quote": "Venkatesh rises before five each morning to water his ragi crop on roughly three acres of dryland on the outskirts of Doddaballapura town."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, a 2023 High Court report documented 5 government schools in Bengaluru Rural without toilets; Sunil's specific school not assessed.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2",
+            "E8"
+          ],
+          "claims": [
+            "Schools without toilets: A 2023 High Court report found five government schools in Bengaluru Rural without toilets.",
+            "Government schools without toilets (High Court data, 2023): 5"
+          ],
+          "sources": [
+            {
+              "title": "No drinking water in 87 govt schools, no toilets in 464 schools in Karnataka",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/karnataka/sorry-state-of-affairs-says-high-court-on-absence-of-toilets-in-464-govt-schools/article66908404.ece",
+              "date": "2023-05-29"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no — both parents Venkatesh and Shantha are present and active in household; grandmother Puttamma also resident",
+          "basis": "persona",
+          "quote": "Venkatesh lives in a pucca house on the edge of Doddaballapura town with his wife Shantha, his aging mother Puttamma, and their two children."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no — household belongs to the Vokkaliga community, is settled in Doddaballapura town, and is not identified as Scheduled Tribe or forest-dwelling",
+          "basis": "persona",
+          "quote": "Venkatesh belongs to the Vokkaliga community, which is numerically and socially dominant in Doddaballapura taluk and across Bengaluru Rural more broadly."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — Venkatesh completed SSLC and actively plans for both children's continued education including PUC or ITI",
+          "basis": "persona",
+          "quote": "Venkatesh himself studied through SSLC in a Kannada-medium government school in Doddaballapura and did not continue further; he regrets not having had the chance for a PUC or diploma."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no — household's home language is Kannada; Sunil attends Kannada-medium government school without stated language barrier",
+          "basis": "persona",
+          "quote": "His son Sunil attends a government high school in Doddaballapura town where the medium is Kannada."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:08:52+00:00"
+    }
+  }
+}

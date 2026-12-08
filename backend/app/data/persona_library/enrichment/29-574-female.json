@@ -1,0 +1,233 @@
+{
+  "personaId": "29-574-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1695beede4",
+      "evidenceItems": 10,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "She estimates her annual income from dairy plus crop sales at a level that covers school fees and groceries without much cushion."
+        },
+        "girl_at_marriage_risk": {
+          "value": "If community norms apply, possible; persona does not indicate pressure on Ananya, but district evidence shows heightened risk.",
+          "basis": "conditional"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Pushpa lives with her husband Giriraja, a part-time agricultural labourer who also does minor masonry work during the dry months"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Her daughter Ananya attends the government pre-university college in Channarayapattana town"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Pushpa lives with her husband Giriraja, a part-time agricultural labourer who also does minor masonry work during the dry months, their two children"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Pushpa is a composite portrait of a Vokkaliga woman in her late thirties who farms a modest plot of potato and ragi land in the semi-malnad plains of Channarayapattana taluk"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Pushpa completed her SSLC from a government high school in her home hobli; she speaks of that certificate with straightforward pride and regrets not continuing to PU college"
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Channarayapattana taluk is part of the Vokkaliga heartland of Hassan district, and Pushpa's daily social world is shaped by that dominance"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [
+        {
+          "key": "community_norm_restricts_girls_mobility",
+          "value": "In their district, girls dropping out of high school linked to early marriage is an officially documented concern, with child marriages highest in the state per E1 and E4.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['1', '4']",
+          "quote": "",
+          "evidence": [
+            "E1",
+            "E4"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:06:09+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1695beede4",
+      "evidenceItems": 4,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "yes – anaemia diagnosed two years ago; given iron tablets through PHC but took them inconsistently",
+          "basis": "persona",
+          "quote": "Pushpa had an anaemia diagnosis two years ago and was given iron tablets through the PHC, which she took inconsistently because they upset her stomach."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "married at 20",
+          "basis": "persona",
+          "quote": "Marriage was arranged within the Vokkaliga community when Pushpa was twenty, and she moved from a neighbouring hobli."
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "4 km",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is about four kilometres away and usually has a doctor on duty two or three mornings a week."
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "no – Pushpa married at 20, above age 18; no mention of early marriage for any female in household",
+          "basis": "persona",
+          "quote": "Marriage was arranged within the Vokkaliga community when Pushpa was twenty, and she moved from a neighbouring hobli."
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "10",
+          "basis": "persona",
+          "quote": "Pushpa completed her SSLC from a government high school in her home hobli; she speaks of that certificate with straightforward pride."
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "no – household is Vokkaliga, a dominant agrarian community, not SC/ST",
+          "basis": "persona",
+          "quote": "Channarayapattana taluk is part of the Vokkaliga heartland of Hassan district, and Pushpa's daily social world is shaped by that dominance."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:16+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1695beede4",
+      "evidenceItems": 10,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "She estimates her annual income from dairy plus crop sales at a level that covers school fees and groceries without much cushion."
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "She farms roughly two acres, most of it rain-fed, borrowing a neighbour's tractor for land preparation and hiring two women laborers for weeding and harvest."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Pushpa lives with her husband Giriraja, a part-time agricultural labourer who also does minor masonry work during the dry months, their two children — a daughter of fourteen and a son of ten — and her widowed mother-in-law"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Pushpa completed her SSLC from a government high school in her home hobli; she speaks of that certificate with straightforward pride and regrets not continuing to PU college"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, Hassan had land earmarked for industry (over 2,300 acres) but struggled to attract investors; no major operational industrial zone is documented near Channarayapattana.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E4",
+            "E6"
+          ],
+          "claims": [
+            "Industrial land without investors: Hassan had land earmarked for industry with infrastructure in place but did not attract investors; officials blamed the missing airport and incomplete highway.",
+            "Land earmarked for industry in Hassan (2011): over 2300 acre"
+          ],
+          "sources": [
+            {
+              "title": "Indl prospects bleak in Hassan",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/content/172246/indl-prospects-bleak-hassan.html",
+              "date": "2011-06-28"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-price-crash",
+          "basis": "persona",
+          "quote": "potato prices at the Arsikere wholesale market swing without warning, and ragi fetches little unless she holds it past the harvest glut"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "her daughter Ananya attends the government pre-university college in Channarayapattana town, travelling by the state-run bus whose fare is free under the Shakti scheme"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She is a member of an SKDRDP-linked self-help group and has taken one cycle of credit to buy a second cow, repaid on time, and counts the group's small emergency-loan facility as a genuine safety net."
+        },
+        "land_holding": {
+          "value": "roughly two acres, rain-fed",
+          "basis": "persona",
+          "quote": "She farms roughly two acres, most of it rain-fed, borrowing a neighbour's tractor for land preparation and hiring two women laborers for weeding and harvest."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — dairy farming (KMF-Nandini milk cooperative supplier) and smallholder potato/ragi cultivation",
+          "basis": "persona",
+          "quote": "Pushpa rises before five each morning to milk her two Hallikar cross-bred cows, then walks the steel cans to the village dairy cooperative collection point before the KMF-Nandini tanker arrives"
+        },
+        "non_farm_income": {
+          "value": "Husband's part-time agricultural labour and seasonal masonry wages; dairy cooperative payments are the most predictable income source.",
+          "basis": "persona",
+          "quote": "her husband Giriraja, a part-time agricultural labourer who also does minor masonry work during the dry months"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:24+00:00"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "personaId": "29-580-male",
+  "version": "bc166eca86",
+  "attributes": {
+    "age": {
+      "value": "Early-to-mid adult (married in early twenties, eldest son 16)",
+      "quote": "The couple married in their early twenties in a community arrangement; Savitrabai came from a Madiga family in a nearby village in Shahapur taluk.",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Mallikarjun is the principal earner; Savitrabai's wages supplement in a good season.",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Gurmitkal town, Yadgir district",
+      "quote": "Mallikarjun lives in a four-room house on the edge of Gurmitkal town",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Contract labourer at cement plant; smallholder red gram farmer",
+      "quote": "a Madiga contract labourer attached to one of the limestone-belt cement plants near Gurmitkal, Yadgir district, who also cultivates a small plot of red gram",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Madiga (Scheduled Caste)",
+      "quote": "Mallikarjun belongs to the Madiga community, one of the larger Scheduled Caste communities across all seven Kalyana Karnataka districts.",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (observes Yellamma jatre; familiar with Sharana-Basavanna tradition)",
+      "quote": "the annual jatre draws relatives from surrounding villages. He observes the festival with his family, contributing what he can to the community feast.",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada (with Urdu and Telugu loanwords)",
+      "quote": "The district's Kannada carries Urdu and Telugu loanwords he uses without thinking.",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife Savitrabai, elderly widowed mother, three children",
+      "quote": "his wife Savitrabai, his elderly mother, and three children: two sons aged sixteen and twelve, and a daughter aged nine.",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Three children: sons aged 16 and 12, daughter aged 9",
+      "quote": "three children: two sons aged sixteen and twelve, and a daughter aged nine.",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly two acres of black-soil land",
+      "quote": "he falls back on his roughly two acres of black-soil land where he grows red gram",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Fluctuating; rarely crosses a modest monthly figure",
+      "quote": "his monthly take-home fluctuates but rarely crosses what a salaried worker would call modest.",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied up to class seven, government Kannada-medium school",
+      "quote": "Mallikarjun himself studied up to class seven at the government Kannada-medium primary school in his village before his father's illness pulled him into daily labour.",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Four-room house on edge of Gurmitkal town",
+      "quote": "Mallikarjun lives in a four-room house on the edge of Gurmitkal town",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Government-supplied piped tap under Jal Jeevan Mission (intermittent)",
+      "quote": "his household now uses a government-supplied piped tap installed under Jal Jeevan Mission, though supply is intermittent.",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walks to contractor's yard; son travels by KKRTC bus",
+      "quote": "Mallikarjun rises before five and walks to the contractor's yard near the cement plant on the edge of Gurmitkal",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC in Gurmitkal; district hospital in Yadgir for serious cases",
+      "quote": "The government primary health centre in Gurmitkal handles routine illness for the family, but serious cases mean the district hospital in Yadgir town",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Gurmitkal, Yadgir district, Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Yadgir district",
+        "url": "https://en.wikipedia.org/wiki/Yadgir_district",
+        "revid": 1386876551
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:53+00:00",
+  "studyFraming": []
+}

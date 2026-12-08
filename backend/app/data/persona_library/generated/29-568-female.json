@@ -3,217 +3,374 @@
   "districtName": "Shivamogga",
   "regionId": "malnad",
   "gender": "female",
-  "name": "Malathi",
-  "place": "Hosanagara taluk, Shivamogga",
-  "definition": "Malathi is a composite portrait of a woman working in the pepper and spice trade in the Malnad belt of Shivamogga district, drawing on the occupational patterns of families who moved from traditional areca cultivation into processing work. She represents households navigating the tension between agricultural heritage and wage labour, forest-fringe life and human-wildlife conflict, and the aspiration to give children urban-oriented schooling despite the geographic and economic constraints of Ghat-taluk residence.",
+  "name": "Nandita",
+  "place": "Tirthahalli taluk, Shivamogga district",
+  "definition": "Nandita is a composite portrait of a Havyaka Brahmin woman in her late thirties who farms a modest arecanut and pepper holding on the forested slopes of Tirthahalli taluk, managing the land alongside her husband while navigating the economic pressures of Malnad agriculture, monsoon-season isolation and the competing demands of household and community life. She is a composite portrait of the many smallholder farming women in Shivamogga's wet western taluks who anchor the daily work of the plantation household while remaining embedded in Havyaka social networks, the rhythms of the Sharavathi river valley and the uncertainties of a district poised between its rich natural endowment and the anxieties of a changing rural economy.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Malathi works six-hour shifts five or six days a week at a small pepper-curing and sorting unit on the Hosanagara-Sagara road, grading dried pepper, packing spice orders and occasionally helping with cardamom when the season demands it. The unit is owned by a trader who buys from estates across Hosanagara and Tirthahalli taluks and sells to wholesalers in Mangaluru and Bengaluru. She earns around nine thousand rupees a month, paid weekly in cash, with no formal contract or provident fund. The work is indoors and less physically demanding than field labour, which matters because her knees have troubled her since a fall three years ago. Her husband, Ramesh, owns a small three-acre areca and coconut plot inherited from his father, but prices have been poor for two years and Yellow Leaf Disease has weakened several palms. He also drives an auto-rickshaw on the Hosanagara town route two or three days a week to cover household shortfalls. The combined family income hovers around twenty thousand rupees a month in good months, less when areca prices drop or pepper-unit orders slow. Expenses are high: school fees, provisions bought from the town ration shop and private vendors, medical costs and loan repayments to a local self-help group and a private moneylender. Fuel, fertiliser and pesticide for the areca plot drain whatever the land yields. Malathi starts her day at five-thirty, cooks breakfast and lunch, walks twenty minutes to catch a share-auto to the unit, works until two or three in the afternoon, returns home to cook dinner and helps her older daughter with homework. Weekends are for weeding the areca plot, washing clothes and attending the village temple. The rhythm is tight, money is always calculated to the week, and there is no savings cushion for an emergency."
+      "profile": "Nandita rises before six to begin the day on the family's roughly two-acre arecanut garden near the Seetha river tributary that cuts through the lower hills of Tirthahalli taluk. She and her husband Suresh tend several hundred areca palms and a scatter of pepper vines trained up the trunks, a multi-cropping pattern common to Havyaka households in the Malnad wet zone. The morning work involves checking the palms for early signs of Koleroga fruit rot, the Phytophthora fungus that thrives in the high humidity of the June-to-October monsoon and can wipe out a season's harvest almost overnight. Afternoons are for splitting and drying the harvested nuts on a tarpaulin spread in whatever sun breaks through the canopy, and for tending a small kitchen garden of ginger and chilli. Income is irregular and tightly tied to the areca market in Shimoga city, where middlemen set prices that fluctuate from month to month. In a good year the garden covers household expenses with a slim surplus; in a bad monsoon or when Koleroga strikes hard, the family dips into savings or takes a short-term loan through a self-help group. Nandita handles most of the routine farm tasks herself when her husband takes casual daily-wage work elsewhere during the lean months."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Malathi lives with her husband Ramesh, their two daughters—fourteen-year-old Shruti and eleven-year-old Priya—and Ramesh's widowed mother, Sharada, who is sixty-eight and manages the household when Malathi is at work. Sharada cooks the midday meal, feeds the two chickens and one cow they keep, and watches the younger girl when school closes early. Malathi's own parents live in a village near Sringeri in Chikkamagaluru district; she visits them once or twice a year, usually during a festival or when someone is ill. Her marriage was arranged when she was nineteen, following Havyaka Brahmin custom, and she moved to Hosanagara taluk after the wedding. Ramesh is forty-one and comes from a family that once had a larger areca holding, but it was divided among three brothers twenty years ago. His two brothers have both left for Bengaluru—one works in a hardware shop, the other as a clerk—and rarely return except for major occasions. Gender roles are traditional: Malathi does all the cooking, cleaning and childcare, while Ramesh handles field work, auto-driving and interactions with traders and officials. Sharada expects both girls to marry into Havyaka families, though Malathi quietly hopes Shruti will finish a degree first. Decisions about spending, schooling and medical treatment are made by Ramesh after consultation with Malathi and his mother, but major choices—like whether to sell a portion of the land—rest with the men."
+      "profile": "The household includes Nandita, her husband Suresh, their two children, and Suresh's widowed mother, who is in her mid-sixties and manages the kitchen and the small puja room where morning prayers are offered to the household deity according to Havyaka custom. Nandita's elder child, a daughter of fourteen, attends the government high school in the taluk town; the younger, a son of ten, goes to the government primary school closer to the village. Suresh's mother's health is fragile, adding a quiet caregiving burden to Nandita's day. Major household decisions, including which crop inputs to buy or when to sell arecanut stock, are made jointly, though Nandita's voice carries particular weight in managing credit and SHG finances. The couple married within the Havyaka community through a family arrangement, and ties to Nandita's natal village about twelve kilometres away remain close, with her parents visiting during festivals and harvest seasons. Gender roles in the household are conventional in form but practically fluid: both spouses work the land, and Nandita manages the household budget."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Malathi studied up to seventh standard at the government school in her natal village before her parents pulled her out to help at home and prepare for marriage; girls' secondary schooling was less common in Havyaka families in the 1990s, though that is slowly changing. Shruti, the elder daughter, is in ninth standard at the government high school in Hosanagara town, a forty-minute journey by bus each way. The school is better-equipped than the taluk's village schools, with a science lab and English-medium sections, but Shruti travels in a crowded KSRTC bus that is often late, and during the monsoon months from June to September the Sharavathi tributary near their village swells and the road becomes difficult. Priya, the younger daughter, is in sixth standard at the same school. The family pays around fifteen hundred rupees per term for books, uniforms and miscellaneous fees, plus the cost of daily bus fares under the Shakti scheme is now free for the girls, which has been a relief. Sharada grumbles that girls do not need so much education, but Malathi insists that Shruti should at least finish tenth standard and sit the SSLC exam; she dreams of Shruti becoming a teacher or a government clerk, something with a steady salary and respect. Ramesh agrees in principle but worries about the cost of PU college if Shruti passes tenth, and whether they can afford to send her to Hassan or Shivamogga town for further study. Priya is a weaker student and sometimes skips school claiming stomach aches; Malathi suspects she is anxious about English and mathematics, subjects the village primary school barely taught. The household's schooling hope is that one daughter will secure a government job and lift the family, but the fear is that Shruti will have to stop after tenth if money runs out or if a good marriage proposal comes early."
+      "profile": "Nandita completed her SSLC at a government high school in Tirthahalli town and went no further, as her family needed her back on the farm after Class 10. She views that early exit as a practical loss and is determined that her children finish at minimum PUC. Her daughter attends the government high school in the taluk headquarters, travelling by the KeSRTC bus each morning; since the Shakti scheme introduced free bus travel for women and girls, the daily commute cost has disappeared, which Nandita regards as a genuine relief. During the worst weeks of the June monsoon, when the road through the ghats turns treacherous with slips and the bus service runs irregularly, her daughter sometimes stays with a relative in town. The son's primary school is within walking distance and poses fewer logistics. Nandita hopes her daughter will clear the SSLC well — Shivamogga district posted an 88.7 percent pass rate in 2025 — and go on to a degree college in Shimoga city or even Kuvempu University at Shankaraghatta, perhaps studying science or commerce. The costs of college, including hostel fees, weigh on her planning."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Malathi's knee pain, the result of a slip on wet mud three years ago, flares up during the monsoon and when she stands for long hours at the curing unit; she takes ibuprofen tablets bought from the Hosanagara town pharmacy and sometimes uses a turmeric-oil rub Sharada prepares. She has never seen an orthopaedic specialist; the nearest is in Shivamogga town, a two-hour journey, and the consultation and scans would cost thousands they do not have. Ramesh suffers from seasonal respiratory trouble, probably from pesticide exposure on the areca plot and auto-rickshaw exhaust; he uses an inhaler during bad months. Sharada has high blood pressure and diabetes, managed with tablets from the government taluk hospital, and she attends a monthly check-up though the wait is often three or four hours. The family uses the taluk hospital for fevers, minor injuries and antenatal check-ups, and the anganwadi nurse for the girls' immunisations when they were younger. For serious illness—like when Priya had dengue two years ago—they went to a private clinic in Hosanagara and borrowed five thousand rupees to cover the drips and tests. Malathi worries about Kyasanur Forest Disease because monkeys are common around the areca plot and several neighbours have fallen ill during the January-to-May peak season; the vaccination drive reached their village last year but Sharada refused the injection, calling it dangerous, and Malathi could not convince her. Snakebites and leopard scares are also real: a neighbour's cow was killed by a leopard last year and a boy from the next village died of a snakebite before he could reach hospital. Malathi ties a red thread and a black bead on Priya's schoolbag for protection, a habit Sharada insists on. Mental health is not named, but Malathi feels a constant low-level anxiety—about money, about Shruti's future, about the rains and the forest—and she prays at the village Sharadamba shrine every Thursday for peace of mind."
+      "profile": "Kyasanur Forest Disease is a constant background anxiety for Nandita and her family. The haemorrhagic tick-borne fever is endemic to Shivamogga's forested fringes and reaches its seasonal peak between January and May, exactly when plantation work is most intensive; the previous season, a neighbour's husband was hospitalised at McGann Hospital in Shimoga city after a confirmed KFD case, and the household has not forgotten it. Nandita and Suresh take the available vaccine when the health department runs camps, but coverage and timings are inconsistent in remote hamlets. Snakebite is an everyday occupational risk during monsoon months when the undergrowth is dense. Suresh's mother manages a blood-pressure condition and periodically needs to reach the taluk PHC or a private clinic in town. For anything serious, the family travels to Shimoga city, a journey that takes the better part of a morning when the roads are clear and significantly longer in heavy rain. Nandita worries about pesticide exposure from the copper-based fungicide sprays used to control Koleroga, which she and Suresh apply without adequate protective equipment because proper gear is expensive and hard to source locally."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Malathi's family belongs to the Havyaka Brahmin community, traditionally areca cultivators and priests concentrated in the Malnad belt across Shivamogga, Chikkamagaluru and parts of Uttara Kannada. Havyaka families speak a distinct dialect of Kannada and maintain vegetarian households; Malathi's family observes all traditional rituals and festivals, with Sharada leading daily prayers to a small shrine of Sharadamba and Ganapati in the house. The family visits the Sringeri Sharada Peetham once or twice a year, a pilgrimage Sharada insists on, and Malathi feels a deep reverence for the temple and the Jagadguru. Within Hosanagara taluk the Havyaka community is a small minority; most neighbours are Vokkaliga, Kuruba, Gowda and Scheduled Caste families, and relations are polite but not close. Malathi's workplace at the pepper unit includes women from various communities and castes, and they share tea and talk during breaks, but socialising beyond work is rare. Sharada is stricter about caste rules than Malathi, refusing to eat food cooked by non-Brahmins and insisting the girls marry within the Havyaka fold. Malathi is more pragmatic, though she has not openly challenged her mother-in-law's views. The family does not participate in village panchayat politics, leaving that to Vokkaliga and Gowda households who dominate local leadership. Malathi's sense of community is layered: Havyaka Brahmin identity, Kannada-speaking Malnad identity and a vague notion of being from a \"cultured\" priestly lineage, all of which sit uneasily with the reality of wage labour and declining areca income. She takes pride in Kuvempu, the Jnanpith poet from nearby Kuppalli, whose house-museum she visited once on a school trip decades ago, and she tells Shruti that educated families like theirs must preserve Kannada and culture even when times are hard."
+      "profile": "Nandita belongs to the Havyaka Brahmin community, which has historically been the backbone of arecanut cultivation across the Malnad wet zone of Shivamogga and Chikkamagaluru. Havyaka social life is organised around extended family networks, shared agricultural knowledge and a cuisine with its own distinct character — the household prepares genesale and thambli on festival days following customs passed down through Suresh's mother. The local Havyaka community meets informally at the village Shiva temple and more formally at community sammelanas held in the taluk town. Nandita is an active member of the women's self-help group affiliated with SKDRDP, which she joined partly for the credit access and partly for the company: the monthly meetings are one of the few spaces where she speaks at length with other women about common problems. The Sharada Peetham at Sringeri, only a few hours away and deeply embedded in Havyaka religious identity, draws her family for visits during major festivals. The Navaratri and Shivaratri seasons punctuate the farm calendar with ritual significance, and the family observes them with the modest ceremonial practice common to Havyaka households."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Malathi's household has a yellow ration card, which provides subsidised rice, wheat and kerosene, though the quantities have been less generous in recent years and the fair-price shop sometimes runs out of stock. Ramesh applied for a Kisan Credit Card but was refused because his three-acre holding is considered too small and informally split with his brothers, so he borrows from a self-help group linked to SKDRDP and from a private moneylender at higher interest. Malathi is a member of a women's self-help group that meets monthly in the village; she has taken two small loans over the years, one for Shruti's school fees and one to repair the roof after a storm. The group also organised a government training on organic farming last year, which Ramesh attended, though he has not adopted any of the methods. The family's main interaction with government is through the taluk hospital, the girls' school and the electricity board, whose power cuts during the monsoon can last hours. Ramesh once applied for compensation after a fallen tree blocked the road to their areca plot for two weeks, but the application was lost in the tahsildar's office and he gave up. She knows B.S. Yediyurappa's name because he is from Shivamogga and was chief minister, but she cannot name the current MLA. The 2018 state election and the 2019 national election brought campaign jeeps and promises of loan waivers, none of which materialised. The Kasturirangan Western Ghats notification has been a topic of worry since 2026: Ramesh attended a public meeting in Hosanagara where farmer leaders said the notification would prevent areca replanting and infrastructure, and he came home angry, calling it another way the government punishes Malnad while favouring Bengaluru. Malathi trusts little from government except the ration shop and the anganwadi nurse, and she believes getting ahead requires either a government job, which is nearly impossible without connections, or leaving the village entirely."
+      "profile": "Nandita's most direct engagement with government is through the SHG's SKDRDP credit line and through the Horticulture Department's input subsidy scheme for arecanut farmers, which she accessed once to purchase copper fungicide at a reduced rate. The family's ration card entitles them to subsidised rice from the fair-price shop, which matters in lean months. She attended one gram sabha meeting where discussion centred on road repair after a landslip damaged the approach path to three farm holdings including hers; the panchayat member noted the complaint but repairs were slow. Nandita follows the ongoing dispute over the Kasturirangan Western Ghats Eco-Sensitive Area notification with real concern: her land sits within what could be classified ESA territory, and the September 2026 all-party legislative resolution against the notification has circulated widely in the taluk. She is anxious about what restrictions on land use might mean for the farm's future, though she has not yet attended any formal farmers' meeting on the subject. The Malnad Area Development Board's schemes for rural roads and water supply are spoken of in the village, but she has not seen direct benefit from them on her hamlet's approach road."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Malathi worries most about Shruti's future: whether the girl will pass her SSLC, whether they can afford to send her to PU college, and whether she will find a good husband who does not demand a large dowry. She fears that if Shruti stops schooling after tenth, she will end up like Malathi herself—married young, working for small wages, dependent on a husband's uncertain income. She is proud that Shruti is bright and disciplined, and she tells herself that education is the only ladder out of this life, but she also knows that money may force a different choice. Malathi worries about the areca plot: whether Yellow Leaf Disease will spread further, whether the rains will be good, whether Ramesh will be forced to sell the land to pay off the moneylender. She blames the government for not controlling areca prices and for ignoring Malnad farmers while spending crores on Bengaluru metro and IT parks. She blames the Forest Department for restricting access to minor forest produce and for failing to compensate quickly when elephants or leopards destroy crops or livestock; a neighbour waited two years for compensation after an elephant raid, and the amount was a fraction of the loss. She is ashamed that she works in a curing unit for daily wages, a job she thinks is beneath a Brahmin woman, but she does not voice this shame except in prayers. She demands that the government keep schools open during the monsoon, build a bridge over the river near the village so children do not miss classes, and guarantee areca prices through a minimum-support scheme like paddy. She wishes Malnad were not forgotten, that roads were better, that hospitals were closer, and that her daughters could study without fear of having to stop. She prays to Sharadamba every day for the strength to hold the household together and for Shruti to pass tenth standard with good marks."
+      "profile": "Nandita's deepest worry is continuity: whether the arecanut farm can sustain the family for another generation, or whether her children will find the land too marginal and the city too compelling to stay. She is proud of the Western Ghats landscape she has grown up inside — the Seetha river valley, the mist on the ridge above Thirthahalli, the Jog Falls she visited as a schoolgirl — and she speaks of Kuvempu as a source of local honour, recognising that his birthplace at Kuppalli and the Kavishailam memorial are part of what makes this stretch of Malnad something to be proud of. What she blames is the state's slow road repair and inconsistent health infrastructure, the middlemen who depress areca prices while input costs keep rising, and the KFD tick that makes the forest feel like a threat rather than a resource. The ESA notification troubles her as an external imposition by people who do not live with the trade-offs she lives with daily. What she demands, without great optimism, is a fair price for areca, a passable road through the rains, and a path for her daughter to get a college degree without the family falling into debt."
     }
   ],
   "card": {
-    "name": "Malathi",
-    "ageLabel": "30s",
-    "emoji": "👩🏾",
-    "role": "Pepper unit worker and areca farmer's wife",
-    "place": "Hosanagara taluk, Shivamogga",
+    "name": "Nandita",
+    "ageLabel": "Late thirties",
+    "emoji": "👩‍🌾",
+    "role": "Smallholder arecanut and pepper farmer",
+    "place": "Tirthahalli taluk, Shivamogga district",
     "community": "Havyaka Brahmin",
-    "tagline": "Working six-hour shifts sorting pepper while holding together a household navigating declining areca income and daughters' schooling dreams.",
+    "tagline": "She farms the Malnad slopes and holds the household together, season by season.",
     "household": [
       {
-        "who": "Ramesh, husband, 41",
-        "emoji": "👨🏾"
+        "who": "Suresh, husband",
+        "emoji": "👨‍🌾"
       },
       {
-        "who": "Shruti, daughter, 14",
-        "emoji": "👧🏾"
+        "who": "Daughter, 14",
+        "emoji": "🎒"
       },
       {
-        "who": "Priya, daughter, 11",
-        "emoji": "👧🏾"
+        "who": "Son, 10",
+        "emoji": "🧒"
       },
       {
-        "who": "Sharada, mother-in-law, 68",
-        "emoji": "👵🏾"
+        "who": "Suresh's mother, mid-sixties",
+        "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly earnings",
-        "value": "₹9,000"
+        "label": "Farm size",
+        "value": "~2 acres"
       },
       {
-        "label": "Household income",
-        "value": "₹20,000/month"
+        "label": "Daughter's school pass rate",
+        "value": "88.7% (Shivamogga, 2025)"
       },
       {
-        "label": "Areca plot size",
-        "value": "3 acres"
+        "label": "Distance to natal village",
+        "value": "~12 km"
+      },
+      {
+        "label": "Journey to Shimoga city",
+        "value": "Better part of a morning"
       }
     ],
     "dayInLife": [
       {
-        "when": "5:30 AM",
-        "emoji": "🍳",
-        "text": "Cooks breakfast and lunch before the household wakes, prepares for the day ahead."
+        "when": "Before 6 am",
+        "emoji": "🌄",
+        "text": "Rises and heads out to the arecanut garden near the Seetha river tributary."
       },
       {
         "when": "Morning",
-        "emoji": "🚗",
-        "text": "Walks twenty minutes to catch share-auto to pepper-curing unit on Hosanagara-Sagara road."
+        "emoji": "🌿",
+        "text": "Checks several hundred areca palms for Koleroga rot signs alongside husband Suresh."
+      },
+      {
+        "when": "Midday",
+        "emoji": "☀️",
+        "text": "Splits and dries harvested nuts on a tarpaulin in whatever sunlight breaks through the canopy."
       },
       {
         "when": "Afternoon",
-        "emoji": "🌶️",
-        "text": "Grades dried pepper and packs spice orders during six-hour shift at the unit."
+        "emoji": "🫚",
+        "text": "Tends the kitchen garden of ginger and chilli; manages household budget and SHG records."
       },
       {
-        "when": "Evening",
-        "emoji": "📚",
-        "text": "Returns home to cook dinner and helps Shruti with homework after the long day."
-      },
-      {
-        "when": "Weekend",
-        "emoji": "🌴",
-        "text": "Weeds the areca plot, washes clothes, and attends Thursday prayers at village Sharadamba shrine."
+        "when": "Lean months",
+        "emoji": "🔨",
+        "text": "Runs most farm tasks alone while Suresh takes daily-wage casual work elsewhere."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🌶️",
-        "headline": "Pepper-unit wages supplement struggling areca income and auto-rickshaw earnings",
+        "emoji": "🌾",
+        "headline": "Two acres, two crops, and income tied to a fluctuating areca market.",
         "points": [
-          "Works five or six days weekly grading pepper and packing spices, earning nine thousand rupees monthly in cash with no formal contract.",
-          "Ramesh drives auto-rickshaw two or three days weekly and manages three-acre areca plot weakened by Yellow Leaf Disease and poor prices.",
-          "Combined family income around twenty thousand rupees monthly barely covers school fees, provisions, medical costs, loan repayments and farm inputs."
+          "Several hundred areca palms and pepper vines share the holding in a classic Malnad multi-cropping pattern.",
+          "Koleroga fruit rot, thriving June to October, can destroy a season's harvest almost overnight.",
+          "In bad years the family dips into savings or takes a short-term SHG loan to get through."
         ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👧‍👧",
-        "headline": "Four-generation Havyaka household balances tradition and economic necessity",
+        "emoji": "🏡",
+        "headline": "Five people, shared work, and fluid roles behind a conventional front.",
         "points": [
-          "Lives with husband Ramesh, daughters Shruti and Priya, and mother-in-law Sharada who manages household when Malathi works.",
-          "Marriage arranged at nineteen following Havyaka Brahmin custom, moved to Hosanagara taluk from natal village near Sringeri after wedding.",
-          "Gender roles traditional with Malathi handling all cooking and childcare while Ramesh manages field work, auto-driving and official interactions."
+          "Suresh's mother, whose health is fragile, manages the kitchen and the morning puja room.",
+          "Nandita carries particular weight in managing credit and self-help group finances.",
+          "Her parents visit from twelve kilometres away during festivals and harvest seasons."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "🎓",
-        "headline": "Daughters' schooling in Hosanagara town carries both hope and financial strain",
+        "emoji": "📚",
+        "headline": "She stopped at Class 10; she wants both children to go much further.",
         "points": [
-          "Shruti in ninth standard travels forty minutes by bus daily to government high school, with Priya following in sixth standard.",
-          "Family pays around fifteen hundred rupees per term for books and uniforms, though Shakti scheme now covers bus fares for girls.",
-          "Dreams Shruti will become teacher or government clerk, but worries about PU college costs if she passes tenth standard SSLC exam."
+          "The Shakti free-bus scheme has removed the daily commute cost for her daughter travelling to taluk town.",
+          "During the worst monsoon weeks, road slips force her daughter to stay with a town relative.",
+          "Nandita hopes her daughter reaches Shimoga city or Kuvempu University at Shankaraghatta for a degree."
         ],
         "stat": {
-          "value": "7th std",
-          "label": "Malathi's education"
+          "value": "88.7%",
+          "label": "Shivamogga SSLC pass rate, 2025"
         }
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
         "emoji": "🏥",
-        "headline": "Knee pain and forest-fringe health risks managed through taluk hospital",
+        "headline": "KFD ticks, monsoon snakes, and a mother-in-law who needs the PHC.",
         "points": [
-          "Chronic knee pain from fall three years ago treated with pharmacy ibuprofen and turmeric-oil rub, never seen orthopaedic specialist.",
-          "Sharada manages high blood pressure and diabetes with taluk hospital tablets, attending monthly check-ups despite three to four hour waits.",
-          "Worries about Kyasanur Forest Disease from monkeys near areca plot and leopard scares after neighbour's cow killed last year."
-        ],
-        "stat": {
-          "value": "₹5,000",
-          "label": "borrowed for Priya's dengue"
-        }
+          "Kyasanur Forest Disease peaks January to May, exactly when plantation work is most intensive.",
+          "A neighbour's husband was hospitalised at McGann Hospital after a confirmed KFD case last season.",
+          "Nandita worries about pesticide exposure from copper-based Koleroga sprays applied without proper protective gear."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🙏🏾",
-        "headline": "Havyaka Brahmin identity maintained through ritual while navigating wage labour reality",
+        "emoji": "🛕",
+        "headline": "SHG meetings, Sringeri festivals, and a cuisine that marks every celebration.",
         "points": [
-          "Family observes vegetarian household and daily prayers to Sharadamba shrine, visits Sringeri Sharada Peetham pilgrimage once or twice yearly.",
-          "Small Havyaka minority in Hosanagara taluk surrounded by Vokkaliga, Kuruba, Gowda and Scheduled Caste neighbours with polite but distant relations.",
-          "Takes pride in Kuvempu and cultured priestly lineage, though reality of wage labour sits uneasily with traditional Brahmin status expectations."
+          "The SKDRDP self-help group gives her credit access and one of her few spaces for extended conversation with other women.",
+          "The Sharada Peetham at Sringeri, a few hours away, draws the family for major festivals.",
+          "Navaratri and Shivaratri punctuate the farm calendar; genesale and thambli mark the festival table."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🏛️",
-        "headline": "Yellow ration card and self-help group loans main government touchpoints",
+        "emoji": "🗳️",
+        "headline": "One gram sabha, slow road repairs, and deep anxiety about ESA restrictions.",
         "points": [
-          "Household uses yellow ration card for subsidised provisions, Ramesh denied Kisan Credit Card because three-acre holding considered too small.",
-          "Member of women's self-help group linked to SKDRDP, taken two small loans for school fees and roof repair over the years.",
-          "Kasturirangan Western Ghats notification worries household, Ramesh attended meeting where farmer leaders warned against replanting restrictions favouring Bengaluru over Malnad."
+          "She accessed a Horticulture Department input subsidy once to buy copper fungicide at a reduced rate.",
+          "A landslip damaged the approach path to her holding; the panchayat noted the complaint but repairs were slow.",
+          "The September 2026 all-party resolution against the Western Ghats ESA notification has circulated widely in the taluk."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "💭",
-        "headline": "Shruti's education only ladder out, but money may force different choice",
+        "emoji": "🌧️",
+        "headline": "She loves this landscape and wants fairness, a road, and her daughter's degree.",
         "points": [
-          "Worries whether Shruti will pass SSLC and whether family can afford PU college or if good marriage proposal will come early.",
-          "Fears Yellow Leaf Disease spreading, poor rains forcing land sale to repay moneylender while government ignores Malnad farmers' areca price crisis.",
-          "Demands government keep schools open during monsoon, build river bridge so children don't miss classes, and guarantee areca minimum-support prices."
+          "Her deepest worry is whether the farm can sustain the family or whether her children will leave for the city.",
+          "She sees the ESA notification as an external imposition by people who do not live with these daily trade-offs.",
+          "She demands a fair areca price, a passable road through the rains, and a college path without debt."
         ]
       }
     ],
     "worries": [
-      "Shruti's SSLC results",
-      "PU college fees",
-      "Areca disease spreading",
-      "Moneylender repayment",
-      "Monsoon school access",
-      "Leopard attacks"
-    ]
+      "Koleroga wiping harvest",
+      "KFD tick exposure",
+      "Areca price drops",
+      "ESA land restrictions",
+      "College costs ahead",
+      "Road impassable in rains"
+    ],
+    "intro": {
+      "backdrop": "hills-forest",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I'm Nandita, a smallholder arecanut and pepper farmer in Tirthahalli taluk, Shivamogga district. I farm about two acres on the Malnad slopes.",
+          "say": "I'm Nandita, a smallholder arecanut and pepper farmer in Tirthahalli taluk, Shivamogga district. I farm about two acres on the Malnad slopes."
+        },
+        {
+          "scene": "household",
+          "text": "At home there's my husband Suresh, our daughter who's fourteen, our son who's ten, and Suresh's mother in her mid-sixties.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I'm up before six and out to the arecanut garden. Suresh and I walk the palms checking for Koleroga rot.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Midday I dry harvested nuts on a tarpaulin. Afternoons I tend the kitchen garden and keep the SHG records.",
+          "show": [
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "In lean months I run most farm tasks alone while Suresh takes daily-wage work elsewhere.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "My daughter's school pass rate in Shivamogga is 88.7% as of 2025. I stopped at Class 10; I want her to go much further.",
+          "say": "My daughter's school pass rate in Shivamogga is eighty-eight point seven percent as of 2025. I stopped at Class 10; I want her to go much further.",
+          "topic": "education_and_schooling"
+        },
+        {
+          "scene": "worries",
+          "text": "Koleroga can wipe the harvest. KFD ticks are a real danger. Areca prices drop without warning. And college costs are coming.",
+          "show": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "ESA land restrictions worry me deeply, and the road becomes impassable every rainy season.",
+          "show": [
+            3,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I'm Nandita — a composite persona built from public data to represent lives like mine. I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "34",
-    "occupation": "Pepper-curing unit worker",
+    "age": "38",
+    "occupation": "Arecanut and pepper smallholder farmer",
     "community": "Havyaka Brahmin"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Shimoga district",
+        "url": "https://en.wikipedia.org/wiki/Shimoga_district",
+        "revid": 1390060878
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-568-female",
   "source": "generated",
-  "createdAt": "2026-11-24T23:32:16+00:00"
+  "createdAt": "2026-12-08T07:34:15+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "🌧️",
+          "label": "Monsoon road cuts",
+          "detail": "Seasonal landslips already force daughter to stay with town relative during worst weeks."
+        },
+        {
+          "emoji": "💸",
+          "label": "College cost ahead",
+          "detail": "Nandita names college costs as a worry; areca price drops threaten the savings needed."
+        },
+        {
+          "emoji": "🌿",
+          "label": "Farm labour need",
+          "detail": "In lean months Nandita runs farm alone; older children can become a labour resource."
+        },
+        {
+          "emoji": "👵",
+          "label": "Elder care pressure",
+          "detail": "Suresh's mother has fragile health; care demands could fall on the daughter at home."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-568",
+        "pressures": [
+          "When road slips isolate the holding, daughter already misses school days; a prolonged slip in a critical exam year could break continuity entirely.",
+          "If areca prices fall or Koleroga destroys a harvest, the family's stated worry about college costs becomes a real barrier at the Class 10 to 11 transition.",
+          "If Suresh is away on casual wage work and Nandita falls ill or faces a heavy harvest, the 14-year-old daughter is the next adult available, risking absence or early exit.",
+          "If Suresh's mother's health deteriorates sharply, someone must stay home to assist her; the daughter, being older, is the likeliest candidate, interrupting her schooling."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the 14-year-old daughter's daily attendance and privacy at school and at home would be directly at risk.",
+        "district": "The district-level factor flagged is English-medium instruction availability. Nandita's own education stopped at Class 10 and she aspires to send her daughter to Shimoga city or Kuvempu University, suggesting the language of instruction at higher levels is a live concern for this household's transition planning."
+      },
+      "dataLens": {
+        "area": "Shivamogga",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "If classroom conditions at the taluk school deteriorated, Nandita's daughter spends long days there including monsoon shelter periods; poor rooms would directly affect her comfort and study."
+          },
+          {
+            "factor": "% Schools with All-Weather Roads",
+            "effect": "All-weather road access is already a named crisis point for this household; improved road reliability would directly reduce the days daughter must stay with a town relative instead of attending."
+          },
+          {
+            "factor": "% Population Living in Households with Improved Sanitation",
+            "effect": "Improved household sanitation in the district maps onto Nandita's holding; a secure toilet at home supports the daughter's dignity and the son's routine attendance as he moves into secondary years."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Computer/ICT Labs",
+          "effect": "With fewer than one in four district schools holding a computer or ICT lab, Nandita's daughter, whose path to Shimoga city or Kuvempu University depends on competitive readiness, is likely reaching secondary school without the digital familiarity that urban applicants carry."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-568",
+      "underFive": "No child under five is listed in Nandita's household. Her children are aged fourteen and ten.",
+      "changes": [
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Nandita were to have another pregnancy, her demanding farm schedule and distance from Shimoga city could make consistent IFA compliance difficult across all required days."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here, but if neighbours or relatives have young children, poor road access during monsoon could interrupt their Anganwadi attendance and Poshan Tracker recording."
+        },
+        {
+          "factor": "Women married before age 18, age 20–24",
+          "effect": "Nandita explicitly wants her fourteen-year-old daughter to reach university, suggesting she would resist early marriage, reducing this risk within the household."
+        }
+      ]
+    }
+  }
 }

@@ -1,0 +1,100 @@
+{
+  "personaId": "29-559-female",
+  "version": "960d1785a9",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "Bhagyamma is a composite portrait of a Madiga woman in her late thirties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Bhagyamma is a composite portrait of a Madiga woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Sindhanur taluk, Raichur district",
+      "quote": "a Madiga woman in her late thirties living in Sindhanur taluk, where the Tungabhadra Left Bank Canal commands some of Raichur district's most productive paddy fields",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Piece-rate rice sorter and SHG accounts keeper",
+      "quote": "she walks to a small paddy-processing shed on the edge of Sindhanur town, where she is one of a dozen women who sort and grade milled rice",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Madiga (Scheduled Caste)",
+      "quote": "Bhagyamma belongs to the Madiga community, one of the principal Scheduled Caste groups across Raichur district",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada mixed with Telugu and Dakhni",
+      "quote": "she speaks a Kannada mixed with Telugu and Dakhni words",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, mother-in-law, daughter, son",
+      "quote": "Bhagyamma lives in a small concrete house in a Madiga colony on the southern side of Sindhanur town with her husband Yankappa… Her mother-in-law, now in her late sixties and partially sighted, shares the house",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 15, son aged 11",
+      "quote": "The couple have two children: a daughter aged fifteen studying in a government high school and a son aged eleven in the primary school",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "About two acres sharecropped paddy land (husband)",
+      "quote": "her husband Yankappa, who is a share-cropper tending about two acres of paddy land under the canal command",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Rs 200–250 per full day, piece-rate",
+      "quote": "on a full day she earns between two hundred and two hundred and fifty rupees, but in the lean inter-season weeks the shed runs only half-shifts",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied until Class Eight",
+      "quote": "Bhagyamma studied until Class Eight in a Kannada-medium government school in a village near Sindhanur before her family decided she should help at home",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Small concrete house",
+      "quote": "Bhagyamma lives in a small concrete house in a Madiga colony on the southern side of Sindhanur town",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Jal Jeevan Mission overhead tank; supplemented by filter pot",
+      "quote": "the colony's overhead tank receives treated water from the Jal Jeevan Mission supply, though it runs for only about an hour a day and the family supplements it with a filter pot",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "KKRTC bus using Shakti free-pass card",
+      "quote": "She travels by KKRTC bus using her Shakti free-pass card, which she considers one of the most practically useful things the government has done for women like her",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government taluk hospital in Sindhanur; PHC outreach camp",
+      "quote": "The family uses the government taluk hospital in Sindhanur for routine illness… Maternal and reproductive health check-ups are available at a weekly PHC outreach camp",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Sindhanur taluk, Raichur district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Raichur district",
+        "url": "https://en.wikipedia.org/wiki/Raichur_district",
+        "revid": 1373642972
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:10+00:00",
+  "studyFraming": []
+}

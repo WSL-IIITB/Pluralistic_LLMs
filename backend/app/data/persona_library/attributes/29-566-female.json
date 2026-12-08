@@ -1,0 +1,101 @@
+{
+  "personaId": "29-566-female",
+  "version": "27585a8083",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "a Bhovi-community woman in her late thirties farming a small rainfed holding",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "a Bhovi-community woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Small halli near Holalkere town, Holalkere taluk, Chitradurga district",
+      "quote": "a small halli near Holalkere town",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Rainfed farmer and casual agricultural labourer",
+      "quote": "Triveni wakes before sunrise to begin the day's work on the roughly two-acre rainfed plot her household cultivates",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Bhovi community",
+      "quote": "a Bhovi-community woman in her late thirties",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Veerashaiva",
+      "quote": "She observes the major Veerashaiva festivals, including Shivaratri",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Triveni herself studied up to class seven in a government Kannada-medium school",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Triveni, husband Chandrappa, two children, widowed mother-in-law",
+      "quote": "The household consists of Triveni, her husband Chandrappa, their two children, and Chandrappa's widowed mother, who is in her mid-sixties.",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly two-acre rainfed plot",
+      "quote": "the roughly two-acre rainfed plot her household cultivates on the outskirts of a small halli near Holalkere town",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Thin and irregular; borrowing in poor years",
+      "quote": "Income is thin and irregular. In a good-rainfall year the household clears enough to pay for seeds, fertiliser and a share of the diesel bill",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied up to class seven",
+      "quote": "Triveni herself studied up to class seven in a government Kannada-medium school before family circumstances led her to stay home",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Village overhead tank via Jal Jeevan Mission connection",
+      "quote": "The household drinks water from the village overhead tank, supplied under the Jal Jeevan Mission connection installed two years ago",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Foot; occasionally bus; auto to Chitradurga for serious needs",
+      "quote": "travelling by foot and occasionally by bus when she has the fare",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary Health Centre at Holalkere; district hospital in Chitradurga",
+      "quote": "The Primary Health Centre at Holalkere handles routine illness, but any serious case — a complicated delivery, a fracture, a fever that does not break — means hiring an auto to Chitradurga town",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "children",
+      "value": "Two children: daughter aged 14, son aged 10",
+      "quote": "The elder child, a daughter of fourteen, attends the government high school in Holalkere town. The younger child, a boy of ten"
+    }
+  ],
+  "placeCheck": {
+    "place": "Holalkere taluk, Chitradurga district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Chitradurga district",
+        "url": "https://en.wikipedia.org/wiki/Chitradurga_district",
+        "revid": 1389709429
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:43+00:00",
+  "studyFraming": []
+}

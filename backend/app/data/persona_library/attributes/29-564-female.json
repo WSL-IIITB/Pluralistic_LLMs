@@ -1,0 +1,105 @@
+{
+  "personaId": "29-564-female",
+  "version": "4a2b38248b",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "a Madiga woman in her late thirties living in a village in Hirekerur taluk",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "a Madiga woman in her late thirties living in a village in Hirekerur taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village in Hirekerur taluk, Haveri district",
+      "quote": "living in a village in Hirekerur taluk, Haveri district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Seasonal agricultural labourer and SHG member",
+      "quote": "works seasonally on chilli and cotton fields while managing an active role in her local Self-Help Group",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Madiga (Scheduled Caste)",
+      "quote": "Yellamma belongs to the Madiga community, one of the Scheduled Caste groups with a significant presence across Haveri district",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (devotee of Mailara and Yellamma deity)",
+      "quote": "She is devoted to the Devaragudda Mailara jatra held in Ranebennur taluk",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "The younger son attends the local Kannada-medium primary school",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, two children, mother-in-law",
+      "quote": "Yellamma lives in a one-room concrete house built partly with funds from a central housing scheme, alongside her husband Basanna",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter aged 14, son aged 10",
+      "quote": "They have two children: a daughter of fourteen who studies at the government high school in the taluk headquarters and a son of ten",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "No land owned; works on others' fields",
+      "quote": "walking to the fields of a mid-sized landholder near her village in Hirekerur taluk",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Fluctuating daily wages plus SHG activity",
+      "quote": "The combined income from wage labour and SHG activity covers basic needs but leaves no savings cushion against a crop failure",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed up to Class seven",
+      "quote": "Yellamma completed schooling up to Class seven in the village school before her family could not afford to continue",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "One-room concrete house, partly funded by housing scheme",
+      "quote": "Yellamma lives in a one-room concrete house built partly with funds from a central housing scheme",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Jal Jeevan Mission pipes (low pressure)",
+      "quote": "Access to safe drinking water improved after Jal Jeevan Mission pipes reached the village, though pressure is low",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "NWKRTC bus",
+      "quote": "the family makes the journey by NWKRTC bus",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre, government hospital Hirekerur, Haveri town",
+      "quote": "for anything serious the family travels to the government hospital in Hirekerur or, for major concerns, to Haveri town",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Hirekerur taluk, Haveri district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Haveri district",
+        "url": "https://en.wikipedia.org/wiki/Haveri_district",
+        "revid": 1388503294
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:34+00:00",
+  "studyFraming": []
+}

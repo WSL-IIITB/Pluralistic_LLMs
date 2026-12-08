@@ -1,0 +1,277 @@
+{
+  "personaId": "29-579-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "fa7cec0f7d",
+      "evidenceItems": 17,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "piece-rate wages, so her earnings on any given day depend on how many bags move through"
+        },
+        "girl_at_marriage_risk": {
+          "value": "In their district, families marry girls at 16–17 rather than keep them in school; 128 child marriages were prevented in one year and 43 more logged in four months.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E6",
+            "E10"
+          ],
+          "claims": [
+            "Child marriage of adolescent girls: Officials prevented 128 child marriages in one year and logged 43 more cases in four months; parents were booked for marrying ailing 15-year-olds.",
+            "Girls married at 16-17: A Kalaburagi slum teacher says families marry girls at 16 or 17 rather than keep them in school, fearing elopement; an activist says child marriage has risen. Anecdotal, not survey-based.",
+            "Child marriages prevented in one year: 128"
+          ],
+          "sources": [
+            {
+              "title": "Campaign prevents 128 child marriages in Kalaburagi in one year",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/karnataka/campaign-prevents-128-child-marriages-in-kalaburagi-in-one-year/article69505819.ece",
+              "date": "2025-05-01"
+            },
+            {
+              "title": "Officials told to swiftly file FIRs against those involved in child marriage activities",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/karnataka/officials-told-to-swiftly-file-firs-against-those-involved-in-child-marriage-activities/article69602479.ece",
+              "date": "2025-05-21"
+            },
+            {
+              "title": "Four booked for child marriage in Kalaburagi",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/karnataka/four-booked-for-child-marriage-in-kalaburagi/article69154828.ece",
+              "date": "2025-01-29"
+            },
+            {
+              "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+              "outlet": "The South First",
+              "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+              "date": "2025-05-10"
+            },
+            {
+              "title": "Deep-Rooted Gaps Hinder Educational Progress in Kalyana Karnataka",
+              "outlet": "News Karnataka",
+              "url": "https://newskarnataka.com/education/deep-rooted-gaps-hinder-educational-progress-in-kalyana-karnataka/10052025/",
+              "date": "2025-05-10"
+            }
+          ]
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Tabassum lives in a rented two-room house in Shahabad with her husband Imran, who drives a goods autorickshaw hauling cement-plant inputs and dal bags along the Shahabad-Kalaburagi road."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, teacher vacancies are highest in Kalyana Karnataka districts including Kalaburagi; scarce water leaves school toilets unusable, causing girls to leave at lunch and not return.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E4",
+            "E7"
+          ],
+          "claims": [
+            "Teacher shortage and absenteeism: A Kalaburagi school teacher describes two-teacher schools with combined classes and unpenalised teacher absence; an RTE activist says teacher vacancies are highest in Kalyana Karnataka districts including Kalaburagi.",
+            "Water and toilet shortages: A Kalaburagi teacher says scarce water leaves school toilets unusable, so girls go home at lunch and do not return. Reported as a single teacher's account."
+          ],
+          "sources": [
+            {
+              "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+              "outlet": "The South First",
+              "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+              "date": "2025-05-10"
+            },
+            {
+              "title": "Deep-Rooted Gaps Hinder Educational Progress in Kalyana Karnataka",
+              "outlet": "News Karnataka",
+              "url": "https://newskarnataka.com/education/deep-rooted-gaps-hinder-educational-progress-in-kalyana-karnataka/10052025/",
+              "date": "2025-05-10"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Tabassum lives in a rented two-room house in Shahabad with her husband Imran, who drives a goods autorickshaw"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Tabassum belongs to Shahabad's established Dakhni Urdu-speaking Muslim community, whose presence in this limestone-belt town long predates independence"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Tabassum pays for private tuition classes in mathematics twice a week at a neighbourhood teacher's home, an expense that strains the budget but which both parents regard as necessary."
+        },
+        "non_kannada_speaking_household": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "she speaks Dakhni Urdu at home, switches to the local Kannada dialect at the market and mill, and considers both entirely natural"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If community norms restrict girls' mobility, they appear partially offset here; the eldest daughter travels by KKRTC bus to weekend coaching in Kalaburagi city with parental support.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:07:32+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "fa7cec0f7d",
+      "evidenceItems": 10,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "Yes — self-reported underweight during first pregnancy; that pregnancy ended in loss.",
+          "basis": "persona",
+          "quote": "she was underweight herself during her first pregnancy and lost that baby"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "Married at 19, when she moved to Shahabad after completing Class Eight in her natal village.",
+          "basis": "persona",
+          "quote": "her marriage brought her to Shahabad at age nineteen"
+        },
+        "child_diet": {
+          "value": "Mid-day meal at school provides protein; home diet includes pulses (tur dal); cooking oil and pulses tracked via PDS.",
+          "basis": "persona",
+          "quote": "the mid-day meal at the primary school reassures her about the younger children's protein intake"
+        },
+        "anganwadi_access_quality": {
+          "value": "Regular — youngest daughter (age 7) attends local Anganwadi routinely; quality not explicitly assessed.",
+          "basis": "persona",
+          "quote": "The seven-year-old's Anganwadi attendance is routine"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "No — Tabassum married at 19, above 18; no mention of underage marriage for any household female.",
+          "basis": "persona",
+          "quote": "her marriage brought her to Shahabad at age nineteen"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "8",
+          "basis": "persona",
+          "quote": "Tabassum completed her schooling through Class Eight at an Urdu-medium madrasa-linked school in her natal village"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No — she belongs to the Dakhni Urdu-speaking Muslim community, not an ST/SC group; eligible for 371(J) benefits as a Hyderabad-Karnataka region resident.",
+          "basis": "persona",
+          "quote": "Tabassum belongs to Shahabad's established Dakhni Urdu-speaking Muslim community"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:07:40+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "fa7cec0f7d",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "self-employed (home tailoring and piece-rate dal-mill sorting work are the two main income streams)",
+          "basis": "persona",
+          "quote": "she sits with a group of women at sorting tables, picking clean pigeon-pea from chaff and broken grain by hand. The shed runs on piece-rate wages"
+        },
+        "farm_irrigated": {
+          "value": "no-farm-land",
+          "basis": "persona",
+          "quote": "Tabassum lives in a rented two-room house in Shahabad"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Tabassum lives in a rented two-room house in Shahabad with her husband Imran, who drives a goods autorickshaw hauling cement-plant inputs and dal bags along the Shahabad-Kalaburagi road."
+        },
+        "highest_education_level": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_industrial_zone": {
+          "value": "Within Shahabad town itself; Shahabad is known for its limestone-based cement industry, so the plant is effectively local",
+          "basis": "persona",
+          "quote": "Shahabad, a taluk town in Kalaburagi district known for its limestone-based cement industry"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-price-crash (2016-17 tur-dal price collapse reduced dal-shed piece-rate volume, cutting her earnings for a season)",
+          "basis": "persona",
+          "quote": "The 2016-17 collapse in tur-dal prices, which devastated many Kalaburagi-belt growers, reduced business at the shed for a season"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes (Shahabad is on the Kalaburagi-Bidar corridor with KKRTC bus services she uses regularly)",
+          "basis": "persona",
+          "quote": "she uses the Shakti free-bus pass consistently: it transformed her ability to visit the KIMS outpatient department in Kalaburagi without worrying about bus fares"
+        },
+        "government_scheme_recipient": {
+          "value": "yes (Gruha Lakshmi cash transfer, Shakti free-bus pass, Anna Bhagya PDS rice, Ayushman Bharat and Arogya Karnataka health cover)",
+          "basis": "persona",
+          "quote": "Tabassum's most consequential interaction with government in recent years was enrolling the family in the Gruha Lakshmi cash transfer scheme, which now deposits a monthly sum directly into her account"
+        },
+        "land_holding": {
+          "value": "landless",
+          "basis": "persona",
+          "quote": "Tabassum lives in a rented two-room house in Shahabad with her husband Imran"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "non_farm_income": {
+          "value": "Husband's irregular autorickshaw haulage wages (cement-plant inputs and dal bags); occasional cement-plant day-labour when freight is slow",
+          "basis": "persona",
+          "quote": "Imran, who drives a goods autorickshaw hauling cement-plant inputs and dal bags along the Shahabad-Kalaburagi road. They have three children"
+        }
+      },
+      "dropped": [
+        {
+          "key": "sector_specific_skill_or_craft",
+          "value": "yes — garment tailoring (stitching blouses, salwar suits, school uniforms on order) and dal-mill sorting in the tur-dal processing sector",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "she spends the afternoon and early evening at her sewing machine, stitching blouses, salwar suits and school uniforms on order for neighbours and acquaintances",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:07:53+00:00"
+    }
+  }
+}

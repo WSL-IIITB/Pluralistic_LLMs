@@ -109,11 +109,15 @@ export function PersonaIntro({
   color,
   regionName,
   districtId,
+  gender: genderProp,
   onExplore,
 }: {
   card: PersonaCard;
   regionId: string;
+  /** A researched persona's "male"/"female" (keys its recorded audio), or a library persona's id. */
   personaId: string;
+  /** Voice gender when personaId is not "male"/"female". */
+  gender?: "male" | "female";
   color: RGBAColor;
   regionName: string;
   districtId?: string | undefined;
@@ -133,7 +137,7 @@ export function PersonaIntro({
   const [muted, setMuted] = useState(false);
   const [cc, setCc] = useState(true);
   const [showTranscript, setShowTranscript] = useState(false);
-  const gender = personaId === "female" ? "female" : "male";
+  const gender = genderProp ?? (personaId === "female" ? "female" : "male");
   const { voice, pitch } = pickVoice(voices, gender, savedVoice);
   // Recorded ElevenLabs clips when the persona has them; otherwise the browser's own voice.
   const fullAudio = usePersonaAudio(`${regionId}/${personaId}`, intro.lines.length);

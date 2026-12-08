@@ -1,0 +1,275 @@
+{
+  "personaId": "29-556-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "0567e04511",
+      "evidenceItems": 5,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Household keeps buffaloes for milk; wife maintains kitchen garden; jowar and rice from PDS; pulses likely but not detailed",
+          "basis": "persona",
+          "quote": "His wife manages the kitchen garden, tends the two buffaloes the household keeps for milk, and takes the surplus curd and buttermilk to sell at the weekly shandy."
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "6 km",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is about six kilometres away on a road that turns muddy and difficult after heavy rain."
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household is Vokkaliga, not SC/ST, though living among dominant Lingayat and Scheduled Caste populations",
+          "basis": "persona",
+          "quote": "He is a composite portrait of the Vokkaliga farming families who settled in this part of northern Karnataka generations ago."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:02:02+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "0567e04511",
+      "evidenceItems": 12,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_irrigated": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "he is proud that his son is performing adequately in school and that the family has not had to send anyone to work in the city"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "a son of sixteen studying at the taluk-level government high school"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, a planned Rs 2000 crore Nirani PLA plant investment is noted, but no operational industrial estate distance from Hunagunda is documented.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E10"
+          ],
+          "claims": [
+            "Planned Nirani PLA plant investment: Rs 2000 crore"
+          ],
+          "sources": [
+            {
+              "title": "Nirani Sugars Launches Eco-Friendly Manufacturing Hub in Bagalkot",
+              "outlet": "devdiscourse.com",
+              "url": "https://www.devdiscourse.com/article/business/3262341-nirani-sugars-launches-eco-friendly-manufacturing-hub-in-bagalkot",
+              "date": "2025-02-12"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "a reasonable groundnut harvest brings enough to clear the input loan and leave a small surplus"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is about six kilometres away on a road that turns muddy and difficult after heavy rain"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He receives jowar and rice through the ration shop under the public distribution system"
+        },
+        "land_holding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Devendra studied only to Class Eight at the government Kannada-medium school in his village before his own father needed him on the land"
+        },
+        "non_farm_income": {
+          "value": "Day labour on neighbouring farms and land preparation work in lean seasons; wife sells curd and buttermilk at weekly shandy; Gruha Lakshmi monthly transfer received.",
+          "basis": "persona",
+          "quote": "Devendra takes on day labour on neighbouring farms or helps with land preparation for a larger landowner in the same hobli"
+        }
+      },
+      "dropped": [
+        {
+          "key": "primary_livelihood_source",
+          "value": "own-farm",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "he cultivates groundnut and cotton on a few acres of rain-fed land",
+          "evidence": []
+        },
+        {
+          "key": "farm_irrigated",
+          "value": "rain-fed",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "roughly four acres of black-soil rain-fed land",
+          "evidence": []
+        },
+        {
+          "key": "crop_or_income_shock_last3yr",
+          "value": "multiple",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E2",
+            "E3",
+            "E7",
+            "E8",
+            "E9"
+          ]
+        },
+        {
+          "key": "land_holding",
+          "value": "roughly four acres, rain-fed black-soil",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "roughly four acres of black-soil rain-fed land",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:02:08+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "0567e04511",
+      "evidenceItems": 12,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes — seasonal income only, cash flow persistently tight, strips expenditure to essentials, borrows for inputs",
+          "basis": "persona",
+          "quote": "Cash flow is a persistent worry, and the household keeps expenditure stripped to essentials for most of the year."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no — household is resident; Devendra does local day labour on neighbouring farms in lean months but does not migrate",
+          "basis": "persona",
+          "quote": "In lean months between harvests, Devendra takes on day labour on neighbouring farms or helps with land preparation for a larger landowner in the same hobli."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no — both parents present in household",
+          "basis": "persona",
+          "quote": "Devendra lives with his wife Savitri, his elderly mother, and their two children."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no — Vokkaliga farming family in black-soil upland village, not a tribal or forest community",
+          "basis": "persona",
+          "quote": "He is a composite portrait of the Vokkaliga farming families who settled in this part of northern Karnataka generations ago."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — Devendra schooled to Class 8 and literate; both parents explicitly want children to complete Class 10 and beyond",
+          "basis": "persona",
+          "quote": "Savitri and Devendra are firm that she should at minimum complete Class Ten."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no — household primary language is Kannada",
+          "basis": "persona",
+          "quote": "Devendra studied only to Class Eight at the government Kannada-medium school in his village."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "In their district, 186 child-marriage complaints were recorded in 2020–21 and an NGO identified 125 dropped-out girls across Bagalkot villages, indicating widespread norms restricting girls' continued education.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3",
+            "E6",
+            "E11"
+          ],
+          "claims": [
+            "Child marriage in distress: During COVID livelihood loss, families married off girls under 18 as a cost-cutting step; officials received 186 complaints in July 2020 to June 2021 versus about 50 in 2019.",
+            "Dropout tracking gaps for girls: Samata found 153 discontinued and 125 dropped-out girls across Bagalkot and Bijapur villages by March 2016, yet only 21 and 14 respectively were brought back.",
+            "Samata scale, Bagalkot and Bijapur, 2016: 3,600 adolescent girls in 119 villages"
+          ],
+          "sources": [
+            {
+              "title": "IAS Officer Saves 176 Kids From Child Marriage Amid COVID-19",
+              "outlet": "The Better India",
+              "url": "https://thebetterindia.com/257746/ias-hero-karnataka-ceo-zilla-parishad-prevents-child-marriage",
+              "date": "2021-06-30"
+            },
+            {
+              "title": "Samata Samachara, Issue 4",
+              "outlet": "Karnataka Health Promotion Trust",
+              "url": "https://strive.lshtm.ac.uk/sites/strive.lshtm.ac.uk/files/SAMATA%20Samachara%20%20May%202016.pdf",
+              "date": "2016-05"
+            }
+          ]
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:02:08+00:00"
+    }
+  }
+}

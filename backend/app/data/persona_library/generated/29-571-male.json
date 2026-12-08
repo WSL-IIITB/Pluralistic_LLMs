@@ -3,245 +3,378 @@
   "districtName": "Tumakuru",
   "regionId": "bayaluseeme",
   "gender": "male",
-  "name": "Ramesha",
-  "place": "Koratagere taluk, Tumakuru",
-  "definition": "Ramesha is a composite portrait of a Vaddar man from Koratagere taluk in Tumakuru district, working as a truck driver hauling granite from local quarries to construction sites across Bengaluru and the highway corridor. He embodies the daily commuter and goods-movement economy that ties this Bayaluseeme dryland district to the capital's sprawl, navigating borewell-fed farming pressures, children's schooling costs and the promise and delays of piped water in a fluoride-affected belt.",
+  "name": "Basavaraj",
+  "place": "Madhugiri taluk, Tumakuru district",
+  "definition": "Basavaraj is a composite portrait of a mid-aged Vokkaliga dryland farmer working rain-fed fields in the semi-arid Madhugiri taluk of Tumakuru district, dependent on groundnut and ragi cultivation, a shared borewell, and seasonal wage labour to sustain his household. He is a composite portrait of the many smallholders who live in the shadow of Madhugiri's great monolithic fort, navigate chronic groundwater stress, and balance agricultural precarity against the aspirations they hold for their children's schooling.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Ramesha drives a leased ten-tonne Tata truck hauling dressed granite blocks from the Koratagere-Madhugiri quarry belt to builders in Tumakuru town, Nelamangala and north Bengaluru's expanding industrial estates. He starts at four in the morning, loading at the quarry yard by six, reaches the city by mid-morning, waits hours for unloading and returns by late afternoon, covering two or sometimes three trips in peak construction season. The truck lease, diesel, toll and bribes to overloading inspectors take half his gross; on a good month he nets twenty-two to twenty-five thousand rupees after costs. When rain halts quarrying or Bengaluru building slows, his income drops sharply and he takes up tractor work for neighbors or day labour in road-widening gangs. His wife grows ragi and groundnut on two acres—her family's land—but two successive borewell failures have forced them to depend on erratic tank water and tanker supply, so the farm barely meets home consumption. Economic pressure is relentless: diesel price swings, competition from younger drivers with newer trucks and the constant need to keep the aging vehicle roadworthy."
+      "profile": "Basavaraj wakes before five and walks to his roughly three-acre plot on the red-laterite outskirts of a village below Madhugiri's massive granite hill. His main crops are groundnut and ragi, both rain-fed and highly dependent on the northeast monsoon. In a decent year the groundnut harvest brings enough to repay input costs and leave a small surplus; in a dry year he relies on a shared borewell that two neighbouring families co-own, though the water table has fallen noticeably over the last decade and they ration pumping hours carefully. After field work he sometimes takes daily wage labour on a larger landowner's farm nearby. His gross annual income is modest and uneven, rarely steady, with the lean months between April and June the hardest. He sells groundnuts at the weekly santhe in Madhugiri town, sometimes holding stock longer hoping for a better price, a gamble that sometimes backfires. He keeps a small stock of ragi for home consumption, regarding it as insurance against a bad market season."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Ramesha, his wife Lakshmamma and their three children—a sixteen-year-old daughter, a thirteen-year-old son and a nine-year-old daughter—live in a two-room house on the edge of Koratagere town, a ten-minute walk from his wife's family home. His parents, both in their seventies, live in the same compound; his father, a retired quarry-site mason, is diabetic, and his mother manages the household when Lakshmamma is in the fields. Ramesha's elder brother drives an auto-rickshaw in Tumakuru town; a younger sister married into a farming family near Tiptur. Lakshmamma rises before dawn to pack his tiffin, tends the ragi plot, cooks for the extended family and supervises homework in the evenings. Gender roles are traditional: Ramesha earns and decides on major expenses, Lakshmamma manages the home and farm, though she increasingly voices opinions on children's schooling and protests when he drinks after a bad week. The eldest daughter has begun to help with cooking and younger-sibling care, a pattern Lakshmamma resists because she wants the girl to finish high school."
+      "profile": "Basavaraj lives with his wife Savithri, his elderly mother, and their two children, a fifteen-year-old son and a twelve-year-old daughter, in a two-room house with a tiled roof that his father built. Savithri manages the kitchen garden, tends to two milch buffaloes, and sells small quantities of milk through a local dairy collection point, an income that helps cover daily expenses. Basavaraj's mother, now in her late sixties, has limited mobility and requires regular care; Savithri shoulders most of that responsibility. Decisions about large expenditures, land, and the children's schooling are made jointly, though Basavaraj carries the final word in practice. The household eats ragi mudde with sambar most evenings, supplemented by vegetables from Savithri's garden. Extended family, two of Basavaraj's brothers who have moved to Bengaluru for construction work, visit during Ugadi and the Madhugiri jatra, sending occasional remittances when harvests are poor."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Ramesha attended school through Class 7 in Koratagere town, then dropped out to work in the quarries alongside his father; he reads Kannada headlines and road signs comfortably but struggles with English. His eldest daughter studies in Class 11 commerce stream at the government pre-university college in Koratagere, commuting by RTC bus under the Shakti scheme; the family dreams she will finish PUC, take up a BA in Tumakuru or Bengaluru and find a bank or government clerk job. His son is in Class 8 at the same government high school Ramesha attended, performing middling marks but keen on cricket; Ramesha worries the boy will follow him into driving unless he passes SSLC well. The youngest daughter is in Class 4 at the town's Kannada-medium primary school. School fees are nil, but the PUC daughter's books, college-day clothes, bus pass before Shakti and now mobile-data costs add up to six or seven thousand rupees a year. Lakshmamma insists they will not marry the eldest until she finishes college, breaking the pattern in her own family. Coaching for competitive exams is out of reach; the family pins hope on the free PUC education and the daughter's own determination."
+      "profile": "Basavaraj studied through SSLC at the government high school in his hobli headquarters, passing on a second attempt, and considers that the limit of his own formal education. His son attends the government pre-university college in Madhugiri town, travelling by Karnataka State Road Transport Corporation bus each morning under the Shakti scheme, which saves the family the daily fare. His daughter is in the seventh standard at the government middle school in the village itself. The family pays for textbooks, uniforms, and examination fees, which together form a noticeable seasonal expense. Basavaraj hopes his son will qualify for a polytechnic or a government job through competitive examination, ideally something that keeps him close to Tumakuru or Bengaluru rather than requiring distant relocation. For his daughter, he and Savithri speak of completing PUC at minimum; Savithri in particular is firm that the girl should study well past secondary school."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Ramesha's father's diabetes requires monthly medicine from the Koratagere taluk hospital; the family spends around fifteen hundred rupees a month on strips, tablets and occasional lab tests, a steady drain on the household budget. Ramesha himself suffers chronic lower-back pain from years of truck-driving on potholed roads, treated with balms and occasional painkiller injections from a private clinic when it flares unbearably. Lakshmamma and the children have dental fluorosis—brown-stained, pitted teeth—from years of drinking borewell water before the village's Jal Jeevan Mission tap connection arrived two years ago; the new piped supply is better but still tastes faintly salty and sometimes runs dry for days. The children were vaccinated at the Koratagere anganwadi and primary health centre, but the family avoided the taluk hospital for the youngest daughter's fever last year, taking her instead to a private doctor in town who charged eight hundred rupees for antibiotics and a saline drip. Ramesha drinks heavily on bad-income weeks, a worry for Lakshmamma who has seen neighbors' families ruined by alcoholism. Access to care is reasonable for routine illness—the government hospital is there, doctors visit—but any serious condition means Tumakuru or Bengaluru, and costs the family cannot afford without borrowing."
+      "profile": "The family drinks water from a hand-pump that draws from a shared bore; there is no Jal Jeevan Mission tap connection to their house yet, though the panchayat has promised one. Basavaraj worries quietly about water quality, having heard from others that borewell water in nearby areas has caused dental problems in children. He himself has chronic lower-back pain from years of bending over the plough and lifting gunny sacks, but visits a doctor only when the pain becomes unbearable, treating it in the interim with balms from the Madhugiri town pharmacy. Savithri attends the primary health centre for her mother-in-law's blood-pressure medication and for the children's routine vaccines. For anything serious, the family goes to the government district hospital in Tumakuru city; Sri Siddhartha Medical College hospital in Tumakuru is known to them as the major referral point but is considered expensive. Pesticide handling during groundnut cultivation is a low-grade but real hazard Basavaraj dismisses as unavoidable."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Ramesha's Vaddar community has long worked stone in this granite-rich belt—quarrying, well-digging and masonry—and many families now drive trucks or operate loaders as mechanisation has changed the trade. The community's temple, dedicated to a local form of Hanuman, holds an annual jatre in Phalguna; Ramesha takes the day off to attend, and his family sponsors a small prasada offering. Caste is lived daily: Vaddar families socialise mainly among themselves, intermarry within the community across taluks and are classified OBC for reservation, a status Ramesha's daughter relies on for her PUC college seat. Relations with Vokkaliga farming families—like Lakshmamma's—are cordial but distinct; her marriage to Ramesha, a love match, initially met resistance from her family, now softened. The family attends the Koratagere Anjaneya temple on Tuesdays and participates in the town's Karaga and Deepavali festivals. Lakshmamma also visits Siddaganga Mutt on important occasions, though they are not Lingayat; the mutt's reputation for free hostels and charity has made it a broadly respected institution. Social ties run through the quarry-transport network—drivers, mechanics, quarry-owners—and through Lakshmamma's farm-labor exchanges with neighbours, creating overlapping circles of mutual aid and gossip."
+      "profile": "Basavaraj belongs to the Vokkaliga community, historically one of the dominant landowning groups in this belt of Tumakuru. His village has a small Vokkaliga gowda association that meets during festivals and mediates minor land boundary disputes. The family observes the annual jatra at the Yoganarasimha and Bhoganarsimha shrines at Devarayanadurga, a pilgrimage they combine with an outing to the hills. Locally, the Siddaganga Mutt in Tumakuru city commands immense respect across communities; Basavaraj attended a mutt-organised dasoha meal once during a drought year and recalls it as a moment of genuine community solidarity. The Madhugiri fort, visible from his field, is a source of quiet local pride; he has climbed it twice and considers it among the most imposing sights in the district. Social ties are maintained through caste association meetings, cooperative irrigation turns, and obligations at weddings and funerals."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Ramesha's family has ration cards (yellow, BPL) and Ayushman Bharat health cards, though they have not yet used the latter; his father draws an old-age pension of six hundred rupees a month, deposited into a post-office account. The Jal Jeevan Mission tap connection, inaugurated with much fanfare by the local MLA two years ago, brought piped water to their lane, reducing dependence on the fluoride-contaminated borewell, though supply remains erratic and the promised twenty-four-hour flow has not materialised. He has little direct contact with the gram panchayat—his house falls within Koratagere town limits, governed by the town municipal council—but he hears complaints at the tea-stall that MGNREGA work is hard to access and that the Yettinahole water pipeline, promised for years, remains invisible. He distrusts officials, having paid bribes to traffic police and to get his father's pension started, but he respects the local RTO officer who helped him renew his commercial driving licence without harassment. Politics is discussed in terms of leaders' caste, the five guarantees' delivery and whose faction controls the quarry permits."
+      "profile": "Basavaraj has a Bhoomi-registered land record on his phone, obtained after a Seva Sindhu camp in town, which resolved a long-standing boundary query with a neighbour. He has applied twice under PM-KISAN and receives the installments, though delays sometimes stretch to months. During the recent drought declaration covering parts of Tumakuru, he received a partial crop-loss compensation payment that he describes as useful but inadequate relative to actual losses. He attends gram panchayat meetings when land or water issues are on the agenda, and once raised the borewell water quality problem before the panchayat president without a satisfying outcome. MGNREGA work is available in lean months through the panchayat, and Savithri has taken it up during past dry spells. He is aware that Tumakuru is part of a Chennai-Bengaluru industrial corridor programme and that HAL operates a helicopter facility near Gubbi, but sees those developments as distant from his daily reality."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Ramesha worries most about his eldest daughter's future: will she finish college, will they find a good match for her without paying a crushing dowry, will she escape the grind he and Lakshmamma endure. He is proud that his children study in government schools and college—proof, he says, that even a driver's family can climb—but anxious that one bad SSLC result or an early marriage proposal could derail everything. He blames rising diesel prices and corrupt transport contractors for squeezing his income, and he resents that Bengaluru's building boom enriches quarry-owners and city builders while he and fellow drivers scrape by. He speaks with weary pride about Koratagere's proximity to Tumakuru and the Bengaluru highway, calling it a place \"close to everything but benefiting from nothing,\" a line he heard from a local journalist. He faults the government for the Yettinahole delay—\"they promise Cauvery water and give us fluoride\"—and for the tanker-dependence that persists despite the new taps. He demands better roads, a government hostel for PUC girls so families like his do not worry about daily bus travel and a decent referral hospital in Tumakuru so the poor do not have to reach Bengaluru for surgery. He believes education is the only escape from manual labour, and he accepts that this will mean his children will leave for the city, a prospect that saddens him even as he works toward it."
+      "profile": "Basavaraj's deepest worry is groundwater: each monsoon failure pushes the borewell deeper into debt and uncertainty, and he has watched neighbours abandon farming entirely for Bengaluru construction sites. He is proud that he has stayed on the land and believes it has long-term value, though he admits that pride is harder to sustain after a failed harvest. He resents what he sees as a pattern where this region supplies Bengaluru with labour and land, the Pavagada solar park is frequently invoked in such conversations, while assured canal irrigation through projects like Yettinahole remains a promise rather than a pipe. He follows district news in the Vijaya Karnataka edition and listens to others at the Madhugiri market for price signals. He does not romanticise farming for his children but wants them to have options he did not, and considers a government job the most secure path. He distrusts quick political promises on irrigation, having heard them across multiple election cycles, but continues to vote and engage with panchayat politics as the most reachable lever of change."
     }
   ],
   "card": {
-    "name": "Ramesha",
-    "ageLabel": "Mid-40s",
-    "emoji": "🚛",
-    "role": "Truck driver, granite transport",
-    "place": "Koratagere taluk, Tumakuru district",
-    "community": "Vaddar (OBC)",
-    "tagline": "Hauls granite to Bengaluru's building sites, hoping his daughter escapes the grind through college.",
+    "name": "Basavaraj",
+    "ageLabel": "Mid-aged",
+    "emoji": "👨‍🌾",
+    "role": "Dryland smallholder and wage labourer",
+    "place": "Madhugiri taluk, Tumakuru district",
+    "community": "Vokkaliga",
+    "tagline": "He farms red-laterite soil and bets each season on the northeast monsoon.",
     "household": [
       {
-        "who": "Lakshmamma, wife, farmer",
-        "emoji": "👩‍🌾"
+        "who": "Savithri, wife",
+        "emoji": "👩"
       },
       {
-        "who": "Daughter, 16, Class 11 commerce",
-        "emoji": "📚"
-      },
-      {
-        "who": "Son, 13, Class 8",
-        "emoji": "🏏"
-      },
-      {
-        "who": "Daughter, 9, Class 4",
-        "emoji": "🎒"
-      },
-      {
-        "who": "Father, 70s, retired mason, diabetic",
-        "emoji": "👴"
-      },
-      {
-        "who": "Mother, 70s, household manager",
+        "who": "Elderly mother, late 60s",
         "emoji": "👵"
+      },
+      {
+        "who": "Son, 15 years old",
+        "emoji": "👦"
+      },
+      {
+        "who": "Daughter, 12 years old",
+        "emoji": "👧"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly net income",
-        "value": "₹22,000–25,000"
+        "label": "Land",
+        "value": "~3 acres, rain-fed"
       },
       {
-        "label": "Landholding (wife's)",
-        "value": "2 acres"
+        "label": "Main crops",
+        "value": "Groundnut and ragi"
       },
       {
-        "label": "Father's medicine cost",
-        "value": "₹1,500/month"
+        "label": "Buffaloes",
+        "value": "2 milch buffaloes"
       },
       {
-        "label": "Daughter's annual school costs",
-        "value": "₹6,000–7,000"
+        "label": "Income support",
+        "value": "PM-KISAN installments"
       }
     ],
     "dayInLife": [
       {
-        "when": "4:00 AM",
-        "emoji": "🌙",
-        "text": "Wakes, drinks tea; Lakshmamma packs tiffin as he checks truck papers and fuel."
+        "when": "Before 5 am",
+        "emoji": "🌄",
+        "text": "Wakes and walks to his three-acre plot on the village outskirts."
       },
       {
-        "when": "6:00 AM",
-        "emoji": "🏗️",
-        "text": "Loads dressed granite blocks at Koratagere-Madhugiri quarry yard, secures load with ropes."
+        "when": "Morning",
+        "emoji": "🌾",
+        "text": "Tends groundnut and ragi; rations borewell pumping hours with two neighbours."
       },
       {
-        "when": "10:00 AM",
-        "emoji": "🏙️",
-        "text": "Reaches north Bengaluru industrial estate; waits hours for unloading crew, drinks chai at roadside stall."
+        "when": "Afternoon",
+        "emoji": "💪",
+        "text": "Sometimes takes daily wage labour on a larger landowner's nearby farm."
       },
       {
-        "when": "3:00 PM",
-        "emoji": "🛣️",
-        "text": "Drives back via Tumakuru highway, pays toll, navigates potholes, listens to Kannada film songs."
+        "when": "Weekly",
+        "emoji": "🛒",
+        "text": "Sells groundnuts at the Madhugiri town santhe, watching prices carefully."
       },
       {
         "when": "Evening",
-        "emoji": "🏠",
-        "text": "Home by sunset; eats dinner, discusses children's homework, listens to father's health complaints."
+        "emoji": "🍲",
+        "text": "Family eats ragi mudde with sambar and vegetables from Savithri's kitchen garden."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🚚",
-        "headline": "Hauling granite from quarries to Bengaluru's building boom",
+        "emoji": "🌱",
+        "headline": "Rain, groundnut prices, and rationed borewell hours shape every day.",
         "points": [
-          "Drives leased ten-tonne Tata truck; two to three trips during peak construction season, starts 4 AM.",
-          "Diesel, tolls, overloading bribes take half his gross; nets twenty-two to twenty-five thousand monthly.",
-          "Wife farms two acres ragi and groundnut; two borewell failures force dependence on erratic tank water.",
-          "Income drops sharply when rain halts quarrying; takes tractor work or road-gang labour to fill gaps."
-        ],
-        "stat": {
-          "value": "₹22–25k",
-          "label": "monthly net"
-        }
+          "Groundnut and ragi are both rain-fed; a decent harvest repays inputs and leaves a small surplus.",
+          "The shared borewell water table has fallen noticeably over the last decade.",
+          "Lean months between April and June are the hardest stretch of the year."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👧‍👦",
-        "headline": "Extended household, traditional roles, rising daughter's aspirations",
+        "emoji": "🏠",
+        "headline": "Five people, two buffaloes, and one tiled two-room house.",
         "points": [
-          "Lives with wife, three children and his elderly parents in two-room house on Koratagere town edge.",
-          "Lakshmamma rises before dawn, packs tiffin, tends farm, cooks, supervises homework; voices schooling opinions.",
-          "Eldest daughter helps with cooking and sibling care; Lakshmamma resists, wants her to finish high school.",
-          "Elder brother drives auto in Tumakuru town; younger sister married near Tiptur; father is diabetic."
+          "Savithri sells milk through a local dairy collection point to cover daily expenses.",
+          "His mother has limited mobility; Savithri shoulders most of her daily care.",
+          "Two brothers in Bengaluru send occasional remittances when harvests are poor."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "🎓",
-        "headline": "Betting on daughter's PUC commerce to break labour cycle",
+        "emoji": "📚",
+        "headline": "Son travels to Madhugiri by bus free under the Shakti scheme.",
         "points": [
-          "Ramesha left school at Class 7 to work quarries; reads Kannada comfortably, struggles with English.",
-          "Eldest daughter in Class 11 commerce at government PUC college, commutes by RTC bus under Shakti scheme.",
-          "Family dreams she'll finish PUC, take BA in Tumakuru or Bengaluru, find bank or government clerk job.",
-          "Son in Class 8, middling marks, cricket-keen; Ramesha worries he'll follow into driving unless SSLC passes well."
-        ],
-        "stat": {
-          "value": "₹6–7k",
-          "label": "PUC costs/year"
-        }
+          "Basavaraj passed SSLC on a second attempt and considers that his educational limit.",
+          "Textbooks, uniforms, and exam fees form a noticeable seasonal household expense.",
+          "Savithri insists their daughter study well past secondary school, minimum PUC."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Fluoride teeth, diabetes costs, back pain, alcohol worry",
+        "emoji": "🩺",
+        "headline": "Chronic back pain, borewell water worries, and no tap connection yet.",
         "points": [
-          "Father's diabetes requires monthly medicine from taluk hospital; costs fifteen hundred rupees, steady drain on budget.",
-          "Ramesha suffers chronic lower-back pain from potholed roads; treated with balms, occasional painkiller injections when unbearable.",
-          "Lakshmamma and children have dental fluorosis from borewell water; new Jal Jeevan tap better but sometimes dry.",
-          "Family avoids taluk hospital for serious illness, takes private doctor; Ramesha drinks heavily on bad-income weeks."
-        ],
-        "stat": {
-          "value": "₹1,500",
-          "label": "diabetes/month"
-        }
+          "No Jal Jeevan Mission tap connection yet; panchayat has promised one.",
+          "Basavaraj treats chronic lower-back pain with pharmacy balms until it becomes unbearable.",
+          "Serious illness means the government district hospital in Tumakuru city."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
         "emoji": "🛕",
-        "headline": "Vaddar stone-working community, Hanuman temple, caste-conscious socialising",
+        "headline": "Jatra, mutt dasoha, and the fort visible from his field.",
         "points": [
-          "Vaddar community long worked stone; now many drive trucks or operate loaders as mechanisation changed trade.",
-          "Community temple dedicated to local Hanuman holds annual Phalguna jatre; Ramesha sponsors small prasada offering.",
-          "Ramesha's marriage to Vokkaliga Lakshmamma, a love match, initially met resistance from her family, now softened.",
-          "Family attends Koratagere Anjaneya temple Tuesdays, participates in Karaga and Deepavali; Lakshmamma visits Siddaganga Mutt."
+          "The Vokkaliga gowda association mediates local land boundary disputes during festivals.",
+          "Family makes an annual pilgrimage to Devarayanadurga's Yoganarasimha and Bhoganarsimha shrines.",
+          "Siddaganga Mutt's dasoha during a drought year felt like genuine community solidarity."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🏛️",
-        "headline": "BPL cards, erratic piped water, bribe-scarred government contact",
+        "emoji": "🗳️",
+        "headline": "Bhoomi records on his phone; crop-loss payment useful but inadequate.",
         "points": [
-          "Family holds yellow ration card, Ayushman Bharat health card unused; father draws six hundred rupee old-age pension.",
-          "Jal Jeevan Mission tap inaugurated two years ago reduced fluoride dependence; supply erratic, promised twenty-four-hour flow absent.",
-          "Little direct panchayat contact; hears MGNREGA hard to access, Yettinahole water pipeline promised for years remains invisible.",
-          "Distrusts officials after paying bribes to traffic police and for father's pension; respects RTO officer who helped licence renewal."
-        ],
-        "stat": {
-          "value": "₹600",
-          "label": "pension/month"
-        }
+          "Applied twice under PM-KISAN; installments sometimes delayed by months.",
+          "Raised borewell water quality at the gram panchayat meeting without a satisfying outcome.",
+          "Savithri has taken MGNREGA work through the panchayat during past dry spells."
+        ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
         "emoji": "💭",
-        "headline": "Daughter's future, diesel squeeze, Yettinahole delay, education as escape",
+        "headline": "Proud to stay on the land; distrusts irrigation promises heard across election cycles.",
         "points": [
-          "Worries most about eldest daughter: will she finish college, avoid crushing dowry, escape the grind he endures.",
-          "Blames rising diesel prices and corrupt transport contractors for squeezing income while quarry-owners and city builders enrich.",
-          "Calls Koratagere 'close to everything but benefiting from nothing'; faults government for Yettinahole delay and tanker-dependence.",
-          "Demands better roads, government hostel for PUC girls, decent Tumakuru hospital so poor avoid Bengaluru surgery trips.",
-          "Believes education is only escape from manual labour; accepts children will leave for city, prospect saddens even as he works toward it."
+          "Groundwater is his deepest worry; neighbours have abandoned farming for Bengaluru construction.",
+          "Pavagada solar park is invoked when he talks about the region supplying Bengaluru land and labour.",
+          "He wants his children to have options he did not; a government job feels most secure."
         ]
       }
     ],
     "worries": [
-      "Daughter's college finish",
-      "Diesel price swings",
-      "Son's SSLC results",
-      "Aging truck repairs",
-      "Water supply gaps",
-      "Father's diabetes costs"
-    ]
+      "Groundwater falling further",
+      "Failed monsoon harvest",
+      "Children's exam fees",
+      "Back pain worsening",
+      "Irrigation promises unfulfilled",
+      "Borewell water quality"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Basavaraj — a dryland smallholder and wage labourer in Madhugiri taluk, Tumakuru district.",
+          "show": []
+        },
+        {
+          "scene": "hello",
+          "text": "I farm red-laterite soil and bet each season on the northeast monsoon."
+        },
+        {
+          "scene": "household",
+          "text": "At home are my wife Savithri, my elderly mother, my son of 15, and my daughter of 12.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "household",
+          "text": "We share a tiled two-room house with two milch buffaloes and about three rain-fed acres."
+        },
+        {
+          "scene": "day",
+          "text": "Before five in the morning I walk out to my plot on the village outskirts.",
+          "say": "Before five in the morning I walk out to my plot on the village outskirts.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Through the morning I tend groundnut and ragi, rationing borewell hours with two neighbours.",
+          "show": [
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Some afternoons I take daily wage labour on a larger farm nearby.",
+          "show": [
+            2
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Each week I sell groundnuts at the town santhe, watching prices carefully.",
+          "show": [
+            3
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My biggest worries: groundwater falling further, a failed monsoon, children's exam fees, and my worsening back pain.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "Irrigation promises I have heard across many election cycles remain unfulfilled.",
+          "show": [
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am a composite persona built from public data — not a real person, but a reflection of many real lives."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "38",
-    "occupation": "Stone quarry transport driver",
-    "community": "Vaddar"
+    "age": "44",
+    "occupation": "Groundnut and ragi dryland farmer",
+    "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Tumakuru district",
+        "url": "https://en.wikipedia.org/wiki/Tumakuru_district",
+        "revid": 1388082856
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-571-male",
   "source": "generated",
-  "createdAt": "2026-11-25T00:19:21+00:00"
+  "createdAt": "2026-12-08T07:37:00+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Seasonal cost burden",
+          "detail": "Exam fees, uniforms, and textbooks spike during already-lean household months."
+        },
+        {
+          "emoji": "👦",
+          "label": "Son's labour pull",
+          "detail": "A 15-year-old son can substitute for Basavaraj on wage-labour days when back pain worsens."
+        },
+        {
+          "emoji": "👩",
+          "label": "Daughter's care load",
+          "detail": "Savithri carries both elder care and dairy work; a 12-year-old daughter is the nearest helper."
+        },
+        {
+          "emoji": "🌧️",
+          "label": "Failed harvest shock",
+          "detail": "One poor northeast monsoon can eliminate any surplus that funds the next term's school costs."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-571",
+        "pressures": [
+          "Textbooks, uniforms, and exam fees arrive as a lump seasonal demand exactly when groundnut sales and PM-KISAN delays may leave the household short of cash.",
+          "If Basavaraj's chronic back pain makes wage labour impossible during lean months, the son at 15 is old enough to fill that daily-wage slot on a neighbouring farm, making continued attendance a competing claim on his time.",
+          "With limited mobility in the elderly mother and the dairy collection run falling to Savithri, the daughter's school day can quietly shrink into unpaid domestic cover, especially during agricultural peak seasons.",
+          "A failed monsoon harvest on three rain-fed acres eliminates the small surplus Basavaraj counts on; in that scenario, the cost of keeping two children enrolled simultaneously may feel unsustainable without remittances from Bengaluru brothers."
+        ],
+        "sanitation": "If the son's or daughter's school lacked a proper toilet, the daughter in particular might face safety or dignity barriers serious enough to interrupt or end her attendance.",
+        "district": "The district-level factor flags English as an instruction medium marker. Basavaraj passed SSLC on a second attempt and treats that as his educational ceiling; nothing on the card indicates his children's schools use English as their medium."
+      },
+      "dataLens": {
+        "area": "Tumakuru Madhugiri",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "If classrooms in Madhugiri-area schools moved from poor to good condition, the son's bus commute and the daughter's eventual secondary transition would lead to a less physically discouraging school environment, reducing a quiet reason to stay home."
+          },
+          {
+            "factor": "% Schools with Furniture available for students",
+            "effect": "Better student furniture in local schools would matter most to the daughter, whose mother insists she continue at least to PUC; sitting through a full school day in a poorly equipped room raises the daily cost of compliance with that aspiration."
+          },
+          {
+            "factor": "% Women with 10+ Years Schooling",
+            "effect": "If women with ten or more years of schooling became more common in this community, Savithri's own insistence that her daughter reach PUC would be reinforced by visible neighbourhood examples rather than standing as an isolated household ambition."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Functional Protected Well",
+          "effect": "Basavaraj already raises borewell water quality at gram panchayat meetings without resolution; a district where very few schools have a functional protected well mirrors the same unresolved water infrastructure gap his household lives with daily."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-571",
+      "underFive": "No child under five lives in this household; the youngest child is 12 years old.",
+      "changes": [
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Savithri were to have a future pregnancy, consistent iron-folic acid supplementation across 180 days would directly reduce anaemia risk and support fetal growth."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged 3–6 is in this household, but neighbours' or relatives' young children in Madhugiri taluk could benefit if anganwadi pre-school attendance were more consistently tracked and supported."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The card shows no explicit health insurance mention; without coverage, a serious illness forces costly travel to Tumakuru district hospital, straining a household already stressed by delayed PM-KISAN installments."
+        }
+      ]
+    }
+  }
 }

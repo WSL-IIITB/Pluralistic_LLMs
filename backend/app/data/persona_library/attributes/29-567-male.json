@@ -1,0 +1,101 @@
+{
+  "personaId": "29-567-male",
+  "version": "1465269f7d",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "Thippesha is a composite portrait of a middle-aged Vokkaliga man",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Thippesha is a composite portrait of a middle-aged Vokkaliga man",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Seasonal loader at cotton ginning yard and subsistence farmer",
+      "quote": "divides his working life between seasonal loading work at a cotton ginning yard near Jagalur town and tending a small rainfed plot",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Thippesha belongs to the Vokkaliga community, a prominent landholding community across Karnataka's central plains",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Thippesha studied up to the eighth standard at a Kannada-medium government school",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife Savamma, elderly mother, two children",
+      "quote": "Thippesha lives with his wife Savamma, his elderly mother, and their two children",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Two-acre dryland plot",
+      "quote": "he falls back on his two-acre dryland plot, which he sows with ragi as the main crop and intercropped maize",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Uneven; strongest during cotton season, thin by April",
+      "quote": "Total household cash income across both activities is uneven, strongest during the cotton season, thin by April",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to eighth standard",
+      "quote": "Thippesha studied up to the eighth standard at a Kannada-medium government school in a village near Jagalur",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Two-room concrete house with tin-roof extension",
+      "quote": "a two-room concrete house the family built incrementally over the past decade, adding a tin-roof extension for the mother's sleeping space",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Borewell; drinking water boiled by Savamma",
+      "quote": "The family's borewell water has a slight brackish taste and occasional discolouration; Savamma boils drinking water",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Ageing Hero bicycle",
+      "quote": "Transport to the yard is by his ageing Hero bicycle; the family has no motorised vehicle",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "place",
+      "value": "Jagalur town, Davanagere district",
+      "quote": "his house on the edge of Jagalur town"
+    },
+    {
+      "key": "children",
+      "value": "Two children: son Ravi 15, daughter Meena 12",
+      "quote": "His son Ravi, now fifteen, is in the ninth standard. His daughter Meena, twelve, attends the taluk's government upper primary school"
+    },
+    {
+      "key": "health_access",
+      "value": "Primary health centre 3km away; district hospital Davanagere 60km",
+      "quote": "The nearest primary health centre is about three kilometres from Thippesha's house; for anything beyond stitches or a fever, the family travels to the district hospital in Davanagere city, roughly sixty kilometres away"
+    }
+  ],
+  "placeCheck": {
+    "place": "Jagalur taluk, Davanagere district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Davanagere district",
+        "url": "https://en.wikipedia.org/wiki/Davanagere_district",
+        "revid": 1389602711
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:50+00:00",
+  "studyFraming": []
+}

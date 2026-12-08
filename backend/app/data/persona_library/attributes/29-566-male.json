@@ -1,0 +1,98 @@
+{
+  "personaId": "29-566-male",
+  "version": "108ccfe77c",
+  "attributes": {
+    "age": {
+      "value": "About 44 years old",
+      "quote": "He is about 44 years old, married, with a teenage son and a younger daughter.",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "He is about 44 years old, married, with a teenage son and a younger daughter.",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Challakere taluk, Chitradurga district, Karnataka",
+      "quote": "a smallholder dryland farmer in Challakere taluk, Chitradurga district, in Karnataka's Bayaluseeme (open-plains) belt",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Groundnut, onion and ragi farmer; also keeps sheep",
+      "quote": "He farms about three rainfed acres of groundnut, onion and ragi and keeps a small flock of sheep",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Kuruba",
+      "quote": "Communities such as the Kuruba, traditionally associated with sheep-rearing and dryland cultivation, are documented in land records",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "He is Hindu, and Veerashaiva-Lingayat institutions loom large in the district's religious and civic landscape",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: son about 16, daughter about 13",
+      "quote": "a son of about sixteen studying in a government high school in Challakere town, and a daughter of about thirteen in a nearby government school",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "About three rainfed acres",
+      "quote": "He farms about three rainfed acres of groundnut, onion and ragi",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Rs 8,000 to Rs 14,000 per month (annualised)",
+      "quote": "commonly falling in the range of Rs 8,000 to Rs 14,000 a month on an annualised basis",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to middle school (Class 7)",
+      "quote": "He completed schooling up to Class 7 before leaving to work on the family farm when his own father's health declined",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Two borewells (one failed two years ago)",
+      "quote": "checking the two borewells that irrigate part of his groundnut and onion plots... One of his two borewells failed two years ago when the water table dropped",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Son commutes by bicycle or shared transport; wife uses Shakti free bus scheme",
+      "quote": "commuting daily by bicycle or shared transport over several kilometres of rural road... His wife occasionally uses it to travel to the taluk headquarters",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre nearby; serious cases go to Chitradurga town",
+      "quote": "his family relies on a primary health centre a few kilometres away... anything serious means travelling further, generally to Chitradurga town",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "household",
+      "value": "Married couple, teenage son, younger daughter, elderly parents nearby",
+      "quote": "He is married, in his mid-forties, with two children: a son of about sixteen... and a daughter of about thirteen. His parents live nearby"
+    }
+  ],
+  "placeCheck": {
+    "place": "Challakere taluk, Chitradurga district, Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Chitradurga district",
+        "url": "https://en.wikipedia.org/wiki/Chitradurga_district",
+        "revid": 1389709429
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:09:51+00:00",
+  "studyFraming": [
+    "worry: Daughter's schooling"
+  ]
+}

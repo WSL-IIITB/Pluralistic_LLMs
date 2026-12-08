@@ -1,0 +1,266 @@
+{
+  "personaId": "29-562-female",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "e124739bec",
+      "evidenceItems": 10,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "yes – anaemia flagged by nurse at anganwadi camp two years ago; takes iron tablets inconsistently due to unreliable PHC supply",
+          "basis": "persona",
+          "quote": "Kokila herself experiences fatigue that she attributes partly to the physical nature of the puffed-rice work and partly to anaemia, which a nurse at an anganwadi camp flagged two years ago; she takes iron tablets inconsistently because the supply at the PHC is unreliable."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Jowar and rice (partly ration shop), pulses, occasional papaya; diet constrained by modest irregular income and seasonal fluctuation",
+          "basis": "persona",
+          "quote": "She buys rice and pulses partly through the ration shop and partly from the weekly market in Annigeri, where she also sells any surplus papaya from the two trees in their yard."
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "In their district, iron-folic acid supplementation for 180+ days reaches only 58.9% of mothers per NITI model targets, suggesting gaps in antenatal coverage.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E10"
+          ],
+          "claims": [
+            "Under-5 stunting in Dharwad: 33.0% (NFHS-6). NITI model's largest prescribed changes: Pre-school, age 3-6 (Poshan) now 4.37%; Iron-folic acid 180+ days now 58.9%; Child marriage (women) now 5.0%."
+          ],
+          "sources": [
+            {
+              "title": "NITI Aayog stunting model workbook (NFHS-6)",
+              "outlet": "NITI Aayog",
+              "url": "",
+              "date": ""
+            }
+          ]
+        },
+        "distance_to_primary_health_facility": {
+          "value": "Within walking distance; government PHC is in Annigeri town itself",
+          "basis": "persona",
+          "quote": "The family uses the government primary health centre in Annigeri for routine illness and maternal care."
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "In their district, male members are reported to always receive preference in food over women and children, disadvantaging maternal and child nutrition.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3"
+          ],
+          "claims": [
+            "Male food preference: In large families, male members always get preference in all aspects, including good food, disadvantaging women and children"
+          ],
+          "sources": [
+            {
+              "title": "20% kids malnourished in Dharwad dist",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/20-kids-malnourished-in-dharwad-dist-761244.html",
+              "date": "2019-09-13"
+            }
+          ]
+        },
+        "mothers_education_years": {
+          "value": "9",
+          "basis": "persona",
+          "quote": "Kokila herself studied through Class nine at a Kannada-medium government school in a village near Annigeri before her family could not easily manage the costs of continuing."
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "no – household belongs to Vokkaliga community, an OBC group, not Scheduled Tribe or Scheduled Caste",
+          "basis": "persona",
+          "quote": "Kokila is a composite portrait of a working-class Vokkaliga woman in Annigeri town, Dharwad district."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:03:40+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "e124739bec",
+      "evidenceItems": 14,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes; modest and irregular income, daily-wage dependence, poor harvest disrupts budget, relies on ration shop and SHG loans",
+          "basis": "persona",
+          "quote": "Taken together, the household income is modest and irregular, and a poor harvest or a week of illness can disrupt the monthly budget noticeably."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no; family has fixed residence in Annigeri, owns land, Kokila walks to local unit, no seasonal migration mentioned",
+          "basis": "persona",
+          "quote": "Kokila walks to a small puffed-rice unit on the outskirts of Annigeri four mornings a week"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "no; Savani is currently attending and family plans for her to sit the SSLC; no failure or blockage mentioned",
+          "basis": "persona",
+          "quote": "The family's hope is that Savani sits the SSLC examination well, finds a place in a government PU college, and eventually qualifies for a nursing or government clerical post."
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no; both Kokila and Ramanna are present in the household together with their children",
+          "basis": "persona",
+          "quote": "Kokila and Ramanna share a two-room house with their two children, a daughter of fourteen and a son of ten, and with Ramanna's widowed mother"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no; household is Vokkaliga, resident in Annigeri town, a semi-urban taluk with market and government facilities",
+          "basis": "persona",
+          "quote": "Kokila is a composite portrait of a working-class Vokkaliga woman in Annigeri town, Dharwad district"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes; Kokila studied to Class 9, is determined Savani will finish SSLC and continue to PU college",
+          "basis": "persona",
+          "quote": "She is determined that her daughter Savani will finish her SSLC and go on to a PU college in Annigeri or, if necessary, Hubballi."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no; household's home language is Kannada, children attend Kannada-medium government schools",
+          "basis": "persona",
+          "quote": "Kokila herself studied through Class nine at a Kannada-medium government school in a village near Annigeri"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [
+        {
+          "key": "girl_at_marriage_risk",
+          "value": "In their district, 28 child marriages were stopped in 2024-25, showing ongoing pressure; no such pressure is stated for 14-year-old Savani specifically.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['14']",
+          "quote": "",
+          "evidence": [
+            "E2",
+            "E9"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:03:41+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "e124739bec",
+      "evidenceItems": 12,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "farm-wage",
+          "basis": "persona",
+          "quote": "Her husband Ramanna cultivates just under two acres of their own dryland, growing jowar and onions, and supplements this with daily-wage labour on neighbours' fields during sowing and harvest."
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "Her husband Ramanna cultivates just under two acres of their own dryland, growing jowar and onions"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Kokila and Ramanna share a two-room house with their two children, a daughter of fourteen and a son of ten, and with Ramanna's widowed mother"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Kokila herself studied through Class nine at a Kannada-medium government school in a village near Annigeri before her family could not easily manage the costs of continuing"
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She is aware of the Shakti free-bus scheme and uses it herself when she travels to Dharwad city; she considers it genuinely useful."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The household received its Gruha Lakshmi transfer for most months since the scheme began, though there were delays of six to eight weeks on two occasions"
+        },
+        "land_holding": {
+          "value": "Just under two acres, dryland (rain-fed), owned",
+          "basis": "persona",
+          "quote": "Her husband Ramanna cultivates just under two acres of their own dryland, growing jowar and onions"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — puffed-rice (muri) processing and home garment stitching",
+          "basis": "persona",
+          "quote": "Kokila walks to a small puffed-rice unit on the outskirts of Annigeri four mornings a week, joining a handful of other women who clean, dry, and bag the finished product"
+        },
+        "non_farm_income": {
+          "value": "Daily wages from puffed-rice processing unit (fluctuating, seasonal) and home stitching income; Gruha Lakshmi monthly transfer tracked separately.",
+          "basis": "persona",
+          "quote": "On off-days she takes in stitching at home, hemming school uniforms and salwar sets."
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, Hubballi-Dharwad is a named priority node for an industrial corridor; Annigeri is roughly 30–40 km from that twin-city zone.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['30', '40']",
+          "quote": "",
+          "evidence": [
+            "E5",
+            "E9"
+          ]
+        },
+        {
+          "key": "crop_or_income_shock_last3yr",
+          "value": "multiple",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E4",
+            "E10"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:03:46+00:00"
+    }
+  }
+}

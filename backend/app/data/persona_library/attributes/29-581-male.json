@@ -1,0 +1,100 @@
+{
+  "personaId": "29-581-male",
+  "version": "5bdff8036c",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "Nagesh is a composite portrait of a middle-aged Vokkaliga mango orchard owner and trader",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Nagesh wakes before five and walks his two-and-a-half-acre mango orchard on the outskirts of Srinivasapura town",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Srinivasapura taluk",
+      "quote": "a middle-aged Vokkaliga mango orchard owner and trader in Srinivasapura taluk",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Mango orchard owner and trader",
+      "quote": "a middle-aged Vokkaliga mango orchard owner and trader in Srinivasapura taluk",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Nagesh belongs to the Vokkaliga community, which has a strong landowning presence across Kolar district's agricultural belt",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "He reads Kannada fluently and uses a smartphone for mango-market price alerts and weather apps",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, two children, widowed mother",
+      "quote": "Nagesh lives in a pucca house in a village on the edge of Srinivasapura town with his wife Savithramma, their two children, and his widowed mother",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter 16, son 11",
+      "quote": "His elder child, a daughter of sixteen … The younger child, a boy of eleven",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "2.5 acres owned orchard; leased tomato plot nearby",
+      "quote": "his two-and-a-half-acre mango orchard … supplements it by selling a small quantity of tomatoes grown on a leased plot nearby",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Variable; good year nets enough to repay borewell loan",
+      "quote": "A good year nets him perhaps enough to repay the loan he took for a deepened borewell; a bad year does not",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to pre-university college",
+      "quote": "Nagesh studied up to pre-university college in Srinivasapura town, the first in his family to go that far",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Pucca house",
+      "quote": "Nagesh lives in a pucca house in a village on the edge of Srinivasapura town",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Private RO-unit vendor; borewell (not used for drinking)",
+      "quote": "He now buys drinking water from a private RO-unit vendor in the village rather than using the borewell tap",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Second-hand Mahindra pickup",
+      "quote": "He owns a second-hand Mahindra pickup that doubles as a transport vehicle during peak season",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "PHC in Srinivasapura town; Kolar government hospital; Sri Devaraj Urs Medical College",
+      "quote": "The nearest government primary health centre is in Srinivasapura town; for anything serious, he travels to the government hospital in Kolar town",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Srinivasapura taluk, Kolar district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Kolar district",
+        "url": "https://en.wikipedia.org/wiki/Kolar_district",
+        "revid": 1386821220
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:45:03+00:00",
+  "studyFraming": []
+}

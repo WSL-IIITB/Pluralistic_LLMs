@@ -3,229 +3,376 @@
   "districtName": "Haveri",
   "regionId": "kitturu-karnataka",
   "gender": "female",
-  "name": "Suma",
-  "place": "Shiggaon taluk, Haveri district",
-  "definition": "Suma is a composite portrait of a Kuruba woman in Shiggaon taluk, Haveri district, who runs a small tailoring shop from her home while managing household and farm responsibilities. She represents families navigating drought, onion-price crashes, and the gap between government promises and the daily struggle to keep children in school.",
+  "name": "Yellamma",
+  "place": "Hirekerur taluk, Haveri district",
+  "definition": "Yellamma is a composite portrait of a Madiga woman in her late thirties living in a village in Hirekerur taluk, Haveri district, who works seasonally on chilli and cotton fields while managing an active role in her local Self-Help Group. She is a composite portrait of the many Dalit agricultural women across Haveri whose livelihoods pivot around rainfed dryland farming, the volatile Byadgi chilli market, and the slow expansion of welfare schemes into rural households.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Suma wakes before dawn to prepare breakfast and pack tiffin for her husband Basavaraj, who farms three acres of rainfed land half a kilometre from their home in Shiggaon town. After sending her two daughters to school, she opens the small tailoring shop attached to the front room of their house, where she stitches blouses, school uniforms and salwar sets on a pedal machine bought twelve years ago. On good days she earns Rs 200 to Rs 300, but orders drop sharply during the summer months and in years like 2023 and 2026 when the rains fail. Basavaraj grows onion, cotton and jowar; last season the onion price collapsed below Rs 10 per kilo and they could not recover the cost of seed and labour. The household earns perhaps Rs 80,000 in a good year from the farm and another Rs 40,000 from her tailoring, but drought years push them to borrow from the Shiggaon cooperative bank at eighteen per cent or from a private moneylender at two per cent per month. Suma also takes MGNREGA work when it is available, digging farm ponds for Rs 300 a day, though the guarantee of a hundred days is rarely met."
+      "profile": "Yellamma rises before sunrise to cook jolada rotti and prepare her household before walking to the fields of a mid-sized landholder near her village in Hirekerur taluk. During the chilli-growing season, which anchors the local economy and feeds into the famous Byadgi APMC, she and other women from the village weed, tend and later pick red chillies, earning daily wages that fluctuate with the season and the landowner's willingness to pay piece rates. When the chilli price crashed to around eight thousand rupees per quintal in early 2024, the effect rippled even to labourers like her: the landowner cut harvesting days and delayed payment for weeks. In the cotton months she shifts to picking on other farms. Through the lean summer she weaves basket-work at home and attends her SHG meeting once a fortnight in the taluk centre, where the group has taken a small loan to buy a grinding machine they rent out to neighbours. The combined income from wage labour and SHG activity covers basic needs but leaves no savings cushion against a crop failure or a medical emergency."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Suma lives with her husband Basavaraj, their daughters Kavya (fifteen, studying in Class 10 at the government high school) and Deepa (twelve, in Class 7), and Basavaraj's widowed mother, who is seventy and receives a Rs 1,000 monthly pension under the Sandhya Suraksha scheme. Suma married at eighteen, soon after finishing Class 10; her parents could not afford to send her further and the family needed one less mouth to feed. She had hoped to study tailoring formally, but learned by watching her aunt. Basavaraj finished PU first year and speaks often of the value of education, insisting both daughters will complete PU and perhaps study further. Kavya is bright and wants to become a nurse, but the family worries about the cost of a nursing course in Haveri or Dharwad—hostel, fees and travel could run to Rs 50,000 a year. Deepa is quieter and enjoys helping her grandmother cook jolada rotti and ennegaai. Suma manages all the cooking, cleaning, washing and caring for her mother-in-law, who has arthritis and cannot walk far. Basavaraj helps with the heavier housework when he is not in the fields, but neighbours expect Suma to do most of it, and she rarely leaves Shiggaon except for the annual Yellamma jatra at Saundatti or a family wedding."
+      "profile": "Yellamma lives in a one-room concrete house built partly with funds from a central housing scheme, alongside her husband Basanna, a casual mason who travels to Haveri town and sometimes to Ranebennur for construction work, returning home on weekends. They have two children: a daughter of fourteen who studies at the government high school in the taluk headquarters and a son of ten at the village primary school. Yellamma's mother-in-law, now in her sixties and arthritic, stays home and minds the younger child after school. All cooking, water-fetching and cleaning fall to Yellamma; Basanna contributes his mason's earnings but decisions about children's schooling and SHG borrowing are discussed jointly now, more than they were in the first years of marriage. The family keeps two goats whose milk and occasional sale supplement income. Gender roles in the household are conventional but Yellamma's SHG participation has given her a recognised voice in neighbourhood disputes and in approaching the gram panchayat."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Suma completed SSLC at the Shiggaon government girls' high school in 2004, scoring a second class, and her tailoring skill comes from informal apprenticeship rather than any ITI course. Kavya studies in the Kannada-medium government high school about a kilometre from home; she walks there with friends each morning and returns by two in the afternoon. The school charges no fees under the government scheme, and midday meals are provided, though Kavya says the sambar is often watery and the rice insufficient. Textbooks and uniforms are free, but the family spent Rs 3,000 this year on a geometry box, bags, notebooks, pens and a Rs 500 exam fee for a private coaching class Kavya attends twice a week to prepare for SSLC. Suma worries constantly about whether Kavya will pass—news that Haveri district topped the state in SSLC 2026 with 96.87 per cent brought pride, but also pressure. Suma wishes she had studied more and is determined that her daughters will not face the same limits, though the cost of college and the drought weigh on every conversation about the future."
+      "profile": "Yellamma completed schooling up to Class seven in the village school before her family could not afford to continue; there was no high school nearby at the time and no hostel place available to her. She deeply values formal education and has pushed hard for her daughter Kavitha to stay enrolled at the government high school in Hirekerur, a commute of several kilometres by NWKRTC bus. The free Shakti bus-pass scheme has eased the daily cost and Yellamma credits it with keeping Kavitha regular. The school mid-day meal ensures the child eats at least one adequate meal. Kavitha is in Class nine and her parents hope she will clear the SSLC and sit for a nursing or anganwadi training programme; Haveri's SSLC results have been strong in recent years, which the family takes as encouragement. The younger son attends the local Kannada-medium primary school where a single teacher handles multiple classes; the family supplements with a neighbourhood tutor once a week, a cost that stretches the budget. Yellamma's greatest wish is that neither child faces the limitation of stopping at Class seven as she did."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Suma's mother-in-law suffers from arthritis in both knees and finds it painful to climb stairs or squat for cooking; she takes a painkiller from the Shiggaon government hospital when the pain is severe, but the doctors there have advised surgery at Haveri district hospital, which the family cannot afford. Suma herself has had anaemia since her second pregnancy and was advised to take iron tablets, but she forgets or cannot afford them regularly. She goes to the government hospital for fevers and minor ailments, but serious cases require a trip to Haveri town, twenty-five kilometres away, or even to Hubballi for specialists, which means a day's lost work and Rs 1,000 or more in travel, consultation and medicines. Kavya fainted once during her periods and was found to be anaemic; the school health check-up recommended iron supplements and better food, but Suma struggles to provide eggs or meat more than once a week. The family drinks water from a borewell that Basavaraj suspects has high fluoride—several neighbours have dental fluorosis and joint pain—but testing costs money and the alternative is buying water or boiling it, neither easy. During the summer months the well runs dry and they depend on tanker supply from the gram panchayat, which arrives irregularly. Suma worries about her daughters' health, about the cost of any serious illness, and about her own exhaustion, which she attributes to overwork and the relentless summer heat."
+      "profile": "Yellamma has chronic lower-back pain from years of bending over chilli rows, a condition she treats with liniment from a local medicine shop rather than consulting a doctor. The nearest primary health centre is a few kilometres away and is reliably open only some mornings, so for anything serious the family travels to the government hospital in Hirekerur or, for major concerns, to Haveri town. Her mother-in-law's arthritis requires occasional consultations in Haveri and a steady supply of tablets; Ayushman Bharat-Arogya Karnataka cards have helped cover one hospitalisation for the older woman but navigating the paperwork took two separate trips. Yellamma worries about mosquito-borne fever during the monsoon when paddy and cotton fields around the village fill with standing water; every year at least two or three children in the neighbourhood run high fevers. Anaemia is a quiet concern the anganwadi worker has mentioned; Yellamma takes iron tablets irregularly because they cause stomach trouble. Access to safe drinking water improved after Jal Jeevan Mission pipes reached the village, though pressure is low."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Suma's family belongs to the Kuruba community, a shepherding and farming caste that is listed as OBC in Karnataka; many Kurubas in Haveri district have small or marginal landholdings and depend on rain. The community reveres Kanaka Dasa, the sixteenth-century Haridasa saint, and the Kaginele Kanaka Guru Peetha near Haveri is an important centre of pride and pilgrimage. Suma visits the Peetha once a year with her family, and the mutt has run a free hostel for Kuruba children in Haveri town, though she did not know about it in time for Kavya. The family also goes to the annual Devaragudda Mailara jatra in Haveri district, where thousands gather and the karnika (oracle) delivers prophecies while in trance—Suma finds the atmosphere both frightening and reassuring. They celebrate Ugadi, Deepavali and Sankranti at home with jolada rotti, shenga chutney and jaggery. Suma's husband is devout and often speaks of the Lingayat-Kuruba social closeness, though he also resents that Lingayats dominate local politics and the cooperative society. Neighbours are mostly Kuruba, Lingayat Banajiga and a few Scheduled Caste families; everyone knows everyone and helps during weddings or emergencies, but caste distinctions remain strong and inter-caste marriages are rare. Suma trusts the mutt more than she trusts politicians, and she wishes the Peetha's schools and hostels were closer."
+      "profile": "Yellamma belongs to the Madiga community, one of the Scheduled Caste groups with a significant presence across Haveri district. The family lives in the Madiga hatti on the edge of the main village, a spatial arrangement that persists even as formal untouchability has receded in public interactions. Within the community, her SHG is a trusted social anchor; members pool dues, mediate small disputes and accompany one another to government offices. She is devoted to the Devaragudda Mailara jatra held in Ranebennur taluk, which draws large crowds from across the district each year; the family makes the journey by NWKRTC bus and considers it the year's most significant religious occasion. She also observes the Yellamma deity's festival days with a small puja at home, the goddess sharing her own name. The local math associated with a Lingayat community distributes free meals during certain festivals and the family has eaten there without incident, though social distance in day-to-day village life remains real. The Shishunala Sharif urs celebrated in Shiggaon is spoken of with quiet appreciation in the village as proof that the region's devotional culture crosses boundaries."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Suma's family has a ration card (BPL until two years ago, now revised to APL because of the land ownership, though their income has not improved), and they receive five kilos of rice per person per month under Anna Bhagya, which is crucial when cash is short. Suma receives Rs 2,000 per month under Gruha Lakshmi, though the payment has been delayed twice—once for two months in early 2026—and she has heard rumors that the scheme may be revised after the new Chief Minister took office in June 2026. She used the first few instalments to buy a steel cupboard and save a little for Kavya's coaching fees. Basavaraj has tried to register for MGNREGA work but complains that contractors skim wages and the full hundred days are never available; last year he got only thirty-seven days. The family was declared drought-affected in 2023, and they received Rs 4,000 as crop-loss compensation after a taluk officer inspected the fields, though Basavaraj says the loss was much greater. Suma travels to the taluk office in Shiggaon town for certificates or Bhoomi records, and she finds the officials polite but slow; a caste certificate for Kavya's school took four months. She has heard of Kalasa-Banduri and the demand for water from the Mahadayi river, and Basavaraj speaks bitterly about how Kittur Karnataka is ignored while Kalyana Karnataka got Article 371(J) funds and Bengaluru gets everything else."
+      "profile": "Yellamma's main contact with government is through the gram panchayat, the taluk social-welfare office, and her SHG's link to the Karnataka State Rural Livelihoods Mission. She holds a Scheduled Caste ration card and receives subsidised rice under the Anna Bhagya scheme, though a switch from rice to cash in some months created confusion at the ration shop. The Gruha Lakshmi monthly transfer, which her household qualified for as her husband is not a government employee, arrives into her bank account but has been delayed repeatedly; she learned from an SHG meeting that the delays were statewide and not a local error. MGNREGA work is available in the village for about forty to sixty days a year; Yellamma has enrolled and found it useful during the lean summer but complains that the work-site is sometimes far and the payment takes weeks. She attended a meeting at the panchayat about Jal Jeevan Mission pipe connections and spoke up about irregular water pressure, which the ward member noted. She is aware of ongoing discussions about a Kittur Karnataka development board that activists say could channel more funds to Haveri and surrounding districts the way a similar arrangement benefits Kalyana Karnataka, and she hopes it materialises into something practical for village infrastructure."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "She worries most about money—whether the onion crop will fetch a decent price this year, whether the rains will come, whether Kavya will pass SSLC and what it will cost to send her to PU or nursing college. She worries that Deepa, who is quieter, will lose interest in school if the family faces another drought or if neighbours start talking about marriage. Suma blames the government for not protecting farmers from price crashes and for delaying the Mahadayi project, which she has heard could transform Haveri's water situation, but she does not understand why it is taking so long. She blames moneylenders and middlemen for squeezing farmers, and she blames herself for not having studied more or saved more. She is proud of her tailoring, proud that her daughters speak Kannada confidently and study without fear, and proud that her family has never taken a loan from a private moneylender at the worst rates, though they came close last year. She demands better crop prices, reliable water, timely MGNREGA wages, and a government that keeps its promise on Gruha Lakshmi and education costs. She resents that outsiders think North Karnataka is all about Belagavi's border dispute or Hubballi's growth, when most families like hers are simply trying to survive the next drought and keep their children in school."
+      "profile": "Yellamma worries most about the unpredictability of the chilli economy: a good harvest means nothing if the APMC price collapses, as it did sharply in 2024, and she has seen landowners blame the market while delaying wages. She is proud that her daughter attends high school and that her SHG group has never defaulted on a loan, two things she mentions together as signs that Dalit women in her village are building something durable. She feels the government in Bengaluru is distant and that Haveri's concerns about drinking water, rural roads and agricultural labour wages are heard only during election seasons. She resents the widespread feeling that Kittur Karnataka is treated as a junior region, noting that people here ask why the winter session in Belagavi lasts only a few days while Bengaluru keeps everything permanent. Within the village she has little patience for caste condescension and has twice complained to the panchayat about being denied fair wage rates; she is aware of her legal rights through SHG training. She takes quiet pride in knowing that Savanur, in the same district, produced V. K. Gokak, a Jnanpith laureate, and that Haveri's literacy and SSLC results have been among the better ones in the region."
     }
   ],
   "card": {
-    "name": "Suma",
-    "ageLabel": "Late 30s",
+    "name": "Yellamma",
+    "ageLabel": "Late thirties",
     "emoji": "👩🏾",
-    "role": "Tailor and farm household manager",
-    "place": "Shiggaon town, Haveri district",
-    "community": "Kuruba (OBC)",
-    "tagline": "Stitching blouses and dreams on a pedal machine, praying the rains come and prices hold.",
+    "role": "Dalit agricultural labourer, SHG member",
+    "place": "Hirekerur taluk, Haveri district",
+    "community": "Madiga (Scheduled Caste), Hirekerur taluk",
+    "tagline": "She farms others' chilli fields and builds something durable for her children.",
     "household": [
       {
-        "who": "Basavaraj (husband, farmer)",
-        "emoji": "👨🏾"
+        "who": "Basanna, husband, casual mason",
+        "emoji": "👷🏾"
       },
       {
-        "who": "Kavya (daughter, 15, Class 10)",
+        "who": "Kavitha, daughter, 14, high school",
         "emoji": "👧🏾"
       },
       {
-        "who": "Deepa (daughter, 12, Class 7)",
-        "emoji": "👧🏾"
+        "who": "Son, 10, village primary school",
+        "emoji": "🧒🏾"
       },
       {
-        "who": "Mother-in-law (70, widowed)",
+        "who": "Mother-in-law, 60s, arthritic, stays home",
         "emoji": "👵🏾"
+      },
+      {
+        "who": "Two goats",
+        "emoji": "🐐"
       }
     ],
     "vitals": [
       {
-        "label": "Daily tailoring earnings (good days)",
-        "value": "₹200–300"
+        "label": "Chilli price crash",
+        "value": "₹8,000 per quintal, early 2024"
       },
       {
-        "label": "Household income (good year)",
-        "value": "₹1.2 lakh"
+        "label": "MGNREGA days available",
+        "value": "40–60 days a year"
       },
       {
-        "label": "Gruha Lakshmi monthly support",
-        "value": "₹2,000"
+        "label": "Schooling completed",
+        "value": "Class 7"
+      },
+      {
+        "label": "Daughter's current class",
+        "value": "Class 9"
       }
     ],
     "dayInLife": [
       {
-        "when": "Before dawn",
+        "when": "Before sunrise",
         "emoji": "🌅",
-        "text": "Wakes to prepare breakfast and pack tiffin for Basavaraj heading to the fields."
+        "text": "Cooks jolada rotti and readies the household before anyone else wakes."
       },
       {
         "when": "Morning",
-        "emoji": "🪡",
-        "text": "Opens tailoring shop at home, stitching blouses and uniforms on her twelve-year-old pedal machine."
+        "emoji": "🌶️",
+        "text": "Walks to a landowner's field to weed, tend or pick chillies or cotton."
       },
       {
-        "when": "Afternoon",
-        "emoji": "🍛",
-        "text": "Cooks lunch, helps mother-in-law with arthritis, welcomes daughters back from school."
+        "when": "Afternoon lean season",
+        "emoji": "🧺",
+        "text": "Weaves basket-work at home when field work is unavailable."
+      },
+      {
+        "when": "Fortnightly",
+        "emoji": "🤝",
+        "text": "Attends SHG meeting at taluk centre; group runs a rented grinding machine."
       },
       {
         "when": "Evening",
-        "emoji": "📚",
-        "text": "Supervises homework, prepares dinner, worries about coaching fees and exam results."
-      },
-      {
-        "when": "Night",
-        "emoji": "💭",
-        "text": "Counts the day's earnings, discusses crop prices and rain forecasts with Basavaraj."
+        "emoji": "💧",
+        "text": "Fetches water, cooks, oversees children's studies with weekly neighbourhood tutor."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🪡",
-        "headline": "Tailoring and farming against drought and price collapse",
+        "emoji": "🌾",
+        "headline": "Chilli wages, cotton shifts, and a fortnightly SHG meeting anchor her week.",
         "points": [
-          "Earns Rs 200 to Rs 300 on good days stitching on a pedal machine bought twelve years ago.",
-          "Basavaraj farms three acres; onion prices crashed below Rs 10 per kilo last season, cannot recover costs.",
-          "Family borrows from cooperative bank at eighteen per cent or moneylenders at two per cent monthly in drought years."
+          "Earns daily wages weeding, tending and picking on a mid-sized landholder's chilli and cotton fields.",
+          "When chilli price crashed to around eight thousand rupees per quintal, the landowner cut harvesting days and delayed payment for weeks.",
+          "Lean-season income comes from home basket-weaving and an SHG grinding machine the group rents to neighbours."
         ],
         "stat": {
-          "value": "₹80,000",
-          "label": "farm income (good year)"
+          "value": "₹8,000/quintal",
+          "label": "chilli price, early 2024"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👧‍👧",
-        "headline": "Five in the household, daughters' futures on her mind",
+        "emoji": "🏠",
+        "headline": "One concrete room, two goats, and decisions now made more jointly.",
         "points": [
-          "Lives with husband, two daughters, and mother-in-law who receives Rs 1,000 monthly pension.",
-          "Kavya wants to become a nurse; family worries nursing course could cost Rs 50,000 a year.",
-          "Manages all cooking, cleaning, and caring for mother-in-law with arthritis; rarely leaves Shiggaon."
-        ],
-        "stat": {
-          "value": "15",
-          "label": "Kavya's age (Class 10)"
-        }
+          "House built partly with central housing scheme funds; Basanna travels to Haveri town and Ranebennur for mason work, home weekends.",
+          "Mother-in-law minds the younger child after school while Yellamma is in the fields.",
+          "Two goats supplement income through milk and occasional sale; SHG borrowing decisions now discussed jointly with Basanna."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Determined daughters will not face her limits",
+        "headline": "She stopped at Class 7; she insists her children will go further.",
         "points": [
-          "Completed SSLC in 2004; learned tailoring from aunt, not formal ITI course.",
-          "Kavya studies at government school; free books and meals, but spent Rs 3,000 on supplies and coaching.",
-          "Haveri district topped state in SSLC 2026 with 96.87 per cent, bringing pride and pressure."
-        ],
-        "stat": {
-          "value": "96.87%",
-          "label": "Haveri SSLC pass rate 2026"
-        }
+          "Daughter Kavitha travels to Hirekerur government high school by NWKRTC bus; free Shakti pass keeps her regular.",
+          "Son's village primary school has a single teacher for multiple classes; a weekly neighbourhood tutor stretches the budget.",
+          "Family is encouraged by Haveri's strong SSLC results and hopes Kavitha will reach a nursing or anganwadi training programme."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Anaemia, arthritis, and the cost of care",
+        "emoji": "🩺",
+        "headline": "Chronic back pain, irregular iron tablets, and low PHC hours shape her care.",
         "points": [
-          "Mother-in-law has arthritis; doctors advised surgery at Haveri district hospital, family cannot afford it.",
-          "Suma has anaemia since second pregnancy; forgets or cannot afford iron tablets regularly.",
-          "Borewell water suspected high in fluoride; summer brings tanker dependence when well runs dry."
-        ],
-        "stat": {
-          "value": "₹1,000+",
-          "label": "cost per Haveri hospital trip"
-        }
+          "Treats years of chilli-row back pain with liniment from a local shop rather than a doctor.",
+          "Ayushman Bharat cards covered one mother-in-law hospitalisation but required two separate trips to navigate paperwork.",
+          "Jal Jeevan Mission pipes reached the village, improving drinking water access, though pressure remains low."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🙏🏾",
-        "headline": "Kuruba pride, Kanaka Dasa, and the Peetha's promise",
+        "emoji": "🪔",
+        "headline": "SHG is her social anchor; Devaragudda jatra is the year's biggest occasion.",
         "points": [
-          "Family belongs to Kuruba community (OBC); reveres Kanaka Dasa and visits Kaginele Kanaka Guru Peetha yearly.",
-          "Attends Devaragudda Mailara jatra where oracle delivers prophecies; finds atmosphere frightening and reassuring.",
-          "Trusts the mutt more than politicians; wishes Peetha's schools and hostels were closer."
+          "Lives in the Madiga hatti on the village edge; SHG members pool dues, mediate disputes and accompany each other to government offices.",
+          "Family travels by NWKRTC bus to the Devaragudda Mailara jatra in Ranebennur taluk each year, their most significant religious occasion.",
+          "Observes Yellamma deity festival days with a home puja; the goddess shares her name."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "Ration rice, Gruha Lakshmi delays, and broken MGNREGA",
+        "headline": "Gruha Lakshmi delays, MGNREGA gaps, and a voice at the panchayat.",
         "points": [
-          "Receives five kilos rice per person monthly under Anna Bhagya, crucial when cash is short.",
-          "Gets Rs 2,000 monthly under Gruha Lakshmi; payment delayed twice, used for cupboard and coaching fees.",
-          "Basavaraj got only thirty-seven MGNREGA days last year; family received Rs 4,000 drought compensation after field inspection."
+          "Gruha Lakshmi monthly transfer arrives into her bank account but has been delayed repeatedly; learnt at SHG the delays were statewide.",
+          "MGNREGA work available about forty to sixty days a year; useful in lean summer but payment takes weeks and worksites can be far.",
+          "Spoke at panchayat meeting about irregular Jal Jeevan Mission water pressure; ward member noted it."
         ],
         "stat": {
-          "value": "37",
-          "label": "MGNREGA days last year"
+          "value": "40–60 days",
+          "label": "MGNREGA work available per year"
         }
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
         "emoji": "💭",
-        "headline": "Will the rains come, will Kavya pass, will prices hold?",
+        "headline": "Proud her SHG never defaulted; angry Haveri is heard only at election time.",
         "points": [
-          "Worries most about money, rain, onion prices, and whether Kavya will pass SSLC and afford nursing college.",
-          "Blames government for not protecting farmers and delaying Mahadayi project; blames herself for not studying more.",
-          "Demands better crop prices, reliable water, timely wages, and government that keeps education and Gruha Lakshmi promises."
+          "Fears the chilli economy most: a good harvest means nothing if the APMC price collapses and landowners delay wages.",
+          "Has twice complained to the panchayat about being denied fair wage rates; knows her legal rights through SHG training.",
+          "Resents that Kittur Karnataka is treated as a junior region and that Belagavi's winter session lasts only a few days."
         ]
       }
     ],
     "worries": [
-      "Rain failure",
-      "Onion price crash",
-      "Kavya's college fees",
-      "Drought again",
-      "Moneylender debt",
-      "Mother-in-law's surgery"
-    ]
+      "Chilli price collapse",
+      "Delayed wage payments",
+      "Daughter's schooling costs",
+      "Medical emergencies",
+      "Monsoon fever outbreaks",
+      "Irregular water pressure"
+    ],
+    "intro": {
+      "backdrop": "fields",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Yellamma — late thirties, Dalit agricultural labourer and SHG member in Hirekerur taluk, Haveri district.",
+          "say": "I am Yellamma — late thirties, a Dalit agricultural labourer and self-help group member in Hirekerur taluk, Haveri district."
+        },
+        {
+          "scene": "household",
+          "text": "Home is my husband Basanna, a casual mason; daughter Kavitha, 14, in high school; my son, 10; my arthritic mother-in-law; and two goats.",
+          "show": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before sunrise I cook jolada rotti for everyone. By morning I am in a landowner's chilli field — weeding, tending, picking.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "In the lean season I weave basket-work at home. Fortnightly I attend my SHG meeting; our group rents a grinding machine to neighbours.",
+          "show": [
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Evenings I fetch water, cook, and sit with the children while they study alongside our weekly neighbourhood tutor.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "The chilli price crashed to ₹8,000 per quintal in early 2024. The landowner cut harvesting days and delayed our wages for weeks.",
+          "say": "The chilli price crashed to eight thousand rupees per quintal in early 2024. The landowner cut harvesting days and delayed our wages for weeks.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "I worry about chilli price collapse, delayed wages, Kavitha's schooling costs, medical emergencies, and our irregular water pressure.",
+          "show": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am a composite persona built from public data — not a real person — but these pressures and hopes belong to many real lives."
+        }
+      ]
+    }
   },
   "traits": {
     "age": "38",
-    "occupation": "Tailoring-shop owner and homemaker",
-    "community": "Kuruba"
+    "occupation": "Chilli farm worker and SHG member",
+    "community": "Madiga (Scheduled Caste)"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Haveri district",
+        "url": "https://en.wikipedia.org/wiki/Haveri_district",
+        "revid": 1388503294
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-564-female",
   "source": "generated",
-  "createdAt": "2026-11-24T23:01:53+00:00"
+  "createdAt": "2026-12-08T07:27:28+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Volatile farm income",
+          "detail": "Chilli price crash and delayed wages can erase the family's margin for school costs."
+        },
+        {
+          "emoji": "👧🏾",
+          "label": "Daughter at threshold",
+          "detail": "Kavitha is in Class 9; the step to Class 10 and beyond carries rising fees and uniform costs."
+        },
+        {
+          "emoji": "🏗️",
+          "label": "Father's absent income",
+          "detail": "Basanna's mason work takes him to town; if work dries up, household pressure on Kavitha rises."
+        },
+        {
+          "emoji": "👵🏾",
+          "label": "Elder care burden",
+          "detail": "An arthritic mother-in-law at home could redirect Kavitha's time if Yellamma's workload intensifies."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-564",
+        "pressures": [
+          "When the landowner cuts harvesting days or delays payment, Yellamma's earnings shrink and the weekly neighbourhood tutor and bus fare become harder to sustain.",
+          "Class 9 is the last year before the SSLC board; if costs rise sharply at that point, the family's below-poverty income may not stretch far enough to keep Kavitha enrolled.",
+          "If Basanna loses mason contracts in Haveri town or Ranebennur, the household loses its second income stream entirely, pushing the decision about Kavitha's schooling onto Yellamma's agricultural wages alone.",
+          "If the mother-in-law's arthritis worsens and she can no longer mind the younger child after school, Kavitha may be expected to take over that role, reducing her study time and raising the risk she leaves before SSLC."
+        ],
+        "sanitation": "If Kavitha's high school lacked a proper toilet, her daily bus commute to Hirekerur government school would carry an added safety concern that could reduce her attendance.",
+        "district": "The district indicator highlights English-medium instruction availability. Kavitha attends a government high school reached by NWKRTC bus; the card does not mention English-medium instruction as a feature of that school."
+      },
+      "dataLens": {
+        "area": "Haveri",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "If the share of classrooms in good condition rose, Kavitha's government high school in Hirekerur could offer a more reliable learning environment, reducing one practical reason families withdraw girls before SSLC."
+          },
+          {
+            "factor": "% Schools with Functional Total Toilets",
+            "effect": "Functional toilets at Kavitha's school are already close to universal in Haveri; sustained maintenance rather than new provision is what would matter for her daily attendance and safety."
+          },
+          {
+            "factor": "% Schools with Furniture available for students",
+            "effect": "If student furniture availability improved, Kavitha and her younger brother would spend their school hours in a less physically uncomfortable setting, which the weekly neighbourhood tutor at home already supplements but cannot replace."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Boundary Wall (No boundary walls)",
+          "effect": "Where boundary walls are absent, an open school campus can feel less safe for a teenage girl travelling by bus from the village edge; that perception alone can weigh on a Dalit household's decision to keep Kavitha enrolled through Class 10."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-564",
+      "underFive": "No child under five lives in this household; both children are school-aged.",
+      "changes": [
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Yellamma takes iron tablets irregularly now; if she or Kavitha were pregnant, sustained iron-folic acid adherence for a full course would protect any future child from stunting risk."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here, but neighbours' or relatives' young children in the Madiga hatti could benefit if consistent anganwadi attendance were ensured."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The family holds Ayushman Bharat cards, which already covered one hospitalisation; continued coverage protects household income during medical emergencies, freeing resources for child nutrition."
+        }
+      ]
+    }
+  }
 }

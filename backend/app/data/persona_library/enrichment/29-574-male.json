@@ -1,0 +1,231 @@
+{
+  "personaId": "29-574-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "6310a27e2c",
+      "evidenceItems": 10,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "Daughter helps with cow-feeding on early school-end days; Ramesha insists it must not compete with study time.",
+          "basis": "persona",
+          "quote": "The daughter is considered old enough to help with cow-feeding on days school ends early, but Ramesha is firm that this should not cut into her study time."
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "a good potato season covers school fees, fertiliser debt and household needs, but a hailstorm or glut year erases the margin."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Ramesha lives in a mid-sized tile-roofed house with his wife Ambika... and their two children, a daughter of seventeen and a son of thirteen."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Ramesha lives in a mid-sized tile-roofed house with his wife Ambika... and their two children, a daughter of seventeen and a son of thirteen."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Ramesha belongs to the Vokkaliga community, which dominates the landholding and political landscape of Channarayapattana and much of Hassan district's plains belt."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He regrets not going further and talks about it plainly... both Ramesha and his wife hope she will secure a seat in a degree college in Hassan town."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Ramesha belongs to the Vokkaliga community, which dominates the landholding and political landscape of Channarayapattana and much of Hassan district's plains belt."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If Vokkaliga community norms in this taluk restricted girls' mobility, that would apply; however, the persona shows the daughter travelling independently by KSRTC bus daily.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "girl_at_marriage_risk",
+          "value": "In their district, child marriages doubled to the highest in the state, with girls dropping out of high school linked to early marriage (E1, E4).",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['1', '4']",
+          "quote": null,
+          "evidence": [
+            "E1",
+            "E4"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:06:20+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "6310a27e2c",
+      "evidenceItems": 4,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Ragi and potato as staples; beans and greens from kitchen garden; some milk from household cows; pulses and eggs not explicitly stated",
+          "basis": "persona",
+          "quote": "his wife Ambika — she manages the dairy end of the household, the kitchen garden of beans and greens, and all cooking"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "A few kilometres from the village to the nearest PHC",
+          "basis": "persona",
+          "quote": "The family's nearest primary health centre is a few kilometres from the village, adequate for routine ailments and childhood vaccinations but not for anything requiring a scan or specialist."
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Vokkaliga community, a dominant landowning group, not SC/ST",
+          "basis": "persona",
+          "quote": "Ramesha belongs to the Vokkaliga community, which dominates the landholding and political landscape of Channarayapattana and much of Hassan district's plains belt."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:22+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "6310a27e2c",
+      "evidenceItems": 10,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Ramesha is a composite portrait of a Vokkaliga smallholder farmer in Channarayapattana taluk, Hassan district, whose livelihood depends on the interplay of potato, ragi and coconut cultivation"
+        },
+        "farm_irrigated": {
+          "value": "canal-irrigated (Hemavathi canal system, with partial bore-well/well use)",
+          "basis": "persona",
+          "quote": "The Hemavathi canal system's water schedule is a matter of intense local negotiation, and Ramesha has attended two taluk-level water-users' meetings."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Ramesha lives in a mid-sized tile-roofed house with his wife Ambika — she manages the dairy end of the household, the kitchen garden of beans and greens, and all cooking — and their two children"
+        },
+        "highest_education_level": {
+          "value": "secondary (SSLC completed)",
+          "basis": "persona",
+          "quote": "Ramesha completed SSLC at the government high school in Channarayapattana town, then stopped formal education and returned to the farm when his father fell ill."
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, land was earmarked for industry but attracted no investors; no operational industrial estate confirmed nearby.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E4",
+            "E6"
+          ],
+          "claims": [
+            "Industrial land without investors: Hassan had land earmarked for industry with infrastructure in place but did not attract investors; officials blamed the missing airport and incomplete highway.",
+            "Land earmarked for industry in Hassan (2011): over 2300 acre"
+          ],
+          "sources": [
+            {
+              "title": "Indl prospects bleak in Hassan",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/content/172246/indl-prospects-bleak-hassan.html",
+              "date": "2011-06-28"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "a good potato season covers school fees, fertiliser debt and household needs, but a hailstorm or glut year erases the margin."
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-price-crash (potato price volatility is his dominant worry; hailstorm risk also cited)",
+          "basis": "persona",
+          "quote": "potato prices can crash in a good-harvest year just when he has the most to sell, and input costs never fall."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "the perennial issue of the approach road to his hobli, which turns to slush in monsoon and delays the potato lorry."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He applied for and received a small subsidy on a drip-irrigation kit through the taluk horticulture office"
+        },
+        "land_holding": {
+          "value": "roughly three acres, semi-maidan, partially irrigated by Hemavathi canal",
+          "basis": "persona",
+          "quote": "Ramesha wakes before six and walks the boundary of his roughly three-acre plot, checking ragi seedlings in the wetter corner and the rows of potato mounds"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — mixed smallholder farming (potato, ragi, coconut) and cooperative dairy (KMF-Nandini milk supply)",
+          "basis": "persona",
+          "quote": "He supplements earnings by supplying milk from two crossbred cows to the taluk-level collection point linked to the district milk union under KMF-Nandini"
+        },
+        "non_farm_income": {
+          "value": "Fortnightly milk payments from KMF-Nandini dairy cooperative; wife's SHG credit access (SKDRDP-linked)",
+          "basis": "persona",
+          "quote": "Cash arrives in small pulses — milk money fortnightly, crop money twice a year — and he budgets carefully against input costs for seeds, urea and hired labour"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:32+00:00"
+    }
+  }
+}

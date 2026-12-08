@@ -1,0 +1,288 @@
+{
+  "personaId": "29-571-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "7dd8120785",
+      "evidenceItems": 12,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "His gross annual income is modest and uneven, rarely steady, with the lean months between April and June the hardest."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Basavaraj is a composite portrait of a mid-aged Vokkaliga dryland farmer working rain-fed fields in the semi-arid Madhugiri taluk of Tumakuru district"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, border-area schools including Pavagada face teacher shortages, dilapidated buildings, poor drinking water and improper toilets, though current status is unverified.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E6"
+          ],
+          "claims": [
+            "Border-school teacher and toilet gaps: A Deccan Herald report on a minister's visit described border-area schools, including Pavagada, hit by teacher shortages, dilapidated buildings, poor drinking water and improper toilets. Undated in the result and older; current position unverified."
+          ],
+          "sources": [
+            {
+              "title": "Suresh Kumar visits border area schools",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fsuresh-kumar-visits-border-area-schools-763119.html",
+              "date": ""
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "If fees cannot be paid, hall tickets may be withheld; Basavaraj himself passed SSLC only on a second attempt, suggesting prior failure.",
+          "basis": "conditional"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Basavaraj lives with his wife Savithri, his elderly mother, and their two children, a fifteen-year-old son and a twelve-year-old daughter"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Basavaraj belongs to the Vokkaliga community, historically one of the dominant landowning groups in this belt of Tumakuru."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "For his daughter, he and Savithri speak of completing PUC at minimum; Savithri in particular is firm that the girl should study well past secondary school."
+        },
+        "non_kannada_speaking_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:45+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "7dd8120785",
+      "evidenceItems": 10,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "In their district, 50% of women in Pavagada taluk are anaemic; district-wide anaemia and malnutrition risk among mothers is documented.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E3",
+            "E8"
+          ],
+          "claims": [
+            "Maternal anaemia prevalence: 50% of women in Pavagada taluk have anaemia, with some counts less than half normal levels, increasing malnutrition risk for children",
+            "Poverty and healthcare access: Poverty and unaffordable healthcare in Pavagada taluk limit access to health centres, contributing to anaemia and malnutrition",
+            "Anaemic women in Pavagada: 50%"
+          ],
+          "sources": [
+            {
+              "title": "Just 150 km from Bengaluru, 50% of women in this poor Karnataka taluk battle anaemia",
+              "outlet": "thenewsminute.com",
+              "url": "https://www.thenewsminute.com/article/just-150-km-bengaluru-50-women-poor-karnataka-taluk-battle-anaemia-79237",
+              "date": "2018-04-08"
+            }
+          ]
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Ragi mudde with sambar most evenings, vegetables from kitchen garden; milk available from household buffaloes some days.",
+          "basis": "persona",
+          "quote": "The household eats ragi mudde with sambar most evenings, supplemented by vegetables from Savithri's garden."
+        },
+        "anganwadi_access_quality": {
+          "value": "In their district, 4,199 anganwadis conduct monthly height and weight check-ups; 127,660 children screened in 2023–24, though pre-school attendance was only 14.3%.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2",
+            "E7",
+            "E6",
+            "E10"
+          ],
+          "claims": [
+            "Anganwadi monitoring coverage: 4,199 anganwadis conduct monthly health check-ups monitoring height and weight; 127,660 children screened in 2023–24",
+            "Anganwadis in district: 4199",
+            "Children screened (2023–24): 127660",
+            "Under-5 stunting in Tumakuru: 19.2% (NFHS-6). NITI model's largest prescribed changes: Iron-folic acid 180+ days now 74.7%; Pre-school, age 3-6 (Poshan) now 14.3%; Health insurance cover now 75.8%."
+          ],
+          "sources": [
+            {
+              "title": "1,579 kids identified as malnourished in Tumakuru in three years",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/1579-kids-identified-as-malnourished-in-tumakuru-in-three-years-3558132",
+              "date": "2025-05-26"
+            },
+            {
+              "title": "NITI Aayog stunting model workbook (NFHS-6)",
+              "outlet": "NITI Aayog",
+              "url": "",
+              "date": ""
+            }
+          ]
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "Water only: hand-pump from shared borewell used for drinking; no mention of individual toilet facility.",
+          "basis": "persona",
+          "quote": "The family drinks water from a hand-pump that draws from a shared bore; there is no Jal Jeevan Mission tap connection to their house yet."
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Vokkaliga community, historically a dominant landowning group, not a Scheduled Tribe or Scheduled Caste.",
+          "basis": "persona",
+          "quote": "Basavaraj belongs to the Vokkaliga community, historically one of the dominant landowning groups in this belt of Tumakuru."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:48+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "7dd8120785",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "His main crops are groundnut and ragi, both rain-fed and highly dependent on the northeast monsoon."
+        },
+        "farm_irrigated": {
+          "value": "borewell-irrigated",
+          "basis": "persona",
+          "quote": "he relies on a shared borewell that two neighbouring families co-own, though the water table has fallen noticeably over the last decade and they ration pumping hours carefully."
+        },
+        "has_migrant_member": {
+          "value": "yes-distress",
+          "basis": "persona",
+          "quote": "two of Basavaraj's brothers who have moved to Bengaluru for construction work, visit during Ugadi and the Madhugiri jatra, sending occasional remittances when harvests are poor."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Basavaraj studied through SSLC at the government high school in his hobli headquarters, passing on a second attempt, and considers that the limit of his own formal education."
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, the main industrial corridor node at Vasanthanarasapura (Tumakuru township, 8484 acres) is on the Bengaluru-Mumbai highway, well away from Madhugiri taluk.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E4",
+            "E8"
+          ],
+          "claims": [
+            "Bengaluru-fringe industrial belt: Vasanthanarasapura on the Bengaluru-Mumbai highway is a corridor node with a machine tool park and a large township, pulling manufacturing toward the district.",
+            "Tumakuru Industrial Township area (NICDC): 8484 acres"
+          ],
+          "sources": [
+            {
+              "title": "Tumakuru Industrial Area Karnataka",
+              "outlet": "nicdc.in",
+              "url": "https://nicdc.in/projects/4-projects-nearing-completion/tumakuru-industrial-area-karnataka",
+              "date": "2025-08-05"
+            },
+            {
+              "title": "India’s first machine tool park ready for investors in Karnataka",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/business/india-s-first-machine-tool-park-ready-for-investors-in-karnataka-956526.html",
+              "date": "2021-02-28"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-crop-failure",
+          "basis": "persona",
+          "quote": "During the recent drought declaration covering parts of Tumakuru, he received a partial crop-loss compensation payment that he describes as useful but inadequate relative to actual losses."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "His son attends the government pre-university college in Madhugiri town, travelling by Karnataka State Road Transport Corporation bus each morning under the Shakti scheme."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He has applied twice under PM-KISAN and receives the installments, though delays sometimes stretch to months."
+        },
+        "land_holding": {
+          "value": "Roughly three acres, rain-fed",
+          "basis": "persona",
+          "quote": "Basavaraj wakes before five and walks to his roughly three-acre plot on the red-laterite outskirts of a village below Madhugiri's massive granite hill."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "non_farm_income": {
+          "value": "Seasonal farm wage labour; Savithri's milk sales to dairy; occasional remittances from brothers in Bengaluru; MGNREGA wages taken by Savithri in lean months",
+          "basis": "persona",
+          "quote": "Savithri manages the kitchen garden, tends to two milch buffaloes, and sells small quantities of milk through a local dairy collection point, an income that helps cover daily expenses."
+        }
+      },
+      "dropped": [
+        {
+          "key": "sector_specific_skill_or_craft",
+          "value": "yes — groundnut and ragi dryland cultivation; seasonal farm wage labour on larger holdings",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "His main crops are groundnut and ragi, both rain-fed and highly dependent on the northeast monsoon. After field work he sometimes takes daily wage labour on a larger landowner's farm nearby.",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:05:56+00:00"
+    }
+  }
+}

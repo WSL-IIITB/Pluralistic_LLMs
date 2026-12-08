@@ -40,6 +40,7 @@ export {
   type PersonaIntroLine,
 } from "./personaCards";
 export * from "./personaLibrary";
+export * from "./personaExtras";
 export * from "./stunting";
 export * from "./stuntingResearch";
 export * from "./districtMocha";

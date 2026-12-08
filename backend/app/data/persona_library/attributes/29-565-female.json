@@ -1,0 +1,105 @@
+{
+  "personaId": "29-565-female",
+  "version": "3e55a0baec",
+  "attributes": {
+    "age": {
+      "value": "Early thirties",
+      "quote": "She is a woman in her early thirties from a Lambani tanda (hamlet)",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "She is a woman in her early thirties from a Lambani tanda (hamlet)",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Lambani tanda near Sandur, Ballari district, Karnataka",
+      "quote": "living a short distance from Sandur town, an area known for iron-ore and manganese mining",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Agricultural wage labour and Lambani embroidery piecework",
+      "quote": "she supplements the household income through agricultural wage labour in season and through embroidery piecework linked to a local artisan collective",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Lambani (Banjara), Scheduled Tribe",
+      "quote": "She identifies as Lambani (Banjara), a Scheduled Tribe community documented as concentrated in the tanda settlements of Ballari",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Folk Hindu",
+      "quote": "She practises a blend of folk Hindu worship centred on local tanda deities and goddesses, alongside occasional visits to larger regional shrines",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Gor Boli (Lambani community language)",
+      "quote": "the household speaks Gor Boli, the Lambani community's own language, at home",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, three children, husband's parents nearby sharing meals",
+      "quote": "She lives with her husband and three children -- two daughters and a son -- in a small house within the tanda, close to her husband's parents, who help with childcare and share meals",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Three children: two in school, one left after class 8",
+      "quote": "They have three children, two currently in government school and one who left after class 8",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Irregular and low; managed week to week",
+      "quote": "Household income is irregular and low... There is no fixed monthly income in the household; expenses are managed week to week",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Did not complete primary school; functionally literate",
+      "quote": "formal schooling in her own generation was minimal; she is functionally literate but did not complete primary school herself",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Small house within the tanda",
+      "quote": "She lives with her husband and three children -- two daughters and a son -- in a small house within the tanda",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Shared borewell in the tanda",
+      "quote": "Drinking water in her tanda comes from a shared borewell",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walks, shared auto, free state bus under Shakti scheme",
+      "quote": "she increasingly uses the free travel available under the state's Shakti bus scheme rather than paying an auto fare",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre; serious cases go to Ballari city",
+      "quote": "Her family's routine health needs are met at a primary health centre serving the tanda cluster, with anything more serious requiring a trip into Ballari city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Lambani tanda near Sandur, Ballari district, Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Ballari district",
+        "url": "https://en.wikipedia.org/wiki/Ballari_district",
+        "revid": 1387667568
+      },
+      {
+        "title": "Vijayanagara district",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_district",
+        "revid": 1388167321
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:10:27+00:00",
+  "studyFraming": []
+}

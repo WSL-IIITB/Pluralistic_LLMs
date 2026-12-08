@@ -1,0 +1,255 @@
+{
+  "personaId": "29-555-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "71973a345e",
+      "evidenceItems": 8,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Children lose midday-meal access during migration months; home diet likely ragi, rice, jowar; dietary diversity limited by precarious income and seasonal absence.",
+          "basis": "persona",
+          "quote": "they lose access to their home school's midday meal for part of the year while accompanying or being separated from their parents"
+        },
+        "anganwadi_access_quality": {
+          "value": "In their district, mid-day meal distribution gaps at anganwadis contributed to increased malnutrition among children aged six and below in Karnataka.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2"
+          ],
+          "claims": [
+            "Anganwadi meal disruptions: Mid-day meal distribution gaps at anganwadis contributed to increased malnutrition among children aged six and below in Karnataka"
+          ],
+          "sources": [
+            {
+              "title": "Mid-day meals stopped after lockdown in Karnataka, child malnutrition sees a spike",
+              "outlet": "thenewsminute.com",
+              "url": "https://www.thenewsminute.com/article/mid-day-meals-stopped-after-lockdown-karnataka-child-malnutrition-sees-spike-140043",
+              "date": "2020-12-21"
+            }
+          ]
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "If the household is landless with precarious income and mukadam debt, it would likely fall below the poverty line, though no BPL card is explicitly mentioned.",
+          "basis": "conditional"
+        },
+        "safe_water_and_sanitation": {
+          "value": "During cutting season, no reliable clean water or toilets; camp sanitation concerns documented.",
+          "basis": "persona",
+          "quote": "without reliable access to clean water, toilets or a nearby clinic, a housing pattern the same investigations describe as typical of cane-cutting labour camps across the region"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "Belongs to Kuruba community, classified as Other Backward Classes in Karnataka; not Scheduled Tribe or Scheduled Caste.",
+          "basis": "persona",
+          "quote": "He belongs to the Kuruba community, counted by Karnataka's 2015 socio-economic survey, placed before the state cabinet in April 2025, at roughly 7.5% of the state's population and classified among its Other Backward Classes."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:21:47+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "71973a345e",
+      "evidenceItems": 15,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "yes — son accompanies parents to cane fields during some school holidays and has missed stretches of the school year",
+          "basis": "persona",
+          "quote": "His son, now approaching Class 9, already accompanies his parents to the cane fields during some school holidays and has missed stretches of the school year in the past when the family could not arrange for him to stay with his grandmother."
+        },
+        "household_below_poverty": {
+          "value": "yes — landless, dependent on mukadam's advance and daily wages, with mounting seasonal debt and no formal safety net",
+          "basis": "persona",
+          "quote": "His household income is precarious, tied each season to the negotiated cane price and to the mukadam's advance."
+        },
+        "girl_at_marriage_risk": {
+          "value": "yes — younger daughter exists; persona states early marriage is a live concern and poverty pressure makes it a household risk",
+          "basis": "persona",
+          "quote": "Marriage timing is a live concern. Belagavi district recorded 78 child-marriage cases in 2024-25, the second-highest count among Karnataka's districts that year out of 700 statewide, with officials citing poverty and distress pressures."
+        },
+        "household_migrates_seasonally": {
+          "value": "yes — both parents migrate October to April each year for cane cutting, leaving children with grandmother or taking them along",
+          "basis": "persona",
+          "quote": "Each October, once the monsoon crop is in, he takes a cash advance from a mukadam, a labour contractor who recruits and transports koyta pairs from villages in Chikkodi, Raibag and Athani taluks to sugar factories."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, the 2024-25 SSLC pass rate was 62.16% (19,583 of 31,503), ranking 25th in Karnataka, suggesting systemic school-quality gaps.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E11",
+            "E12"
+          ],
+          "claims": [
+            "Belagavi SSLC pass rate, 2024-25: 62.16% (19,583 of 31,503 passed)",
+            "Belagavi SSLC state rank, 2024-25: 25th, up from 29th in 2023-24 (pass rate then 64.93%)"
+          ],
+          "sources": [
+            {
+              "title": "SSLC: Belagavi secures 25th rank but pass percentage falls",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fsslc-belagavi-secures-25th-rank-but-pass-percentage-falls-3522516",
+              "date": "2025"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "yes — both parents absent for roughly six months each year during cutting season; children raised by grandmother during migration",
+          "basis": "persona",
+          "quote": "Because both parents leave for roughly six months a year, his son and daughter are effectively raised half the year by their grandmother, a pattern common among cane-migrant households in Belagavi and Bagalkot districts."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no — belongs to Kuruba OBC community in Chikkodi taluk; not identified as Scheduled Tribe or forest hamlet resident",
+          "basis": "persona",
+          "quote": "He belongs to the Kuruba community, counted by Karnataka's 2015 socio-economic survey, placed before the state cabinet in April 2025, at roughly 7.5% of the state's population and classified among its Other Backward Classes."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — both parents explicitly prioritise keeping both children in school past Class 8 as their central household goal",
+          "basis": "persona",
+          "quote": "He and his wife see keeping both children in school past Class 8 as their household's central, and most uncertain, goal for the next few years."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no — daughter attends local Kannada-medium government school; Kannada is inferred as the household's home language",
+          "basis": "persona",
+          "quote": "she attends the local Kannada-medium government school in the village and does not travel during the cutting season."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If poverty and community pressure combined to favour early marriage, norms restricting girls' continued schooling after puberty would likely apply in this household's social environment.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:21:53+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "71973a345e",
+      "evidenceItems": 11,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "farm-wage",
+          "basis": "persona",
+          "quote": "he takes a cash advance from a mukadam, a labour contractor who recruits and transports koyta pairs from villages in Chikkodi, Raibag and Athani taluks to sugar factories"
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "works his own small leased plot of jowar or cotton on Belagavi's black-soil tracts"
+        },
+        "has_migrant_member": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "highest_education_level": {
+          "value": "primary",
+          "basis": "persona",
+          "quote": "Own schooling: Up to Class 7"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, large industry is absent; the base is MSMEs in foundry and auto spare parts, with no major industrial estate noted near Chikkodi taluk.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3"
+          ],
+          "claims": [
+            "Few large industrial units: Lack of land and infrastructure limited entry of large industry; the base is MSMEs in foundry and auto spare parts."
+          ],
+          "sources": [
+            {
+              "title": "Belagavi Attracts ₹28,000 Crore Investment: 10 Companies Sign MoUs At Invest Karnataka 2025",
+              "outlet": "allaboutbelgaum.com",
+              "url": "https://allaboutbelgaum.com/news/belagavi-attracts-%e2%82%b928000-crore-investment-10-companies-sign-mous-at-invest-karnataka-2025",
+              "date": "2025-05-17"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "His deepest worry is the cycle of debt built into cane-cutting migration: the mukadam's advance that carries the family through the lean months also binds them to a particular contractor"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "a stalled crushing season directly affects how much cutting work is available to his koyta pair"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "His wife and daughter are direct beneficiaries of the state's Shakti scheme, which has given women free travel on state-run buses since June 2023"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He holds a ration card and a job card for the Mahatma Gandhi National Rural Employment Guarantee Scheme, which he and his wife use for wage work in the village during the off-season monsoon lull"
+        },
+        "land_holding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — sugarcane cutting (koyta paired-unit technique, tonnage-based cutting and loading for sugar mills)",
+          "basis": "persona",
+          "quote": "He is a cane-cutting farm laborer in his early forties, working with his wife as a paired unit locally called a koyta, the two-person team on which the Maharashtra-north Karnataka sugar economy is built."
+        },
+        "non_farm_income": {
+          "value": "MGNREGA daily wages during off-season monsoon lull; wife and daughter receive free bus travel under Shakti scheme (in-kind).",
+          "basis": "persona",
+          "quote": "He holds a ration card and a job card for the Mahatma Gandhi National Rural Employment Guarantee Scheme, which he and his wife use for wage work in the village during the off-season monsoon lull"
+        }
+      },
+      "dropped": [
+        {
+          "key": "has_migrant_member",
+          "value": "yes-distress",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "investigations into the cane-cutting labour system describe the advance-and-recruit arrangement as a form of debt bondage: workers cannot leave a contractor mid-season without repaying the advance",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T07:22:06+00:00"
+    }
+  }
+}

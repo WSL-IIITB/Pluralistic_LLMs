@@ -1,0 +1,101 @@
+{
+  "personaId": "29-572-male",
+  "version": "c14f7b50bc",
+  "attributes": {
+    "age": {
+      "value": "Mid-career adult (exact age not stated)",
+      "quote": "a mid-career Vokkaliga vegetable commission agent working the wholesale supply chain between Anekal taluk's peri-urban farming belt",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "a composite portrait of the men who straddle the shrinking agricultural periphery of Bengaluru Urban district",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Anekal town, Anekal taluk, Bengaluru Urban district",
+      "quote": "Sridhar lives in a concrete house on the edge of Anekal town",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Sridhar identifies firmly as Vokkaliga",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (observes Vokkaliga ritual calendar)",
+      "quote": "the household observes the customary ritual calendar — Ugadi, the gowri-ganesha festivals, and an annual visit to a Vokkaliga-associated temple",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "often in a mix of Kannada and broken Telugu with migrant porters",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, two children, widowed mother",
+      "quote": "Sridhar lives in a concrete house on the edge of Anekal town with his wife Savitha, their two children, and his widowed mother",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 15, son aged 11",
+      "quote": "The older child, a daughter of fifteen, is in secondary school, and the younger, a son of eleven, is in a private Kannada-medium school",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Small ancestral patch leased to a vegetable farmer",
+      "quote": "The family owns a small ancestral patch of land nearby that they currently lease to a vegetable farmer rather than cultivating themselves",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed PUC at government college, Anekal",
+      "quote": "Sridhar completed his PUC from a government college in Anekal and did not pursue a degree",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Concrete house",
+      "quote": "Sridhar lives in a concrete house on the edge of Anekal town",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Travels by truck/tempo to aggregation point; phone-based coordination",
+      "quote": "Sridhar wakes before four in the morning to reach the vegetable aggregation point near Anekal town",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Private clinic in Anekal; avoids government PHC",
+      "quote": "occasional visits to a private clinic in Anekal rather than the government PHC, which he finds crowded and slow",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "occupation",
+      "value": "Vegetable commission agent",
+      "quote": "As a commission agent he brokers between these farmers and buyers from Bengaluru's wholesale markets and supermarket-chain procurement teams"
+    },
+    {
+      "key": "income",
+      "value": "Irregular commission-based earnings",
+      "quote": "Income is irregular: a good week in the bean season can be generous; a sudden oversupply of tomatoes or a blocked road crushes margins"
+    }
+  ],
+  "placeCheck": {
+    "place": "Anekal taluk, Bengaluru Urban",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bengaluru Urban district",
+        "url": "https://en.wikipedia.org/wiki/Bengaluru_Urban_district",
+        "revid": 1387982862
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:09+00:00",
+  "studyFraming": []
+}

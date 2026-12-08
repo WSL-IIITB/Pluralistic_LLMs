@@ -1,0 +1,251 @@
+{
+  "personaId": "29-580-female",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "d04322359c",
+      "evidenceItems": 10,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "Married early, before 18, as she herself states happened to her",
+          "basis": "persona",
+          "quote": "she wants her to stay in school and not be married early, as happened to Renuka herself"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "In their district, 1.39 lakh children receive anganwadi food yet widespread malnutrition persists; anaemia and vitamin deficiencies identified among thousands",
+          "basis": "district-evidence",
+          "evidence": [
+            "E5",
+            "E8"
+          ],
+          "claims": [
+            "Inadequate nutrition services: Despite 1.39 lakh children receiving anganwadi food, many suffer malnutrition; screening identified anaemia, malnutrition, vitamin deficiencies among thousands",
+            "Anganwadi beneficiaries: 1.39 lakh children"
+          ],
+          "sources": [
+            {
+              "title": "Malnourishment among kids rings alarm bells",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fmalnourishment-among-kids-rings-alarm-2458455",
+              "date": "2011-11-29"
+            },
+            {
+              "title": "Over 8,700 children in Yadgir await treatment despite health screening",
+              "outlet": "ibcworldnews.com",
+              "url": "https://ibcworldnews.com/2026/05/20/over-8700-children-in-yadgir-await-treatment-despite-health-screening/",
+              "date": "2026-05-20"
+            }
+          ]
+        },
+        "antenatal_care": {
+          "value": "Delivered at taluk hospital; 108 ambulance used; no detail on antenatal check-up frequency or provider",
+          "basis": "persona",
+          "quote": "Maternal care for her last delivery was at a taluk hospital; she was glad the 108 ambulance reached her in time."
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "Yes — holds a BPL card, renewed at taluk office last year",
+          "basis": "persona",
+          "quote": "she went last year to renew the family's BPL card and chase a pending Gruha Lakshmi cash transfer"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "Yes — Renuka herself was married early, before age 18",
+          "basis": "persona",
+          "quote": "she wants her to stay in school and not be married early, as happened to Renuka herself"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "7",
+          "basis": "persona",
+          "quote": "Renuka studied only through Class 7 at a government Kannada-medium school in a nearby village"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "Yes — belongs to the Madiga community, a principal Scheduled Caste",
+          "basis": "persona",
+          "quote": "Renuka belongs to the Madiga community, one of the principal Scheduled Caste communities across this region."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:07:48+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "d04322359c",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "industry-salary",
+          "basis": "persona",
+          "quote": "walking to a stone-processing yard on the edge of Gurmitkal that supplies material to one of the cement-cluster operations the district is known for. Her contract wage is paid fortnightly"
+        },
+        "farm_irrigated": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Renuka lives with her husband Irappa, who works as an agricultural labourer on neighbouring farms growing red gram and jowar, and their three children"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Her eldest daughter attends a Kasturba Gandhi Balika Vidyalaya residential school in Gurmitkal taluk"
+        },
+        "distance_to_industrial_zone": {
+          "value": "less than 5 km (stone-processing yard on edge of Gurmitkal, reached on foot)",
+          "basis": "persona",
+          "quote": "walking to a stone-processing yard on the edge of Gurmitkal that supplies material to one of the cement-cluster operations the district is known for"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "Transport to the yard is on foot or, since the Shakti scheme began, by KKRTC bus when the timing aligns, which saves her the auto fare she used to pay"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She receives the monthly Gruha Lakshmi credit when it comes through and considers it one of the few predictable household incomes. Anna Bhagya rice from the PDS covers the family's staple food need."
+        },
+        "land_holding": {
+          "value": "0.5 acres, black-cotton soil (rain-fed, used for red gram and leafy vegetables)",
+          "basis": "persona",
+          "quote": "she returns to the half-acre of black-cotton soil behind the house, where she tends a stand of red gram"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — stone/cement processing (casual contract work at stone-processing unit supplying cement cluster)",
+          "basis": "persona",
+          "quote": "walking to a stone-processing yard on the edge of Gurmitkal that supplies material to one of the cement-cluster operations the district is known for"
+        },
+        "non_farm_income": {
+          "value": "Fortnightly contract wages from stone-processing yard; husband's daily agricultural labour wages from neighbouring farms",
+          "basis": "persona",
+          "quote": "Her contract wage is paid fortnightly and fluctuates with orders"
+        }
+      },
+      "dropped": [
+        {
+          "key": "farm_irrigated",
+          "value": "rain-fed",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E1"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:07:50+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "d04322359c",
+      "evidenceItems": 16,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes; fluctuating fortnightly wages, rented house, BPL card, Gruha Lakshmi and Anna Bhagya dependency indicate chronic poverty.",
+          "basis": "persona",
+          "quote": "Income from both streams combined rarely feels stable."
+        },
+        "girl_at_marriage_risk": {
+          "value": "yes; Renuka explicitly fears early marriage for her 14-year-old daughter, as happened to Renuka herself.",
+          "basis": "persona",
+          "quote": "she wants her to stay in school and not be married early, as happened to Renuka herself."
+        },
+        "household_migrates_seasonally": {
+          "value": "no; Renuka works locally at the stone-processing yard and on her own plot; husband labours on nearby farms.",
+          "basis": "persona",
+          "quote": "walking to a stone-processing yard on the edge of Gurmitkal that supplies material to one of the cement-cluster operations the district is known for."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, teacher shortages are documented as most severe in Kalyana Karnataka including Yadgir, with absent teachers going unpenalised.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E7"
+          ],
+          "claims": [
+            "Teacher vacancies: An RTE activist says teacher shortages are most severe in Kalyana Karnataka districts including Yadgir; a teacher also describes absent teachers going unpenalised across the region."
+          ],
+          "sources": [
+            {
+              "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+              "outlet": "The South First",
+              "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+              "date": "2025-05-10"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no; both parents present — Renuka and husband Irappa live together with children and mother-in-law.",
+          "basis": "persona",
+          "quote": "Renuka lives with her husband Irappa, who works as an agricultural labourer on neighbouring farms growing red gram and jowar."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no; Renuka is Madiga (Scheduled Caste), not Scheduled Tribe, living near Gurmitkal town.",
+          "basis": "persona",
+          "quote": "Renuka belongs to the Madiga community, one of the principal Scheduled Caste communities across this region."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes; Renuka is literate (Class 7), tracks school expenses carefully, and actively wants her daughter to pass SSLC.",
+          "basis": "persona",
+          "quote": "She hopes her daughter will pass the SSLC and qualify for a government ITI or nursing course."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no; household speaks Kannada primarily, with Telugu words woven in naturally near the Telangana border.",
+          "basis": "persona",
+          "quote": "she speaks Kannada at home, with Telugu words woven in naturally near the Telangana border, and sees that mixture as normal, not a deficiency."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If community or neighbourhood pressure around early marriage extends to restricting girls' schooling mobility, it would apply to Renuka's 14-year-old daughter.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:07:51+00:00"
+    }
+  }
+}

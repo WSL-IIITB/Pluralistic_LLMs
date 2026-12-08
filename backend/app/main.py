@@ -110,6 +110,15 @@ def district_mocha() -> dict:
         return json.load(fh)
 
 
+@app.get("/api/persona-eval")
+def persona_eval_summary() -> dict:
+    """The persona-place evaluation (scripts/eval_persona_region_match.py): headline metrics for the baseline and
+    current runs, and the earlier TF-IDF evaluation's figures for comparison."""
+    from . import persona_eval
+
+    return persona_eval.summary()
+
+
 @app.get("/api/district-income/research")
 def district_income_research() -> dict:
     """Every district's income media research (data/district_research_income/, gathered by research agents and

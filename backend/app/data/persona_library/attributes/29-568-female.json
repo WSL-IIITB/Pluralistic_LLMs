@@ -1,0 +1,85 @@
+{
+  "personaId": "29-568-female",
+  "version": "1987aa11b5",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "Nandita is a composite portrait of a Havyaka Brahmin woman in her late thirties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Nandita is a composite portrait of a Havyaka Brahmin woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Tirthahalli taluk",
+      "quote": "farms a modest arecanut and pepper holding on the forested slopes of Tirthahalli taluk",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder arecanut and pepper farmer",
+      "quote": "she and her husband Suresh tend several hundred areca palms and a scatter of pepper vines trained up the trunks",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Havyaka Brahmin",
+      "quote": "Nandita belongs to the Havyaka Brahmin community, which has historically been the backbone of arecanut cultivation across the Malnad wet zone",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (Shaiva)",
+      "quote": "the village Shiva temple and more formally at community sammelanas held in the taluk town",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, two children, widowed mother-in-law",
+      "quote": "The household includes Nandita, her husband Suresh, their two children, and Suresh's widowed mother, who is in her mid-sixties",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter 14, son 10",
+      "quote": "Nandita's elder child, a daughter of fourteen, attends the government high school in the taluk town; the younger, a son of ten",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly two-acre arecanut garden",
+      "quote": "Nandita rises before six to begin the day on the family's roughly two-acre arecanut garden near the Seetha river tributary",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Irregular; tied to areca market prices",
+      "quote": "Income is irregular and tightly tied to the areca market in Shimoga city, where middlemen set prices that fluctuate from month to month",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed SSLC (Class 10)",
+      "quote": "Nandita completed her SSLC at a government high school in Tirthahalli town and went no further, as her family needed her back on the farm after Class 10",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Taluk PHC, private clinic in town, Shimoga city for serious cases",
+      "quote": "Suresh's mother manages a blood-pressure condition and periodically needs to reach the taluk PHC or a private clinic in town. For anything serious, the family travels to Shimoga city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Tirthahalli taluk, Shivamogga district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Shimoga district",
+        "url": "https://en.wikipedia.org/wiki/Shimoga_district",
+        "revid": 1390060878
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:52+00:00",
+  "studyFraming": []
+}

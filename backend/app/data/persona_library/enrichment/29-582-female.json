@@ -1,0 +1,297 @@
+{
+  "personaId": "29-582-female",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1f97f67c81",
+      "evidenceItems": 9,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "Married at approximately 17 (married about 17 years ago, now aged 34)",
+          "basis": "persona",
+          "quote": "She is 34, married for about seventeen years, with a son of fifteen studying in a government high school and a daughter of fourteen"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "In their district, 1,593 anganwadis exist but most lack own buildings, operating in temples or dilapidated structures, limiting service delivery.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2"
+          ],
+          "claims": [
+            "Anganwadi infrastructure gaps: 1593 anganwadis exist but most lack own buildings; some operate in temples or dilapidated structures, limiting service delivery"
+          ],
+          "sources": [
+            {
+              "title": "Children deprived of facilities in anganawadi",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fchildren-deprived-facilities-anganawadi-2310796",
+              "date": "2012-02-03"
+            }
+          ]
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "If she married at approximately 17, she was married before age 18, suggesting child marriage.",
+          "basis": "conditional"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "6",
+          "basis": "persona",
+          "quote": "she studied only to about Class 6 before being needed at home to help her mother with younger siblings and domestic work"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:20:25+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1f97f67c81",
+      "evidenceItems": 10,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She has occasionally taken her daughter along to help with mulberry-leaf cutting and silkworm feeding during particularly labour-intensive rearing cycles, especially when her husband is away"
+        },
+        "household_below_poverty": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Her household is landless or near-landless, renting a small mulberry patch rather than owning cultivable land, a pattern common among agricultural-labour families in this belt."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Her husband combines farm labour with seasonal migration: during the agricultural off-season he travels to brick kilns or construction sites, sometimes locally and sometimes further away"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, rural schools in Shidlaghatta taluk show teacher transfers leaving gaps and one teacher covering multiple subjects; 98.7% of schools have functional girls' toilets.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E5",
+            "E10"
+          ],
+          "claims": [
+            "Teacher shortage and tiny rural enrolments: A report on rural schools in Shidlaghatta taluk describes a primary school with only 11 children, teacher transfers leaving gaps, and high schools where one teacher handles several subjects.",
+            "Schools with functional girls' toilet (undated): 98.7 percent"
+          ],
+          "sources": [
+            {
+              "title": "pathetic state government",
+              "outlet": "Deccan Herald",
+              "url": "https://deccanherald.com/pathetic-state-government-689374.html",
+              "date": ""
+            },
+            {
+              "title": "KGBV in Chikballapur, Karnataka (district profile)",
+              "outlet": "YouthPower India",
+              "url": "https://youthpower.in/institution/karnataka/chikballapur/kgbv",
+              "date": ""
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Her husband's seasonal absence for brick-kiln or construction work means she runs the household largely alone for weeks or months at a time"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "She lives in a Telugu-Kannada bilingual community typical of Chintamani taluk, which borders Andhra Pradesh"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — she values schooling and actively seeks KGBV seats, though she reached only Class 6 and husband completed middle school",
+          "basis": "persona",
+          "quote": "She wants her daughter to finish secondary school, but describes the decision as genuinely undecided, dependent on whether a KGBV or similar hostel seat becomes available"
+        },
+        "non_kannada_speaking_household": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She and her husband are part of Chintamani taluk's Telugu-Kannada bilingual population; the taluk borders Andhra Pradesh and both Telugu and Kannada are spoken locally"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [
+        {
+          "key": "girl_at_marriage_risk",
+          "value": "yes — 14-year-old daughter whose secondary continuation is undecided; border-taluk context includes documented early marriage pressure",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E1",
+            "E2"
+          ]
+        },
+        {
+          "key": "community_norm_restricts_girls_mobility",
+          "value": "In their district, border-village parents documented as marrying girls young citing family burden; daily commute safety cited as reason daughter may not continue to Class 9.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['9']",
+          "quote": "",
+          "evidence": [
+            "E1",
+            "E2"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T07:20:30+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1f97f67c81",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_irrigated": {
+          "value": "no-farm-land",
+          "basis": "persona",
+          "quote": "Her household is landless or near-landless, renting a small mulberry patch rather than owning cultivable land"
+        },
+        "has_migrant_member": {
+          "value": "yes-distress",
+          "basis": "persona",
+          "quote": "her husband combines farm labour with seasonal migration: during the agricultural off-season he travels to brick kilns or construction sites"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Their son is currently in a government high school in Chintamani town, commuting daily"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, only 4 large-scale industries are recorded, suggesting no nearby operational industrial zone for most residents.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E5",
+            "E11"
+          ],
+          "claims": [
+            "Weak industrial development, few jobs: In 2017 residents said industrial development was not up to the mark and women lacked jobs; Invest Karnataka lists only four large industries in the district.",
+            "Large-scale industries in district, 2025 profile: 4"
+          ],
+          "sources": [
+            {
+              "title": "10 yrs on, CB Pur yet to fully reap benefits of development",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/content/629457/10-yrs-cb-pur-yet.html",
+              "date": "2017-08-23"
+            },
+            {
+              "title": "Chikkaballapur",
+              "outlet": "investkarnataka.co.in",
+              "url": "https://www.investkarnataka.co.in/locations/chikkaballapur/",
+              "date": "2025-01-28"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-price-crash",
+          "basis": "persona",
+          "quote": "a poor rearing cycle, disease among the silkworms, or a market dip can wipe out weeks of unpaid labour investment"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "She uses free bus travel occasionally to reach a bank branch, the taluk office, or a larger cocoon market in a neighbouring town"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She is a direct beneficiary of the state's Shakti scheme, which since June 2023 has given women free travel on government buses"
+        },
+        "land_holding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — sericulture (silkworm rearing, mulberry leaf management, cocoon harvesting)",
+          "basis": "persona",
+          "quote": "she cuts and carries mulberry leaves to feed the silkworms several times a day during the roughly month-long rearing cycle, cleans the rearing trays"
+        },
+        "non_farm_income": {
+          "value": "Husband's seasonal migration earnings from brick kilns and construction sites sent or brought home intermittently",
+          "basis": "persona",
+          "quote": "he travels to brick kilns or construction sites, sometimes locally and sometimes further away"
+        }
+      },
+      "dropped": [
+        {
+          "key": "primary_livelihood_source",
+          "value": "farm-wage",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "she takes daily wage work in the fields of larger landholders growing tomato, grape or vegetables nearer Chintamani town",
+          "evidence": []
+        },
+        {
+          "key": "land_holding",
+          "value": "Landless; rents a quarter-acre mulberry patch",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "renting a small quarter-acre of mulberry and rearing silkworms at home",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T07:20:33+00:00"
+    }
+  }
+}

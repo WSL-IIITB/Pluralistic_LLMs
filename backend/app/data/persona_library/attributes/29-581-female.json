@@ -1,0 +1,106 @@
+{
+  "personaId": "29-581-female",
+  "version": "0bbb9e667b",
+  "attributes": {
+    "gender": {
+      "value": "Woman",
+      "quote": "Shobha is a composite portrait of a Vokkaliga woman in the Totapuri mango belt of Srinivasapura taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Srinivasapura taluk, Kolar district",
+      "quote": "Srinivasapura taluk, Kolar district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Orchard labourer, pickle processor, casual agricultural worker",
+      "quote": "she coordinates with daily-wage pickers, grades fruit by size and bruise, and loads crates for the commission agents",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Shobha belongs to the Vokkaliga community, the dominant landholding group in this part of Kolar",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "she lights a lamp at the small Ganesha niche in the kitchen each morning",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Shobha studied until class nine at a Kannada-medium government school in a nearby village",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband Ravi, mother-in-law Chikkamma, two children",
+      "quote": "Shobha lives with her husband Ravi, who manages the lease negotiations and tractor hiring, her mother-in-law Chikkamma, and their two children",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter aged 14, son aged 10",
+      "quote": "a fourteen-year-old daughter Nandini and a ten-year-old son Chetan",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Two-acre leased Totapuri mango orchard",
+      "quote": "the two-acre Totapuri mango orchard her husband leases from a larger landowner near the Srinivasapura market road",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Sharply seasonal; no fixed figure stated",
+      "quote": "a reasonable harvest month can cover school fees and a borewell repair, while a poor flowering year or a sudden price crash at the agent level wipes out months of expectation",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied until class nine, Kannada-medium government school",
+      "quote": "Shobha studied until class nine at a Kannada-medium government school in a nearby village",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Government tap-connection (Jal Jeevan Mission); borewell as backup",
+      "quote": "The household drinks water from a government tap-connection installed under the Jal Jeevan Mission",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walks to orchard; daughter uses state bus",
+      "quote": "Shobha rises before five and walks the red-laterite path to the two-acre Totapuri mango orchard",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre 4 km away; Kolar government hospital; R. L. Jalappa Hospital",
+      "quote": "The nearest primary health centre is about four kilometres away and Shobha uses it for Chetan's vaccinations and for fevers, but for anything serious the family goes to the government hospital in Kolar town",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "age",
+      "value": "Age not stated",
+      "quote": ""
+    },
+    {
+      "key": "housing",
+      "value": "Home with kitchen garden; type not specified",
+      "quote": ""
+    }
+  ],
+  "placeCheck": {
+    "place": "Srinivasapura taluk, Kolar district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Kolar district",
+        "url": "https://en.wikipedia.org/wiki/Kolar_district",
+        "revid": 1386821220
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:58+00:00",
+  "studyFraming": []
+}

@@ -3,233 +3,376 @@
   "districtName": "Dakshina Kannada",
   "regionId": "karavali",
   "gender": "male",
-  "name": "Raghu",
-  "place": "Puttur, Dakshina Kannada",
-  "definition": "Raghu is a composite portrait of a private bus driver navigating the Puttur-Mangaluru route in Dakshina Kannada district, balancing household expenses against the pressures of an intensely competitive stage-carriage market. He embodies the economic realities of a working family in the coastal belt where literacy is high but schooling expenses, occupational uncertainty and Gulf-migration patterns reshape children's educational trajectories.",
+  "name": "Suresh",
+  "place": "Puttur taluk, Dakshina Kannada",
+  "definition": "Suresh is a composite portrait of a middle-aged Billava man from Puttur taluk who oversees a cashew processing shed and manages a small arecanut holding on the family land. He is a composite portrait of the coastal-hinterland transition zone where the lateritic foothills meet the lower Western Ghats, where cashew and arecanut smallholdings, wage employment in agro-processing units, Bhuta Kola observance and Tulu-language daily life all coexist.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Raghu drives a private stage-carriage bus on the Puttur-Mangaluru route six days a week, beginning his shift at four-thirty in the morning and finishing after eight in the evening. He earns around sixteen thousand rupees monthly as salary plus a small share of the daily collection, which fluctuates with passenger numbers and petrol prices. The Shakti free-bus scheme for women has cut his operator's revenue sharply since it began, forcing management to run fewer trips and demand faster turnarounds. Raghu eats breakfast at a roadside hotel in Kabaka, packs lunch from home and takes his evening meal at a friend's tea-shop near the Pumpwell junction in Mangaluru. His knees ache from the clutch, his eyes burn from the glare off the NH-66 tarmac and he has developed chronic acid reflux, treated with over-the-counter antacids he buys at the petrol-bunk pharmacy. He holds a commercial driving licence renewed every three years and has worked this route for seventeen years, first as a conductor, then passing his heavy-vehicle test in 2012. Debt from a failed arecanut-plantation venture a decade ago still constrains the household budget."
+      "profile": "Suresh leaves his tiled house among arecanut and cashew trees around six each morning and reaches the processing unit on the outskirts of Puttur town by seven. The unit buys raw cashew from farmers across the taluk and from commission agents, roasts and shells the nuts, and grades the kernels for export through the Mangaluru cashew trade network. As floor supervisor Suresh coordinates a team of around twenty workers, most of them women on seasonal piece-rate contracts, checking moisture, grading quality, and managing despatch records. His monthly salary is modest, supplemented by what the family's one-acre arecanut garden brings in after selling to CAMPCO's local collection point. Koleroga or mahali fruit rot has damaged a portion of their garden in wet years, and the cost of fungicide and hired pruning labour eats into the margin. During the off-season, when cashew arrivals slow, Suresh picks up supervisory work at a paddy-storage shed run by a Puttur trader, keeping income steady through the year. Economic pressure is constant but not acute; he describes his household as surviving without comfort to spare."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Raghu lives with his wife Sharada, their two sons aged nineteen and fifteen, and his widowed mother in a modest tiled house on the edge of Puttur town, within walking distance of the bus stand. Sharada works part-time as an assistant in a private Kannada-medium primary school, earning about four thousand rupees monthly, which covers groceries and the younger son's tuition fees. Their elder son Kiran completed his second-year pre-university at a government college in Puttur but left in mid-year to take up work at a Gulf-recruitment agency in Mangaluru, preparing documents and translating for Beary-speaking applicants; the family hopes he will eventually secure his own Gulf posting through the contacts he is building. The younger boy Tejas studies in Class 10 at a Kannada-medium government high school and is a good student, regularly scoring above seventy percent, but the family worries about affording private pre-university tuition if he passes his SSLC this year. Raghu's mother, now seventy-one, manages the household kitchen and receives a small widow's pension. Sharada's earnings, though modest, give her a say in decisions about the boys' futures, and she insists Tejas should finish his studies before thinking of work."
+      "profile": "Suresh lives with his wife Shanthi, their two children, and his widowed mother in a mid-sized laterite-walled house set among their arecanut garden. Shanthi manages the household, tends a small kitchen garden of vegetables and banana, and joins the cashew harvest on the family plot in season. Suresh's elder child is a daughter of seventeen now in Pre-University College in Puttur town; the younger is a son of thirteen in a government high school nearby. Suresh's mother, now in her late sixties, keeps a small lamp burning at the family's naga katte, the serpent shrine in the garden corner, as is customary in Billava households in this part of Dakshina Kannada. Major household decisions — schooling costs, repairs, land matters — are discussed jointly, though Suresh handles all dealings outside the home. Two of his cousins work in Gulf countries and send remittances to their own households; Suresh has stayed back, partly because his mother needed care after his father died, partly because he felt he lacked the right contacts to arrange a Gulf visa."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Raghu himself studied only up to Class 7 in a village school near Sullia taluk before his father's ill-health forced him to begin working as a conductor at seventeen. Sharada completed her SSLC and worked in a garment unit before marriage, and her schooling opened the door to her current school job. Kiran attended the same government high school where Tejas now studies, scoring sixty-eight percent in his SSLC and gaining admission to the commerce stream at the government pre-university college; the family paid nothing for his high-school years apart from textbooks and uniform, but college brought expenses for bus fare, notebooks and private coaching in accountancy, totalling roughly three thousand rupees a term. When Kiran left college mid-way, Raghu was disappointed but accepted it as practical: the recruitment-agency job pays eight thousand rupees monthly now and promises a Gulf opening within two years, and the household cannot afford to keep an earning-age son dependent. Tejas wants to study science and become a lab technician, but private pre-university colleges charge fifteen to twenty thousand rupees yearly and government seats are fiercely competitive; the family has not yet decided whether they can afford the full two years or whether Tejas too will need to find work after his SSLC."
+      "profile": "Suresh studied up to Pre-University level in Puttur before joining the cashew trade as a loader in his early twenties; he regrets not completing a degree but does not dwell on it. For his daughter Ankitha he and Shanthi have made a conscious effort: she attends a private English-medium PU college in Puttur town, travelling by the state bus service each day. The annual fees and additional coaching costs stretch the household budget noticeably, and Suresh sometimes borrows short-term from a Billava community credit society to cover term payments. He wants her to clear the PU examination and try for a nursing or commerce degree in Mangaluru, ideally at one of the established colleges there. His son attends the government high school closer to home, where the medium is Kannada; Suresh is satisfied with the teachers there but worries the boy will need private tuition before the SSLC examination. The family's hope is that at least one child secures salaried employment outside the cashew trade."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Raghu's chronic reflux and knee pain, left untreated apart from painkillers, limit his ability to work past fifty, a worry he does not voice openly. He attends the government community health centre in Puttur for minor ailments but travelled to a private clinic in Mangaluru last year when severe abdominal pain frightened the family; the consultation, ultrasound and medicines cost nearly four thousand rupees, wiped out by a loan from his bus-owner. Sharada developed anaemia two years ago and takes iron tablets supplied free at her school's health camp, organised under a district nutrition programme. Raghu's mother has mild diabetes, managed with subsidised Metformin from the Jan Aushadhi pharmacy and careful diet; a cataract is forming in her right eye but surgery will wait until the household can afford the five thousand rupees the government hospital in Mangaluru will charge for lens and post-operative care under Ayushman Bharat. The family is enrolled under the Ayushman Bharat-Arogya Karnataka scheme, which would cover hospitalisation, but Raghu fears losing workdays more than the cost itself. Tejas had dengue during the monsoon two years ago, treated at home with paracetamol and oral rehydration, and recovered without hospital admission. No one in the household drinks heavily, but Raghu smokes four or five beedis daily, a habit Sharada criticises quietly."
+      "profile": "The nearest government primary health centre is a few kilometres from the house, adequate for fevers, minor injuries and regular check-ups. For anything more serious the family travels to Puttur town's government hospital or, if the case demands specialist attention, to Mangaluru, where Father Muller's or the government Wenlock Hospital are the main referral destinations. Suresh is covered under the Ayushman Bharat–Arogya Karnataka scheme, which he has used once to cover a minor surgery his mother required, though arranging transport to Mangaluru and staying there for several days was itself a financial strain. He is aware of the Endosulfan tragedy in parts of Dakshina Kannada and recalls older residents in nearby cashew-plantation areas speaking about disability cases; his own family was not in the most affected zones. Seasonal respiratory problems from cashew-shell dust are a persistent occupational concern for workers in the processing unit, and Suresh has pushed informally for better ventilation, with limited result. Shanthi has mild hypertension managed with medicine from the PHC."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "The family belongs to the Billava community, historically associated with toddy-tapping but now widely present in transport, small trade and labour across Dakshina Kannada. Raghu's household does not tap toddy, and he describes himself simply as a driver, but he remains proud of the community's Koti-Chennaya epic and its message of defiance against injustice. The family observes Deepavali, Ugadi and Dasara, and Sharada participates in a neighbourhood women's group organised by SKDRDP, Dharmasthala's self-help-group wing, saving fifty rupees weekly toward emergency expenses. They visit the Kudupu Sri Anantha Padmanabha Temple on important occasions and attended a Bhuta Kola performance at a relative's compound near Uppinangady two years ago, an all-night event Raghu remembers vividly for the possessed dancer's leaps and the beat of the drums. Raghu's late father had taken him as a child to the Kukke Subrahmanya Temple, a memory he holds dear. The family speaks Tulu at home, Kannada in school and work, and a little Beary-influenced Dakshina Kannada Kannada when dealing with Muslim traders in Mangaluru. Caste does not dominate daily conversation, but Raghu is aware that Bunts and Brahmins still hold most land and that his own family's economic mobility depends on wages, not property."
+      "profile": "Suresh belongs to the Billava community, the most numerous among Tulu communities in Dakshina Kannada, with historical roots in toddy-tapping and long organised as a politically active caste. He speaks Tulu at home and in the community, switches to Kannada at the processing unit, and manages enough Beary bashe phrases to deal with Muslim traders and suppliers. The family's most important ritual observance is the Bhuta Kola held every few years at the village daiva shrine, invoking the spirit Panjurli, which Suresh treats not as spectacle but as a living obligation connecting the household to the land and community. He follows Yakshagana performances when a local mela comes to Puttur and remembers his father taking him to the Kateel temple as a child. Kambala races at nearby sites draw him every season; he considers them an expression of Tulu identity, not merely entertainment. The family's social ties run through the Billava samaj and a neighbourhood residents' group that meets informally to discuss common concerns."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "He has little direct contact with the gram panchayat, as his house lies on the town's edge under the Town Municipal Council's jurisdiction, but Sharada's school receives government mid-day-meal supplies and textbooks, which she says arrive mostly on time. Raghu applied for a Below Poverty Line card three years ago but was refused; the family now holds a yellow ration card and buys subsidised rice and kerosene monthly. He has never used MGNREGA, as his driving work precludes the hundred-day rural-labour guarantee. The household electricity bill under the Gruha Jyoti scheme is now zero up to two hundred units, a significant saving. Raghu deeply resents the new toll plaza on the Mangaluru highway, which forces his operator to pay daily and cuts further into revenue. He believes local MLAs care only about Mangaluru city and ignore Puttur's crumbling bus-stand and potholed approach roads. When the KSRTC raised its fares two years ago, he joined a one-day private-operators' strike, the only political action he has taken beyond voting."
+      "profile": "Suresh's main dealings with government concern CAMPCO, the Ayushman Bharat scheme, and the panchayat. He sells arecanut through CAMPCO's Puttur-area collection and considers the cooperative a reliable if imperfect institution; he worries about Yellow Leaf Disease spreading, wants the horticulture department to make disease-resistant planting material available more easily, and has attended one farmers' meeting at the taluk office on the subject without feeling the response was adequate. He is aware of the Yettinahole project and the concern among farmers and residents about the Netravathi river's flow, a topic that comes up in the Billava samaj meetings and in the Udayavani newspaper he reads most mornings. His wife is a member of a women's self-help group linked to SKDRDP, through which the family accessed a small loan for house repairs. He uses the state bus for travel to Mangaluru and appreciates the Shakti scheme benefiting his daughter's daily commute, though he notes that buses on some routes near the ghats are irregular. He has approached the gram panchayat once to get a road near the house repaired after monsoon damage."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Raghu is proud that his district ranks first in Karnataka for literacy and that both his sons can read and write fluently, something his own father could not do. He worries most about his livelihood: will private buses survive against free government transport, and what work will he find when his knees give out? He resents the Shakti scheme not because he opposes helping women but because it was introduced without compensating private operators, and he sees it as a political gimmick rather than genuine care. He blames the central government's fuel taxes for petrol crossing one hundred rupees per litre and the state government for failing to defend small transport workers. Raghu wants Tejas to study further and escape manual work, but he is resigned to the possibility that financial reality will cut that dream short, just as it did for Kiran. He admires Gulf-returned families who build concrete houses and start businesses, and he sees Kiran's recruitment-agency job as the family's one plausible path toward that prosperity. He fears illness and accident more than unemployment, knowing a single hospital stay could erase years of savings. He is uncomfortable with the communal rhetoric he hears from some passengers and colleagues but keeps his opinions to himself, believing politics and religion are best left unspoken on a bus. He is proud of Dakshina Kannada's Yakshagana and Bhuta Kola traditions and dislikes being told by outsiders that his region is defined only by moral policing and tension."
+      "profile": "Suresh is quietly proud of Dakshina Kannada's reputation for literacy and the density of schools and colleges relative to other parts of Karnataka, but he is not complacent: he sees the gap between families whose children attend the well-resourced private English-medium schools and those in the government stream, and knows his son sits in the latter. His biggest economic worry is the arecanut garden — if Koleroga worsens or CAMPCO prices fall, the supplementary income the garden provides would disappear, and the household would struggle to maintain his daughter's college fees. He is wary of the direction some of the cousins take, spending Gulf remittances on weddings and houses rather than land or education. He watches with discomfort the communal tensions that flare periodically in the district, reflected in Udayavani and local Tulu-language channels, and thinks they harm the district's business and social fabric more than outsiders understand. What he wants most, stated plainly, is for his daughter to get a stable job in Mangaluru and for his son to do the same, so neither needs to depend on the cashew trade's uncertain wages or a plot of land increasingly threatened by disease."
     }
   ],
   "card": {
-    "name": "Raghu",
-    "ageLabel": "mid-40s",
-    "emoji": "🚌",
-    "role": "Private bus driver",
-    "place": "Puttur, Dakshina Kannada",
-    "community": "Billava",
-    "tagline": "Drives the Puttur-Mangaluru route daily, balancing household needs against a shrinking transport market.",
+    "name": "Suresh",
+    "ageLabel": "Middle-aged",
+    "emoji": "👨‍🌾",
+    "role": "Cashew shed floor supervisor",
+    "place": "Puttur taluk, Dakshina Kannada",
+    "community": "Billava community, Tulu-speaking coastal hinterland",
+    "tagline": "He keeps the shed running and the garden standing, one season at a time.",
     "household": [
       {
-        "who": "Sharada, wife, school assistant",
-        "emoji": "👩‍🏫"
+        "who": "Shanthi, wife",
+        "emoji": "👩"
       },
       {
-        "who": "Kiran, 19, recruitment agency worker",
-        "emoji": "👨‍💼"
+        "who": "Ankitha, daughter, 17",
+        "emoji": "👧"
       },
       {
-        "who": "Tejas, 15, Class 10 student",
-        "emoji": "📚"
+        "who": "Son, 13",
+        "emoji": "🧒"
       },
       {
-        "who": "Mother, 71, widow, homemaker",
+        "who": "Mother, late 60s, widowed",
         "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly salary",
-        "value": "₹16,000"
+        "label": "Team supervised",
+        "value": "~20 workers"
       },
       {
-        "label": "Sharada's earnings",
-        "value": "₹4,000"
+        "label": "Arecanut holding",
+        "value": "1 acre"
       },
       {
-        "label": "Years on this route",
-        "value": "17"
+        "label": "Daughter's college",
+        "value": "Private English-medium PU, Puttur"
       },
       {
-        "label": "Work days weekly",
-        "value": "6"
+        "label": "Health cover",
+        "value": "Ayushman Bharat–Arogya Karnataka"
       }
     ],
     "dayInLife": [
       {
-        "when": "4:30 AM",
+        "when": "6 am",
         "emoji": "🌅",
-        "text": "Begins shift, starts first Puttur-Mangaluru run before sunrise"
+        "text": "Leaves the laterite house among arecanut trees for Puttur town."
       },
       {
-        "when": "Morning",
-        "emoji": "☕",
-        "text": "Stops for breakfast at roadside hotel in Kabaka between trips"
+        "when": "7 am",
+        "emoji": "🏭",
+        "text": "Arrives at the cashew unit; checks moisture levels and grading with the team."
       },
       {
-        "when": "Afternoon",
-        "emoji": "🍱",
-        "text": "Eats packed lunch from home during turnaround at bus stand"
+        "when": "Midday",
+        "emoji": "📋",
+        "text": "Manages despatch records; coordinates twenty mostly women piece-rate workers."
       },
       {
         "when": "Evening",
-        "emoji": "🍵",
-        "text": "Takes meal at friend's tea-shop near Pumpwell junction in Mangaluru"
+        "emoji": "🌿",
+        "text": "Checks the arecanut garden, watches for signs of Koleroga fruit rot."
       },
       {
-        "when": "After 8 PM",
-        "emoji": "🏠",
-        "text": "Returns home, knees aching, takes antacid for reflux before bed"
+        "when": "Night",
+        "emoji": "📰",
+        "text": "Reads Udayavani; talks with Shanthi about Ankitha's fees and the son's schooling."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🚌",
-        "headline": "Long hours on the wheel, squeezed margins",
+        "emoji": "🔩",
+        "headline": "Supervisor by day, smallholder by evening, always watching margins.",
         "points": [
-          "Drives six days weekly, four-thirty morning to past eight evening, earning sixteen thousand rupees plus small collection share",
-          "Shakti free-bus scheme for women has cut operator's revenue sharply, forcing fewer trips and faster turnarounds",
-          "Chronic knee pain from clutch, eye strain from highway glare, acid reflux treated with over-the-counter antacids from petrol-bunk pharmacy"
+          "Coordinates around twenty seasonal piece-rate workers, mostly women, at a Puttur cashew processing unit.",
+          "Family's one-acre arecanut garden sells through CAMPCO; Koleroga rot and hired labour costs cut into returns.",
+          "Takes supervisory work at a paddy-storage shed in the cashew off-season to keep income steady year-round."
         ],
         "stat": {
-          "value": "17 years",
-          "label": "on this route"
+          "value": "~20",
+          "label": "workers supervised"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👦‍👦",
-        "headline": "Five in a tiled house near the stand",
+        "emoji": "🏠",
+        "headline": "Five people, one garden, decisions made together at home.",
         "points": [
-          "Lives with wife Sharada, two sons nineteen and fifteen, and his widowed mother in modest house within walking distance of bus stand",
-          "Elder son Kiran left second-year pre-university mid-year for eight-thousand-rupee job at Gulf recruitment agency, family hopes for his posting",
-          "Younger son Tejas in Class 10, scores above seventy percent, but family worries about affording private pre-university tuition after SSLC"
-        ],
-        "stat": {
-          "value": "₹4,000",
-          "label": "Sharada earns monthly"
-        }
+          "Lives with wife Shanthi, daughter 17, son 13, and widowed mother in a laterite-walled house in the garden.",
+          "His mother tends the family naga katte serpent shrine in the garden corner, a Billava household custom.",
+          "Two cousins work in Gulf countries; Suresh stayed back to care for his mother after his father died."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "High aspirations, tight purse strings",
+        "headline": "Private college for her, government school for him — fees stretch everything.",
         "points": [
-          "Raghu studied only to Class 7 before father's illness forced him to work at seventeen; Sharada finished SSLC, opening door to school job",
-          "Kiran scored sixty-eight percent SSLC, joined government pre-university commerce but left mid-year when recruitment job offered eight thousand rupees monthly and Gulf prospects",
-          "Tejas wants to study science and become lab technician, but private pre-university colleges charge fifteen to twenty thousand yearly, government seats fiercely competitive"
-        ],
-        "stat": {
-          "value": "₹3,000",
-          "label": "per term coaching cost"
-        }
+          "Daughter Ankitha attends private English-medium PU college in Puttur; Suresh borrows from a Billava credit society for fees.",
+          "He wants Ankitha to pursue nursing or commerce at an established Mangaluru college after PU.",
+          "Son attends a Kannada-medium government high school nearby; Suresh worries he will need private tuition before SSLC."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
         "emoji": "🏥",
-        "headline": "Pain managed, surgery postponed",
+        "headline": "Covered on paper; getting to Mangaluru is the real cost.",
         "points": [
-          "Raghu's chronic reflux and knee pain left untreated apart from painkillers; severe abdominal episode last year cost four thousand rupees at private Mangaluru clinic",
-          "Mother has mild diabetes managed with Jan Aushadhi Metformin, cataract forming but surgery will wait until family affords five thousand rupees under Ayushman",
-          "Family enrolled under Ayushman Bharat-Arogya Karnataka for hospitalisation, but Raghu fears losing workdays more than treatment cost itself"
-        ],
-        "stat": {
-          "value": "₹4,000",
-          "label": "emergency clinic bill"
-        }
+          "Used Ayushman Bharat once for his mother's minor surgery; travel and stay in Mangaluru was itself a financial strain.",
+          "Cashew-shell dust causes persistent respiratory problems in the unit; Suresh has pushed informally for better ventilation.",
+          "Shanthi has mild hypertension managed with medicine from the nearby primary health centre."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🎭",
-        "headline": "Billava pride, Bhuta drums, home tongue",
+        "emoji": "🥁",
+        "headline": "Bhuta Kola, Yakshagana and Kambala are living obligations, not spectacles.",
         "points": [
-          "Billava community, historically toddy-tappers now in transport and trade; proud of Koti-Chennaya epic and its message of defiance against injustice",
-          "Observes Deepavali, Ugadi, Dasara; Sharada in SKDRDP self-help group saving fifty rupees weekly; family visits Kudupu Anantha Padmanabha Temple on occasions",
-          "Speaks Tulu at home, Kannada in work and school, some Beary-influenced Kannada with Muslim traders; attended vivid Bhuta Kola two years ago"
+          "Bhuta Kola at the village daiva shrine, invoking spirit Panjurli, is the family's most important ritual observance.",
+          "Speaks Tulu at home, switches to Kannada at work, and manages enough Beary bashe for Muslim traders and suppliers.",
+          "Follows Yakshagana and attends Kambala races seasonally; considers them expressions of Tulu identity."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "Ration card yes, BPL card denied",
+        "headline": "CAMPCO, Ayushman and the panchayat are his three contact points with the state.",
         "points": [
-          "House under Town Municipal Council; applied for BPL card three years ago but refused, now holds yellow ration card for subsidised rice and kerosene",
-          "Gruha Jyoti scheme saves household electricity bill up to two hundred units; Sharada's school receives mid-day-meal supplies and textbooks mostly on time",
-          "Deeply resents new highway toll plaza cutting operator revenue; believes local MLAs ignore Puttur's crumbling bus-stand; joined one-day private-operators' strike two years ago"
+          "Sells arecanut through CAMPCO; attended a taluk horticulture meeting on Yellow Leaf Disease without feeling heard.",
+          "Shanthi's SKDRDP self-help group loan helped fund house repairs; Shakti scheme cuts daughter's daily bus cost.",
+          "Reads Udayavani most mornings; Yettinahole and Netravathi river flow come up regularly in Billava samaj meetings."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "💭",
-        "headline": "Pride in literacy, fear of collapse",
+        "emoji": "🌐",
+        "headline": "He wants both children in stable Mangaluru jobs, free of cashew and crop risk.",
         "points": [
-          "Proud district ranks first in Karnataka for literacy, both sons read and write fluently unlike his own father",
-          "Worries private buses cannot survive against free government transport; what work when knees give out; fears single hospital stay could erase savings",
-          "Resents Shakti scheme introduced without compensating operators, sees it as political gimmick; blames fuel taxes, sees Kiran's Gulf path as family's prosperity hope"
-        ],
-        "stat": {
-          "value": "₹100+",
-          "label": "petrol per litre"
-        }
+          "Fears Koleroga worsening or CAMPCO prices falling would erase the garden income needed for Ankitha's college fees.",
+          "Watches communal tensions flare in the district with discomfort; believes they damage business and social fabric seriously.",
+          "Sees the gap between private English-medium and government-stream children clearly; his son sits in the latter."
+        ]
       }
     ],
     "worries": [
-      "Knee pain worsening",
-      "Bus business survival",
-      "Tejas tuition fees",
-      "Medical emergency costs",
-      "Fuel price rise",
-      "Lost workdays"
-    ]
+      "Koleroga spreading further",
+      "CAMPCO prices falling",
+      "Daughter's college fees",
+      "Son's SSLC preparation",
+      "Communal tensions in district",
+      "Cashew dust, no ventilation"
+    ],
+    "intro": {
+      "backdrop": "coast",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Suresh — a cashew shed floor supervisor in Puttur taluk, Dakshina Kannada.",
+          "show": []
+        },
+        {
+          "scene": "household",
+          "text": "At home I have my wife Shanthi, daughter Ankitha who is 17, my 13-year-old son, and my widowed mother.",
+          "say": "At home I have my wife Shanthi, daughter Ankitha who is seventeen, my thirteen-year-old son, and my widowed mother.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I leave our laterite house at 6 am, check moisture and grading at the unit by 7 am.",
+          "say": "I leave our laterite house at six in the morning, check moisture and grading at the unit by seven.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "By midday I am managing despatch records and coordinating around twenty piece-rate workers.",
+          "show": [
+            2
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Evening means walking the arecanut garden, watching for Koleroga rot. At night I talk fees and schooling with Shanthi.",
+          "show": [
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "I supervise around 20 workers at the cashew unit — mostly women on piece rates, season after season.",
+          "say": "I supervise around twenty workers at the cashew unit — mostly women on piece rates, season after season.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "Koleroga spreading, CAMPCO prices falling, Ankitha's college fees — these sit with me every day.",
+          "show": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My son's SSLC preparation, cashew dust with no ventilation, and communal tensions in the district worry me too.",
+          "show": [
+            3,
+            5,
+            4
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am a composite persona built from public data. I am not a real person — but these pressures are real."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "42",
-    "occupation": "Bus driver, private operator",
-    "community": ""
+    "age": "44",
+    "occupation": "Cashew processing unit supervisor",
+    "community": "Billava"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Mangaluru District",
+        "url": "https://en.wikipedia.org/wiki/Mangaluru_District",
+        "revid": 1388615751
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-575-male",
   "source": "generated",
-  "createdAt": "2026-11-24T22:53:56+00:00"
+  "createdAt": "2026-12-08T07:38:23+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Fee strain",
+          "detail": "Borrowing from credit society for Ankitha's private PU fees stretches household margins."
+        },
+        {
+          "emoji": "📚",
+          "label": "SSLC tuition gap",
+          "detail": "Son in government Kannada-medium school may need paid private tuition before SSLC exams."
+        },
+        {
+          "emoji": "🌿",
+          "label": "Crop income risk",
+          "detail": "Koleroga spread or CAMPCO price fall could erase garden income earmarked for college fees."
+        },
+        {
+          "emoji": "🗣️",
+          "label": "Home language gap",
+          "detail": "Tulu-speaking household; Kannada-medium schooling for son may add silent academic pressure."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-575",
+        "pressures": [
+          "Suresh already borrows from a Billava credit society for Ankitha's fees; a cost increase or second simultaneous fee demand could force a choice between the two children's continued schooling.",
+          "If private tuition costs arise before SSLC, they would add a third fee burden on top of Ankitha's college and the household's existing loan repayment, making the son's continuation contingent on crop and wage income holding.",
+          "Suresh himself names Koleroga and CAMPCO prices as direct threats to Ankitha's college funding; a bad season would hit the exact income stream supporting her enrollment, with no stated buffer beyond the credit society.",
+          "The son studies in a Kannada-medium government school in a household where Tulu is the daily language; if he struggles academically without acknowledged language support, the perceived value of continued schooling over early work could quietly erode."
+        ],
+        "sanitation": "If this household lacked a proper toilet, Ankitha's daily commute to a private PU college in Puttur town would remain unaffected, but home study conditions and her widowed grandmother's dignity would be compromised.",
+        "district": "The district-level factor flags English-medium instruction availability. Suresh's card shows this split directly: Ankitha is in a private English-medium PU college, while his son attends a Kannada-medium government high school nearby."
+      },
+      "dataLens": {
+        "area": "Dakshina Kannada",
+        "changes": [
+          {
+            "factor": "% of female teachers",
+            "effect": "With female teachers already a strong presence in the district, Ankitha's private PU college environment is likely shaped by that; if the government school his son attends reflects the same, it may quietly support his retention through familiar role models."
+          },
+          {
+            "factor": "% Teachers Trained in ICT/Computers",
+            "effect": "If the son's government high school has ICT-trained teachers, it could narrow the gap Suresh sees between private English-medium and government-stream children, reducing one reason he might eventually feel compelled to shift the son to costlier private schooling."
+          },
+          {
+            "factor": "% Women with 10+ Years Schooling",
+            "effect": "Women with ten or more years of schooling being relatively common in the district means Shanthi and other mothers in Suresh's community likely normalise daughters completing secondary and beyond, reinforcing the household's existing commitment to Ankitha's continuation."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with CCE Implemented",
+          "effect": "If the son's government high school has not fully implemented CCE, his progress may be assessed through older exam-heavy methods, increasing the pressure Suresh already anticipates and making private tuition feel more urgent before SSLC."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-575",
+      "underFive": "No child under five lives in this household; the youngest child is thirteen years old.",
+      "changes": [
+        {
+          "factor": "Women married before age 18, age 20–24",
+          "effect": "Ankitha is seventeen. If she were pressured into early marriage, any pregnancy before full physical maturity would raise her child's stunting risk directly."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here. If Suresh's family has young relatives or neighbours with children in that range, low pre-school attendance in Puttur taluk could affect them."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Shanthi has mild hypertension. If Ankitha or a daughter-in-law becomes pregnant, consistent iron-folic acid supplementation for the full recommended period would be critical to reducing stunting risk."
+        }
+      ]
+    }
+  }
 }

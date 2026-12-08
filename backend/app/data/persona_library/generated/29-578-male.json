@@ -3,240 +3,374 @@
   "districtName": "Chamarajanagara",
   "regionId": "old-mysuru",
   "gender": "male",
-  "name": "Mahesh",
-  "place": "Kollegal taluk, Chamarajanagara",
-  "definition": "Mahesh is a composite portrait of a Kuruba auto-rickshaw driver and small farmer in Kollegal town, Chamarajanagara district, navigating seasonal drought, irregular fares and the costs of sending three children to school. He is drawn from the lived experience of families in this border taluk who balance urban gig work with rainfed farming and hope their children will escape both.",
+  "name": "Girish",
+  "place": "Yelandur taluk, Chamarajanagara",
+  "definition": "Girish is a composite portrait of a Soliga man living in a hamlet near the forested hills of Yelandur taluk, Chamarajanagara district, Karnataka. He is a composite of the Soliga community members who gather and trade non-timber forest produce while navigating the boundary between traditional forest life and the modern administrative world of reserved forests, welfare schemes and market traders.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Mahesh owns a thirteen-year-old auto-rickshaw and operates on the Kollegal town stand, ferrying passengers to the taluk hospital, the bus station, nearby villages and occasionally across the Tamil Nadu border to Bargur or Dhimbam. His daily income varies sharply: a good day brings seven hundred rupees, a lean one barely two hundred, with fuel, maintenance and the monthly loan instalment eating into every trip. He also cultivates three acres of dryland on his wife's family's holding, two kilometres outside Kollegal, where he grows ragi and cotton under uncertain rainfall. Ploughing, weeding and harvest pull him away from the auto stand for weeks at a time, forcing him to skip days or leave the vehicle idle while his eldest son, who left PU college after first year, sometimes takes short trips. The cotton crop failed last year after a delayed monsoon, leaving him with a thirteen-thousand-rupee loss and an outstanding pesticide bill. Auto work offers cash flow but no security: fares drop in the monsoon, maintenance costs spike on potholed roads, and competition from app-based bike taxis has begun to cut into his regulars. He wakes at five, checks the farm if it is the season, reaches the stand by seven and works until eight or nine at night, returning home bone-tired to a meal of ragi mudde his wife keeps warm."
+      "profile": "Girish rises before dawn and walks forest paths that his family has known across generations, collecting honey, dried amla, nelli and other non-timber forest produce sanctioned under forest-rights provisions. He sells through a small network of traders who come periodically to Yelandur town, and occasionally hauls produce himself on a shared vehicle. The honey he collects is prized and fetches a reasonable price in season, but the season is short and the forest department's patrol schedules sometimes disrupt access to favoured sites. Outside the honey season he takes casual agricultural labour on nearby rainfed ragi and cotton farms, the main dryland crops of this semi-arid taluk. Income is irregular and entirely weather-dependent; a dry spell that shrinks flowering reduces honey yield, and a failed ragi harvest cuts the casual wage pool at the same time. He has no formal contract with any trader and prices are set by whoever arrives first at the collection point."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Mahesh lives with his wife, three children and his widowed mother in a small house they built twelve years ago on a site his wife inherited at the edge of Kollegal. His wife, forty-two, works as a domestic help in three households in the town, earning four thousand rupees a month; she also manages the farm labour they hire at peak times and cooks, cleans and cares for his seventy-year-old mother, who has diabetes and poor eyesight. Their eldest son, twenty-two, dropped out of first-year PU commerce to help on the farm and occasionally drives the auto; Mahesh had hoped he would finish and find a government job, but the boy saw no point and now talks of migrating to Bengaluru for factory work. Their daughter, eighteen, passed SSLC last year and is in second PU science at the government college in Kollegal; she is bright, wants to study nursing, and Mahesh is determined she will not marry before finishing, though relatives have begun to ask. Their youngest son, fourteen, is in ninth standard at the town high school and shows interest in mechanics. Mahesh's wife makes most day-to-day decisions about the children's schooling and health; he defers to her on household spending but insists on the final word about land and the auto. Gender roles are clear: she manages the inside, he the outside, though the lines blur when cash runs short and both scramble to cover fees or medical bills. His mother's insulin and eye drops cost fifteen hundred a month, a strain they carry without complaint."
+      "profile": "Girish lives with his wife Kamala, their two children, and his widowed mother in a small house at the edge of a Soliga settlement. The house was built with government assistance under a housing scheme and replaced the earlier thatch structure his parents occupied. Kamala manages the household, tends a small kitchen garden of vegetables and greens, and joins other women from the hamlet in a self-help group that meets monthly. She sometimes earns a daily wage during ragi sowing and harvest on larger farms nearby. Girish's mother is elderly and requires care; she rarely leaves the settlement now. The elder child, a daughter of twelve, helps at home in the evenings, and the younger, a son of eight, is still small enough that the household revolves around keeping him fed and healthy during lean months. Girish is the primary earner and decisions about large expenditures, such as a medical trip to town, are made jointly by him and Kamala after consulting his mother."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Mahesh himself studied only up to seventh standard in a village school before his father pulled him out to work; he regrets it and is fierce that his children will study further. His daughter attends the Government PU College in Kollegal, where the Shakti scheme and a bicycle have made daily travel possible; fees are low, but books, uniforms and the biology practical kit cost money, and private tuition for the CET exam will be another expense he has not yet figured out how to meet. His youngest son goes to the government high school in town, within walking distance, and pays no fees under the guarantee schemes; still, Mahesh spends roughly two thousand rupees a term on notebooks, shoes and the odd teacher's demand for photocopies or charts. Mahesh had dreamed of an office job for him, but the dream died and he does not speak of it now. His daughter's nursing ambition fills that void; if she clears CET, he will mortgage the farm to pay for a private nursing college if no government seat comes. The schools are there, but the jobs the degrees promise feel distant and uncertain, and he wonders if his sacrifice will be enough."
+      "profile": "Girish attended a residential ashram school near BR Hills run with government support, which is the common route for Soliga children whose hamlets are too remote for daily commuting. He completed his primary education there but could not go beyond the lower secondary level, partly because the nearest higher school required staying in Yelandur town with no affordable accommodation at the time. His daughter attends a government Kannada-medium school in a larger neighbouring village; she uses the state school bus arrangement on days it runs and walks otherwise, a journey that takes about half an hour each way. The family hopes she will reach PUC level and possibly benefit from the JSS or Suttur Mutt hostel network that serves students from this district. His son has just started primary school in the same village. Girish is aware that the Shakti free-bus scheme now helps older girls commute to town for higher classes, and he counts on it when his daughter reaches that stage."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Mahesh's mother's diabetes is the household's chronic worry: her fasting sugar runs high, the government hospital in Kollegal dispenses insulin and metformin free under Arogya Karnataka, but the strips for her glucometer, her diet and the quarterly specialist check-up in Mysuru cost time and money they juggle month to month. Last year she had a hypoglycaemic episode at home and Mahesh rushed her to the taluk hospital; the doctor stabilised her and scolded him for irregular monitoring, a rebuke he felt keenly. His own health he ignores: his knees ache from clutch-work, his back hurts, he has a persistent cough he attributes to dust and exhaust, but he has not seen a doctor in three years because he cannot afford to stop earning. His wife suffers from anaemia—she was prescribed iron tablets at the anganwadi during a check-up for his mother—but takes them irregularly and says she is too busy to rest. The children have been mostly healthy, though his daughter had dengue two years ago and the week in a private Kollegal clinic cost twenty-two thousand rupees, borrowed from a relative and still being repaid. They rely on the government hospital for fevers and injuries, but serious illness means private care, debt and fear. The free-medicine scheme helps, but stocks run out and the pharmacy then quotes prices that sting. Mahesh's main health fear is an accident or major illness that would stop him working; he has no insurance, and a month without income would topple the family. He drinks occasionally, more when the crop fails or fares are lean, and his wife worries but says nothing."
+      "profile": "The nearest primary health centre is in Yelandur town, roughly eight kilometres away, and Girish's family depends on it for routine care. For anything beyond basic treatment, the journey to Chamarajanagara town is long and expensive, and referral to Mysuru's JSS Medical College or Mysore Medical College is daunting because it means days away from work. His mother suffers from joint pain and needs periodic medication that is not always available at the PHC. Kamala underwent treatment for anaemia during her last pregnancy, a condition common among women in the hamlet. Girish himself has had a minor injury from a bee colony that turned aggressive, a hazard inseparable from his livelihood. Wild animal presence near the settlement is a constant background concern; elephants moving between forest patches have damaged crops and occasionally entered the hamlet at night, and the family knows households that have faced worse encounters. Malaria and waterborne illness flare during the monsoon, when the settlement's hand-pump supply becomes unreliable."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Mahesh is Kuruba, a shepherding community with a presence across Mysuru and Chamarajanagara, though his family left herding two generations ago for farming and town work. He participates in Kuruba Sangha meetings in Kollegal, where men discuss caste-certificate issues, scholarship access for ST/OBC children and, occasionally, politics; he feels pride when the chief minister's Kuruba background is mentioned, though he is sceptical that it has brought tangible benefit to families like his. His wife is also Kuruba, from a village near Yelandur; the marriage was arranged by their parents twenty-three years ago and cost his father a debt that took years to clear. He is a believer but not devout: they keep a picture of Hanuman and a calendar image of Male Mahadeshwara at home, his wife lights a lamp most evenings, and once a year they try to visit the MM Hills temple, a journey that mixes pilgrimage and picnic. He fasts on Ayudha Puja, the one festival he holds to strictly, and joins the Kollegal Dasara procession as a spectator, though the grand Mysuru celebration feels like another world. Socially, he moves mostly among other auto drivers, a mixed group of Kuruba, Vokkaliga, SC and Muslim men; caste matters in marriage and politics, less so at the stand. He resents the Vokkaliga domination of local contracts and taluk offices but does not dwell on it. His closest friends are two other drivers and a mechanic who gives him credit on parts; they drink tea together at the stand, discuss fares, crops, children's marks and the state of the roads, a daily solidarity that sustains him."
+      "profile": "Girish belongs to the Soliga community, one of the principal forest-dwelling Scheduled Tribe groups of Chamarajanagara, distinct from the Jenu Kuruba, Betta Kuruba and Yerava peoples who also live in nearby areas. The Soliga have their own speech variety alongside Kannada and maintain festival traditions centred on forest deities and seasonal cycles, including rituals around honey-gathering and the first harvest of forest produce. Male Mahadeshwara at MM Hills is a shared sacred centre revered by both Soliga and broader Hindu communities of the region, and Girish's family makes the pilgrimage when they can. The hamlet has an internal social structure of elders who mediate disputes and organise collective work. VGKK and other NGOs have worked with Soliga settlements in this area on health, literacy and forest-rights issues, and Girish has attended a few of their awareness meetings. He maintains warm relations with Vokkaliga and Lingayat farming families in nearby villages through long-standing labour and produce-trading ties."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Mahesh votes in every election, though he says the results rarely change his life. The taluk panchayat is a distant body; he has never attended a meeting and does not know his member's name. The RTO office he knows too well: auto permits, insurance renewals and the bribes one pays to avoid being fined for a cracked mirror or an expired pollution certificate. He drew a Below Poverty Line card years ago, now reclassified under some new survey he does not fully understand; his family gets the PDS rice and Anna Bhagya ragi, though the ration-shop keeper is often rude and weighs short. He has never tried for MGNREGA work—too many days needed on the farm or the stand—but his wife's brother in a nearby village says it offers a fallback when nothing else does. The government hospital saved his mother's life, the school is free, but every other interaction feels like a battle: forms, certificates, queues, officers who assume he is lying or ignorant. He has heard of the Aspirational District label for Chamarajanagara, though he does not know what it means in practice, and he doubts anyone in Bengaluru thinks much about Kollegal's roads or water or the fact that every auto driver here is one breakdown away from ruin."
+      "profile": "Girish's hamlet falls under a gram panchayat that covers several settlements, and he has attended panchayat meetings when land-use or water-scheme matters came up. His family holds a forest-rights patta issued under the Scheduled Tribes and Other Traditional Forest Dwellers Act, obtained after years of paperwork and follow-up with the taluk office. He receives PDS rations through the fair-price shop in Yelandur and considers them essential during lean months. His children's schooling is partly subsidised by state ST scholarship payments, which arrive irregularly and require annual renewal applications. Under the NITI Aayog Aspirational District programme, Chamarajanagara has seen some extra attention in health posts and drinking-water schemes, and Girish notices that the hand-pump in the settlement was repaired under one such drive. MGNREGA work is taken up by several women in the hamlet during the dry months when forest work slows. His dealings with the forest department are the most consequential of all his civic interactions, since access decisions shape his livelihood directly."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Mahesh is proud of his work ethic, his daughter's marks and the fact that he has kept the family fed and housed without begging anyone, but he is haunted by a fear that it is not enough and never will be. He worries most about his daughter's CET exam and the nursing-college fees he does not have; if she fails to get a seat or drops out, he will feel he has failed her. He worries about his eldest son's aimlessness and the temptation of Bengaluru, where he might earn more but also fall into bad company or waste his youth in a factory with no future. He worries about the auto's engine, which makes a new noise, and about the loan instalment due next week. He is angry, quietly, at a system that taxes his fuel, fines his vehicle, ignores his crop loss and offers his children schools with no teachers, then asks what more he wants. He blames no one in particular—not the government, not the rich, not fate—but he feels cheated by a promise that hard work leads somewhere when for him it has led only to the same stand, the same three acres and the same grinding calculations every month. He is proud of his community's recent political prominence, but he does not see it in his life: no road has been paved, no hospital expanded, no auto union given voice. What he wants is simple: his daughter in a nursing uniform, his youngest son in a decent trade, his wife free from other people's kitchens, and himself still able to drive and farm until they no longer need him. He does not expect it to happen, but he will break himself trying, because surrender is not in him."
+      "profile": "Girish worries most about the narrowing of forest access as reserve-area boundaries are enforced more strictly, a concern widely shared among Soliga households in this part of Chamarajanagara. He is proud of his community's knowledge of the forest and is frustrated when traders from outside set prices without that knowledge being reflected in what he earns. He wants his children to have more schooling than he did, and he watches with cautious hope as government schemes for tribal students expand, while remaining sceptical of whether benefits reach his hamlet reliably. He is aware that Chamarajanagara is tagged as an Aspirational District and has seen some tangible changes, but residents in his hamlet widely feel that the district's needs are still given less weight than those of districts closer to Mysuru or Bengaluru. The human-elephant conflict around Bandipur and the forested MM Hills corridor is not an abstract issue for him; it is a nightly calculation about where to leave cattle and whether the children should walk to school unescorted."
     }
   ],
   "card": {
-    "name": "Mahesh",
-    "ageLabel": "mid-40s",
-    "emoji": "🛺",
-    "role": "Auto driver and small farmer",
-    "place": "Kollegal town, Chamarajanagara district",
-    "community": "Kuruba",
-    "tagline": "He ferries passengers, farms dryland and bends every day toward his children's futures.",
+    "name": "Girish",
+    "ageLabel": "Adult man",
+    "emoji": "🌿",
+    "role": "Forest gatherer and casual labourer",
+    "place": "Yelandur taluk, Chamarajanagara, Karnataka",
+    "community": "Soliga Scheduled Tribe",
+    "tagline": "He reads the forest by heart but fights to be heard at the market.",
     "household": [
       {
-        "who": "Wife, 42, domestic worker",
+        "who": "Kamala, wife",
         "emoji": "👩"
       },
       {
-        "who": "Mother, 70, diabetic",
-        "emoji": "👵"
-      },
-      {
-        "who": "Son, 22, PU dropout",
-        "emoji": "👨"
-      },
-      {
-        "who": "Daughter, 18, second PU science",
+        "who": "Daughter, age 12",
         "emoji": "👧"
       },
       {
-        "who": "Son, 14, ninth standard",
-        "emoji": "🧒"
+        "who": "Son, age 8",
+        "emoji": "👦"
+      },
+      {
+        "who": "Widowed mother",
+        "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Daily auto income",
-        "value": "₹200–700"
+        "label": "Distance to PHC",
+        "value": "8 km to Yelandur"
       },
       {
-        "label": "Wife's monthly earnings",
-        "value": "₹4,000"
+        "label": "Daughter's school walk",
+        "value": "~30 min each way"
       },
       {
-        "label": "Dryland holding",
-        "value": "3 acres"
+        "label": "SHG meetings",
+        "value": "Monthly"
       },
       {
-        "label": "Mother's medicines",
-        "value": "₹1,500/month"
+        "label": "Forest-rights patta",
+        "value": "1 patta held"
       }
     ],
     "dayInLife": [
       {
-        "when": "5:00 AM",
-        "emoji": "🌅",
-        "text": "Wakes, checks the farm if season demands, prepares for the auto stand."
+        "when": "Before dawn",
+        "emoji": "🌑",
+        "text": "Girish rises and sets out on forest paths his family has known for generations."
       },
       {
-        "when": "7:00 AM",
-        "emoji": "🛺",
-        "text": "At Kollegal stand, ferrying passengers to hospital, villages, sometimes Tamil Nadu border."
+        "when": "Morning",
+        "emoji": "🍯",
+        "text": "He collects honey, dried amla and nelli at sites sanctioned under forest-rights provisions."
+      },
+      {
+        "when": "Midday",
+        "emoji": "🚐",
+        "text": "Produce is hauled to Yelandur on a shared vehicle or handed to arriving traders."
       },
       {
         "when": "Afternoon",
-        "emoji": "🍵",
-        "text": "Tea with fellow drivers at the stand, discussing fares, crops and children's marks."
-      },
-      {
-        "when": "Planting/harvest weeks",
         "emoji": "🌾",
-        "text": "Leaves auto idle, works the dryland—ploughing, weeding, praying for rain."
+        "text": "Outside honey season he takes casual wage labour on nearby ragi and cotton farms."
       },
       {
-        "when": "8:00–9:00 PM",
-        "emoji": "🌙",
-        "text": "Returns bone-tired, eats the ragi mudde his wife kept warm, sleeps."
+        "when": "Evening",
+        "emoji": "🏠",
+        "text": "Family decisions, including medical trips to town, are made jointly with Kamala and his mother."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🛺",
-        "headline": "Auto fares and cotton gambles under uncertain rain",
+        "emoji": "🌳",
+        "headline": "Short seasons and no contracts keep income unpredictable",
         "points": [
-          "Owns a thirteen-year-old auto; good days bring seven hundred rupees, lean ones barely two hundred.",
-          "Cultivates three acres of dryland ragi and cotton; last year's delayed monsoon cost him thirteen thousand rupees.",
-          "Competition from app-based bike taxis, potholed roads and maintenance costs eat into every trip.",
-          "Works five AM to nine PM, pulled away for weeks at ploughing and harvest time."
-        ],
-        "stat": {
-          "value": "₹200–700",
-          "label": "daily auto income range"
-        }
+          "Honey is prized but the season is short and forest-department patrols can disrupt access to sites.",
+          "Traders arrive first and set prices; Girish holds no formal contract with any of them.",
+          "A dry spell cuts honey yield and a failed ragi harvest cuts casual wages at the same time."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "🏠",
-        "headline": "Five people, two incomes, one mother's insulin bills",
+        "emoji": "🏡",
+        "headline": "Government-built home; every lean month is carefully managed",
         "points": [
-          "Wife works as domestic help in three households, earning four thousand rupees monthly, managing farm labour and care.",
-          "Eldest son, twenty-two, dropped out of first-year PU commerce; now helps on farm, talks of Bengaluru factories.",
-          "Daughter, eighteen, in second PU science, bright, wants nursing—Mahesh determined she will not marry before finishing.",
-          "Youngest son, fourteen, in ninth standard, shows interest in mechanics; mother's diabetes costs fifteen hundred monthly."
-        ],
-        "stat": {
-          "value": "₹4,000",
-          "label": "wife's monthly wage"
-        }
+          "The house replaced a thatch structure after a government housing scheme provided assistance.",
+          "Kamala earns daily wages during ragi sowing and harvest and participates in a monthly self-help group.",
+          "Girish and Kamala make large spending decisions together, consulting his elderly mother."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Free schools, but CET coaching and college fees loom",
+        "headline": "Ashram school shaped Girish; family now bets on daughter",
         "points": [
-          "Mahesh studied only to seventh standard, pulled out to work; fierce his children will study further.",
-          "Daughter at Government PU College under Shakti scheme; books, uniforms, biology kit and private CET tuition cost money.",
-          "Youngest son at town high school, no fees under guarantees; still two thousand rupees a term for supplies.",
-          "If daughter clears CET with no government nursing seat, he will mortgage the farm for private college."
-        ],
-        "stat": {
-          "value": "₹2,000",
-          "label": "per term for son's supplies"
-        }
+          "Girish attended a residential ashram school near BR Hills but could not reach higher secondary level.",
+          "His daughter walks roughly half an hour each way to a government Kannada-medium school.",
+          "The family counts on the Shakti free-bus scheme once she needs to commute to town for higher classes."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Free insulin, but glucometer strips and fear of stopping",
+        "emoji": "🏥",
+        "headline": "Eight kilometres to basic care; referrals mean days away",
         "points": [
-          "Mother's diabetes managed at taluk hospital under Arogya Karnataka; insulin free, but strips, diet and Mysuru specialist cost.",
-          "Daughter's dengue two years ago cost twenty-two thousand at private clinic, borrowed and still being repaid.",
-          "Mahesh ignores his aching knees, back and persistent cough—has not seen a doctor in three years.",
-          "Main fear is accident or illness that stops him working; no insurance, a month without income would topple family."
+          "His mother needs periodic medication for joint pain that is not always stocked at the Yelandur PHC.",
+          "Kamala was treated for anaemia during her last pregnancy, a condition common across the hamlet.",
+          "Elephants enter the settlement at night; malaria and waterborne illness rise every monsoon."
         ],
         "stat": {
-          "value": "₹22,000",
-          "label": "dengue treatment debt"
+          "value": "8 km",
+          "label": "to nearest PHC"
         }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🙏",
-        "headline": "Kuruba pride, Male Mahadeshwara faith, auto-stand solidarity",
+        "emoji": "🛕",
+        "headline": "Soliga roots, forest rituals and ties across communities",
         "points": [
-          "Kuruba, family left herding two generations ago; participates in Kuruba Sangha meetings on certificates, scholarships, politics.",
-          "Believer but not devout: Hanuman picture at home, wife lights lamp, annual MM Hills pilgrimage when possible.",
-          "Fasts on Ayudha Puja, watches Kollegal Dasara; grand Mysuru celebration feels like another world.",
-          "Closest friends are two drivers and a mechanic who gives credit—they drink tea, discuss fares, crops, solidarity sustains."
+          "The Soliga maintain their own speech variety, festival traditions and rituals tied to honey-gathering seasons.",
+          "Male Mahadeshwara at MM Hills is a sacred pilgrimage site the family visits when they are able.",
+          "Girish holds warm labour and trading ties with Vokkaliga and Lingayat farming families nearby."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🗳️",
-        "headline": "He votes, draws rations, but every office feels like battle",
+        "emoji": "📋",
+        "headline": "Forest-rights patta won after years of paperwork and follow-up",
         "points": [
-          "Votes every election; taluk panchayat distant, has never attended meeting, does not know member's name.",
-          "RTO office known too well: permits, renewals, bribes to avoid fines for cracked mirror or expired pollution certificate.",
-          "Family gets PDS rice and Anna Bhagya ragi, though ration-shop keeper often rude and weighs short.",
-          "Government hospital saved mother's life, school is free, but forms, queues, officers assume he is lying or ignorant."
+          "The family depends on PDS fair-price rations in Yelandur as essential support during lean months.",
+          "ST scholarship payments for the children arrive irregularly and need annual renewal applications.",
+          "Dealings with the forest department matter most; access decisions shape his livelihood directly."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
         "emoji": "💭",
-        "headline": "Proud of work ethic, haunted by fear it will never be enough",
+        "headline": "Forest knowledge unvalued; children's future watched with cautious hope",
         "points": [
-          "Worries most about daughter's CET exam and nursing-college fees he does not have; if she fails, he has failed her.",
-          "Worries about eldest son's aimlessness, Bengaluru's temptation, auto's new engine noise, loan instalment due next week.",
-          "Quietly angry at system that taxes fuel, fines vehicle, ignores crop loss, offers schools with no teachers.",
-          "Wants daughter in nursing uniform, youngest in decent trade, wife free from others' kitchens—will break himself trying."
+          "Stricter enforcement of reserve-area boundaries is narrowing forest access for Soliga households.",
+          "He is frustrated that outside traders price produce without reflecting his community's forest knowledge.",
+          "Human-elephant conflict near Bandipur is a nightly calculation, not a distant conservation debate."
         ]
       }
     ],
     "worries": [
-      "Daughter's nursing fees",
-      "Eldest son's migration",
-      "Auto breakdown",
-      "Crop failure",
-      "Mother's sugar levels",
-      "Loan instalments"
-    ]
+      "Forest access shrinking",
+      "Trader price control",
+      "Elephant safety nightly",
+      "Irregular benefit payments",
+      "Far referral hospitals",
+      "Children's schooling continuity"
+    ],
+    "intro": {
+      "backdrop": "fields",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Girish, a forest gatherer and casual labourer in Yelandur taluk, Chamarajanagara, Karnataka.",
+          "say": "I am Girish, a forest gatherer and casual labourer in Yelandur taluk, Chamarajanagara, Karnataka."
+        },
+        {
+          "scene": "household",
+          "text": "At home are my wife Kamala, our daughter aged 12, our son aged 8, and my widowed mother.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before dawn I walk forest paths my family has known for generations, collecting honey, dried amla and nelli.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "By midday I haul produce to Yelandur. Outside honey season I take wage labour on ragi and cotton farms.",
+          "show": [
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Evenings, Kamala, my mother and I make decisions together — including when someone must travel to town for care.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "The nearest PHC is 8 km away. My mother needs medication not always stocked there, and referrals mean days lost.",
+          "say": "The nearest PHC is eight kilometres away. My mother needs medication not always stocked there, and referrals mean days lost.",
+          "topic": "health_and_wellbeing"
+        },
+        {
+          "scene": "worries",
+          "text": "Forest access is shrinking. Traders control prices. Elephants enter the settlement every night.",
+          "show": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "Benefit payments arrive late, hospitals are far, and I worry about my children's schooling continuity.",
+          "show": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am a composite persona built from public data. I represent real patterns, but I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "44",
-    "occupation": "Auto-rickshaw driver and farmer",
-    "community": "Kuruba"
+    "age": "38",
+    "occupation": "Honey collector and forest produce trader",
+    "community": "Soliga (Scheduled Tribe)"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Chamarajanagar district",
+        "url": "https://en.wikipedia.org/wiki/Chamarajanagar_district",
+        "revid": 1389585952
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-578-male",
   "source": "generated",
-  "createdAt": "2026-11-25T00:44:41+00:00"
+  "createdAt": "2026-12-08T07:15:14+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "👧",
+          "label": "Girl marriage risk",
+          "detail": "Daughter is 12; district records child marriages and social customs as dropout causes for tribal girls."
+        },
+        {
+          "emoji": "🌾",
+          "label": "Child labour pull",
+          "detail": "Lean months and farm wage seasons can draw children to field work, as documented in this district."
+        },
+        {
+          "emoji": "🗣️",
+          "label": "Language gap",
+          "detail": "Soliga speech at home may widen the gap when instruction shifts or textbooks assume full Kannada fluency."
+        },
+        {
+          "emoji": "📋",
+          "label": "Irregular scholarship",
+          "detail": "ST scholarship payments arrive late and need annual renewal, undermining the family's ability to plan school costs."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-578",
+        "pressures": [
+          "If community pressure around marriage rises as the daughter approaches secondary age, the family faces a direct conflict between district norms and their stated wish for her to continue schooling into town.",
+          "During a dry spell cutting honey yield and a simultaneous failed ragi harvest, the household faces double income loss; a child's labour on nearby farms becomes a temptation that competes directly with school attendance.",
+          "If the daughter's classroom instruction assumes Kannada as the sole home language, she may fall behind without support, quietly discouraging continuation even though Girish and Kamala value her schooling.",
+          "When ST scholarship payments are delayed or the renewal application lapses, the family must cover school-related costs from irregular forest-and-wage income alone, making the Shakti bus scheme and hostel options harder to pursue."
+        ],
+        "sanitation": "If the daughter's school lacked a proper toilet, the roughly thirty-minute walk each way would already limit her day, and an absent facility would add a daily dignity risk that often quietly ends girls' attendance.",
+        "district": "The district-level factor flags English as an instruction medium, but the card shows Girish's daughter attends a government Kannada-medium school and the household uses a Soliga speech variety alongside Kannada, not English."
+      },
+      "dataLens": {
+        "area": "Chamarajanagara",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "With nearly a quarter of classrooms in poor condition and a near-last state ranking, the daughter's current school and any ashram school the son may attend are likely among those with deteriorating rooms, affecting daily comfort and the signal schooling sends."
+          },
+          {
+            "factor": "% Schools with Furniture available for students",
+            "effect": "A high share of schools having student furniture, and a mid-table state rank, means the children are more likely to sit properly and concentrate; this advantage matters most during the daughter's long walking days when fatigue already competes with learning."
+          },
+          {
+            "factor": "% Schools with All-Weather Roads",
+            "effect": "A high share of schools connected by all-weather roads, though ranked only mid-table, matters specifically for the family's plan to use the Shakti free-bus scheme when the daughter must commute to town for higher secondary classes in rainy season."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Functional Protected Well",
+          "effect": "With only about one in eight district schools holding a functional protected well, the son's or daughter's school likely lacks safe drinking water on campus, making each school day a health calculation in a household already managing monsoon malaria and waterborne illness."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-578",
+      "underFive": "No child under five is listed in this household; the youngest child is the son, aged eight.",
+      "changes": [
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Kamala was treated for anaemia in her last pregnancy, suggesting iron-folic acid adherence was a real concern; a future pregnancy would face the same 8 km barrier to PHC support and irregular supply."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here now, but if neighbours or relatives have young children, the hamlet's distance from services likely keeps Poshan Tracker enrolment low for those children."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "If Girish's household holds health insurance, referrals beyond the Yelandur PHC remain costly in time and lost wages, limiting how much any scheme protects against stunting-linked health crises for young relatives nearby."
+        }
+      ]
+    }
+  }
 }

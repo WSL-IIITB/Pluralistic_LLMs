@@ -1,0 +1,91 @@
+{
+  "personaId": "29-555-female",
+  "version": "5b158d5d50",
+  "attributes": {
+    "gender": {
+      "value": "Woman",
+      "quote": "Sulochana is a composite portrait of a Digambara Jain woman in the Athani belt of Belagavi district",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Athani, Belagavi district",
+      "quote": "Sulochana is a composite portrait of a Digambara Jain woman in the Athani belt of Belagavi district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Home-based Kolhapuri-style leather chappal stitcher, piece-rate",
+      "quote": "earns a modest living stitching Kolhapuri-style leather chappals at a small home-based unit affiliated to a local workshop",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Digambara Jain",
+      "quote": "Sulochana belongs to the Digambara Jain community that has long had a trading and merchant presence in the Chikkodi-Athani belt",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Jain (Digambara)",
+      "quote": "they observe Paryushana with partial fasting and the children take part in the community's annual gathering",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Sulochana completed her own schooling through SSLC at the Kannada-medium government high school in Athani town",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband Suresh, widowed mother-in-law (mid-seventies), two children",
+      "quote": "Sulochana lives in a joint household with her husband Suresh... and his widowed mother, who is in her mid-seventies",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter Pooja, 16; son Kartik, 12",
+      "quote": "They have two children: a daughter, Pooja, aged sixteen, and a son, Kartik, aged twelve",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Small irrigated plot under Malaprabha canal command area, sugarcane",
+      "quote": "her husband Suresh, who manages a small plot of irrigated land where they grow sugarcane under the Malaprabha canal command area",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Twelve hundred to fifteen hundred rupees per good week from stitching",
+      "quote": "On good weeks she completes four to five dozen pairs and earns between twelve hundred and fifteen hundred rupees",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed SSLC; did not attend PU college",
+      "quote": "Sulochana completed her own schooling through SSLC at the Kannada-medium government high school in Athani town and did not go on to PU college",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government hospital in Athani town; KLE hospital Belagavi city for serious care",
+      "quote": "The nearest government hospital is in Athani town, which is reachable, but for anything beyond basic treatment the family looks toward the KLE hospital network in Belagavi city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "water_source",
+      "value": "Jal Jeevan Mission tap connection, runs intermittently",
+      "quote": "She is aware of the Jal Jeevan Mission tap connection, which arrived at her street but runs only intermittently"
+    }
+  ],
+  "placeCheck": {
+    "place": "Athani taluk, Belagavi district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Belagavi district",
+        "url": "https://en.wikipedia.org/wiki/Belagavi_district",
+        "revid": 1380242487
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:42:54+00:00",
+  "studyFraming": []
+}

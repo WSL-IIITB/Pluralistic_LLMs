@@ -3,226 +3,390 @@
   "districtName": "Bidar",
   "regionId": "kalyana-karnataka",
   "gender": "male",
-  "name": "Shanmukha",
-  "place": "Basavakalyan town, Bidar",
-  "definition": "Shanmukha is a composite portrait of a thirty-four-year-old Kuruba man working as a truck operator at a limestone quarry near Basavakalyan town in Bidar district, Kalyana Karnataka. He represents the working lives of men in and around this historic temple town who rely on the cement-linked stone economy for their livelihoods, while maintaining deep roots in a community marked by seasonal herding traditions and pride in Basavakalyan's Sharana heritage.",
+  "name": "Prakash",
+  "place": "Humnabad taluk, Bidar district",
+  "definition": "Prakash is a composite portrait of a Lingayat smallholder farmer in Humnabad taluk, Bidar district, who grows tur dal and Bengal gram on rain-fed black-cotton soil and navigates the pressures of price volatility, erratic monsoon and limited irrigation. He is a composite portrait of the many middle-aged cultivators in Bidar's dryland farming belt who straddle the line between subsistence and commercial agriculture, speak a Kannada laced with Dakhni Urdu and Marathi borrowings, and look to KKRDB schemes and mandi prices with equal parts hope and wariness.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Shanmukha drives a tipper truck ferrying limestone from a quarry west of Basavakalyan to a cement plant near Shahabad, making three or four trips a day depending on load times and road conditions. He earns around twelve thousand rupees a month on contract, paid per trip rather than a fixed salary, so a breakdown or a rain closure cuts directly into his income. The quarry is noisy and dusty; he wraps a cloth over his nose and mouth but still coughs through most evenings. Diesel costs, tyre repairs and the occasional bribe to overloading checkpoints eat into what he takes home. He starts before sunrise to beat the heat and the crowded roads, returning by mid-afternoon when the quarry shuts for blasting. On Sundays and festival days he helps his brother tend their small field of jowar and tur on the edge of town, work that feels less pressured but brings in little cash. His wife manages the household budget tightly, stretching every rupee between rent, school fees and groceries. He dreams of owning his own truck one day, though the down-payment for a used vehicle is far beyond his savings."
+      "profile": "Prakash farms roughly four acres of rain-fed black-cotton soil in a village off the Humnabad-Bidar road, splitting the land between tur (red gram) and Bengal gram across the kharif and rabi seasons. He wakes before sunrise to check the standing crop, and in the growing months walks the field boundary watching for pod-borer in the tur. He hires two or three day labourers from the village during sowing and harvest, paying them the going daily rate and sometimes adding a midday meal. His income is deeply irregular: a decent tur harvest sells at the Humnabad APMC, but the memory of the 2016-17 tur-dal price crash, when mandi prices collapsed well below the declared MSP, sits with him as a permanent caution. He supplements income by selling a small quantity of jowar from a corner plot kept for household grain. Some years he borrows short-term from a cooperative credit society to buy hybrid seed and urea; in drought years he has had to roll the loan over. Cash flow is tight from April through June, the lean months before the kharif sowing begins."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Shanmukha lives with his wife, two sons aged ten and six, and his widowed mother in a rented two-room house in one of Basavakalyan's older neighbourhoods, near the main road to Humnabad. His wife, trained up to seventh standard, stays home to cook, clean and care for his mother, who has joint pain and rarely leaves the house. His elder brother farms the family's ancestral two-acre plot on the town's outskirts and lives there with his own family; the brothers share the harvest but not daily expenses. Shanmukha married at twenty-three, in a simple ceremony arranged by his uncles within the Kuruba community, and his wife brought no dowry beyond clothes and a few gold bangles. He sees his role as provider and his wife's as homemaker, a division neither questions aloud. His mother, widowed young, ran the household when he and his brother were boys, working as a farm labourer; now he insists she rest. His sons are his pride, and he is determined they will finish school and find salaried work, not the dust and uncertainty he has known."
+      "profile": "Prakash lives in a joint household with his wife Savitribai, their two children, and his widowed mother. His wife manages the kitchen garden, tends a pair of milking buffaloes and handles the daily milk sale to a local cooperative collection point, which provides a small but reliable daily income. The buffaloes are as much her domain as the field is his, and both understand this division without needing to discuss it. His mother, in her seventies, is largely confined to the house and requires Savitribai's attention for bathing and meals, adding to the domestic load. Their elder child is a daughter of sixteen and the younger a son of twelve. Prakash's brother migrated to Pune for construction work about eight years ago and sends remittances irregularly; the two families share the ancestral house but live in separate rooms. Decisions about large expenditures — a pump repair, school fees, the annual household budget — are made between Prakash and Savitribai together, though he handles all dealings outside the home."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Shanmukha studied up to eighth standard at a government Kannada-medium school in Basavakalyan before dropping out to help his brother in the fields after their father's sudden death. He regrets not finishing tenth, knowing it limits his chances for formal employment, but at the time there was no choice. His elder son is in fifth standard and his younger in first, both attending the same government primary school where fees are waived but books, uniforms and noon-meal contributions add up. The school is a fifteen-minute walk from home, manageable for now, but Shanmukha worries about the transition to high school, which will mean either a longer commute or boarding in Bidar if the nearby high school's quality does not improve. He wants his boys to pass SSLC and go on to a diploma or degree, something with a certificate that opens doors. His wife, though less educated, insists they attend every day and helps them with simple homework in the evenings. The idea that his children might work with their hands as he does feels like failure to him; education is the only ladder he can see."
+      "profile": "Prakash studied up to Class 10 at the government high school in Humnabad town, passing his SSLC in a year when the taluk's results were unremarkable, and then returned to the farm because there was no money for PU college. He carries a mild regret about this and is firm that his children will study further. His daughter attends the government PU college in Humnabad for her Class 11 science stream; she uses the KKRTC bus with the Shakti free-travel pass, which has made the daily commute affordable in a way it simply was not for earlier generations of girls in the village. His son is in Class 7 at the local government Kannada-medium primary school. The family hopes the daughter will clear her PU and attempt the entrance examination for a nursing or paramedical diploma, possibly using the Article 371(J) local-domicile quota in professional admissions. The costs they worry about are PU college textbooks, uniform stitching and examination fees rather than tuition itself."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Shanmukha's persistent cough, legacy of years breathing quarry dust, has never been formally diagnosed; he takes over-the-counter cough syrup when it worsens but has never visited the government hospital in Bidar for a chest check. His mother's joint pain is treated with balms and occasional paracetamol; a doctor once suggested an X-ray, but the cost and the daylong trip put it off. His wife delivered both sons at the government maternity hospital in Basavakalyan; the first birth was difficult, and she was referred to Bidar, but the second went smoothly. Immunisations for the children are up to date, tracked through the anganwadi, and his younger son recovered quickly from a bout of fever last monsoon. Shanmukha knows men in the quarry who have silicosis—hacking coughs that never stop—and he fears the same fate, but quitting would mean no income. The 108 ambulance is known to everyone, though he has never had to call it. Ayushman Bharat cards were issued to the family two years ago, but he has not used his; he is not sure what it covers or whether the hospital will honour it without hassle."
+      "profile": "The nearest primary health centre is about six kilometres away in Humnabad, and Prakash's family uses it for routine illness, vaccinations and Savitribai's annual check-ups. For anything more serious — a difficult fever, a bone injury — they travel to the government district hospital in Bidar city, which is around thirty kilometres distant. They are enrolled under Ayushman Bharat and Arogya Karnataka, and Prakash keeps the card in a plastic sleeve in a drawer because he has heard of people needing it suddenly. His main personal worry is his lower-back pain, which has worsened from years of bending over furrows; he has seen a government doctor once and was told to rest, advice incompatible with the farming calendar. His mother has hypertension and needs medication monthly; getting the tablets means a trip to Humnabad or relying on a neighbour going to town. Groundwater from the open well on the farm is what the family mostly drinks; they have heard of fluoride problems in some parts of Bidar and Yadgir but do not know if their well has been tested."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Shanmukha is Kuruba, a Scheduled Caste community with a herding past, though his family has farmed and laboured for two generations and no longer keeps sheep. His neighbourhood is mixed—Kuruba, Madiga, Lingayat and Muslim families side by side—and daily exchanges are cordial, but marriages and temple festivals remain community-bound. He and his family visit the Basaveshwara temple in Basavakalyan town regularly, a site marking the twelfth-century Sharana saint's teaching, and he feels quiet pride that his town holds such a place in Karnataka's history. His mother lights a lamp at home every evening and observes the Kuruba community's festival of Huttari, though it has become modest over the years. Shanmukha does not attend community meetings often—work leaves him too tired—but he contributed money last year when the Kuruba Sangha organised a function at the temple. He sees the Khwaja Bande Nawaz urs procession pass through town each year and respects the tradition, though he does not visit the dargah himself. For him, faith is habit and heritage, not fervour."
+      "profile": "Prakash belongs to a Lingayat farming family that has worked the same land for three generations, and the local veerashaiva mutt in Humnabad is a reference point for community events, disputes resolved by elders and annual observances. He attends the mutt's Basava Jayanti function and considers the Anubhava Mantapa at Basavakalyan, about forty kilometres south, a place of genuine pride — a living argument that this region produced ideas the whole world should know. The village has Muslim families too, and Prakash trades cordially with a Muslim hardware-shop owner in Humnabad; the relationship is neighbourly and transactional without being close. The Karanja river skirts the taluk's northern edge and the Manjra flows further east, and both figure in the irrigation talk at the APMC. Humnabad's Lingayat community organises collectively around the mutt for things like a collective approach to the panchayat or a shared diesel pump on the stream, and Prakash is a known, if not especially prominent, participant in these gatherings."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Shanmukha holds a ration card, an Aadhaar card and an Ayushman Bharat card, though he is unsure how to use the last one beyond showing it at a hospital counter. His family receives subsidised rice and kerosene through the PDS shop near his house, and his wife collects it monthly without fail. He has not applied for MGNREGA work because the quarry job, insecure as it is, pays better than hundred-day labour. He hears neighbours talk about the Gruha Jyothi scheme reducing electricity bills and his wife mentions that she now travels free on KSRTC buses under Shakti, a small relief when she visits her parents in Humnabad taluk. Shanmukha has never met the gram panchayat president of the revenue village his field falls under, though his brother attends occasional meetings. He does not follow state or national politics closely but knows Basavakalyan's history matters to larger debates about Kalyana Karnataka and the funds the region is supposed to receive; he is sceptical anything will change. Officials, in his experience, ask for papers, make him wait and rarely solve problems. He respects the idea of government schemes but expects little and is rarely disappointed."
+      "profile": "Prakash registered his land under the Bhoomi portal years ago and has the RTC printout to show when needed, though boundary disputes with a neighbouring farmer dragged on for two seasons before the revenue inspector visited. He applied for the PM-KISAN income-support transfer and receives it, though a year's instalment arrived late and required a trip to the taluk kacheri to verify his bank-seeding. He has attended two gram sabha meetings in recent years, once when a KKRDB-funded road-repair proposal was discussed and once about the Jal Jeevan Mission tap connection, which has reached some houses in the village but not yet his own. He is aware of the Article 371(J) framework mainly through his daughter's school prospects and through a cousin who got a state-government clerical post using the local-domicile quota; he also heard about a domicile-certificate dispute in a neighbouring village where someone from outside had filed a fraudulent certificate. The local panchayat member is from his community and Prakash knows him well enough to raise a pothole complaint directly."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Shanmukha worries most about his health, knowing the quarry dust is stealing years from his life, and about money—whether his salary will stretch, whether the truck will break down, whether his sons will finish school or be pulled out by circumstance as he was. He is proud of Basavakalyan's place in Sharana history and feels a quiet bond with the town, but he also knows it offers no future for his children beyond the quarry or the fields. He wants his sons to study, find salaried jobs with Saturdays off, and live in a place with cleaner air. He resents that Kalyana Karnataka is labelled backward and yet sees little of the special funds or opportunities he hears mentioned in the news; to him, it feels like the government forgets this region once the speeches are done. He blames no community or person for his struggles, only a vague sense that people like him are expected to manage on their own. What he demands, quietly and without expectation, is that his children get a fair chance—a good school nearby, a hospital that works, a government job if they study hard enough—and that his cough does not become the kind that never stops."
+      "profile": "Prakash's dominant worry is the tur price at harvest time: he can do everything right in the field and still lose money if the mandi rate falls below what he spent on inputs. He is proud of this region's heritage — the Bahmani monuments in Bidar city, the Bidriware craft he has seen demonstrated at the district fair, and above all Basavakalyan's Sharana legacy — and finds it galling that television and urban Karnataka associate the northeast of the state mainly with backwardness and violence rather than with any of that. He has heard the Nanjundappa report mentioned on the radio as the reason Kalyana Karnataka gets special funds, and his feeling is that money comes slowly and leaves quickly without touching the village. He does not romanticise the past: he knows his father's farming was harder and shorter. What he wants is a reliable MSP enforcement mechanism at the local APMC, a metalled road to the main highway that does not wash out every monsoon, and a government hospital in Humnabad with a resident doctor who actually stays."
     }
   ],
   "card": {
-    "name": "Shanmukha",
-    "ageLabel": "34 years old",
-    "emoji": "🚛",
-    "role": "Truck operator at limestone quarry",
-    "place": "Basavakalyan town, Bidar district",
-    "community": "Kuruba",
-    "tagline": "Drives tipper trucks through dust and hope, determined his sons will find cleaner work.",
+    "name": "Prakash",
+    "ageLabel": "Middle-aged",
+    "emoji": "👨‍🌾",
+    "role": "Lingayat smallholder dryland farmer",
+    "place": "Humnabad taluk, Bidar district",
+    "community": "Lingayat farming community, Veerashaiva mutt",
+    "tagline": "He farms four rain-fed acres and bets everything on the mandi price.",
     "household": [
       {
-        "who": "Wife, homemaker",
+        "who": "Savitribai, wife",
         "emoji": "👩"
       },
       {
-        "who": "Elder son, 10, fifth standard",
+        "who": "Daughter, 16",
+        "emoji": "👧"
+      },
+      {
+        "who": "Son, 12",
         "emoji": "👦"
       },
       {
-        "who": "Younger son, 6, first standard",
-        "emoji": "🧒"
+        "who": "Widowed mother, 70s",
+        "emoji": "👵"
       },
       {
-        "who": "Mother, widowed, joint pain",
-        "emoji": "👵"
+        "who": "Brother (in Pune)",
+        "emoji": "👨"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly earnings",
-        "value": "₹12,000"
+        "label": "Land",
+        "value": "~4 acres"
       },
       {
-        "label": "Sons in school",
-        "value": "2"
+        "label": "Crops",
+        "value": "Tur dal & Bengal gram"
       },
       {
-        "label": "Trips per day",
-        "value": "3-4"
+        "label": "Daily milk income",
+        "value": "Cooperative sale"
       },
       {
-        "label": "Family land",
-        "value": "2 acres"
+        "label": "Distance to district hospital",
+        "value": "~30 km"
       }
     ],
     "dayInLife": [
       {
         "when": "Before sunrise",
         "emoji": "🌅",
-        "text": "Starts driving to beat heat and traffic, cloth wrapped over nose against dust."
+        "text": "Walks the field boundary checking tur crop for pod-borer damage."
       },
       {
         "when": "Morning",
-        "emoji": "⛰️",
-        "text": "Ferries limestone from quarry to cement plant near Shahabad, three or four trips."
+        "emoji": "🐃",
+        "text": "Savitribai tends the two buffaloes and delivers milk to the cooperative."
       },
       {
-        "when": "Mid-afternoon",
-        "emoji": "🏠",
-        "text": "Returns home when quarry shuts for blasting, coughing through the evening."
+        "when": "Midday",
+        "emoji": "👷",
+        "text": "Oversees day labourers during sowing or harvest, sometimes provides a meal."
       },
       {
-        "when": "Sunday",
-        "emoji": "🌾",
-        "text": "Helps brother tend jowar and tur field on town's edge, less pressured work."
+        "when": "Afternoon",
+        "emoji": "📋",
+        "text": "Checks mandi prices and thinks about input costs versus likely returns."
       },
       {
         "when": "Evening",
-        "emoji": "📚",
-        "text": "Wife helps sons with homework while mother rests, stretching every rupee tightly."
+        "emoji": "🏠",
+        "text": "Household decisions with Savitribai; he handles all dealings outside the home."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🚛",
-        "headline": "Contract pay per trip, dust in lungs, dreams deferred",
+        "emoji": "🌾",
+        "headline": "Four acres, two crops, one prayer for fair mandi prices",
         "points": [
-          "Drives tipper truck ferrying limestone to cement plant, three or four trips daily depending on conditions.",
-          "Paid per trip, around twelve thousand rupees monthly, so breakdowns or rain closures cut income directly.",
-          "Diesel costs, tyre repairs and occasional bribes to checkpoints eat into take-home pay significantly."
+          "Grows tur in kharif and Bengal gram in rabi on black-cotton rain-fed soil.",
+          "Hires two or three day labourers at village rate; keeps a jowar corner plot for household grain.",
+          "Memory of the 2016-17 tur price crash below MSP stays as a permanent caution."
         ],
         "stat": {
-          "value": "₹12,000",
-          "label": "monthly earnings"
+          "value": "4 acres",
+          "label": "rain-fed farmland"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👦‍👦",
-        "headline": "Provider role unquestioned, sons his pride and hope",
+        "emoji": "🏡",
+        "headline": "Joint household where buffaloes are Savitribai's domain, fields his",
         "points": [
-          "Lives with wife, two sons aged ten and six, and widowed mother in rented two-room house.",
-          "Elder brother farms family's two-acre ancestral plot; brothers share harvest but not daily expenses.",
-          "Married at twenty-three in simple Kuruba ceremony; wife brought no dowry beyond clothes and bangles."
-        ],
-        "stat": {
-          "value": "2",
-          "label": "sons in school"
-        }
+          "Wife's daily milk sale to cooperative provides small but reliable income year-round.",
+          "Mother in her seventies needs daily care, adding heavily to Savitribai's domestic load.",
+          "Brother sends remittances irregularly from Pune construction work; families share the ancestral house."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Dropped out at eighth, determined sons will finish",
+        "headline": "Daughter takes the Shakti bus to PU college every morning",
         "points": [
-          "Studied up to eighth standard before dropping out after father's death to help brother farm.",
-          "Elder son in fifth standard, younger in first, both at government primary school near home.",
-          "Worries about high school transition and quality; wants sons to pass SSLC and get diploma."
-        ],
-        "stat": {
-          "value": "8th",
-          "label": "his schooling stopped"
-        }
+          "Prakash stopped at Class 10 SSLC; returned to farm for want of money for PU college.",
+          "Daughter in Class 11 science stream uses Shakti free-travel pass for daily Humnabad commute.",
+          "Family hopes she attempts nursing or paramedical diploma using Article 371(J) domicile quota."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "🫁",
-        "headline": "Quarry dust steals breath, formal diagnosis never sought",
+        "emoji": "🏥",
+        "headline": "Ayushman card in a plastic sleeve, back pain left untreated",
         "points": [
-          "Persistent cough from years breathing quarry dust, treated with over-the-counter syrup, never formally diagnosed.",
-          "Mother's joint pain treated with balms and paracetamol; doctor suggested X-ray but cost put it off.",
-          "Wife delivered both sons at government maternity hospital; children's immunisations up to date through anganwadi."
-        ]
+          "Primary health centre is six kilometres away; serious cases mean thirty kilometres to Bidar city.",
+          "Prakash's chronic lower-back pain worsens each season; doctor advised rest he cannot take.",
+          "Mother needs monthly hypertension medication requiring a trip to Humnabad or a helpful neighbour."
+        ],
+        "stat": {
+          "value": "6 km",
+          "label": "to nearest PHC"
+        }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕉️",
-        "headline": "Kuruba heritage, Basaveshwara temple visits, faith as habit",
+        "emoji": "🛕",
+        "headline": "The local mutt settles disputes and marks the farming calendar",
         "points": [
-          "Kuruba Scheduled Caste community with herding past; family has farmed and laboured for two generations.",
-          "Visits Basaveshwara temple in Basavakalyan regularly, feels quiet pride in town's Sharana saint heritage.",
-          "Neighbourhood mixed but marriages and festivals remain community-bound; respects other traditions like urs procession."
-        ]
+          "Local Veerashaiva mutt is the reference point for community events and elder-mediated disputes.",
+          "Basavakalyan's Anubhava Mantapa, forty kilometres south, is a source of genuine regional pride.",
+          "Village has Muslim families; Prakash trades cordially with a Muslim hardware-shop owner in Humnabad."
+        ],
+        "stat": {
+          "value": "~40 km",
+          "label": "to Basavakalyan"
+        }
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "Cards held, subsidies collected, expectations kept low",
+        "headline": "PM-KISAN arrived late; tap water has not arrived yet",
         "points": [
-          "Holds ration, Aadhaar and Ayushman Bharat cards; wife collects subsidised rice and kerosene monthly.",
-          "Wife benefits from Shakti scheme free bus travel; Gruha Jyothi scheme reduces electricity bills.",
-          "Skeptical about Kalyana Karnataka special funds; expects little from officials and is rarely disappointed."
+          "Registered on Bhoomi portal; boundary dispute with a neighbour took two seasons to resolve.",
+          "PM-KISAN instalment arrived late, requiring a trip to taluk kacheri to fix bank-seeding.",
+          "Jal Jeevan Mission tap connection has reached some village houses but not his own."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
         "emoji": "💭",
-        "headline": "Dust stealing years, hoping sons escape to salaried safety",
+        "headline": "Proud of Kalyana Karnataka's heritage, tired of its neglect",
         "points": [
-          "Worries most about health from quarry dust and whether salary will stretch for rent and school fees.",
-          "Proud of Basavakalyan's Sharana history but knows town offers no future beyond quarry or fields.",
-          "Demands quietly that children get fair chance: good school, working hospital, government job if they study hard."
+          "Fears doing everything right in the field and still losing money if mandi rate falls below input cost.",
+          "Feels the northeast is known for backwardness, not for Bidriware, Bahmani history or Basava's legacy.",
+          "Wants MSP enforcement at the local APMC, an all-weather road, and a doctor who actually stays."
         ]
       }
     ],
     "worries": [
-      "Quarry dust cough",
-      "Truck breakdown costs",
-      "School fee stretch",
-      "Sons finishing SSLC",
-      "Special funds unfelt",
-      "Silicosis fate feared"
-    ]
+      "Tur price collapse",
+      "Erratic monsoon",
+      "Daughter's college costs",
+      "Mother's medication supply",
+      "Loan rollover risk",
+      "Road washing out"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Prakash, a dryland farmer in Humnabad taluk, Bidar district. I work four rain-fed acres and bet everything on the mandi price."
+        },
+        {
+          "scene": "household",
+          "text": "At home with me: my wife Savitribai, our daughter of 16, our son of 12, and my mother in her seventies.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "household",
+          "text": "My brother works away in Pune and sends money when he can. We share the ancestral house.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before sunrise I walk the field boundary, checking the tur crop for pod-borer damage.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Savitribai tends our two buffaloes and delivers milk to the cooperative every morning.",
+          "show": [
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "In the afternoon I check mandi prices and weigh them against what I spent on inputs.",
+          "show": [
+            3
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "I farm 4 acres of rain-fed black-cotton soil — tur dal in kharif, Bengal gram in rabi.",
+          "say": "I farm four acres of rain-fed black-cotton soil — tur dal in kharif, Bengal gram in rabi.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "My biggest fears: tur prices collapsing, the monsoon failing, and paying for my daughter's college.",
+          "show": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "I also worry about mother's medication, rolling over our loan, and the road washing out in the rains.",
+          "show": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Prakash — a composite persona built from public data to represent a community. I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "taluk": "Basavakalyan taluk, Bidar",
-    "age": "34",
-    "occupation": "Limestone quarry truck operator",
-    "community": "Kuruba"
+    "age": "44",
+    "occupation": "Tur and Bengal gram smallholder",
+    "community": "Lingayat"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Bidar district",
+        "url": "https://en.wikipedia.org/wiki/Bidar_district",
+        "revid": 1389838526
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-558-male",
   "source": "generated",
-  "createdAt": "2026-11-25T01:06:06+00:00"
+  "createdAt": "2026-12-08T07:28:46+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Harvest income shock",
+          "detail": "A tur price crash can erase the year's income, making college fees unaffordable overnight."
+        },
+        {
+          "emoji": "👧",
+          "label": "Daughter's college cost",
+          "detail": "Prakash himself left after Class 10 for want of PU college money; same risk faces his daughter."
+        },
+        {
+          "emoji": "💍",
+          "label": "Festival marriage pressure",
+          "detail": "District officials form special teams at festivals to stop parents withdrawing Class 8–9 daughters for marriage."
+        },
+        {
+          "emoji": "🏠",
+          "label": "Domestic care burden",
+          "detail": "Savitribai carries buffaloes, milk runs, and care of a mother in her seventies, limiting backup for children."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-558",
+        "pressures": [
+          "If mandi prices fall below input cost as in 2016–17, loan rollover risk rises and any discretionary spending including PU college fees becomes the first casualty.",
+          "Prakash stopped his own schooling at Class 10 for exactly this reason; without the Shakti pass and quota hope, his daughter faces the identical financial barrier he once did.",
+          "If harvests or remittances disappoint around a festival season, the household could face community or family pressure to settle the daughter rather than fund a second year of PU college.",
+          "If Savitribai's daily load grows heavier, the daughter may be pulled home to assist, compressing study time or making early withdrawal seem practical to the household."
+        ],
+        "sanitation": "If Prakash's home lacked a proper toilet, his teenage daughter in Class 11 would face a daily privacy barrier that research consistently links to girls leaving school early.",
+        "district": "The dominant factor flags English-medium school availability; Prakash's card shows his daughter travels daily to a PU college in Humnabad on a Shakti pass, suggesting access rather than language medium is the visible household constraint."
+      },
+      "dataLens": {
+        "area": "Bidar",
+        "changes": [
+          {
+            "factor": "% Schools with Functional Total Toilets",
+            "effect": "Functional toilets reach only some schools in Bidar; if the daughter's PU college in Humnabad is among those without working facilities, the daily commute combined with inadequate sanitation adds pressure on a teenage girl already dependent on a bus pass."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Classrooms in good condition are relatively strong across the district, so the daughter's science-stream classroom environment is less likely to be a physical deterrent to her staying enrolled through Class 12."
+          },
+          {
+            "factor": "% Schools with Library",
+            "effect": "Library access is sparse across Bidar schools; if the daughter's PU college lacks a library, she has no supplementary resource for science subjects at home where there are no books, reducing her chances of a nursing or paramedical diploma entrance score."
+          }
+        ],
+        "lag": {
+          "factor": "% Teachers Trained in ICT/Computers",
+          "effect": "With ICT-trained teachers at the bottom rank in Karnataka, the daughter's science-stream preparation for a paramedical entrance is weakened; Prakash cannot fill that gap at home having stopped at Class 10 himself."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-558",
+      "underFive": "No child under five lives in this household; the youngest child is twelve years old.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "If Prakash's household has a future child or if neighbours have young children, the mutt and cooperative networks could channel awareness of Anganwadi attendance, reaching at-risk children."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Savitribai were to have another pregnancy, her heavy domestic workload caring for an elderly mother-in-law and managing buffaloes could disrupt consistent daily IFA tablet-taking."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "Prakash holds an Ayushman card, suggesting some insurance cover exists; this could protect a future pregnant woman or young child in the household from forgoing care due to cost."
+        }
+      ]
+    }
+  }
 }

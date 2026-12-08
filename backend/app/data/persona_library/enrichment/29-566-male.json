@@ -1,0 +1,219 @@
+{
+  "personaId": "29-566-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "108ccfe77c",
+      "evidenceItems": 7,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "A few kilometres",
+          "basis": "persona",
+          "quote": "his family relies on a primary health centre a few kilometres away"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "No child marriage stated; daughter's future marriage expected after schooling, no date fixed.",
+          "basis": "persona",
+          "quote": "he expects, without having fixed a date, that his daughter's marriage will similarly be arranged sometime after she completes schooling"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "Approximately 7 years (up to middle school, Class 7)",
+          "basis": "persona",
+          "quote": "His wife studied to about the same level"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "Kuruba community; not SC/ST but historically marginalised pastoral group dependent on kaval commons.",
+          "basis": "persona",
+          "quote": "He identifies with the Kuruba community, one of the groups that land records, local reporting and researchers describe as having traditionally depended on the Amrita Mahal Kaval grazing commons"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:20:11+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "108ccfe77c",
+      "evidenceItems": 15,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "girl_at_marriage_risk": {
+          "value": "If family finances worsen, 13-year-old daughter faces some risk; district evidence shows 201 complaints and 49 child marriages carried out in 2024–25, including a Challakere case involving a 15-year-old",
+          "basis": "conditional"
+        },
+        "household_migrates_seasonally": {
+          "value": "If income falls sharply in a drought year, migration is possible; in their district, Challakere is described as one of the worst drought-hit taluks with families leaving for Bengaluru work",
+          "basis": "conditional"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no — both parents present and working on the farm together",
+          "basis": "persona",
+          "quote": "He is married, in his mid-forties, with two children: a son of about sixteen studying in a government high school in Challakere town, and a daughter of about thirteen"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no — Kuruba community in a dryland plains hamlet in Bayaluseeme, not a forest or tribal hamlet, though social customs are cited as a dropout factor in Chitradurga as a district",
+          "basis": "persona",
+          "quote": "This persona is an analytic composite of a smallholder dryland farmer in Challakere taluk, Chitradurga district, in Karnataka's Bayaluseeme (open-plains) belt"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — both parents literate to Class 7; he explicitly wants both children to finish Class 10 and son to pursue diploma or ITI",
+          "basis": "persona",
+          "quote": "He wants both children to finish Class 10, and ideally his son to complete a diploma or ITI course rather than depend solely on farming"
+        },
+        "non_kannada_speaking_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If community norms apply, daughter's access to distant high school may be restricted; in their district, 201 child-marriage complaints in 2024–25 and social customs were cited in a legislative reply as a dropout cause in Chitradurga",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "household_below_poverty",
+          "value": "yes — small rainfed holding, one failed borewell, income Rs 8,000–14,000/month before loan repayments, dependent on MGNREGA supplements",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "his household's income is small and swings sharply with the monsoon and market prices, commonly falling in the range of Rs 8,000 to Rs 14,000 a month on an annualised basis",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T07:20:13+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "108ccfe77c",
+      "evidenceItems": 14,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "He is a groundnut, onion and ragi farmer with about three acres of rainfed land on the dry plateau outside Challakere"
+        },
+        "farm_irrigated": {
+          "value": "borewell-irrigated (partial; one of two borewells failed, so irrigation is limited and unreliable)",
+          "basis": "persona",
+          "quote": "checking the two borewells that irrigate part of his groundnut and onion plots"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He hopes his son will finish school and either continue farming with additional land he plans to lease, or find work outside agriculture"
+        },
+        "highest_education_level": {
+          "value": "secondary (son currently enrolled in government high school, Class 10 target; parents only reached Class 7)",
+          "basis": "persona",
+          "quote": "Their son, about sixteen, is currently enrolled in a government high school in Challakere town"
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "One of his two borewells failed two years ago when the water table dropped further"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "commuting daily by bicycle or shared transport over several kilometres of rural road since there is no functioning secondary school within walking distance of their hamlet"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "he and his wife register for work under MGNREGA, the rural employment guarantee scheme"
+        },
+        "land_holding": {
+          "value": "About three acres, rain-fed (dryland plateau, Challakere taluk)",
+          "basis": "persona",
+          "quote": "He farms about three rainfed acres of groundnut, onion and ragi"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — dryland farming (groundnut, onion, ragi) and pastoral sheep-rearing, traditional Kuruba livelihood combination",
+          "basis": "persona",
+          "quote": "keeps a small flock of sheep grazed partly on the shrinking kaval commons near his village"
+        },
+        "non_farm_income": {
+          "value": "MGNREGA wages (lean season, both spouses registered) and occasional sheep sales in bad crop years; no other non-farm income stated",
+          "basis": "persona",
+          "quote": "sheep as a buffer that can be sold in a bad crop year"
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, the nearest documented operational industrial estate is Metikurke Industrial Area in Hiriyur taluk, roughly 40–60 km from Challakere.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['40', '60']",
+          "quote": "",
+          "evidence": [
+            "E11"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T07:20:16+00:00"
+    }
+  }
+}

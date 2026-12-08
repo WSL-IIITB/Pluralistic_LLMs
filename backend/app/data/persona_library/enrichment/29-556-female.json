@@ -1,0 +1,274 @@
+{
+  "personaId": "29-556-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "70272781ad",
+      "evidenceItems": 12,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Payment is strictly piece-rate: on a good day she finishes enough items to earn perhaps two hundred and fifty rupees, but dust, her own pace and a supervisor's rejection of flawed pieces can cut that by a third."
+        },
+        "girl_at_marriage_risk": {
+          "value": "In their district, over 600 early-married girls were reached by one child development project, and 186 child marriage complaints were filed in 2020–21 alone, indicating high district-level risk.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E3",
+            "E8"
+          ],
+          "claims": [
+            "Child marriage of girls: A child development project officer's mentoring reaches over 600 early-married girls in Bagalkot villages, a measure of how common early marriage is.",
+            "Child marriage in distress: During COVID livelihood loss, families married off girls under 18 as a cost-cutting step; officials received 186 complaints in July 2020 to June 2021 versus about 50 in 2019.",
+            "Child marriages prevented, July 2020-June 2021: 176 of 186 complaints"
+          ],
+          "sources": [
+            {
+              "title": "Shailaja G K",
+              "outlet": "Deccan Herald",
+              "url": "https://20in20.deccanherald.com/shailaja-g-k",
+              "date": "2019-12-27"
+            },
+            {
+              "title": "IAS Officer Saves 176 Kids From Child Marriage Amid COVID-19",
+              "outlet": "The Better India",
+              "url": "https://thebetterindia.com/257746/ias-hero-karnataka-ceo-zilla-parishad-prevents-child-marriage",
+              "date": "2021-06-30"
+            }
+          ]
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "By seven she walks to one of the small stone-carving sheds near the Badami cave-temple approach road, where she and a dozen other women use chisels and abrasive paper to smooth sandstone panels."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "the school has only a few teachers covering several subjects, and they worry about his SSLC preparation."
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The household has five members: Kalavathi, her husband Shivaputrappa, his elderly mother, and two children."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Kalavathi belongs to the Panchamasali sub-group of Lingayats, the numerically and socially significant community in Bagalkote."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She is determined that both her children will reach at least PU college."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Kalavathi completed Class Eight at a Kannada-medium government school in a nearby village before her parents could not sustain the costs of further education."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "In their district, Samata identified 125 dropped-out girls across Bagalkot and Bijapur villages by 2016, and child marriage complaints reached 186 in 2020–21, suggesting community norms pressure girls.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E5",
+            "E6",
+            "E3"
+          ],
+          "claims": [
+            "Girls leaving after poor results: NGO programme in Bagalkot and Bijapur villages ran Class 9-10 tuition to counter girls' vulnerability to dropping out after poor performance; counts are for both districts combined.",
+            "Dropout tracking gaps for girls: Samata found 153 discontinued and 125 dropped-out girls across Bagalkot and Bijapur villages by March 2016, yet only 21 and 14 respectively were brought back.",
+            "Child marriage in distress: During COVID livelihood loss, families married off girls under 18 as a cost-cutting step; officials received 186 complaints in July 2020 to June 2021 versus about 50 in 2019."
+          ],
+          "sources": [
+            {
+              "title": "Samata Samachara, Issue 4",
+              "outlet": "Karnataka Health Promotion Trust",
+              "url": "https://strive.lshtm.ac.uk/sites/strive.lshtm.ac.uk/files/SAMATA%20Samachara%20%20May%202016.pdf",
+              "date": "2016-05"
+            },
+            {
+              "title": "IAS Officer Saves 176 Kids From Child Marriage Amid COVID-19",
+              "outlet": "The Better India",
+              "url": "https://thebetterindia.com/257746/ias-hero-karnataka-ceo-zilla-parishad-prevents-child-marriage",
+              "date": "2021-06-30"
+            }
+          ]
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:01:50+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "70272781ad",
+      "evidenceItems": 5,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "yes – has had anaemia since her second pregnancy; takes iron tablets irregularly due to nausea",
+          "basis": "persona",
+          "quote": "She has had anaemia since her second pregnancy and takes iron tablets irregularly because they cause nausea."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "married at 19",
+          "basis": "persona",
+          "quote": "she married at nineteen"
+        },
+        "child_diet": {
+          "value": "jowar, groundnut and gram from own farm; milk sold to dairy so home consumption of milk uncertain; diet likely staple-heavy",
+          "basis": "persona",
+          "quote": "their dryland plot, which grows jowar in the kharif season and some groundnut and gram in rabi, though two of the past four years produced harvests too thin to sell"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "no – Kalavathi married at nineteen, which is above 18; no other female in household reported married below 18",
+          "basis": "persona",
+          "quote": "she married at nineteen"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "8",
+          "basis": "persona",
+          "quote": "Kalavathi completed Class Eight at a Kannada-medium government school in a nearby village before her parents could not sustain the costs of further education"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "If the Panchamasali Lingayat community's demand to move from OBC category 3B to 2A is unresolved, the household is currently classified under 3B OBC, not SC/ST.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:01:50+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "70272781ad",
+      "evidenceItems": 12,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "self-employed",
+          "basis": "persona",
+          "quote": "she walks to one of the small stone-carving sheds near the Badami cave-temple approach road, where she and a dozen other women use chisels and abrasive paper to smooth sandstone panels"
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "their dryland plot, which grows jowar in the kharif season and some groundnut and gram in rabi, though two of the past four years produced harvests too thin to sell"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The household has five members: Kalavathi, her husband Shivaputrappa, his elderly mother, and two children."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Kalavathi completed Class Eight at a Kannada-medium government school in a nearby village before her parents could not sustain the costs of further education"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, a planned Rs 2000 crore Nirani PLA plant investment is noted, but no operational industrial estate near Badami is documented.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E10"
+          ],
+          "claims": [
+            "Planned Nirani PLA plant investment: Rs 2000 crore"
+          ],
+          "sources": [
+            {
+              "title": "Nirani Sugars Launches Eco-Friendly Manufacturing Hub in Bagalkot",
+              "outlet": "devdiscourse.com",
+              "url": "https://www.devdiscourse.com/article/business/3262341-nirani-sugars-launches-eco-friendly-manufacturing-hub-in-bagalkot",
+              "date": "2025-02-12"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "two of the past four years produced harvests too thin to sell"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "she walks to one of the small stone-carving sheds near the Badami cave-temple approach road"
+        },
+        "government_scheme_recipient": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "land_holding": {
+          "value": "3 acres, rain-fed dryland",
+          "basis": "persona",
+          "quote": "her husband before he leaves to tend their three-acre plot outside town"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — sandstone carving (Chalukya-motif decorative panels and souvenirs, unorganised piece-rate sector)",
+          "basis": "persona",
+          "quote": "she and a dozen other women use chisels and abrasive paper to smooth sandstone panels and small Chalukya-motif carvings sold to curio shops and occasional temple contractors"
+        },
+        "non_farm_income": {
+          "value": "Piece-rate stone-carving wages (up to Rs 250/day, seasonal); milk sold from two cattle to nearby dairy collection point monthly",
+          "basis": "persona",
+          "quote": "The family keeps two mixed-breed cattle whose milk is sold to a nearby dairy collection point, adding a modest monthly supplement."
+        }
+      },
+      "dropped": [
+        {
+          "key": "government_scheme_recipient",
+          "value": "yes",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "She has a ration card under which the household receives rice through the Anna Bhagya scheme... She receives the Gruha Lakshmi cash transfer into a bank account opened under Jan Dhan",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:02:05+00:00"
+    }
+  }
+}

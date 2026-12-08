@@ -1,0 +1,214 @@
+{
+  "personaId": "29-568-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "ddda34abef",
+      "evidenceItems": 9,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Sumithra's kitchen garden supplies chillis and greens; staples via PDS (subsidised rice and wheat); no mention of pulses, eggs, meat or milk frequency.",
+          "basis": "persona",
+          "quote": "His ration card, updated after some effort at the taluk office, allows the family to draw subsidised rice and wheat under the PDS."
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household is Lingayat, a dominant community, not SC/ST or officially marginalised.",
+          "basis": "persona",
+          "quote": "Pradeep belongs to the Lingayat community, which maintains a visible presence in Bhadravathi's trading and artisan neighbourhoods."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:05+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "ddda34abef",
+      "evidenceItems": 12,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no; household is wage-stable though not comfortable, with PDS ration card and SHG credit for pressures",
+          "basis": "persona",
+          "quote": "His monthly wage from the foundry, supplemented by occasional weekend contract work repairing machinery for a rice mill on the town's outskirts, keeps the household steady but rarely comfortable."
+        },
+        "girl_at_marriage_risk": {
+          "value": "no; daughter aged 17 is enrolled in second PUC science and family aspires to engineering or pharmacy college for her",
+          "basis": "persona",
+          "quote": "His daughter attends a Kannada-medium government pre-university college in Bhadravathi for her second PUC science combination; the family pays modest fees and buys additional guides for physics and chemistry."
+        },
+        "household_migrates_seasonally": {
+          "value": "no; Pradeep is a town-based foundry worker cycling daily to KIADB Nidige Industrial Area",
+          "basis": "persona",
+          "quote": "Pradeep wakes before six and cycles to a mid-sized private foundry in the KIADB Nidige Industrial Area outside Bhadravathi town."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no; both parents Pradeep and Sumithra are present in the household",
+          "basis": "persona",
+          "quote": "Pradeep lives with his wife Sumithra, their two children, and his widowed mother in a concrete house in a Lingayat-majority neighbourhood of Bhadravathi town."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no; household is in Bhadravathi town, a concrete house in a Lingayat-majority urban neighbourhood",
+          "basis": "persona",
+          "quote": "Pradeep lives with his wife Sumithra, their two children, and his widowed mother in a concrete house in a Lingayat-majority neighbourhood of Bhadravathi town."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes; Pradeep completed PUC science and ITI; family actively supports daughter's KCET ambitions and son's schooling",
+          "basis": "persona",
+          "quote": "Pradeep studied up to PU college in Bhadravathi, completing his pre-university science stream, before an ITI diploma in machining gave him his trade."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no; household's home language is Kannada and children attend Kannada-medium government institutions",
+          "basis": "persona",
+          "quote": "His daughter attends a Kannada-medium government pre-university college in Bhadravathi for her second PUC science combination."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "no; family actively plans for daughter to travel to Shivamogga city or Davangere for a government college seat",
+          "basis": "persona",
+          "quote": "The family's main aspiration is that the daughter qualify for a government college seat in Shivamogga city or Davangere so they avoid expensive private-college capitation fees."
+        }
+      },
+      "dropped": [
+        {
+          "key": "school_lacks_toilets_or_teachers",
+          "value": "In their district, a tribal-majority government school in Sagar taluk had no permanent teachers for 8 years and lacked proper toilets for girls.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['8']",
+          "quote": "",
+          "evidence": [
+            "E7"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:05:17+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "ddda34abef",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "industry-salary",
+          "basis": "persona",
+          "quote": "His monthly wage from the foundry, supplemented by occasional weekend contract work repairing machinery for a rice mill on the town's outskirts, keeps the household steady"
+        },
+        "farm_irrigated": {
+          "value": "no-farm-land",
+          "basis": "persona",
+          "quote": "Sumithra manages the household and tends a small kitchen garden of chillis, greens and a single arecanut sapling her father-in-law planted years ago."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Pradeep lives with his wife Sumithra, their two children, and his widowed mother in a concrete house in a Lingayat-majority neighbourhood of Bhadravathi town."
+        },
+        "highest_education_level": {
+          "value": "diploma-vocational",
+          "basis": "persona",
+          "quote": "Pradeep studied up to PU college in Bhadravathi, completing his pre-university science stream, before an ITI diploma in machining gave him his trade."
+        },
+        "distance_to_industrial_zone": {
+          "value": "Within Bhadravathi town; works at KIADB Nidige Industrial Area, described as outside but proximate to town centre.",
+          "basis": "persona",
+          "quote": "Pradeep wakes before six and cycles to a mid-sized private foundry in the KIADB Nidige Industrial Area outside Bhadravathi town."
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-job-loss",
+          "basis": "persona",
+          "quote": "fuel and raw-material costs have eaten into the foundry's margins in recent years, and the owner has delayed promised wage revisions twice."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He eats lunch brought from home in a steel tiffin carrier and returns by four, stopping at the vegetable market near Bhadravathi's main road before reaching the house."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "His ration card, updated after some effort at the taluk office, allows the family to draw subsidised rice and wheat under the PDS."
+        },
+        "land_holding": {
+          "value": "Small kitchen garden at home only; no agricultural land holding stated.",
+          "basis": "persona",
+          "quote": "Sumithra manages the household and tends a small kitchen garden of chillis, greens and a single arecanut sapling her father-in-law planted years ago."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — metal pattern-making and machining (foundry/engineering manufacturing sector)",
+          "basis": "persona",
+          "quote": "He works as a pattern-maker and machinist, shaping wooden and metal patterns used to cast iron components for agricultural equipment and vehicle parts."
+        },
+        "non_farm_income": {
+          "value": "Weekend contract wages from repairing machinery at a local rice mill; wife accesses modest credit via SKDRDP self-help group.",
+          "basis": "persona",
+          "quote": "supplemented by occasional weekend contract work repairing machinery for a rice mill on the town's outskirts, keeps the household steady but rarely comfortable."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:18+00:00"
+    }
+  }
+}

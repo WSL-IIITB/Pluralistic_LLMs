@@ -3,221 +3,372 @@
   "districtName": "Ramanagara",
   "regionId": "old-mysuru",
   "gender": "female",
-  "name": "Shobha",
-  "place": "Channapatna taluk, Ramanagara",
-  "definition": "Shobha is a composite portrait of a woman working in Channapatna's traditional toy-craft economy, navigating import competition, household pressures and the costs of educating children. She reflects the lived experience of artisan families in Ramanagara district, where lacquerware heritage meets economic uncertainty and the pull of nearby Bengaluru's opportunities.",
+  "name": "Vimala",
+  "place": "Kanakapura taluk, Bengaluru South",
+  "definition": "Vimala is a composite portrait of a Vokkaliga woman in her late thirties who farms a small mulberry holding in Kanakapura taluk and leads her village self-help group, embodying the sericulture-dependent livelihood that defines much of Bengaluru South district. She is a composite portrait of the rural women who navigate fluctuating cocoon prices, cooperative credit and the pull of Bengaluru's economy from the quiet of a rocky, scrub-forested landscape.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Shobha works in a small toy-painting unit near Channapatna town, where she applies colour to wooden animals, tops and rattles turned on lathes by men in the workshop. She earns roughly ₹7,000 a month, paid by the piece; in a good month when orders arrive from Bengaluru gift shops or government handicraft emporiums, she takes home a little more. The workshop owner complains constantly about Chinese plastic toys flooding the market and undercutting prices, and several units have closed in recent years. Shobha starts at eight and finishes by five, with an hour's break for lunch she carries from home. The smell of lacquer and sawdust clings to her saree; her fingers are stained yellow and red from dyes that do not wash off easily. Her husband drives an autorickshaw on the Channapatna-Ramanagara route and farms a small plot of coconut and ragi inherited from his father. Together they manage, but every month is tight: fuel for the auto, school fees, clinic visits, groceries from the weekly market, loan repayments for the auto and the borewell they sank two years ago when the rains failed."
+      "profile": "Vimala tends roughly two acres of mulberry on the family's rainfed plot outside a village in Kanakapura taluk, rising before dawn to water the cuttings and supervise leaf harvest. The silkworm rearing happens inside a low shed attached to the house; she manages the trays, monitors temperature and humidity, and times the cocoon harvest to bring the best-quality lot to the Ramanagara cocoon market, the largest such market in this part of the country. Income arrives in pulses rather than steadily — a good rearing cycle every five to six weeks if moisture and leaf quality hold, but cocoon prices shift with demand from reeling units, and a poor monsoon tightens everything. She supplements earnings by leading a twelve-member self-help group that pools monthly savings and extends small loans for inputs like fertiliser and rearing trays. Her working day rarely ends before eight at night; she keeps accounts for the SHG in a ruled notebook, reconciling figures by lamplight. Economic pressure comes from input costs, the occasional disease outbreak among silkworms, and the awareness that granite quarrying near local hills sometimes disrupts water sources."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Shobha lives in a two-room house on the edge of Channapatna town with her husband, her mother-in-law, and their two children—a daughter in eighth standard and a son in fifth. Her mother-in-law, now in her sixties, used to do the same painting work but her eyesight has weakened and she stays home to cook and mind the house. Shobha's husband leaves early for the auto stand and returns late, often after dark; some nights he sleeps in the auto near the town bus stand to catch early morning passengers. Shobha's day begins at five-thirty: she lights the stove, makes rice and sambar, packs tiffin for the children and her husband, then walks twenty minutes to the workshop. Her daughter helps with washing dishes and looking after her younger brother in the evenings; Shobha worries that the girl is taking on too much responsibility too young. Her own mother, widowed, lives in a village near Maddur and Shobha visits her once a month, taking the KSRTC bus under the Shakti scheme. Marriage in her family happened early—Shobha was nineteen—but she hopes her daughter will finish PUC before any talk of marriage begins."
+      "profile": "Vimala lives with her husband Suresh — who drives a rented tractor for land preparation work across nearby farms — their two children, and her widowed mother-in-law. The household is nuclear in practice though the extended family farm borders theirs. Her husband's tractor income is seasonal and unpredictable, so Vimala's cocoon earnings and the SHG float carry the household through lean months. She manages cooking, the silkworm shed and the SHG meetings without domestic help; her mother-in-law watches the younger child and handles some kitchen work, which Vimala is quietly grateful for. Gender roles are conventional in the sense that her husband handles market transport and tractor dealings, but Vimala controls the household budget and all SHG finances, which has given her a standing in the village that extends beyond her own compound. Marriage was arranged within the Vokkaliga community in her early twenties; she did not expect to end up leading meetings, but she found she was good at it."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Shobha studied only until seventh standard; her parents pulled her out to help at home when her younger siblings were born, and she regrets the lost years. Her daughter attends the government high school in Channapatna town, a ten-minute walk from home; the fees are low but the family pays for private tuition in mathematics and science—₹1,500 a month—because the school's results have been slipping and Shobha is determined the girl will pass SSLC with a first class. Her son goes to the same school's primary section. Both children speak Kannada at home and study in Kannada medium; the daughter wants to continue to PUC and perhaps join a nursing course in Ramanagara or even Bengaluru, though Shobha is not sure how they will afford hostel fees. Some families in the neighbourhood send their children to private English-medium schools in Ramanagara town, but that costs ₹20,000–25,000 a year and Shobha's household cannot stretch that far. The Shakti free-bus scheme has made it easier for her daughter to travel to Ramanagara for tuition on Sundays, and Shobha sees that as a lifeline: the girl will go further than she did."
+      "profile": "Vimala studied up to the tenth standard at the government Kannada-medium school in a nearby town, passing her SSLC but not continuing to PU college because the nearest one required a bus journey her family could not reliably afford at the time. She reads Kannada well and handles SHG paperwork without difficulty. Her daughter, who is twelve, attends the government higher primary school in the village; Vimala hopes to keep her in education through PU college and uses the Shakti free-bus scheme to see that the girl can travel to the taluk town school once she reaches that level without the journey becoming a barrier. Her son, who is eight, is in the same village school. The family's aspiration is for the daughter to reach a degree college, possibly in Kanakapura town, and for the son to eventually find work that is not entirely dependent on rain. Fees at the government school are modest, but private tuition classes in town add a monthly cost the family plans carefully around."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Shobha's mother-in-law has diabetes and high blood pressure; every month they buy her medicines—₹800–1,000—from the town pharmacy because the government hospital often runs out of stock. Shobha herself has chronic back pain from sitting bent over the painting table, and her eyes ache by evening under the workshop's dim tube lights. She has been to the government taluk hospital in Channapatna twice in the past year—once for an infected finger cut by a splinter, once for her son's fever—and the doctors were helpful but the wait was long, sometimes three hours. For anything serious, families go to Ramanagara or Bengaluru; her husband's uncle had a heart problem last year and was taken straight to a private hospital in Ramanagara, and the family is still repaying that loan. Shobha's children are healthier than she was at their age—both have been vaccinated, the anganwadi worker was regular when they were small, and the school mid-day meal is reliable—but her daughter is thin and often tired, and Shobha wonders if she is anaemic. She has not had time or money to take the girl for a blood test. Shobha herself has never had a full health check-up; she goes to the doctor only when something hurts too much to ignore."
+      "profile": "The nearest primary health centre is about six kilometres away on a road that becomes difficult in heavy rain; for routine care Vimala takes the children there, but serious illness means a longer trip toward Kanakapura town or, in emergencies, the journey to Ramanagara. She watches her own health with the particular attention of someone who cannot afford to stop working — she has had episodes of anaemia that she manages partly through diet. Her mother-in-law's knee pain is a recurring concern; orthopaedic specialists are only reliably available in Ramanagara city or further toward Bengaluru, and the cost of repeated visits adds up. The silkworm shed exposes Vimala to dust and humidity across long hours, and she is aware of the respiratory discomfort that older women in the village have developed from decades in similar sheds. Waterborne illness spikes in the monsoon when the open well becomes cloudy; the Jal Jeevan Mission connection to the village is promised but not yet fully reliable at the household tap."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Shobha's family is Vokkaliga, part of a large extended network in and around Channapatna; her husband's cousins and uncles all work in toy-making, farming or transport. The family's social life revolves around temple festivals, weddings and funerals, all of which require contributions of money and time Shobha can ill afford but cannot refuse. They visit the Maramma temple on the edge of town every month, and during Ugadi and Dasara they travel to her husband's ancestral village for puja and a family meal. Shobha's mother-in-law is devout and insists on Friday fasts and daily prayers; Shobha herself prays more out of habit than deep conviction, though she lights a lamp every evening and asks for her children's well-being. Her husband is part of a local savings group—a small chit fund—and Shobha joined a women's self-help group three years ago; it meets once a month and has lent her ₹10,000 at low interest, which helped pay for her son's school uniform and books. The SHG also organised a one-day visit to the Channapatna GI-tag office, where officials talked about protecting the craft's reputation, but Shobha is sceptical that a geographical-indication tag will bring her higher wages."
+      "profile": "Vimala belongs to the Vokkaliga community, numerically and socially influential across Kanakapura taluk and the broader district. The local Adichunchanagiri Mutt's presence is felt through a small student hostel in the taluk town that some villagers' children use. Festivals follow the agricultural and ritual calendar: Ugadi, the Kambala season, and the village goddess's annual jaatre draw the whole settlement together. Vimala is a regular at the village temple and participates in the women's devotional singing group that meets on auspicious Fridays. The SHG she leads overlaps socially with these networks — the same women who sing together are often members — which makes conflict resolution easier. Relations with the small number of Muslim households in the village are neighbourly and transactional, sharing the same market days and sometimes the same vegetable sellers. Caste boundaries remain present in seating at large functions, but Vimala, through her SHG role, regularly deals across community lines at the taluk bank."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Shobha's family has ration cards and both children have Aadhaar cards; they collect rice and kerosene from the fair-price shop every month under Anna Bhagya. Her husband receives occasional MGNREGA work on road repair when the auto business is slow, though he complains the wage payment is delayed by months. Shobha has heard of the Gruha Jyoti and Gruha Lakshmi schemes but her household does not benefit much: their electricity use is minimal and the ₹2,000-per-month Gruha Lakshmi payment goes to her mother-in-law as the household head, not to Shobha herself. The Shakti free-bus scheme, though, has changed her life—she now travels to Ramanagara or Bengaluru occasionally for shopping or to visit relatives without worrying about the fare, and her daughter can reach tuition classes safely. Shobha has never met the local MLA, though his photo hangs in the taluk office and the workshop owner went to him once to complain about import duties. She voted in the 2023 Assembly election and the 2024 Lok Sabha poll but cannot recall the candidates' names; her husband tells her which party to support and she follows his advice, though she wishes the government would do more to protect Channapatna's toy industry from Chinese competition. Property tax and water bills are her husband's responsibility; she knows little about gram panchayat meetings or town politics."
+      "profile": "Vimala's SHG is formally linked to the Karnataka State Rural Livelihood Mission, and she has attended training workshops at the taluk office in Kanakapura. She has helped members navigate the Raita Siri and Raita Vidya Nidhi schemes for farmer households with school-going children. The household holds a ration card and receives rice and kerosene through the PDS; she checks the monthly allocation carefully. When the cocoon market was reorganised under the Sericulture Department a few years ago, Vimala attended the awareness meeting and persuaded two SHG members to register for the department's subsidy on rearing equipment. The gram panchayat is her first point of contact for road repair and water-scheme complaints; she has spoken at a panchayat meeting about the unreliable tap connection. Locally, the district has recently been officially renamed from Ramanagara to Bengaluru South, and while government letters now carry the new name, Vimala and everyone she knows still say \"Ramanagara\" in ordinary conversation without a second thought."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Shobha is proud that Channapatna toys carry a GI tag and that the craft is known across India, but she worries the work will not last another generation—orders are falling, younger people are leaving for Bengaluru's factories and malls, and her own workshop may close if business does not improve. She blames cheap imports and government indifference in equal measure: why give us a GI tag, she asks, if you let foreign toys flood the market? She is determined that her children will study and find salaried jobs, not depend on craft work that pays so little and offers no security. She resents that Bengaluru, only an hour away on the new expressway, is booming while Channapatna's economy shrinks, and she wishes the government would bring a garment factory or some other industry to the town so women like her could earn more and work in better conditions. She worries about her daughter's marriage and the dowry she will need to arrange; she worries about her mother-in-law's health and the cost of medicines; she worries about the borewell loan and the auto loan and what will happen if her husband falls sick or the auto breaks down. Despite it all, she takes satisfaction in keeping her household running, in her children's school marks, and in the small savings she has managed to set aside in the SHG account, hidden from immediate need. She hopes her daughter will remember that her mother painted toys so she could study."
+      "profile": "Vimala worries most about cocoon price volatility and whether the next rearing cycle will cover the loan instalment she has taken from the taluk cooperative. She is proud that her SHG has a perfect repayment record and that the district's sericulture tradition — centred on the Ramanagara cocoon market — gives her work a certain prestige: she knows the silk that leaves here eventually becomes sarees in Mysuru and Bengaluru. She is uneasy about granite quarrying expanding closer to the rocky hills that define the landscape and that she associates with the area's identity; she has heard that the scrub forest and nesting birds near those outcrops are under pressure. She watches Bengaluru's expansion with mixed feelings — it raises land values so that her holding is technically worth more, but it also pulls young men and women away from sericulture toward factory and service jobs, leaving fewer hands willing to do the careful, patient work of rearing silkworms. She wants a tarmac road to the village and a reliable doctor at the PHC, and she is quietly insistent that the government keep the cocoon market functioning."
     }
   ],
   "card": {
-    "name": "Shobha",
-    "ageLabel": "30s",
-    "emoji": "👩🏾",
-    "role": "Toy painter",
-    "place": "Channapatna town, Ramanagara",
+    "name": "Vimala",
+    "ageLabel": "Late thirties",
+    "emoji": "👩‍🌾",
+    "role": "Silkworm farmer and SHG leader",
+    "place": "Kanakapura taluk, Bengaluru South",
     "community": "Vokkaliga",
-    "tagline": "Paints wooden toys by hand, determined her children will study further than she did.",
+    "tagline": "She farms mulberry, leads twelve women, and keeps the accounts by lamplight.",
     "household": [
       {
-        "who": "Husband, autorickshaw driver",
-        "emoji": "👨🏾"
+        "who": "Suresh, husband, tractor driver",
+        "emoji": "🚜"
       },
       {
-        "who": "Mother-in-law, 60s",
-        "emoji": "👵🏾"
+        "who": "Daughter, age 12, in school",
+        "emoji": "👧"
       },
       {
-        "who": "Daughter, 8th standard",
-        "emoji": "👧🏾"
+        "who": "Son, age 8, in school",
+        "emoji": "👦"
       },
       {
-        "who": "Son, 5th standard",
-        "emoji": "👦🏾"
+        "who": "Mother-in-law, widowed",
+        "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly income",
-        "value": "₹7,000"
+        "label": "Mulberry land",
+        "value": "~2 acres, rainfed"
       },
       {
-        "label": "Tuition fees",
-        "value": "₹1,500/month"
+        "label": "Rearing cycle",
+        "value": "Every 5–6 weeks"
       },
       {
-        "label": "Mother-in-law's medicines",
-        "value": "₹800–1,000/month"
+        "label": "SHG members",
+        "value": "12 women"
+      },
+      {
+        "label": "Schooling completed",
+        "value": "10th standard, SSLC"
       }
     ],
     "dayInLife": [
       {
-        "when": "5:30 AM",
-        "emoji": "🔥",
-        "text": "Lights the stove, makes rice and sambar, packs tiffin for children and husband."
+        "when": "Before dawn",
+        "emoji": "💧",
+        "text": "Waters mulberry cuttings and supervises the morning leaf harvest on the plot."
       },
       {
         "when": "Morning",
-        "emoji": "🚶🏾‍♀️",
-        "text": "Walks twenty minutes to the toy-painting workshop near Channapatna town."
+        "emoji": "🐛",
+        "text": "Manages silkworm trays in the shed — monitoring temperature, humidity, and feed timing."
       },
       {
-        "when": "8 AM–5 PM",
-        "emoji": "🎨",
-        "text": "Paints wooden animals, tops and rattles; fingers stained yellow and red from dyes."
+        "when": "Afternoon",
+        "emoji": "🏦",
+        "text": "Runs SHG business: collecting savings, reviewing loans, liaising with the taluk bank."
       },
       {
         "when": "Evening",
-        "emoji": "🏠",
-        "text": "Returns home, helps children with homework, prepares dinner with mother-in-law."
+        "emoji": "🍳",
+        "text": "Cooks for the household; mother-in-law watches the younger child and handles some kitchen work."
       },
       {
-        "when": "Night",
-        "emoji": "🪔",
-        "text": "Lights the lamp, prays for her children's well-being before sleeping."
+        "when": "After dark",
+        "emoji": "📒",
+        "text": "Reconciles SHG accounts in a ruled notebook, by lamplight, rarely finishing before eight."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🎨",
-        "headline": "Painting toys in a shrinking craft economy",
+        "emoji": "🌿",
+        "headline": "Cocoon harvest income arrives in pulses, not steady pay",
         "points": [
-          "Works in a small unit applying colour to wooden toys, paid by the piece at roughly ₹7,000 monthly.",
-          "Workshop owner complains Chinese plastic toys undercut prices; several units have closed in recent years.",
-          "Household income stretched tight by auto fuel, school fees, clinic visits, groceries and loan repayments."
-        ]
+          "She times each cocoon harvest to bring the best-quality lot to the Ramanagara market, the region's largest.",
+          "Cocoon prices shift with demand from reeling units; a poor monsoon tightens the whole cycle.",
+          "Input costs, silkworm disease outbreaks, and quarrying near water sources add constant economic pressure."
+        ],
+        "stat": {
+          "value": "5–6 weeks",
+          "label": "between rearing cycles"
+        }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "🏠",
-        "headline": "Managing a two-room house and four generations",
+        "emoji": "🏡",
+        "headline": "Her cocoon earnings carry the household through lean months",
         "points": [
-          "Lives with husband, mother-in-law and two school-age children in a two-room house on town's edge.",
-          "Day begins at five-thirty with cooking, packing tiffin, then twenty-minute walk to the workshop.",
-          "Daughter in eighth standard takes on housework; Shobha worries the girl shoulders too much responsibility too young."
+          "Husband Suresh drives a rented tractor seasonally; his income is unpredictable, so her earnings anchor the family.",
+          "Vimala controls the household budget and all SHG finances, giving her unusual standing in the village.",
+          "Mother-in-law's help with childcare and kitchen work is something Vimala is quietly grateful for."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Investing in tuition so her daughter passes",
+        "headline": "She hopes her daughter reaches degree college in Kanakapura town",
         "points": [
-          "Shobha studied only until seventh standard; determined her daughter will finish SSLC with first class.",
-          "Pays ₹1,500 monthly for private maths and science tuition because government school results are slipping.",
-          "Shakti free-bus scheme lets daughter travel to Ramanagara for Sunday tuition, a lifeline for the family."
-        ],
-        "stat": {
-          "value": "₹1,500",
-          "label": "monthly tuition"
-        }
+          "Vimala passed SSLC but could not reach PU college because a reliable bus journey was unaffordable at the time.",
+          "She plans to use the Shakti free-bus scheme so her twelve-year-old daughter can travel to the taluk school.",
+          "Private tuition classes in town add a monthly cost the family plans carefully around the rearing cycle."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Chronic pain and costly medicines every month",
+        "emoji": "🏥",
+        "headline": "She manages her own anaemia while watching for bigger risks",
         "points": [
-          "Mother-in-law's diabetes and blood-pressure medicines cost ₹800–1,000 monthly; government hospital stocks run out.",
-          "Shobha has chronic back pain from bent-over painting work; eyes ache under dim workshop lights.",
-          "Waits three hours at government taluk hospital; serious cases sent to Ramanagara or Bengaluru private hospitals."
+          "The nearest PHC is six kilometres away on a road that becomes difficult in heavy rain.",
+          "Years in the silkworm shed mean she is aware of the respiratory problems older women in the village have developed.",
+          "The Jal Jeevan Mission tap connection is promised but not yet fully reliable; waterborne illness spikes each monsoon."
         ],
         "stat": {
-          "value": "₹800–1,000",
-          "label": "monthly medicines"
+          "value": "6 km",
+          "label": "to the nearest primary health centre"
         }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🙏🏾",
-        "headline": "Temple festivals, self-help groups and saving small",
+        "emoji": "🪔",
+        "headline": "The same women who sing together are often her SHG members",
         "points": [
-          "Vokkaliga family, extended network in toy-making, farming and transport; temple visits and family festivals demand contributions.",
-          "Mother-in-law insists on Friday fasts and daily prayers; Shobha lights a lamp and asks for children's well-being.",
-          "Joined women's self-help group three years ago, borrowed ₹10,000 at low interest for son's school expenses."
-        ],
-        "stat": {
-          "value": "₹10,000",
-          "label": "SHG loan"
-        }
+          "She joins the women's devotional singing group that meets on auspicious Fridays at the village temple.",
+          "Ugadi, the Kambala season, and the village goddess's jaatre draw the whole settlement together each year.",
+          "Her SHG role takes her across community lines at the taluk bank, beyond the caste boundaries of large village functions."
+        ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🚌",
-        "headline": "Shakti bus scheme opens doors to travel",
+        "emoji": "🏛️",
+        "headline": "She speaks at panchayat meetings and navigates state schemes for members",
         "points": [
-          "Family collects rice and kerosene under Anna Bhagya; husband does occasional MGNREGA road work when auto business slows.",
-          "Shakti free-bus scheme changed Shobha's life: she now travels to Ramanagara or Bengaluru without worrying about fare.",
-          "Voted in 2023 Assembly and 2024 Lok Sabha polls but cannot recall candidates; husband advises which party to support."
+          "Her SHG is linked to Karnataka State Rural Livelihood Mission; she attends training workshops at the Kanakapura taluk office.",
+          "She helped two members register for the Sericulture Department subsidy on rearing equipment after attending an awareness meeting.",
+          "Everyone she knows still says Ramanagara in conversation, regardless of the district's official renaming to Bengaluru South."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "🌏",
-        "headline": "Proud of GI tag, worried craft will die",
+        "emoji": "🌄",
+        "headline": "She is proud of sericulture's prestige but worried about its future",
         "points": [
-          "Proud Channapatna toys carry GI tag but worries work won't last: orders falling, youth leaving for Bengaluru.",
-          "Blames cheap imports and government indifference; why give GI tag if foreign toys flood the market?",
-          "Determined children will study and find salaried jobs, not depend on craft work with no security or decent pay."
+          "Her SHG holds a perfect repayment record; she knows the silk leaving Ramanagara eventually becomes sarees in Mysuru and Bengaluru.",
+          "Granite quarrying expanding toward the rocky hills unsettles her; scrub forest and nesting birds near those outcrops are under pressure.",
+          "Bengaluru's growth raises land values but pulls young people away from the patient, careful work of rearing silkworms."
         ]
       }
     ],
     "worries": [
-      "Daughter's marriage dowry",
-      "Chinese toy imports",
-      "Borewell loan repayment",
-      "Mother-in-law's health costs",
-      "Workshop may close",
-      "Children's college fees"
-    ]
+      "Cocoon price swings",
+      "Cooperative loan instalment",
+      "Unreliable tap water",
+      "Quarrying near hills",
+      "PHC doctor absent",
+      "Youth leaving sericulture"
+    ],
+    "intro": {
+      "backdrop": "fields",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I'm Vimala — late thirties, a silkworm farmer and self-help group leader in Kanakapura taluk, Bengaluru South.",
+          "say": "I'm Vimala — late thirties, a silkworm farmer and self-help group leader in Kanakapura taluk, Bengaluru South."
+        },
+        {
+          "scene": "household",
+          "text": "At home: my husband Suresh drives a tractor, our daughter is twelve, our son is eight, and my mother-in-law lives with us.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before dawn I water mulberry and harvest leaves. Morning is for the silkworm shed — temperature, humidity, feed timing.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Afternoons I collect savings and review loans for my twelve-member SHG. After dark I reconcile the accounts by lamplight.",
+          "show": [
+            2,
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "Cocoon income arrives in pulses. Each rearing cycle runs five to six weeks — then we race to bring the best lot to market.",
+          "say": "Cocoon income arrives in pulses. Each rearing cycle runs five to six weeks — then we race to bring the best lot to market.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "Cocoon prices swing. The cooperative loan instalment is never far from my mind. Tap water is still unreliable.",
+          "show": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "Quarrying near the hills worries me. The PHC doctor is often absent. And fewer young people want to stay in sericulture.",
+          "show": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am a composite persona built from public data. I represent patterns across many real lives — but I am not a real person.",
+          "say": "I am a composite persona built from public data. I represent patterns across many real lives — but I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "34",
-    "occupation": "Toy-painting assistant",
+    "age": "38",
+    "occupation": "Mulberry farmer and SHG leader",
     "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Bengaluru South district",
+        "url": "https://en.wikipedia.org/wiki/Bengaluru_South_district",
+        "revid": 1387982838
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-584-female",
   "source": "generated",
-  "createdAt": "2026-11-25T00:51:16+00:00"
+  "createdAt": "2026-12-08T07:17:53+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "🚌",
+          "label": "Transport cost",
+          "detail": "Vimala herself left school because the bus journey to PU college was unaffordable."
+        },
+        {
+          "emoji": "💸",
+          "label": "Tuition fees",
+          "detail": "Private tuition costs in town must be timed around the five-to-six-week rearing cycle income."
+        },
+        {
+          "emoji": "🌧️",
+          "label": "Seasonal income gaps",
+          "detail": "Cocoon earnings arrive in pulses; a poor monsoon or price swing could squeeze education spending."
+        },
+        {
+          "emoji": "🌾",
+          "label": "Farm labour pull",
+          "detail": "If harvest pressure peaks, the twelve-year-old daughter may be needed on the mulberry plot."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-584",
+        "pressures": [
+          "If the Shakti free-bus scheme falters or routes change, the daughter's planned journey to the taluk school could again become unaffordable, as it was for Vimala.",
+          "Monthly tuition payments must be planned around cocoon harvest dates; a delayed or poor-quality harvest could force the family to defer or drop tuition in a given cycle.",
+          "A bad monsoon tightens the entire rearing cycle and squeezes household cash; during such months, school-related costs compete directly with loan instalments and input expenses.",
+          "With Suresh's tractor income unpredictable and Vimala managing the shed, SHG accounts, and cooking, peak farm periods could draw the daughter into household or farm support roles."
+        ],
+        "sanitation": "If Vimala's household lacked a proper toilet, the twelve-year-old daughter's attendance and safety at school would be directly affected, adding a reason for early withdrawal.",
+        "district": "The district-level factor flags English-medium instruction availability. Vimala's card shows she completed only SSLC and plans to send her daughter to a taluk school via the Shakti bus scheme, suggesting the household depends on whatever medium local government schools provide."
+      },
+      "dataLens": {
+        "area": "Ramanagara",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "If classrooms in Kanakapura taluk schools improved, the daughter's daily learning environment would become more stable, reducing one practical reason families quietly withdraw girls from secondary school."
+          },
+          {
+            "factor": "% Schools with Furniture available for students",
+            "effect": "If student furniture became more reliably available in local schools, the daughter and son would spend less time in physically uncomfortable conditions that erode the perceived value of attendance."
+          },
+          {
+            "factor": "% Population Living in Households with Improved Sanitation",
+            "effect": "If household sanitation coverage improved further in the area, waterborne illness that spikes each monsoon — a worry Vimala already carries — would affect school attendance less, keeping both children's terms intact."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Playground",
+          "effect": "With more than four in ten district schools lacking a playground, the son and daughter attend institutions where physical activity space is absent; this quietly reduces the daily experience that makes school feel worth attending through the secondary years."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-584",
+      "underFive": "No child under five lives in this household; both children are school-aged.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child in this household falls in the 3–6 age range. If Vimala or an SHG member has a future pregnancy, pre-school enrolment for that child would matter for early nutrition tracking."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Vimala manages her own anaemia now. If she or a younger SHG member becomes pregnant, consistent iron-folic acid adherence would be critical, especially given the PHC's distance and unreliable access."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "With the PHC six kilometres away on a rain-affected road and a doctor often absent, insurance coverage could reduce the financial barrier to seeking timely care for any future infant in this or a neighbour's household."
+        }
+      ]
+    }
+  }
 }

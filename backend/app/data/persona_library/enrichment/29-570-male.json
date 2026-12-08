@@ -1,0 +1,233 @@
+{
+  "personaId": "29-570-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "8476a3c920",
+      "evidenceItems": 13,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "his household's income, drawn almost entirely from coffee and areca sales, places him in a lower-middle to middle income bracket by rural Malnad standards"
+        },
+        "girl_at_marriage_risk": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "His daughter, by contrast, is still young enough that these questions have not yet been posed to her"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He is a Havyaka Brahmin smallholder farmer, age 46, cultivating roughly five acres of intercropped Arabica coffee, arecanut and black pepper on land his father and grandfather worked"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, government schools in Chikkamagaluru are documented as lacking teachers and basic facilities, with calls for more appointments.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E7"
+          ],
+          "claims": [
+            "Government school teacher and facility gaps: Coverage around the child rights commission's dropout count notes that government schools in Chikkamagaluru lack teachers and basic facilities, with calls for more appointments."
+          ],
+          "sources": [
+            {
+              "title": "Education rights adalat made mandatory",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/education-rights-adalat-made-mandatory-2067930",
+              "date": ""
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He is married; his wife shares daily estate labour and runs the household, and together they have two children"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He is a Havyaka Brahmin smallholder farmer, age 46, cultivating roughly five acres of intercropped Arabica coffee, arecanut and black pepper on land his father and grandfather worked"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Havyaka Brahmin households in the areca-and-coffee tracts of Chikkamagaluru and Shivamogga are documented as speaking Havigannada, a Kannada dialect distinct from the plains speech of Hassan or Mysuru"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If Havyaka Brahmin community norms expected daughters to assist at home and prioritised sons' inheritance, some restriction on girls' continued education beyond puberty would follow.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "parent_literate_and_values_schooling",
+          "value": "yes",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "He himself studied only up to PUC at a government college in Chikkamagaluru town before returning to work the family estate, and he is determined that his own children go further.",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T07:21:11+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "8476a3c920",
+      "evidenceItems": 5,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "No; household described as lower-middle to middle income by rural Malnad standards, not BPL.",
+          "basis": "persona",
+          "quote": "his household's income, drawn almost entirely from coffee and areca sales, places him in a lower-middle to middle income bracket by rural Malnad standards"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "No evidence of child marriage; daughter is 14 and in Class 9, marriage not discussed for her yet.",
+          "basis": "persona",
+          "quote": "His daughter, by contrast, is still young enough that these questions have not yet been posed to her"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Havyaka Brahmin community, an upper-caste group, not SC/ST or officially marginalised.",
+          "basis": "persona",
+          "quote": "He is a Havyaka Brahmin smallholder farmer"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:21:13+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "8476a3c920",
+      "evidenceItems": 12,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "His household's income, drawn almost entirely from coffee and areca sales, places him in a lower-middle to middle income bracket by rural Malnad standards"
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "erratic blossom-season rain, and plant disease"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "His household is a nuclear family living on the family estate, though his elderly parents occupy an adjoining portion of the same homestead"
+        },
+        "highest_education_level": {
+          "value": "diploma-vocational",
+          "basis": "persona",
+          "quote": "He himself studied only up to PUC at a government college in Chikkamagaluru town before returning to work the family estate"
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "a bad season on either crop -- from price, disease or crop damage -- leaves little buffer"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "a bus ride that becomes unreliable in the heavy monsoon months when hill roads wash out"
+        },
+        "government_scheme_recipient": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "land_holding": {
+          "value": "roughly five acres, rain-fed, family inherited estate intercropped with Arabica coffee, arecanut and black pepper",
+          "basis": "persona",
+          "quote": "cultivating roughly five acres of intercropped Arabica coffee, arecanut and black pepper on land his father and grandfather worked"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — coffee and arecanut plantation management, including wet-mill pulping and parchment drying",
+          "basis": "persona",
+          "quote": "he and hired pickers strip ripe cherries by hand, pulp them at a small estate wet-mill, and spread the parchment out to dry on raised beds"
+        },
+        "non_farm_income": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, the only documented industrial area is Kadur, over 50 km from Mudigere taluk; no industrial zone near Mudigere is recorded.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['50']",
+          "quote": null,
+          "evidence": [
+            "E9"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T07:21:26+00:00"
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "useCase": "income",
+  "label": "District income gap (SDG 10)",
+  "outcome": "the household's income, livelihood security and exposure to poverty",
+  "status": "reviewed",
+  "note": "Proposed by the model from the district research digest, then reviewed: precise counts that persona profiles do not state were turned into descriptive fields.",
+  "proposedAt": "2026-12-08T07:16:45+00:00",
+  "districtsRead": 30,
+  "reasonCategories": {
+    "industry-jobs": 37,
+    "migration": 20,
+    "drought-irrigation": 25,
+    "services-it": 7,
+    "education-skills": 9,
+    "infrastructure": 11,
+    "governance-funds": 8,
+    "farm-dependence": 27,
+    "other": 8,
+    "mining-resources": 2,
+    "tourism-plantation": 5,
+    "social-structure": 2
+  },
+  "attributes": [
+    {
+      "key": "primary_livelihood_source",
+      "label": "Primary livelihood source",
+      "definition": "Record whether the household's main income comes from: salaried industry/factory work, IT/services employment, own farming, farm daily wages, non-farm self-employment, migration remittances, or government scheme payments (MGNREGA etc.).",
+      "values": "one of: industry-salary / IT-services / own-farm / farm-wage / self-employed / remittances / scheme-dependent / other",
+      "why": "The source of income directly determines stability, wage level, and vulnerability to sector-specific shocks such as mill closure, crop failure, or IT downturn.",
+      "reasonCategories": [
+        "industry-jobs",
+        "farm-dependence",
+        "services-it",
+        "tourism-plantation"
+      ]
+    },
+    {
+      "key": "farm_irrigated",
+      "label": "Farm irrigation access",
+      "definition": "Record whether the household's agricultural land (if any) is irrigated by canal, bore-well, tank, or is entirely rain-fed.",
+      "values": "one of: canal-irrigated / borewell-irrigated / tank-fed / rain-fed / no-farm-land",
+      "why": "Access to reliable irrigation buffers households against drought and determines whether farming is a stable income source or a source of debt and distress.",
+      "reasonCategories": [
+        "drought-irrigation",
+        "farm-dependence"
+      ]
+    },
+    {
+      "key": "has_migrant_member",
+      "label": "Has migrant member",
+      "definition": "Record whether at least one working-age household member currently lives and works outside the home district, and whether migration was distress-driven or opportunity-driven.",
+      "values": "yes-distress / yes-opportunity / no / not stated",
+      "why": "Migration remittances can supplement income, but distress migration signals that local livelihoods have failed and remaining members face greater poverty risk.",
+      "reasonCategories": [
+        "migration",
+        "farm-dependence",
+        "drought-irrigation"
+      ]
+    },
+    {
+      "key": "highest_education_level",
+      "label": "Highest education level",
+      "definition": "Record the highest completed level of formal education of the most-educated working-age adult in the household.",
+      "values": "none / primary / secondary / diploma-vocational / graduate / postgraduate",
+      "why": "Education determines whether household members can access industrial, IT, or services jobs rather than being confined to low-wage farm or daily-wage work.",
+      "reasonCategories": [
+        "education-skills",
+        "services-it",
+        "industry-jobs"
+      ]
+    },
+    {
+      "key": "distance_to_industrial_zone",
+      "label": "Distance to industry",
+      "definition": "Record the approximate distance in kilometres from the household's residence to the nearest operational industrial estate, SEZ, or large factory.",
+      "values": "distance in km (approximate); 'none in district' if applicable",
+      "why": "Proximity to industrial employment determines whether household members can realistically access factory wages without expensive relocation.",
+      "reasonCategories": [
+        "industry-jobs",
+        "infrastructure",
+        "migration"
+      ]
+    },
+    {
+      "key": "farm_debt_outstanding",
+      "label": "Has outstanding farm debt",
+      "definition": "Record whether the household currently carries unpaid agricultural loans from a bank, cooperative, microfinance institution, or moneylender.",
+      "values": "yes / no / not stated",
+      "why": "Farm debt traps households in a cycle of distress, forces asset sales or migration, and directly reduces net income and livelihood security.",
+      "reasonCategories": [
+        "farm-dependence",
+        "drought-irrigation",
+        "tourism-plantation"
+      ]
+    },
+    {
+      "key": "crop_or_income_shock_last3yr",
+      "label": "Recent income shock",
+      "definition": "Record whether the household experienced a significant crop failure, job loss, price crash, or natural-disaster loss in the past three years.",
+      "values": "yes-crop-failure / yes-job-loss / yes-price-crash / yes-natural-disaster / multiple / none / not stated",
+      "why": "Recent shocks deplete savings and assets, push households below the poverty line, and predict current income insecurity regardless of long-run livelihood type.",
+      "reasonCategories": [
+        "drought-irrigation",
+        "farm-dependence",
+        "tourism-plantation",
+        "mining-resources"
+      ]
+    },
+    {
+      "key": "access_to_paved_road_and_transport",
+      "label": "Road and transport access",
+      "definition": "Record whether the household's settlement is connected by a paved road to a town with a bus or rail service within a reasonable daily commute.",
+      "values": "yes / partial (paved road but infrequent service) / no / not stated",
+      "why": "Physical connectivity determines whether workers can reach industrial jobs, markets, or services without relocating, directly affecting income options.",
+      "reasonCategories": [
+        "infrastructure",
+        "migration",
+        "industry-jobs"
+      ]
+    },
+    {
+      "key": "government_scheme_recipient",
+      "label": "Receives government support",
+      "definition": "Record whether the household receives income or in-kind benefits from at least one government programme (MGNREGA, PM-KISAN, crop insurance, scholarship, etc.).",
+      "values": "yes / no / not stated",
+      "why": "Government transfers act as a floor income and buffer against poverty for households excluded from private employment or facing farm distress.",
+      "reasonCategories": [
+        "governance-funds",
+        "farm-dependence",
+        "drought-irrigation"
+      ]
+    },
+    {
+      "key": "land_holding",
+      "label": "Land",
+      "definition": "Record the land the household owns, leases or works, in the unit the source uses (acres, guntas or hectares); record 'landless' if none.",
+      "values": "area as stated, e.g. '2.5 acres, rain-fed' or 'landless'",
+      "why": "Land holding size shapes both income potential from farming and vulnerability to crop loss; very small or zero holdings force dependence on wages or migration.",
+      "reasonCategories": [
+        "farm-dependence",
+        "drought-irrigation",
+        "social-structure"
+      ]
+    },
+    {
+      "key": "sector_specific_skill_or_craft",
+      "label": "Specialised skill or craft",
+      "definition": "Record whether any household member practises a specialised trade or craft (e.g. silk weaving, toy-making, cashew processing, coffee estate work, IT skills, banking/finance).",
+      "values": "yes — specify sector / no / not stated",
+      "why": "Sector-specific skills tie household income to that sector's health; declining crafts (Channapatna toys, powerloom silk) reduce income, while IT skills raise it.",
+      "reasonCategories": [
+        "industry-jobs",
+        "services-it",
+        "tourism-plantation",
+        "education-skills"
+      ]
+    },
+    {
+      "key": "non_farm_income",
+      "label": "Non-farm income",
+      "definition": "Record what income the household has besides farming (wages, salary, remittances, business, pensions), as stated.",
+      "values": "short description, e.g. 'son's factory wages sent home monthly'",
+      "why": "A higher non-farm income share insulates households from agricultural volatility and is a key predictor of livelihood security and reduced poverty exposure.",
+      "reasonCategories": [
+        "migration",
+        "services-it",
+        "industry-jobs",
+        "other"
+      ]
+    }
+  ],
+  "reviewedAt": "2026-12-08T07:17:22+00:00",
+  "reviewChanges": [
+    "land_holding_size_ha -> land_holding",
+    "remittance_or_non_farm_income_share -> non_farm_income"
+  ]
+}

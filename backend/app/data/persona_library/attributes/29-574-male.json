@@ -1,0 +1,85 @@
+{
+  "personaId": "29-574-male",
+  "version": "6310a27e2c",
+  "attributes": {
+    "gender": {
+      "value": "Man",
+      "quote": "Ramesha is a composite portrait of a Vokkaliga smallholder farmer in Channarayapattana taluk, Hassan district",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Channarayapattana taluk, Hassan district",
+      "quote": "Ramesha is a composite portrait of a Vokkaliga smallholder farmer in Channarayapattana taluk, Hassan district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer growing potato, ragi, coconut; dairy",
+      "quote": "livelihood depends on the interplay of potato, ragi and coconut cultivation across the semi-maidan lands east of the Western Ghats",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Ramesha belongs to the Vokkaliga community, which dominates the landholding and political landscape of Channarayapattana",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, two children, widowed mother",
+      "quote": "Ramesha lives in a mid-sized tile-roofed house with his wife Ambika … and their two children, a daughter of seventeen and a son of thirteen. His widowed mother occupies the rear room",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter 17, son 13",
+      "quote": "their two children, a daughter of seventeen and a son of thirteen",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly three acres",
+      "quote": "walks the boundary of his roughly three-acre plot, checking ragi seedlings in the wetter corner and the rows of potato mounds",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Uneven; milk money fortnightly, crop money twice yearly",
+      "quote": "Cash arrives in small pulses — milk money fortnightly, crop money twice a year — and he budgets carefully against input costs",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed SSLC",
+      "quote": "Ramesha completed SSLC at the government high school in Channarayapattana town, then stopped formal education and returned to the farm",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Mid-sized tile-roofed house",
+      "quote": "Ramesha lives in a mid-sized tile-roofed house",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Daughter travels by KSRTC bus; approach road used by potato lorry",
+      "quote": "travelling by Karnataka State Road Transport Corporation bus each morning",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Nearby PHC; Hassan district hospital; Manipal referral in Mysuru",
+      "quote": "nearest primary health centre is a few kilometres from the village … For serious cases Ramesha takes the family to Hassan town's government district hospital",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Channarayapattana taluk, Hassan district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Hassan district",
+        "url": "https://en.wikipedia.org/wiki/Hassan_district",
+        "revid": 1390088172
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:22+00:00",
+  "studyFraming": []
+}

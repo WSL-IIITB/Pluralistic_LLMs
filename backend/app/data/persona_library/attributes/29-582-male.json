@@ -1,0 +1,101 @@
+{
+  "personaId": "29-582-male",
+  "version": "0ecc06ac32",
+  "attributes": {
+    "gender": {
+      "value": "Man",
+      "quote": "Deepak is a composite portrait of a Vokkaliga smallholder in Chikkaballapur taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Chikkaballapur taluk",
+      "quote": "a Vokkaliga smallholder in Chikkaballapur taluk who tends a small plot of Bangalore Blue grapes and seasonal tomatoes",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder horticulture farmer growing grapes and tomatoes",
+      "quote": "He grows Bangalore Blue grapes along a trellis system he repaired with a small Kissan Credit Card loan, and in the off-season he intercropping with tomatoes",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Deepak belongs to the Vokkaliga community, the dominant landholding group in this part of Chikkaballapur taluk",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "The family observes Ugadi, Sankranti and Deepavali at home and makes an annual pilgrimage to the Bhoga Nandeeshwara temple",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "The elder child, a daughter of fourteen, attends a Kannada-medium government high school nearby; the younger, a son of ten, goes to a private Kannada-medium primary school",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter aged 14, son aged 10",
+      "quote": "The elder child, a daughter of fourteen, attends a Kannada-medium government high school nearby; the younger, a son of ten",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly two-acre plot on outskirts of Chikkaballapur town",
+      "quote": "walks to his roughly two-acre plot on the outskirts of Chikkaballapur town",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Seasonal, covers inputs and expenses in a good year",
+      "quote": "Deepak earns roughly enough in a good year to cover inputs, the borewell electricity bill, school fees and household expenses",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied up to PUC at government college",
+      "quote": "Deepak studied up to PUC at the government college in Chikkaballapur but could not pursue a degree once his father's health declined",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Four-room concrete house",
+      "quote": "Deepak lives in a four-room concrete house with his wife Pushpa",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Borewell water and intermittent Jal Jeevan Mission tap connection",
+      "quote": "The family now relies partly on a Jal Jeevan Mission tap connection installed recently, though supply is intermittent and water comes for only a short interval each day",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Uses Shakti-scheme bus to travel to Bengaluru",
+      "quote": "He uses the Shakti-scheme bus when he travels to Bengaluru for input procurement",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government taluk hospital; private clinic for urgent care",
+      "quote": "The government taluk hospital in Chikkaballapur handles routine care, but the family goes to a private clinic for anything that cannot wait for a government appointment",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "household",
+      "value": "Wife, two children, widowed mother",
+      "quote": "Deepak lives in a four-room concrete house with his wife Pushpa, their two children, and his widowed mother"
+    }
+  ],
+  "placeCheck": {
+    "place": "Chikkaballapur taluk, near town",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Chikkaballapura district",
+        "url": "https://en.wikipedia.org/wiki/Chikkaballapura_district",
+        "revid": 1375476235
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:45:07+00:00",
+  "studyFraming": []
+}

@@ -1,0 +1,106 @@
+{
+  "personaId": "29-560-female",
+  "version": "28b9a26d21",
+  "attributes": {
+    "age": {
+      "value": "Young woman (approximate age not stated)",
+      "quote": "Sumitra is a composite portrait of a young Lingayat woman in Koppal town",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Sumitra is a composite portrait of a young Lingayat woman in Koppal town",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Koppal town, Koppal taluk",
+      "quote": "a young Lingayat woman in Koppal town who earns piece-rate income painting and finishing Kinhal lacquerware toys",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Piece-rate painter and finisher of Kinhal lacquerware toys",
+      "quote": "she sits cross-legged on the veranda of their two-room house on the edge of Koppal town, painting the distinctive red, green and black lacquer patterns on wooden Kinhal toy figures",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Lingayat",
+      "quote": "Sumitra belongs to the Lingayat community, which is numerically and socially prominent in Koppal and across the Kalyana Karnataka region",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Lingayat / Hindu (Sharana-Basavanna heritage)",
+      "quote": "She feels a diffuse pride in the Sharana and Basavanna heritage associated with this belt of Karnataka",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada (dialect-inflected)",
+      "quote": "She does not regard her region's dialect-inflected Kannada as less legitimate and bristles mildly when visitors treat it as unfamiliar",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, mother-in-law, two children",
+      "quote": "Sumitra lives with her husband Shireesha, her mother-in-law, and two children — a daughter of nine and a son of six",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter aged 9, son aged 6",
+      "quote": "two children — a daughter of nine and a son of six",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Small dryland plot growing sunflower and jowar",
+      "quote": "She also tends a small plot of dryland where her household grows sunflower and a little jowar",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Eighty to one hundred and fifty rupees per day from painting",
+      "quote": "Her daily earnings from the painting work range between eighty and one hundred and fifty rupees depending on the number of pieces she finishes",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied through seventh standard, Kannada-medium government school",
+      "quote": "Sumitra studied through the seventh standard at a Kannada-medium government school in a village near Koppal before her family withdrew her to help at home",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Two-room house on edge of Koppal town",
+      "quote": "their two-room house on the edge of Koppal town",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "KKRTC bus using Shakti free-bus pass",
+      "quote": "She now travels to Koppal town by KKRTC bus without paying, which makes trips to the district hospital, the ration shop and the taluk office easier",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC 3 km away; district government hospital in Koppal",
+      "quote": "The nearest government primary health centre is about three kilometres from their house and Sumitra uses it for the children's vaccinations and for routine illness. For anything more serious the family goes to the district government hospital in Koppal town",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "water_source",
+      "value": "Borewell water; drinking water boiled",
+      "quote": "she says the borewell water in their locality has not caused obvious concern so far; she still boils drinking water as a habit"
+    }
+  ],
+  "placeCheck": {
+    "place": "Koppal taluk, Koppal district, Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Koppal district",
+        "url": "https://en.wikipedia.org/wiki/Koppal_district",
+        "revid": 1387071078
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:16+00:00",
+  "studyFraming": []
+}

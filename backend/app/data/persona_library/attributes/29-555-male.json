@@ -1,0 +1,103 @@
+{
+  "personaId": "29-555-male",
+  "version": "71973a345e",
+  "attributes": {
+    "age": {
+      "value": "About 41 years old",
+      "quote": "about 41 years old, from a hamlet in Chikkodi taluk of Belagavi district",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "local convention still names him head of household on the ration card and land records",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Hamlet in Chikkodi taluk, Belagavi district",
+      "quote": "from a hamlet in Chikkodi taluk of Belagavi district, in the Krishna-Ghataprabha sugar belt",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Cane-cutting farm laborer, paired koyta unit",
+      "quote": "He is a cane-cutting farm laborer in his early forties, working with his wife as a paired unit locally called a koyta",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Kuruba, Other Backward Classes",
+      "quote": "He belongs to the Kuruba community, counted by Karnataka's 2015 socio-economic survey … classified among its Other Backward Classes",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "his family observes Hindu festivals common to the region",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada (inferred from Kannada-medium school)",
+      "quote": "She attends the local Kannada-medium government school in the village",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "He, wife, two children, elderly parents",
+      "quote": "he, his wife, their two children, and his elderly parents share one home in the native village",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: son in Class 9, younger daughter",
+      "quote": "His son, now approaching Class 9 … His daughter, younger and currently staying with her grandmother",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Small leased plot, no land owned",
+      "quote": "he takes daily-wage farm work and cultivates a small leased plot",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Precarious; lump advance plus uncertain daily wages",
+      "quote": "His household income is precarious, tied each season to the negotiated cane price and to the mukadam's advance",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Tarpaulin lean-to shelter during cutting season",
+      "quote": "families are housed in makeshift tarpaulin shelters near the fields or the factory",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "No reliable clean water access during cutting season",
+      "quote": "without reliable access to clean water, toilets or a nearby clinic",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "State-run buses (Shakti scheme for wife and daughter)",
+      "quote": "His wife and daughter are direct beneficiaries of the state's Shakti scheme, which has given women free travel on state-run buses",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Taluk hospital or referral hospital in Belagavi city",
+      "quote": "for anything beyond a minor injury he would need to travel to a taluk hospital or, for serious cases, a larger referral hospital in Belagavi city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Hamlet in Chikkodi taluk, Belagavi district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Belagavi district",
+        "url": "https://en.wikipedia.org/wiki/Belagavi_district",
+        "revid": 1380242487
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:10:20+00:00",
+  "studyFraming": [
+    "worry: Children leaving school",
+    "worry: No camp schooling"
+  ]
+}

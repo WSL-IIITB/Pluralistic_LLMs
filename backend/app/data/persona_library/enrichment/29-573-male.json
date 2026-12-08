@@ -1,0 +1,227 @@
+{
+  "personaId": "29-573-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5b4442a9f4",
+      "evidenceItems": 3,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "No BPL card stated; holds Priority Household ration card, suggesting above BPL threshold but economically vulnerable",
+          "basis": "persona",
+          "quote": "his household holds a Priority Household ration card under the state's Anna Bhagya scheme, entitling the family to a fixed quantity of free foodgrain each month"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Vokkaliga community, described as numerically dominant landowning cultivators, not SC/ST",
+          "basis": "persona",
+          "quote": "He belongs to the Vokkaliga community, which Census-based and political-analysis sources describe as numerically dominant across Mandya, Ramanagara, Mysuru and rural Bengaluru."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:19:29+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5b4442a9f4",
+      "evidenceItems": 12,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "He is 44 years old and farms roughly 2.5 acres of KRS-canal-fed land in Malavalli taluk, growing sugarcane and paddy in rotation, supplemented by two milch cows sold through a Nandini-affiliated dairy cooperative."
+        },
+        "farm_irrigated": {
+          "value": "canal-irrigated",
+          "basis": "persona",
+          "quote": "farms roughly 2.5 acres of KRS-canal-fed land in Malavalli taluk, growing sugarcane and paddy in rotation"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He lives with his wife Rathnamma, his elderly parents, a sixteen-year-old daughter in the tenth standard, and a thirteen-year-old son in the eighth standard, in a joint household"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Chaitra, his daughter, completed government Kannada-medium schooling through the tenth standard in the village and has just cleared her SSLC exams"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, no operational industrial estate exists; a large hub is only proposed and land is still being identified.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E5",
+            "E9"
+          ],
+          "claims": [
+            "Thin local industrial base: MySugar is still described as the farmers' lifeline, while a large industrial hub with an ARAI centre is only proposed and land is still being identified.",
+            "Proposed Mandya industrial park size, 2026: at least 500 acres"
+          ],
+          "sources": [
+            {
+              "title": "Karnataka proposes 500-acre industrial hub alongside ARAI centre in Mandya; talks underway",
+              "outlet": "theprint.in",
+              "url": "https://theprint.in/india/karnataka-proposes-500-acre-industrial-hub-alongside-arai-centre-in-mandya-talks-underway/2903785",
+              "date": "2026-04-13"
+            },
+            {
+              "title": "Karnataka: Sugarcane crushing launched at MySugar factory for 2026",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/karnataka-sugarcane-crushing-launched-at-mysugar-factory-for-2026-27-4066937",
+              "date": "2026-07-08"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "borrowing first from a cooperative credit society and, when that ceiling is reached, from a private moneylender at higher interest to cover fertiliser and school costs while the mill payment is pending."
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "in a year of delayed cane payment or a weak monsoon that margin disappears, and the family draws down savings meant for his daughter's college fees or his son's school supplies."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Puttaswamy now treats a free, subsidised KSRTC bus service to the taluk town as the deciding factor in letting Chaitra pursue PU college rather than stopping her education at SSLC."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "his household holds a Priority Household ration card under the state's Anna Bhagya scheme, entitling the family to a fixed quantity of free foodgrain each month"
+        },
+        "land_holding": {
+          "value": "2.5 acres, KRS-canal-irrigated; roughly one-third of an acre rain-fed ragi and fodder",
+          "basis": "persona",
+          "quote": "He is 44 years old and farms roughly 2.5 acres of KRS-canal-fed land in Malavalli taluk"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — sugarcane cultivation and informal cane-cutting labour contracting",
+          "basis": "persona",
+          "quote": "Puttaswamy also works as an informal contractor for cane-cutting labour, arranging migrant gangs for his own and neighbouring farms."
+        },
+        "non_farm_income": {
+          "value": "Fortnightly milk cheque from Nandini dairy cooperative; occasional MGNREGA wages in lean seasons; informal cane-labour contracting fees during harvest",
+          "basis": "persona",
+          "quote": "he and Rathnamma rely on the fortnightly milk cheque from the dairy cooperative, the household's only predictable income; in at least two bad seasons he has also taken up MGNREGA work"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:19:38+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5b4442a9f4",
+      "evidenceItems": 13,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "Son Kiran works in cane and paddy fields during harvest and school holidays as apprentice to father and grandfather.",
+          "basis": "persona",
+          "quote": "Their son Kiran, as the presumptive inheritor of the family's land once it is his turn to divide it with any future siblings, is already expected to learn cane and paddy cultivation directly from his father and grandfather during school holidays and the harvest season, an apprenticeship that competes directly with his schoolwork."
+        },
+        "household_below_poverty": {
+          "value": "Household earns roughly 1.5 lakh/year after costs; one bad season erases the margin and forces debt or drawing down savings.",
+          "basis": "persona",
+          "quote": "in a year of delayed cane payment or a weak monsoon that margin disappears, and the family draws down savings meant for his daughter's college fees or his son's school supplies."
+        },
+        "girl_at_marriage_risk": {
+          "value": "Daughter Chaitra, 16, has relatives making informal marriage enquiries though no match fixed yet; she has just cleared SSLC.",
+          "basis": "persona",
+          "quote": "The family has not yet fixed a marriage for their daughter Chaitra, but relatives have begun making informal enquiries, a pattern district-level accounts of the Cauvery belt describe as more common once a girl completes secondary school than while she remains enrolled."
+        },
+        "household_migrates_seasonally": {
+          "value": "No; the household is resident on its own 2.5-acre farm in Malavalli taluk year-round and does not migrate for labour.",
+          "basis": "persona",
+          "quote": "He lives with his wife Rathnamma, his elderly parents, a sixteen-year-old daughter in the tenth standard, and a thirteen-year-old son in the eighth standard, in a joint household"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "Daughter Chaitra has just cleared her SSLC; son Kiran is in Class 8. No failure or blockage recorded for either child.",
+          "basis": "persona",
+          "quote": "Chaitra, his daughter, completed government Kannada-medium schooling through the tenth standard in the village and has just cleared her SSLC exams"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "No; both parents are present and resident in a three-generation joint household with grandparents also present.",
+          "basis": "persona",
+          "quote": "Puttaswamy's household is a three-generation joint family: he and Rathnamma, his parents (his father can no longer work the fields but still supervises irrigation timing from the field bund), and their two children."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "No; household is Vokkaliga, a dominant landowning community in the Cauvery-irrigated core of Mandya, not a tribal forest hamlet.",
+          "basis": "persona",
+          "quote": "He belongs to the Vokkaliga community, which Census-based and political-analysis sources describe as numerically dominant across Mandya, Ramanagara, Mysuru and rural Bengaluru."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "Father reached Class 7; explicitly insists both children finish secondary school and treats dropout as a last resort forced by debt.",
+          "basis": "persona",
+          "quote": "Puttaswamy studied only up to the seventh standard in the village government school before his father needed him full-time in the fields, a trajectory he does not regret but does not want repeated for his own children."
+        },
+        "non_kannada_speaking_household": {
+          "value": "No; household's home language is Kannada and children attend Kannada-medium government schools.",
+          "basis": "persona",
+          "quote": "Puttaswamy also worries about the growing gap between the Kannada-medium government schooling his children have received and the English-medium private schooling increasingly demanded by jobs in Bengaluru's economy"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "Yes; family will not allow Chaitra to travel by shared auto or cycle on the highway alone, restricting her post-SSLC mobility.",
+          "basis": "persona",
+          "quote": "whether she continues to a pre-university college in Malavalli town, about ten kilometres away, depends heavily on transport and safety, since the family will not send her by shared auto or cycle on the highway."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:19:44+00:00"
+    }
+  }
+}

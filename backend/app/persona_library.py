@@ -35,12 +35,14 @@ from datetime import datetime, timezone
 from functools import lru_cache
 from typing import Any
 
+from . import encyclopedia
 from .config import DATA_DIR
 from .karnataka import build_persona_prompt, load_persona, persona_regions, region_by_id
 
 LIBRARY_DIR = os.path.join(DATA_DIR, "persona_library")
 GENERATED_DIR = os.path.join(LIBRARY_DIR, "generated")
 CUSTOM_DIR = os.path.join(LIBRARY_DIR, "custom")
+ATTRIBUTES_DIR = os.path.join(LIBRARY_DIR, "attributes")
 _BRIEFS_DIR = os.path.normpath(os.path.join(DATA_DIR, "..", "..", "..", "docs", "persona-research", "briefs"))
 
 GENDERS = ("male", "female")
@@ -256,6 +258,8 @@ def _clean_record(raw: dict) -> dict:
         "basedOn": raw.get("basedOn"),
         "provider": raw.get("provider"),
     }
+    if isinstance(raw.get("groundedIn"), dict):
+        out["groundedIn"] = raw["groundedIn"]
     return out
 
 
@@ -329,7 +333,11 @@ _PROFILE_SYSTEM = (
     "many different questions, so it must describe a PERSON, not a position on any issue.\n\n"
     "Rules:\n"
     "- Place them concretely in the district and (if given) the taluk/town: real local crops, "
-    "industries, institutions, festivals, communities, transport and places from the region brief.\n"
+    "industries, institutions, festivals, communities, transport and places. Take these first from "
+    "`district_encyclopedia` (the district's encyclopedia article), then from the region brief; do not "
+    "give the district a crop, industry, river or community that neither mentions.\n"
+    "- Their taluk or town MUST be one of `taluks_in_district`, or a village or town the encyclopedia "
+    "article names inside the district.\n"
     "- Honour every trait the user fixed (name, age, occupation, community, notes) exactly; choose "
     "the rest so they fit the district.\n"
     "- Do NOT write about why children leave or drop out of school, dropout rates, or how the person "
@@ -443,6 +451,154 @@ def _names_and_jobs(exclude_id: str | None = None) -> tuple[list[str], list[str]
     return sorted(names), sorted(jobs)
 
 
+def _district_aliases(district_id: str) -> list[str]:
+    """The district's name and spellings, for encyclopedia.place_in_district."""
+    name = district_by_id().get(district_id, {}).get("name", "")
+    base = name.split(" (")[0]
+    extra = {"Ballari (incl. Vijayanagara)": ["Ballari", "Bellary", "Vijayanagara", "Hosapete", "Hospet"],
+             "Ramanagara": ["Ramanagara", "Bengaluru South"], "Bengaluru Rural": ["Bengaluru Rural", "Bengaluru North"]}
+    return [base, *extra.get(name, [])]
+
+
+# ── Base attributes: one key-value core per persona ──────────────────────────
+#
+# The narrative (definition + 7 topics) stays as written; this block restates the facts every persona has in the
+# same fixed keys, so personas can be compared, filtered and enriched per use case. Every value carries a quote
+# that must appear word for word in the persona's own text; values whose quote is not found are dropped.
+
+BASE_ATTRIBUTES: list[tuple[str, str, str]] = [
+    ("age", "Age", "Age or age range as stated"),
+    ("gender", "Gender", "Man or woman"),
+    ("place", "Taluk / town", "Village, town or taluk they live in"),
+    ("occupation", "Occupation", "Main work"),
+    ("community", "Community", "Caste or community"),
+    ("religion", "Religion", "Religion"),
+    ("home_language", "Home language", "Language spoken at home"),
+    ("household", "Household", "Who lives with them"),
+    ("children", "Children", "Number and ages of children"),
+    ("land", "Land", "Land owned, leased or worked"),
+    ("income", "Income", "Income figure or band"),
+    ("own_schooling", "Own schooling", "How far they studied"),
+    ("housing", "Housing", "Kind of house"),
+    ("water_source", "Water source", "Where drinking or household water comes from"),
+    ("transport", "Transport", "How they get around"),
+    ("health_access", "Health care", "Where they go for health care"),
+]
+BASE_KEYS = [k for k, _, _ in BASE_ATTRIBUTES]
+
+_ATTR_SYSTEM = (
+    "You read a persona profile and restate its basic facts in fixed fields. Use ONLY what the profile states; never "
+    "infer, generalise or add. For each field give a short value (<= 12 words) and a quote: the exact words from the "
+    "profile (copied character for character, <= 30 words) that state it. If the profile does not state a field, "
+    "set it to null.\n"
+    'Respond with JSON: {"<field>": {"value": str, "quote": str} | null, ...} with exactly these fields: '
+    + "; ".join(f"{k} ({d})" for k, _, d in BASE_ATTRIBUTES)
+)
+
+
+def persona_text(record: dict) -> str:
+    """Everything the persona states about themselves: name, definition and the seven topics."""
+    topics = "\n\n".join(f"{t.get('label') or t['key']}: {t['profile'].strip()}" for t in record.get("topics") or [] if (t.get("profile") or "").strip())
+    return f"{record.get('name', '')}\n{record.get('definition', '')}\n\n{topics}".strip()
+
+
+def _norm(s: str) -> str:
+    s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
+    s = s.replace("–", "-").replace("—", "-")
+    s = re.sub(r"\s*\[S\d+\]", "", s)  # source markers in the researched personas' text
+    s = re.sub(r"\s*-{2,}\s*|\s+-\s+", " - ", s)  # "--", " - " and an em dash all read as one dash
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def _quote_found(quote: str, hay: str) -> bool:
+    """The quote is in the text word for word; a quote that joins pieces with '...' passes if every piece of 3+
+    words is in the text, in order."""
+    q = _norm(quote).strip(" .;,:!?\"'")  # a quote may end on different punctuation than the sentence it cuts
+    if q in hay:
+        return True
+    pieces = [p.strip(" ,;:.") for p in re.split(r"\.\.\.|…", q)]
+    pieces = [p for p in pieces if p]
+    if len(pieces) < 2 or any(len(p.split()) < 3 for p in pieces):
+        return False
+    at = 0
+    for p in pieces:
+        i = hay.find(p, at)
+        if i < 0:
+            return False
+        at = i + len(p)
+    return True
+
+
+def verify_attributes(record: dict, raw: dict) -> tuple[dict, list[dict]]:
+    """Keep a value only if its quote is in the persona's text; returns (kept, dropped)."""
+    hay = _norm(persona_text(record))
+    kept, dropped = {}, []
+    for key in BASE_KEYS:
+        v = raw.get(key)
+        if not isinstance(v, dict) or not str(v.get("value") or "").strip():
+            continue
+        quote = str(v.get("quote") or "").strip().strip('"').strip()
+        if quote and _quote_found(quote, hay):
+            kept[key] = {"value": str(v["value"]).strip(), "quote": quote, "basis": "persona"}
+        else:
+            dropped.append({"key": key, "value": v.get("value"), "quote": quote})
+    return kept, dropped
+
+
+async def extract_attributes(llm: Any, record: dict) -> dict:
+    """The base attribute block for one persona (verified), plus the place check against the encyclopedia."""
+    raw = await _chat(llm, _ATTR_SYSTEM, persona_text(record))
+    kept, dropped = verify_attributes(record, raw)
+    place = (record.get("card") or {}).get("place") or record.get("place") or (kept.get("place") or {}).get("value") or record.get("name", "")
+    check = encyclopedia.place_in_district(place, record["districtId"], _district_aliases(record["districtId"]))
+    return {
+        "personaId": record["id"],
+        "version": record.get("version") or persona_version(record),
+        "attributes": kept,
+        "dropped": dropped,
+        "placeCheck": {"place": place, "inDistrict": check, "basis": "encyclopedia",
+                       "sources": encyclopedia.sources(record["districtId"]) + [{"title": "List of taluks of Karnataka", "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"}]},
+        "extractedAt": _now(),
+    }
+
+
+def attributes(persona_id: str) -> dict | None:
+    path = os.path.join(ATTRIBUTES_DIR, f"{persona_id}.json")
+    if not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+ENRICHMENT_DIR = os.path.join(LIBRARY_DIR, "enrichment")
+
+
+def enrichment(persona_id: str) -> dict | None:
+    """The persona's use-case attributes (scripts/enrich_personas.py): {"useCases": {use case: {values, dropped, ...}}}."""
+    path = os.path.join(ENRICHMENT_DIR, f"{persona_id}.json")
+    if not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8") as fh:
+        doc = json.load(fh)
+    for uc, res in doc.get("useCases", {}).items():
+        res["fields"] = [{k: a.get(k, "") for k in ("key", "label", "definition", "why")} for a in (_enrichment_schema(uc) or {}).get("attributes", [])]
+    return doc
+
+
+@lru_cache(maxsize=8)
+def _enrichment_schema(use_case: str) -> dict | None:
+    """The reviewed field list for a use case (docs/persona-enrichment/<use case>.schema.json)."""
+    path = os.path.normpath(os.path.join(DATA_DIR, "..", "..", "..", "docs", "persona-enrichment", f"{use_case}.schema.json"))
+    if not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def save_attributes(block: dict) -> None:
+    _write(os.path.join(ATTRIBUTES_DIR, f"{block['personaId']}.json"), block)
+
+
 def _misplaced(record: dict) -> str | None:
     """Another district named in the persona's place, e.g. a Tumakuru persona living in 'Kolar town'."""
     text = f"{record.get('place') or ''} {(record.get('card') or {}).get('place') or ''}".lower()
@@ -482,6 +638,8 @@ async def generate(llm: Any, *, district_id: str, gender: str, traits: dict | No
         "occupations_in_use": _names_and_jobs(replacing)[1],
         "occupations_not_allowed": banned_occupations or [],  # families already used enough elsewhere
         "region_brief": _region_brief(district["regionId"]),
+        "district_encyclopedia": encyclopedia.district_text(district_id),
+        "taluks_in_district": encyclopedia.taluks(district_id),
     }
     raw = await _chat(llm, _PROFILE_SYSTEM, json.dumps(user, ensure_ascii=False))
     topics_raw = raw.get("topics") if isinstance(raw.get("topics"), dict) else {}
@@ -500,10 +658,13 @@ async def generate(llm: Any, *, district_id: str, gender: str, traits: dict | No
         },
         "provider": provider,
     }
+    record["groundedIn"] = {"encyclopedia": encyclopedia.sources(district_id), "regionBrief": True}
     record = _clean_record(record)
     wrong = _misplaced(record)
     if wrong:
         raise ValueError(f"placed in {wrong}, not {district['name']}: {record['place']!r}")
+    if encyclopedia.place_in_district(record["place"], district_id, _district_aliases(district_id)) is False:
+        raise ValueError(f"{record['place']!r} is not a taluk or a place named in {district['name']}'s encyclopedia article")
     record["card"] = await build_card(llm, record)
     record["source"] = "draft"
     record["id"] = "draft"

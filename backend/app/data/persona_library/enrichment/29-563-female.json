@@ -1,0 +1,229 @@
+{
+  "personaId": "29-563-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "93d8b5cafd",
+      "evidenceItems": 11,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Income from both activities is seasonal and unpredictable, and the household lurches between sufficiency and shortfall across the year."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Rohini lives with her husband Sudhakara, who does intermittent labour unloading boats at the Honnavar jetty and occasionally joins coastal fishing crews for a few days at a time."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Rohini lives with her husband Sudhakara, who does intermittent labour unloading boats at the Honnavar jetty and occasionally joins coastal fishing crews for a few days at a time."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Rohini is a composite portrait of a Halakki Vokkaliga woman in her late thirties living in a small estuarine settlement near Honnavar."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes; Rohini reads Kannada and both parents want their eldest daughter to reach at least PUC and pursue a diploma.",
+          "basis": "persona",
+          "quote": "She and Sudhakara speak of wanting their eldest daughter to reach at least PUC, hoping a diploma or nursing certificate might follow."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Rohini herself attended the Kannada-medium government school in her natal village through Class Seven before her family needed her labour at home."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:03:54+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "93d8b5cafd",
+      "evidenceItems": 11,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "farm-wage",
+          "basis": "persona",
+          "quote": "she wades knee-deep in the brackish water of the Sharavathi's lower reaches, collecting clams and small oysters by hand into cane baskets. The harvest is sold by the kilo to a middleman"
+        },
+        "farm_irrigated": {
+          "value": "no-farm-land",
+          "basis": "persona",
+          "quote": "The family does not own land beyond the homestead plot; they cultivate nothing on a scale that generates a sale crop."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Rohini lives with her husband Sudhakara, who does intermittent labour unloading boats at the Honnavar jetty and occasionally joins coastal fishing crews for a few days at a time."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Her eldest daughter attends the government high school in Honnavar town, travelling on the Shakti free-bus pass introduced for women, which has made the daily commute affordable."
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, only 20.5% of economy is industry; no major industrial estate near Honnavar is documented in evidence.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E10"
+          ],
+          "claims": [
+            "Per capita income Uttara Kannada 2024-25: Rs 295,116, rank 15 of 31 districts; state average Rs 386,156. Economy: agriculture 16.6%, industry 20.5%, services 62.9%."
+          ],
+          "sources": [
+            {
+              "title": "Economic Survey of Karnataka 2025-26",
+              "outlet": "Directorate of Economics and Statistics, Government of Karnataka",
+              "url": "https://des.karnataka.gov.in/uploads/Economic_Survey_2025-26_English_FinalMpdf_1772796504.pdf",
+              "date": "2026"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-natural-disaster",
+          "basis": "persona",
+          "quote": "during the heaviest weeks of the June-to-September monsoon she earns almost nothing because the estuary becomes dangerous and the middleman stops coming."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Her eldest daughter attends the government high school in Honnavar town, travelling on the Shakti free-bus pass introduced for women, which has made the daily commute affordable in a way it was not before."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Rohini is enrolled in the ration card system and receives subsidised rice through the PDS shop in Honnavar; she considers this the most reliable government benefit the household receives."
+        },
+        "land_holding": {
+          "value": "Homestead plot only, no agricultural land, landless for farming purposes.",
+          "basis": "persona",
+          "quote": "The family does not own land beyond the homestead plot; they cultivate nothing on a scale that generates a sale crop."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — estuarine bivalve harvesting and salt-pan labour (coastal informal sector)",
+          "basis": "persona",
+          "quote": "she wades knee-deep in the brackish water of the Sharavathi's lower reaches, collecting clams and small oysters by hand into cane baskets."
+        },
+        "non_farm_income": {
+          "value": "Husband's irregular wages unloading boats at Honnavar jetty and occasional coastal fishing crew work.",
+          "basis": "persona",
+          "quote": "her husband Sudhakara, who does intermittent labour unloading boats at the Honnavar jetty and occasionally joins coastal fishing crews for a few days at a time"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:04:00+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "93d8b5cafd",
+      "evidenceItems": 8,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "Yes — self-reports poor maternal nutrition during pregnancies, attributing it to food costs and absent dietary counselling.",
+          "basis": "persona",
+          "quote": "Maternal nutrition was poor during her pregnancies, something she attributes matter-of-factly to the cost of food and the absence of dietary counselling beyond what the anganwadi worker told her."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Rice, coconut, fish (cheap or netted), jackfruit, colocasia, home-plot vegetables; no mention of pulses, milk, or eggs.",
+          "basis": "persona",
+          "quote": "Rice, coconut, and whatever fish the family can net or buy cheaply from the harbour make up most meals, supplemented by jackfruit, colocasia, and whatever vegetables grow in the small plot behind the house."
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "In their district, pregnant women especially in rural areas lack timely nutritious food and proper medical guidance during pregnancy.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2"
+          ],
+          "claims": [
+            "Inadequate antenatal care: Pregnant women, especially in hill and rural areas, lack timely nutritious food and proper medical guidance during pregnancy"
+          ],
+          "sources": [
+            {
+              "title": "ಉತ್ತರ ಕನ್ನಡದಲ್ಲಿ ಹೆಚ್ಚಿದ ಅಪೌಷ್ಟಿಕತೆ ಆತಂಕ: 4 ವರ್ಷಗಳಲ್ಲಿ 3,978ಕ್ಕೂ ಹೆಚ್ಚು ಮಕ್ಕಳಲ್ಲಿ ಕುಂಠಿತ ಬೆಳವಣಿಗೆ ಪತ್ತೆ! | Public TV - Latest Kannada News, Public TV Kannada Live, Public TV News",
+              "outlet": "publictv.in",
+              "url": "https://publictv.in/increased-malnutrition-concerns-in-uttara-kannada-more-than-3978-children-found-in-4-years/",
+              "date": ""
+            }
+          ]
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "If the Ayushman Bharat-Arogya Karnataka card and PDS ration card eligibility imply BPL status, the household would qualify.",
+          "basis": "conditional"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "7",
+          "basis": "persona",
+          "quote": "Rohini herself attended the Kannada-medium government school in her natal village through Class Seven before her family needed her labour at home."
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:04:00+00:00"
+    }
+  }
+}

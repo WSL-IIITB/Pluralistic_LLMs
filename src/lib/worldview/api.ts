@@ -38,12 +38,25 @@ const STATIC_FILES: Record<string, string> = {
   "/api/district-mocha": "data/district-mocha.json",
   "/api/district-income": "data/district-income.json",
   "/api/district-income/research": "data/income-research.json",
+  "/api/persona-eval": "data/persona-eval.json",
 };
+
+/** API path prefix -> the folder of per-id snapshots that stands in for it (`<prefix><id>` -> `<folder>/<id>.json`). */
+const STATIC_PREFIXES: [string, string][] = [
+  ["/api/persona-library/extras/", "data/persona-extras"],
+];
+
+function staticFile(path: string): string | undefined {
+  if (STATIC_FILES[path]) return STATIC_FILES[path];
+  const hit = STATIC_PREFIXES.find(([prefix]) => path.startsWith(prefix));
+  const id = hit ? path.slice(hit[0].length) : "";
+  return hit && /^[\w-]+$/.test(id) ? `${hit[1]}/${id}.json` : undefined;
+}
 
 /** URL to read an API resource from: the backend, or its snapshot in a static build. */
 export function dataUrl(path: string): string {
   if (!STATIC_DATA) return apiUrl(path);
-  const file = STATIC_FILES[path];
+  const file = staticFile(path);
   return file ? assetUrl(file) : path;
 }
 
@@ -61,7 +74,7 @@ export function cachedJson<T>(path: string): () => Promise<T | null> {
   return () => {
     inflight ??= get(dataUrl(path)).then(async (data) => {
       if (data !== null) return data;
-      const file = STATIC_FILES[path];
+      const file = staticFile(path);
       const snapshot = !STATIC_DATA && file ? await get(assetUrl(file)) : null;
       if (snapshot === null) inflight = null; // let the next caller try again
       return snapshot;

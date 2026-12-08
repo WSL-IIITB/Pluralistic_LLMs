@@ -3,225 +3,378 @@
   "districtName": "Uttara Kannada",
   "regionId": "karavali",
   "gender": "female",
-  "name": "Sushila",
-  "place": "Kumta, Uttara Kannada",
-  "definition": "Sushila is a composite portrait of a woman balancing seasonal factory work and household management in a coastal taluk of Uttara Kannada, where Gulf remittances and local processing industries shape family decisions about education and migration. She represents households caught between the promise of Karavali's high literacy rates and the daily pull of wage work and limited local opportunity.",
+  "name": "Rohini",
+  "place": "Honnavar taluk, Uttara Kannada",
+  "definition": "Rohini is a composite portrait of a Halakki Vokkaliga woman in her late thirties living in a small estuarine settlement near Honnavar, where the Sharavathi meets the sea. She is a composite portrait of the women who work the Aghanashini and Sharavathi tidal flats harvesting bivalves and lending their labour to the salt-pan operations that persist along Uttara Kannada's narrow coastal strip.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Sushila works at a cashew processing unit near Kumta town, shelling and grading kernels during the peak season from February through June. The work pays roughly one hundred and eighty to two hundred rupees per day, though payment often arrives weeks late and depends on the quantity processed rather than hours worked. Outside the season she takes up piecework sorting dried fish or weeding coconut plots for neighbours. Her husband Prakash works as a driver for a timber merchant in Sirsi, home only on Sundays. The household runs on his monthly salary of about twelve thousand rupees plus her seasonal earnings. Cashew dust irritates her throat and the factory shed has poor ventilation, but the work is close enough to reach by bus under the Shakti scheme, saving the fare. Prices for raw cashew nuts have climbed and the merchant complains about competition from Vietnamese imports, making every season uncertain. She keeps a kitchen garden of greens and drumstick behind the house, and neighbours share jackfruit and mangoes when the trees bear. Daily meals centre on rice, coconut chutney, fish curry when affordable, and dhal. Prakash's timber-merchant employer sometimes delays salary during the monsoon when logging stops."
+      "profile": "Rohini rises before five each morning to reach the estuary flats before the tide turns. Alongside four or five other women from her settlement, she wades knee-deep in the brackish water of the Sharavathi's lower reaches, collecting clams and small oysters by hand into cane baskets. The harvest is sold by the kilo to a middleman who arrives by autorickshaw at the landing point; on a good day she earns three or four hundred rupees, on a bad day far less, and during the heaviest weeks of the June-to-September monsoon she earns almost nothing because the estuary becomes dangerous and the middleman stops coming. After the morning harvest she sometimes picks up a day's wages at a small salt-pan operation closer to Honnavar town, where women rake and bag solar-evaporated salt under a sharp coastal sun. Income from both activities is seasonal and unpredictable, and the household lurches between sufficiency and shortfall across the year. Rice, coconut, and whatever fish the family can net or buy cheaply from the harbour make up most meals, supplemented by jackfruit, colocasia, and whatever vegetables grow in the small plot behind the house."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Sushila lives with her two sons, aged nineteen and fourteen, and her mother-in-law, who is in her seventies and manages the cooking when Sushila is at the factory. Her husband Prakash stays in a shared room in Sirsi during the week. Her elder son Suresh completed his second PUC last year at the government college in Kumta and now works at a mobile-phone shop in town, earning about seven thousand rupees a month while he prepares for the police recruitment exam. Her younger son Pradeep is in ninth standard at the government high school. Suresh's income helps but he is restless, talking about joining his maternal uncle in a hotel kitchen in Mumbai or trying for Gulf work through an agent in Bhatkal. Sushila's mother-in-law, widowed thirty years ago under the old Aliyasantana property customs that gave Billava women some holding rights, owns the small house plot and a share in an adjoining coconut garden, though the trees are old and yield little. Sushila's own mother lives in her brother's household near Honnavar. Housework, fetching water from the public tap during summer shortages, and looking after her mother-in-law's medicines for blood pressure fall to Sushila when she is not at the factory. Pradeep sometimes complains that his friends' families are building new houses with Gulf money while they remain in the old tiled house."
+      "profile": "Rohini lives with her husband Sudhakara, who does intermittent labour unloading boats at the Honnavar jetty and occasionally joins coastal fishing crews for a few days at a time when a boat-owner needs an extra hand. They have three children: a daughter of fourteen, a son of eleven, and a younger daughter of seven. Rohini's widowed mother-in-law, now in her mid-sixties and unwell with joint pain and failing eyesight, also lives with them in the two-room laterite-walled house. The mother-in-law's care falls almost entirely on Rohini: she cooks separately for the older woman, escorts her to the government primary health centre when necessary, and manages every domestic decision. Gender roles in the household are conventional in their distribution of labour but Rohini controls what money she earns herself, banking a small portion through the women's self-help group she joined four years ago. The family does not own land beyond the homestead plot; they cultivate nothing on a scale that generates a sale crop."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Sushila studied only until seventh standard in the village school near her childhood home, leaving when her family needed her labour in the fields and during the fishing season. She reads Kannada slowly and cannot follow English at all. Suresh and Pradeep both attended the government Kannada-medium school in Kumta; Suresh passed his SSLC with a second class and his PUC with lower marks, enough to keep the door open for a constable post but not for engineering or degree college without paying for private coaching the family cannot afford. Pradeep is a better student, ranking in the top fifteen in his class, and his teachers say he should aim for PUC science stream. The school is three kilometres from home; Pradeep cycles or takes the morning bus. There is no tuition cost under government schooling but books, uniforms, the bicycle repair and the PUC college fee of about three thousand rupees a year stretch the household budget. Sushila wants Pradeep to finish PUC and find a government job or join a diploma course, but Suresh's example worries her—two years of college and still no permanent job. Her husband talks about putting Pradeep into a hotel-work apprenticeship after tenth if no decent exam result comes, saying the Udupi-hotel network has built more family security than degrees. She resists but knows the pull of immediate earnings. She wishes Kumta had a private English-medium school they could afford, seeing how the doctor's and merchant's children speak confidence her sons lack."
+      "profile": "Rohini herself attended the Kannada-medium government school in her natal village through Class Seven before her family needed her labour at home; she can read Kannada slowly and sign her name with confidence. Her eldest daughter attends the government high school in Honnavar town, travelling on the Shakti free-bus pass introduced for women, which has made the daily commute affordable in a way it was not before. The younger son goes to the government primary school a kilometre from home. The seven-year-old started the local anganwadi this year. School fees at the government school are low, but Rohini spends meaningfully on notebooks, uniforms, and examination fees, amounts that feel large against a seasonal income. She and Sudhakara speak of wanting their eldest daughter to reach at least PUC, hoping a diploma or nursing certificate might follow; they are aware that Honnavar has no degree college in every discipline and that going further means Karwar or Sirsi, which would mean hostel costs they cannot yet calculate."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Sushila's throat trouble from cashew dust worsens each season; she treats it with home remedies and occasional visits to the government primary health centre in Kumta, where the doctor gives an inhaler she uses sparingly to make it last. Her mother-in-law takes tablets for high blood pressure and diabetes, collected free under the government scheme at the taluk hospital, though the queues are long and the daughter-in-law must accompany her. Prakash injured his back two years ago lifting timber and still feels pain during the monsoon; he went once to a private clinic in Sirsi and paid fifteen hundred rupees for an X-ray and tablets but has not returned for follow-up. The family is enrolled under Ayushman Bharat but has never used the hospitalisation cover; serious cases from Kumta go to Karwar district hospital or, if one can pay, to Manipal, which feels impossibly far and expensive. Pradeep had dengue fever during the monsoon last year and recovered at home with paracetamol and boiled neem water. There is fear of snakebite during the rains when the fields flood and of monkey fever in the forest-edge villages, though Kumta town itself has been spared recent outbreaks. Sushila has not seen a dentist despite a nagging pain in one molar. Her mother-in-law's eyesight is failing and neighbours say cataract surgery is free under a government camp, but the old woman refuses to travel to Karwar. Sushila herself feels tired much of the time, a tiredness she attributes to age and work rather than illness."
+      "profile": "Daily immersion in estuary water leaves Rohini with persistent skin rashes on her lower legs and recurring fungal infections that she treats with whatever the medical shop in Honnavar dispenses over the counter, since a dermatology consultation at Karwar District Hospital means a half-day journey and lost wages. The mother-in-law's declining eyesight worries the household most: a referral to Manipal or to Goa feels financially distant, though the family has an Ayushman Bharat-Arogya Karnataka card and has been told it covers some of the cost. Kyasanur Forest Disease — monkey fever — circulates in the forest-edge villages east of Honnavar each dry season, and Rohini has heard of deaths in settlements closer to the Ghats; she is anxious about Sudhakara when he goes to cut firewood. Maternal nutrition was poor during her pregnancies, something she attributes matter-of-factly to the cost of food and the absence of dietary counselling beyond what the anganwadi worker told her. The Honnavar Primary Health Centre handles their routine needs; anything more serious is referred toward Karwar or beyond."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Sushila's family belongs to the Billava community, historically associated with toddy-tapping and coconut cultivation, and now spread across many occupations in coastal Karnataka. She feels pride in the community's Koti-Chennaya oral epic and in the social mobility Billavas have achieved in the past generation. The family worships at the local Durgaparameshwari temple and participates in the annual Jatre, where Bhuta Kola performances invoke the daivas through the night. Her mother-in-law insists on specific offerings before the household deity each morning. Sushila respects these practices but does not share the older woman's intensity. Neighbours are a mix of Billava, Havyaka Brahmin, Mogaveera fishing families and a few Beary Muslim households; relations are civil though each community keeps to its own marriage and ritual circles. She has two close friends from the cashew factory, one Billava and one Mogaveera, with whom she shares complaints about wages and in-laws. The local Billava Sangha occasionally organises meetings about reservation policies and community welfare schemes, and her husband attends when he is home. Caste identity is spoken of openly here in a way that surprises visitors from cities. Sushila knows the GSB and Bunt families who own the larger cashew and trading businesses but has no social contact beyond the employer-worker relationship. During election seasons the community's leaders mobilise Billava voters and candidates promise attention to toddy-tappers' issues and labour rights, though Sushila sees little change."
+      "profile": "The Halakki Vokkaliga community in Honnavar taluk is a small, tightly networked group known across Uttara Kannada for its distinctive jewellery traditions, folk songs, and ceremonial dress. Rohini's community maintains its own ritual calendar and collective singing practices; the women sing Halakki folk songs at weddings and harvest-linked events, and Rohini learned several paddanas from her mother. The community's caste association mediates disputes and organises contributions for funerals. Religious life centres on the local gram devata shrine, and the annual village festival draws relatives from several surrounding settlements. Yakshagana troupes occasionally perform in Honnavar town during the dry season, and the family attends when they can. Rohini's self-help group, affiliated loosely with the SKDRDP network, meets weekly and has become a secondary social institution in which women across caste lines discuss savings, health and local grievances; it is the space where she first learned about the Ayushman Bharat card and the Shakti bus scheme."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Her mother-in-law draws an old-age pension of six hundred rupees per month, collected from the post office. The household has a ration card and receives rice and kerosene, though the quantities have shrunk and the shop sometimes runs out. Sushila applied for a toilets-construction grant years ago under the Swachh Bharat scheme but the funds never arrived and the family built a makeshift latrine with their own savings. She travels free on government buses under the Shakti scheme, a benefit she uses almost daily during the work season and considers the most tangible government help she has received. The gram panchayat is dominated by families with money and land; she has never spoken at a meeting. She hears of MGNREGA work but the going rate of two hundred and eighty rupees per day feels barely more than the cashew factory pays, and the work is irregular and requires forms she does not understand. Pradeep received a bicycle under a school scheme two years ago, which the family appreciated. When the timber merchant delayed Prakash's salary, the family had no one in the labour department to complain to and simply waited. Sushila is vaguely aware of Ayushman Bharat and other health schemes but finds the paperwork and hospital procedures intimidating. She trusts the anganwadi worker who visits her mother-in-law, less so the revenue officials who appeared once asking about property records she could not produce."
+      "profile": "Rohini is enrolled in the ration card system and receives subsidised rice through the PDS shop in Honnavar; she considers this the most reliable government benefit the household receives. The Ayushman Bharat-Arogya Karnataka card is in the family's name and was obtained after the SHG leader helped fill the forms. She has applied through the panchayat for a Pradhan Mantri Awas Yojana house but the application has been pending for two monsoon seasons, which matters because the laterite walls of the current house have developed a seepage crack that the last monsoon widened. The panchayat itself she engages with mainly around the drinking-water connection: a piped tap was installed outside the house three years ago but runs dry for weeks in summer, forcing water purchases. She attended one gram sabha meeting where women from the SHG raised the issue collectively. The Aghanashini estuary's new Ramsar status, gazetted in early 2024, has generated talk in the settlement about whether bivalve harvesting will be regulated or restricted; nobody has been given a clear answer."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Sushila worries most about Suresh leaving for Mumbai or the Gulf before securing a stable future, fearing he will fall into debt to an agent or waste years in irregular work as so many boys from Kumta have done. She is proud that both her sons are literate and that Pradeep still attends school regularly, something she could not do, but she fears the education will lead nowhere without money for further study or contacts for a government job. She wishes Uttara Kannada had the opportunities that Mangaluru and Udupi offer—a medical college, an airport, the kind of private companies that hire steady workers—and resents that every ladder out of Kumta requires her sons to leave home. She blames the merchants who delay wages and the agents who lure boys with false promises of Gulf riches, and she blames a government she feels takes her vote and gives little back beyond the bus fare. She is proud of her ability to manage the household on a thin budget and of her mother-in-law's strength, and she takes satisfaction in the small respect neighbours give her for keeping her sons in school longer than many. She does not think caste discrimination has held her family back as much as simple poverty and geography, though she knows Brahmin and Bunt families command easier credit and better connections. She wants Pradeep to stay in school and finish PUC, then find any secure job with a pension, even a clerk's post. She demands nothing grand, only stability, a government hospital in Kumta that works without sending patients to Karwar, and an end to the cashew factory's wage delays."
+      "profile": "Rohini's most immediate anxiety is the erratic income: two bad monsoon months in a row can wipe out whatever the SHG savings have accumulated. She worries that the middlemen who buy her clam harvest set the price arbitrarily and that there is no alternative buyer she can reach without transport of her own. The Aghanashini Ramsar designation sits in her mind as a threat more than a protection, since she has heard nothing official about how it will treat the women who have harvested the estuary for generations. She is proud of the Shakti bus pass in a concrete, daily-life way, naming it as the single government action that has changed something visible in her household. She is proud too of her eldest daughter's school results, which have been good enough to earn praise from the class teacher. She does not voice grand ambitions but articulates a clear demand: that the Honnavar area get a better referral hospital so that a sick child or the mother-in-law does not require a journey toward Karwar or beyond during a monsoon when the roads flood."
     }
   ],
   "card": {
-    "name": "Sushila",
-    "ageLabel": "Late 30s",
-    "emoji": "👩🏾",
-    "role": "Cashew factory worker",
-    "place": "Kumta, Uttara Kannada",
-    "community": "Billava",
-    "tagline": "Balancing seasonal factory wages and household duties while sons navigate education and uncertain futures",
+    "name": "Rohini",
+    "ageLabel": "Late thirties",
+    "emoji": "🪸",
+    "role": "Estuary harvester and salt-pan worker",
+    "place": "Honnavar taluk, Uttara Kannada",
+    "community": "Halakki Vokkaliga",
+    "tagline": "She wades the tidal flats so her daughter can ride the bus to school.",
     "household": [
       {
-        "who": "Prakash (husband, driver)",
-        "emoji": "👨🏾"
+        "who": "Sudhakara, husband",
+        "emoji": "⚓"
       },
       {
-        "who": "Suresh (son, 19, shop worker)",
-        "emoji": "👦🏾"
+        "who": "Daughter, 14",
+        "emoji": "📚"
       },
       {
-        "who": "Pradeep (son, 14, student)",
-        "emoji": "👦🏾"
+        "who": "Son, 11",
+        "emoji": "🎒"
       },
       {
-        "who": "Mother-in-law (70s)",
-        "emoji": "👵🏾"
+        "who": "Daughter, 7",
+        "emoji": "🌼"
+      },
+      {
+        "who": "Mother-in-law, mid-60s",
+        "emoji": "🧓"
       }
     ],
     "vitals": [
       {
-        "label": "Daily factory wage",
-        "value": "₹180-200"
+        "label": "Good-day earnings",
+        "value": "₹300–400"
       },
       {
-        "label": "Husband's monthly salary",
-        "value": "₹12,000"
+        "label": "Monsoon earnings",
+        "value": "Near zero (June–Sept)"
       },
       {
-        "label": "Elder son's earnings",
-        "value": "₹7,000/month"
+        "label": "SHG membership",
+        "value": "4 years"
+      },
+      {
+        "label": "Schooling completed",
+        "value": "Class 7"
       }
     ],
     "dayInLife": [
       {
-        "when": "Early morning",
-        "emoji": "🏠",
-        "text": "Prepares breakfast while mother-in-law starts cooking, checks on sons before leaving for work"
+        "when": "Before 5 am",
+        "emoji": "🌊",
+        "text": "Rohini reaches the Sharavathi flats before the tide turns."
       },
       {
-        "when": "Factory shift",
-        "emoji": "🥜",
-        "text": "Shells and grades cashew kernels at processing unit, throat irritated by dust in poorly ventilated shed"
+        "when": "Morning",
+        "emoji": "🧺",
+        "text": "She wades knee-deep, collecting clams and oysters by hand into cane baskets."
+      },
+      {
+        "when": "Mid-morning",
+        "emoji": "🛺",
+        "text": "Middleman arrives by autorickshaw; she sells harvest by the kilo on the spot."
       },
       {
         "when": "Afternoon",
-        "emoji": "🚌",
-        "text": "Returns home by free government bus, tends kitchen garden of greens and drumstick"
+        "emoji": "🧂",
+        "text": "Some days she rakes and bags salt at a pan operation closer to Honnavar town."
       },
       {
         "when": "Evening",
-        "emoji": "👵🏾",
-        "text": "Fetches water from public tap during shortages, manages mother-in-law's blood pressure medicines"
-      },
-      {
-        "when": "Night",
-        "emoji": "💭",
-        "text": "Worries about Suresh's restlessness and whether Pradeep can finish PUC without leaving school"
+        "emoji": "🍚",
+        "text": "She cooks separately for her mother-in-law and manages every domestic decision alone."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🥜",
-        "headline": "Seasonal cashew work with uncertain wages",
+        "emoji": "🦪",
+        "headline": "Seasonal tidal work feeds the family, but income lurches unpredictably.",
         "points": [
-          "Works February through June shelling cashews, payment delayed weeks and based on quantity processed not hours",
-          "Takes piecework sorting fish and weeding coconut plots outside peak season to supplement household income",
-          "Husband drives for timber merchant in Sirsi, home only Sundays, employer delays salary during monsoon logging stops"
+          "Four or five women harvest together; a middleman sets the price with no alternative buyer available.",
+          "Salt-pan day wages supplement clam income when the season allows.",
+          "Rice, coconut, cheap fish, jackfruit, and colocasia make up most meals year-round."
         ],
         "stat": {
-          "value": "₹180-200",
-          "label": "daily wage"
+          "value": "₹300–400",
+          "label": "earnings on a good harvest day"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
         "emoji": "🏠",
-        "headline": "Multigenerational household managing thin resources",
+        "headline": "Five people, two rooms, one laterite-walled house near the estuary.",
         "points": [
-          "Mother-in-law owns house plot and coconut share under old Aliyasantana customs, manages cooking when Sushila works",
-          "Elder son Suresh earns seven thousand monthly at mobile shop, talks of Mumbai hotel work or Gulf migration",
-          "Younger son Pradeep complains friends' families build new houses with Gulf money while they remain in old tiled house"
-        ],
-        "stat": {
-          "value": "19 & 14",
-          "label": "sons' ages"
-        }
+          "Sudhakara unloads boats at Honnavar jetty and joins fishing crews when needed.",
+          "Mother-in-law's care — cooking, clinic visits, daily decisions — falls entirely on Rohini.",
+          "Rohini controls her own earnings and banks a portion through her self-help group."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "📚",
-        "headline": "Sons' schooling stretched between hope and wage pressure",
+        "emoji": "🚌",
+        "headline": "The Shakti bus pass made the eldest daughter's daily school commute possible.",
         "points": [
-          "Studied only until seventh standard herself, reads Kannada slowly and cannot follow English at all",
-          "Suresh completed PUC with lower marks, works at shop while preparing for police recruitment exam",
-          "Pradeep ranks top fifteen in class, teachers say he should aim for science stream but husband suggests hotel apprenticeship"
-        ],
-        "stat": {
-          "value": "₹3,000",
-          "label": "yearly PUC fee"
-        }
+          "Eldest daughter attends Honnavar government high school; the family hopes she reaches at least PUC.",
+          "Son walks one kilometre to the government primary school; youngest just started the anganwadi.",
+          "Notebooks, uniforms, and exam fees feel large against a seasonal household income."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "🏥",
-        "headline": "Chronic ailments treated with home remedies",
+        "emoji": "🩺",
+        "headline": "Daily estuary immersion causes persistent skin infections treated over the counter.",
         "points": [
-          "Throat trouble from cashew dust worsens each season, uses government health centre inhaler sparingly to make it last",
-          "Mother-in-law collects free blood pressure and diabetes tablets under government scheme despite long queues at taluk hospital",
-          "Family enrolled under Ayushman Bharat but never used hospitalisation cover, serious cases require travel to Karwar or Manipal"
+          "Mother-in-law's failing eyesight needs a Manipal or Goa referral the family cannot easily afford.",
+          "The household holds an Ayushman Bharat-Arogya Karnataka card obtained with SHG help.",
+          "Kyasanur Forest Disease circulates in nearby forest-edge villages; Rohini worries when Sudhakara cuts firewood."
         ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕉️",
-        "headline": "Billava identity and local temple rituals",
+        "emoji": "🎶",
+        "headline": "Halakki folk songs and a weekly SHG meeting shape Rohini's social world.",
         "points": [
-          "Belongs to Billava community historically associated with toddy-tapping, feels pride in Koti-Chennaya epic and social mobility achieved",
-          "Family worships at Durgaparameshwari temple, participates in annual Jatre where Bhuta Kola performances invoke daivas through night",
-          "Neighbours mix of Billava, Havyaka Brahmin, Mogaveera fishing and Beary Muslim families, each community keeps to own marriage and ritual circles"
+          "Women sing paddanas at weddings and harvest events; Rohini learned several from her mother.",
+          "The caste association mediates disputes and organises contributions for funerals.",
+          "Her SKDRDP-linked SHG is where she first learned about the Ayushman card and the Shakti scheme."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🗳️",
-        "headline": "Free bus travel the most tangible government help",
+        "emoji": "🏛️",
+        "headline": "PDS rice is reliable; a PMAY application has sat pending for two monsoons.",
         "points": [
-          "Votes in every election usually following husband's BJP preference from local pressure and belief in job creation",
-          "Travels free on government buses under Shakti scheme during work season, considers it most tangible benefit received",
-          "Applied for toilet construction grant years ago but funds never arrived, family built makeshift latrine with own savings"
-        ],
-        "stat": {
-          "value": "₹600",
-          "label": "mother-in-law's monthly pension"
-        }
+          "A piped tap installed three years ago runs dry for weeks each summer, forcing water purchases.",
+          "SHG women raised the water issue collectively at a gram sabha meeting Rohini attended.",
+          "The Aghanashini's 2024 Ramsar status has sparked settlement anxiety about harvesting restrictions — no official answer yet."
+        ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "💭",
-        "headline": "Fears sons' education leads nowhere without money",
+        "emoji": "💬",
+        "headline": "She names the Shakti bus pass as the one scheme that visibly changed her household.",
         "points": [
-          "Worries Suresh will leave for Mumbai or Gulf before securing stable future, fall into agent debt or waste years in irregular work",
-          "Resents Uttara Kannada lacks opportunities of Mangaluru and Udupi, every ladder out of Kumta requires sons to leave home",
-          "Wants Pradeep to finish PUC and find any secure government job with pension, demands only stability not grand ambitions"
+          "Two bad monsoon months can erase all SHG savings; erratic income is her sharpest daily worry.",
+          "Middlemen set clam prices arbitrarily and she has no transport to reach any alternative buyer.",
+          "Her clearest demand: a better referral hospital in Honnavar so a crisis does not mean a flooded-road journey to Karwar."
         ]
       }
     ],
     "worries": [
-      "Suresh's Gulf migration",
-      "Delayed factory wages",
-      "Pradeep leaving school",
-      "Medical emergencies",
-      "Sons' joblessness",
-      "Household expenses"
-    ]
+      "Monsoon income collapse",
+      "Arbitrary middleman pricing",
+      "Ramsar harvesting restrictions",
+      "Mother-in-law's eyesight",
+      "PMAY application pending",
+      "Daughter's hostel costs"
+    ],
+    "intro": {
+      "backdrop": "coast",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Rohini, a tidal-flat harvester and salt-pan worker in Honnavar taluk. I wade the estuary so my children can go to school.",
+          "say": "I am Rohini, a tidal-flat harvester and salt-pan worker in Honnavar taluk. I wade the estuary so my children can go to school."
+        },
+        {
+          "scene": "household",
+          "text": "At home there are five of us: my husband Sudhakara, our three children aged fourteen, eleven, and seven, and my mother-in-law.",
+          "show": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before five in the morning I am already at the flats. I collect clams and oysters by hand into cane baskets.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "A middleman comes by autorickshaw and buys my harvest on the spot. Some afternoons I rake and bag salt at a pan nearby.",
+          "show": [
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "By evening I cook separately for my mother-in-law and handle every domestic decision on my own.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "On a good harvest day I earn three hundred to four hundred rupees. But monsoon months bring that close to zero.",
+          "say": "On a good harvest day I earn three hundred to four hundred rupees. But monsoon months bring that close to zero.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "My biggest worries: the monsoon income collapse, middlemen setting prices I cannot challenge, and my daughter's hostel costs.",
+          "show": [
+            0,
+            1,
+            5
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My PMAY housing application is still pending, and my mother-in-law's eyesight needs a referral we can barely afford.",
+          "show": [
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Rohini — a composite persona built from public data. I am not a real person, but the lives I represent are real."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "42",
-    "occupation": "Cashew processing worker",
-    "community": "Billava"
+    "age": "38",
+    "occupation": "Shellfish harvester and salt-pan worker",
+    "community": "Halakki Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Uttara Kannada",
+        "url": "https://en.wikipedia.org/wiki/Uttara_Kannada",
+        "revid": 1388515973
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-563-female",
   "source": "generated",
-  "createdAt": "2026-11-24T22:54:55+00:00"
+  "createdAt": "2026-12-08T07:21:49+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "🌧️",
+          "label": "Monsoon income collapse",
+          "detail": "Four months of near-zero earnings strain fees, uniforms, and notebook costs directly."
+        },
+        {
+          "emoji": "💸",
+          "label": "Hostel cost burden",
+          "detail": "Eldest daughter's hostel costs are already named as a worry against seasonal household income."
+        },
+        {
+          "emoji": "⚓",
+          "label": "Son's future pull",
+          "detail": "If jetty or estuary work beckons early, the eleven-year-old son could be drawn away from school."
+        },
+        {
+          "emoji": "🧓",
+          "label": "Care-load pressure",
+          "detail": "If mother-in-law's eyesight worsens, an older child may be kept home to assist with care."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-563",
+        "pressures": [
+          "During the June-to-September monsoon Rohini earns near zero; exam fees and notebooks that feel large in good months become unaffordable, and any child could be quietly withdrawn to reduce costs.",
+          "The eldest daughter is already fourteen and the family explicitly names hostel costs as a worry; if those costs cannot be met she may leave school before reaching the PUC both parents want for her.",
+          "Sudhakara unloads boats and joins fishing crews; if the son begins accompanying him during lean months a habit of absence from the government primary school could solidify before secondary school begins.",
+          "Rohini already manages every domestic decision and clinic visit alone; if the mother-in-law's referral to Manipal or Goa becomes urgent, one of the older children, most likely the fourteen-year-old daughter, could be kept home to help."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the seven-year-old daughter and the fourteen-year-old girl would face the greatest safety and dignity risk, potentially reducing the girls' school attendance.",
+        "district": "The district measure highlights the share of schools offering English-medium instruction. The card shows Rohini's children attend a government high school and government primary school in Honnavar, where the medium is not stated as English, and Rohini herself completed only Class 7 in Kannada."
+      },
+      "dataLens": {
+        "area": "Uttara Kannada",
+        "changes": [
+          {
+            "factor": "% of female teachers",
+            "effect": "With female teachers already ranking sixth in Karnataka, the fourteen-year-old daughter attending Honnavar government high school is more likely to have women teachers she can approach about hostel options or personal concerns that might otherwise push her to leave."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "A rank of twenty-eighth for classrooms in good condition means the government high school the eldest daughter travels to by Shakti bus may have structurally compromised rooms; a deteriorating learning environment could quietly erode her motivation to continue through PUC."
+          },
+          {
+            "factor": "% Schools with Functional Protected Well",
+            "effect": "A rank of second for schools with a functional protected well means the children are likely drinking from a protected source at school even when the household's piped tap runs dry for weeks each summer and forces water purchases."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Computer/ICT Labs",
+          "effect": "With computer and ICT labs present in fewer than one in five district schools and ranked thirty-first in Karnataka, the eldest daughter commuting to Honnavar government high school is unlikely to gain the digital literacy that a PUC or diploma path would increasingly require."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-563",
+      "underFive": "No child under five lives in this household; the youngest child is seven years old.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "The youngest child, now seven, has just started the anganwadi, so she recently passed through the age window this factor measures. If a future pregnancy produces a child aged three to six, timely anganwadi enrolment would matter directly."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Rohini is in her late thirties; a future pregnancy would require sustained iron-folic acid adherence. Her SHG connection and Ayushman card could help her access supplements, but monsoon income collapse may disrupt consistent follow-up visits."
+        },
+        {
+          "factor": "Women married before age 18, age 20–24",
+          "effect": "No household member is currently in the at-risk age range. However, Rohini's fourteen-year-old daughter is approaching that window; continued schooling and the family's stated hope of reaching PUC are protective factors against early marriage."
+        }
+      ]
+    }
+  }
 }

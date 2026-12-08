@@ -3,240 +3,369 @@
   "districtName": "Chamarajanagara",
   "regionId": "old-mysuru",
   "gender": "female",
-  "name": "Lakshamma",
-  "place": "Yelandur taluk, Chamarajanagara",
-  "definition": "Lakshamma is a composite portrait of a Soliga woman juggling flower vending and farm labour in Yelandur taluk, Chamarajanagara district, navigating seasonal work, tribal identity and the challenges of raising children in a remote, drought-prone landscape. She represents many in Chamarajanagara's tribal hamlets who straddle forest-linked livelihoods, wage work and persistent questions of land rights, school access and health reach.",
+  "name": "Savitha",
+  "place": "Gundlupete taluk, Chamarajanagara",
+  "definition": "Savitha is a composite portrait of a Vokkaliga woman smallholder farmer in the drought-prone plains of Gundlupete taluk, Chamarajanagara district, who grows rainfed ragi and a small patch of cotton on inherited land at the edge of the Bandipur forest corridor. She is a composite portrait of the many women who manage household farming while navigating uncertain rainfall, wildlife incursions, and the thin public services of Karnataka's southernmost and most economically stressed district.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Lakshamma rises before dawn most days to walk three kilometres to the weekly market in Yelandur town, carrying a basket of jasmine and marigold she buys from a local grower near Kollegal. She sells flowers to temple-goers and wedding planners, earning between three hundred and six hundred rupees on a good market day. Outside market days she works as a daily-wage farmhand weeding ragi and cotton fields, paid one hundred and eighty to two hundred rupees for seven hours under the sun. The work is irregular—Yelandur's rainfed agriculture offers fewer days than the canal-fed tracts near Mysuru, and drought declarations mean even fewer. Her husband migrates seasonally to coffee estates in Kodagu and Chikkamagaluru, sending home two to three thousand rupees a month when work is available. The household's income is precarious: flower sales fluctuate with festivals and weddings, farm wages dry up between sowing and harvest, and her husband's remittances are unpredictable. They own a small plot of dry land near the forest fringe, but lack a clear patta and have been unable to access bank credit. Economic pressure is constant; every illness or school expense forces a reckoning."
+      "profile": "Savitha rises before five to light the stove with firewood gathered from the field boundary, then walks her two acres of rainfed land to check the ragi crop for signs of the overnight elephant or wild boar damage that can wipe out a week's growth in hours. The ragi she sells at the Gundlupete weekly market, keeping a portion for home consumption as the staple grain; a small patch of cotton provides a second income stream, though the ginning buyer's price fluctuates and input costs for seeds and pesticide cut deeply into margins. In lean monsoon years she enrolls in MGNREGA work on road-repair and tank-desilting projects organised through the gram panchayat, which provides a floor income when the crop is thin. Household cash rarely exceeds a few thousand rupees a month in a good season and can fall below subsistence after drought or crop loss. Her husband does occasional wage labour in Gundlupete town, and the combined income is carefully rationed across school fees, kerosene and cooking oil from the ration shop."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Lakshamma lives with her husband, three children—two daughters aged fifteen and twelve, and a son aged nine—and her aging mother-in-law in a thatched house on the edge of their hamlet, twenty minutes' walk from the paved road. Her husband is away for eight months of the year; she shoulders most daily decisions, from rationing rice to managing the children's schooling. Her elder daughter helps with cooking, fetching water from the hand pump and caring for her grandmother, whose arthritis has worsened. The family's Soliga identity shapes their social ties—most neighbors are kin or clan members, and they observe Male Mahadeshwara worship and forest-linked festivals. Gender roles are traditional but flexible by necessity: Lakshamma manages money, negotiates with flower buyers and deals with the anganwadi and school, tasks her mother-in-law says were once men's domain. Marriage happened early for her—she was sixteen—and she worries her elder daughter will face the same pressure, despite her own determination to keep the girl in school. The household is close-knit but stretched; caregiving, earning and managing fall mostly on her."
+      "profile": "Savitha lives in a plastered two-room house with her husband Ramesha, her mother-in-law, and two children, a daughter of fourteen and a son of ten. Her mother-in-law, now in her late sixties, manages the cooking fire and tends the small kitchen garden of brinjal and greens behind the house while Savitha and her husband are in the fields. The household follows a broadly traditional division of labour in which Savitha carries both the farm work and most of the domestic organising, though her husband joins her for ploughing and harvest. Decisions about selling the crop or borrowing from the primary agricultural cooperative are taken jointly, but Savitha's voice is especially strong on schooling and household spending. A sister-in-law in Mysuru city is a point of connection to the wider Vokkaliga social network and sometimes receives the children during summer to give them a brief urban exposure."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Lakshamma herself attended school only until Class 5; the nearest higher primary was too far, and her parents needed her labour. Her two daughters study at the government Kannada-medium school in the hamlet—the elder in Class 10, the younger in Class 7—and her son is in Class 4. The school runs until Class 10 but has only three teachers for over eighty children across all grades, and the headmaster post has been vacant for two years. Her elder daughter travels five kilometres by KSRTC bus under the Shakti scheme to attend bridge classes in Yelandur town, preparing for the SSLC exam; the free travel has been a relief, but the girl still misses days when household work piles up or the bus breaks down. Lakshamma dreams her daughters will finish SSLC and perhaps join a nursing course or government job, escaping the wage-labour cycle. The school provides midday meals and uniforms, but notebooks, pens and exam fees stretch the household budget. Her son is bright, but she worries his teachers don't push him. The Adichunchanagiri Mutt runs a residential school for tribal children in Chamarajanagara town, and neighbors have urged her to send her younger daughter there, but she is reluctant to part with her. Education is both hope and a daily struggle."
+      "profile": "Savitha studied through class eight at the government Kannada-medium school in her village before the family needed her labour at home; she considers that education enough to read a government notice or check a bank passbook but not enough for the salaried world her children may enter. Her daughter attends the government high school in Gundlupete town, travelling by KSRTC bus using the Shakti scheme, which has removed the daily fare burden that once made the commute feel uncertain. The family hopes the daughter will pass her SSLC and continue to a PU college in town, perhaps eventually reaching a nursing or teacher-training programme through one of the JSS-linked institutions that have reach into this corner of Chamarajanagara. The son goes to the government primary school in the village; his fees are nominal but the cost of uniforms, notebooks and the occasional private tuition in Kannada arithmetic is a felt pressure on the monthly budget."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "The nearest primary health centre is in Yelandur town, an hour's walk or a fifteen-rupee auto ride away. Lakshamma's mother-in-law suffers from joint pain and high blood pressure, but the PHC rarely has the BP medication in stock, forcing them to buy it at a private pharmacy in town for a hundred and twenty rupees a strip. Lakshamma herself has chronic anaemia—diagnosed during a health camp two years ago—but she rarely takes the iron tablets because they upset her stomach and she can't afford to lose a day's work. Her children have been vaccinated at the anganwadi, but her son had a bout of fever and diarrhoea last monsoon that required two days at the Chamarajanagara district hospital, costing the family nearly three thousand rupees in transport, tests and medicines. Malnutrition and anaemia are common among children in the hamlet; the anganwadi worker distributes take-home rations, but the quantities are small. Access to safe drinking water is a worry—the hand pump sometimes runs dry, and during summer they fetch water from a borewell a kilometre away. Healthcare means lost wages, travel costs and uncertain outcomes; serious illness is a family crisis."
+      "profile": "The nearest primary health centre is in Gundlupete town, but it frequently lacks a resident doctor, and Savitha has learned to judge which ailments can wait and which require a hired auto to the taluk hospital. For anything serious, the family travels to Mysuru, where JSS Medical College or the government Mysore Medical College serves as the district's effective referral point, an expensive and time-consuming journey. Savitha herself worries most about the occupational strain of bending over ragi rows through the sowing season and the anxiety-linked sleeplessness that follows a poor monsoon forecast. Anaemia is common among women in the neighbourhood and she takes iron tablets distributed through the anganwadi when stocks are available. The proximity of Bandipur reserve means the family also carries the low-level stress of elephant conflict; a neighbour lost her standing crop to a herd last season and has not yet received the full forest department compensation."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Lakshamma's Soliga identity is central to her life. The hamlet's social fabric is woven from kinship, shared labour and forest ties—families gather honey and tamarind from the forest fringe, though the BRT tiger reserve buffer restrictions have tightened access in recent years. The community observes Male Mahadeshwara Swamy's festival at MM Hills with an annual pilgrimage, and Lakshamma saves for months to make the journey with her children. The Soliga language is spoken at home and among neighbors, though her children learn Kannada at school and are beginning to shift. The hamlet has no formal caste hierarchy, but interactions with non-Soliga landlords and flower buyers often carry an undertone of condescension. Lakshamma participates in a women's self-help group organized by an NGO working with tribal communities; it meets monthly and has helped her save small sums, though she has not yet taken a loan. Trust and reciprocity within the hamlet are strong; outside it, she navigates a world where her tribal identity often means being overlooked or spoken down to."
+      "profile": "Savitha belongs to the Vokkaliga community, which has a visible presence in Gundlupete alongside the district's larger Scheduled Caste and Scheduled Tribe populations of Soliga, Jenu Kuruba and Betta Kuruba communities. Social life is organised around the village temple, the annual jatra, and the cycles of sowing and harvest that bring neighbours together for shared labour. She participates in an SHG that meets fortnightly under the taluk panchayat's facilitation, through which small loans circulate for school expenses and medical emergencies. The Vokkaliga community looks toward the Adichunchanagiri Mutt's network for educational and social welfare, and Savitha's daughter's schooling prospects are partly shaped by the awareness that mutt-linked hostels exist for girls pursuing secondary education. Interactions with Soliga families whose land borders the forest are respectful but socially separate; Savitha is aware that their relationship with the forest and with the forest department is different from her own."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Lakshamma's household receives ten kilograms of rice per person per month under Anna Bhagya, collected from the ration shop in Yelandur town; the shopkeeper sometimes shortchanges the weight, but complaining feels risky. She has a voter ID and votes in every election—her hamlet is a polling booth—but she feels politicians visit only during campaigns and forget them afterward. Her husband worked under MGNREGA for forty days last year, earning a little over seven thousand rupees, but the work dried up and payment was delayed. The family has applied for a land patta under the Forest Rights Act, with help from the NGO, but the application has been pending for three years without explanation. The anganwadi worker is helpful but overstretched, covering three hamlets. Lakshamma has heard of the Aspirational District program for Chamarajanagara and seen district officials visit the school during a health camp, but no tangible change has followed. The local gram panchayat member is from a non-Soliga community and rarely consults the hamlet. She sees government schemes as essential—ration, Shakti, school meals—but their reach is patchy, their implementation indifferent, and the tribal community's voice weak. Politics feels distant; survival is immediate."
+      "profile": "Savitha's main dealings with government run through the gram panchayat, the taluk MGNREGA office, and the ration shop that provides rice, sugar and kerosene under the PDS. She received the household tap connection promised under Jal Jeevan Mission but water supply is intermittent, arriving on some mornings and not others, and she still relies on the open well on the field boundary for most washing and livestock water. The Aspirational District designation that Chamarajanagara carries has brought some visible projects, including a renovated anganwadi centre and a new handpump near the school, but Savitha's expectation of government is tempered by experience of schemes that arrive on paper before the physical work does. She has a Bhoomi-registered land record for her two acres, which she guards carefully as it determines her eligibility for crop insurance and bank loans from the cooperative society."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Lakshamma worries most about her daughters' futures—whether they will finish school, avoid early marriage and find work that offers dignity and security. She is proud of her Soliga heritage and Male Mahadeshwara worship, but she also resents that her community is seen as backward or in need of rescue rather than respect. She blames the forest department for restricting access to honey and minor forest produce that once supplemented income, and she blames the education and health systems for being absent when most needed. She wishes her husband could find steady work closer to home so the family wouldn't be split for months on end. She takes pride in managing the household alone, in sending her children to school and in saving a few hundred rupees each month in the SHG, small victories against relentless pressure. She demands better teachers, a PHC with reliable medicine stocks, land rights that are honored, not just promised, and recognition that tribal families like hers are not charity cases but citizens. Her worldview is grounded in the daily calculus of survival, the fierce love for her children, and a quiet, persistent anger that Chamarajanagara, and Yelandur especially, are always last in line."
+      "profile": "Savitha's deepest worry is the monsoon: a deficient year on rainfed land means debt, and the memory of back-to-back drought seasons in Chamarajanagara's plains sits in her household decisions. She is proud that her daughter is continuing in school past the point where she herself had to stop, and she frames that continuity as the household's most important investment. She resents what she and her neighbours widely describe as Chamarajanagara being overlooked within Karnataka, with roads, hospitals and college infrastructure clustered toward Mysuru city while the southern taluks wait. The human-elephant conflict feels to her like a burden carried by border-forest farmers without adequate compensation or political urgency behind it. She follows Dasara celebrations via television and feels a cultural connection to Mysuru's heritage, but the distance between that civic splendour and her own unlit field road is not lost on her."
     }
   ],
   "card": {
-    "name": "Lakshamma",
-    "ageLabel": "30s",
-    "emoji": "🌼",
-    "role": "Flower vendor and farmhand",
-    "place": "Yelandur taluk, Chamarajanagara",
-    "community": "Soliga tribal hamlet",
-    "tagline": "She walks three kilometres before dawn, carrying flowers and her family's hopes on her shoulders.",
+    "name": "Savitha",
+    "ageLabel": "Adult woman",
+    "emoji": "👩‍🌾",
+    "role": "Smallholder rainfed farmer",
+    "place": "Gundlupete taluk, Chamarajanagara",
+    "community": "Vokkaliga",
+    "tagline": "She farms the forest edge, investing every harvest in her children's future.",
     "household": [
       {
-        "who": "Husband (migrant worker)",
+        "who": "Ramesha, husband",
         "emoji": "👨"
       },
       {
-        "who": "Elder daughter, 15",
-        "emoji": "👧"
-      },
-      {
-        "who": "Younger daughter, 12",
-        "emoji": "👧"
-      },
-      {
-        "who": "Son, 9",
-        "emoji": "👦"
-      },
-      {
-        "who": "Mother-in-law",
+        "who": "Mother-in-law, late 60s",
         "emoji": "👵"
+      },
+      {
+        "who": "Daughter, age 14",
+        "emoji": "👧"
+      },
+      {
+        "who": "Son, age 10",
+        "emoji": "🧒"
+      },
+      {
+        "who": "Sister-in-law, Mysuru",
+        "emoji": "👩"
       }
     ],
     "vitals": [
       {
-        "label": "Market day earnings",
-        "value": "₹300-600"
+        "label": "Land",
+        "value": "2 acres rainfed"
       },
       {
-        "label": "Farm wage per day",
-        "value": "₹180-200"
+        "label": "Crops",
+        "value": "Ragi + cotton"
       },
       {
-        "label": "Husband's remittance",
-        "value": "₹2,000-3,000/month"
+        "label": "Schooling reached",
+        "value": "Class 8"
+      },
+      {
+        "label": "SHG meetings",
+        "value": "Fortnightly"
       }
     ],
     "dayInLife": [
       {
-        "when": "Before dawn",
-        "emoji": "🌅",
-        "text": "Walks three kilometres to Yelandur market carrying jasmine and marigold to sell to temple-goers."
+        "when": "Before 5 am",
+        "emoji": "🪵",
+        "text": "Lights stove with firewood gathered from the field boundary."
       },
       {
-        "when": "Morning",
+        "when": "Early morning",
         "emoji": "🌾",
-        "text": "On non-market days, works as farmhand weeding ragi and cotton fields for seven hours."
+        "text": "Walks both acres checking ragi for overnight elephant or wild boar damage."
+      },
+      {
+        "when": "Midday",
+        "emoji": "🏗️",
+        "text": "In lean monsoon seasons, joins MGNREGA road-repair or tank-desilting work."
       },
       {
         "when": "Afternoon",
-        "emoji": "🏠",
-        "text": "Returns home to manage household, ration rice, check children's homework and care for mother-in-law."
+        "emoji": "🏫",
+        "text": "Daughter returns by KSRTC bus from the government high school in Gundlupete town."
       },
       {
         "when": "Evening",
-        "emoji": "💰",
-        "text": "Counts the day's earnings, plans tomorrow's expenses, saves small sums for SHG meeting."
-      },
-      {
-        "when": "Night",
-        "emoji": "🙏",
-        "text": "Prays at home altar, worries about daughters' futures and husband's safety in distant estates."
+        "emoji": "📋",
+        "text": "Manages household spending, rationing cash across school fees, kerosene and cooking oil."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "💐",
-        "headline": "Flower sales and farm wages in drought-prone Yelandur",
+        "emoji": "🌾",
+        "headline": "Two acres, two crops, and MGNREGA as a safety net",
         "points": [
-          "Sells jasmine and marigold at weekly market, earning three to six hundred rupees on good days.",
-          "Works as farmhand between markets for one hundred eighty to two hundred rupees daily, but work is irregular.",
-          "Household income precarious: husband migrates eight months yearly, remitting two to three thousand when work available.",
-          "Family owns small dry plot near forest fringe but lacks clear patta, cannot access bank credit."
-        ],
-        "stat": {
-          "value": "₹180-200",
-          "label": "daily farm wage"
-        }
+          "Grows rainfed ragi for the Gundlupete weekly market, keeping a portion as the household staple grain.",
+          "A small cotton patch adds income, but ginning prices fluctuate and seed and pesticide costs cut margins deeply.",
+          "Enrolls in MGNREGA road-repair and tank-desilting work through the gram panchayat when the crop is thin."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👧‍👦",
-        "headline": "Managing alone while husband migrates eight months yearly",
+        "emoji": "🏠",
+        "headline": "Five people, two rooms, shared labour across generations",
         "points": [
-          "Lives with husband, three children and mother-in-law in thatched house twenty minutes' walk from paved road.",
-          "Shoulders daily decisions—rationing, schooling, money—while husband works in Kodagu and Chikkamagaluru coffee estates.",
-          "Elder daughter aged fifteen helps with cooking, water-fetching and caring for arthritic grandmother.",
-          "Worries elder daughter will face early marriage pressure despite determination to keep her in school."
-        ],
-        "stat": {
-          "value": "8 months",
-          "label": "husband away yearly"
-        }
+          "Lives in a plastered two-room house; mother-in-law tends the kitchen garden while Savitha works the fields.",
+          "Crop-sale and cooperative-borrowing decisions are taken jointly with her husband; she leads on schooling and household spending.",
+          "A sister-in-law in Mysuru city connects the family to wider Vokkaliga networks and hosts the children in summer."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Dreams of SSLC and nursing course for daughters",
+        "headline": "Daughter travelling to town school on the Shakti scheme",
         "points": [
-          "Attended only until Class 5 herself; elder daughter now in Class 10, younger in Class 7, son in Class 4.",
-          "Hamlet school has three teachers for eighty children; headmaster post vacant two years.",
-          "Elder daughter travels five kilometres by KSRTC under Shakti for bridge classes, preparing for SSLC exam.",
-          "School provides midday meals and uniforms, but notebooks, pens and exam fees stretch tight budget."
-        ],
-        "stat": {
-          "value": "3 teachers",
-          "label": "for 80+ children"
-        }
+          "Savitha reached class eight before family labour needs pulled her home; she can read a government notice or check a passbook.",
+          "Daughter commutes to Gundlupete government high school by KSRTC bus, fare-free under the Shakti scheme.",
+          "Family hopes daughter will pass SSLC and reach a nursing or teacher-training programme through JSS-linked institutions."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
         "emoji": "🏥",
-        "headline": "PHC an hour away, medicines often out of stock",
+        "headline": "PHC often without a doctor; serious cases go to Mysuru",
         "points": [
-          "Nearest primary health centre in Yelandur town, hour's walk or fifteen-rupee auto ride away.",
-          "Mother-in-law's BP medication rarely in stock; must buy at private pharmacy for one hundred twenty rupees.",
-          "Has chronic anaemia but rarely takes iron tablets because they upset stomach and she can't lose workday.",
-          "Son's fever and diarrhoea required two days at district hospital, costing nearly three thousand rupees total."
-        ],
-        "stat": {
-          "value": "₹3,000",
-          "label": "son's hospital episode"
-        }
+          "The Gundlupete PHC frequently lacks a resident doctor; serious illness means a costly journey to Mysuru.",
+          "Anaemia is common among women nearby; Savitha takes iron tablets distributed through the anganwadi when stocks allow.",
+          "Elephant conflict adds chronic low-level stress; a neighbour lost a standing crop and has not received full compensation."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🙏",
-        "headline": "Soliga identity woven through kinship and forest ties",
+        "emoji": "🛕",
+        "headline": "Temple, jatra, and a fortnightly SHG tie life together",
         "points": [
-          "Hamlet's social fabric built on kinship, shared labour and forest-linked livelihoods like honey and tamarind gathering.",
-          "Observes Male Mahadeshwara Swamy festival with annual pilgrimage to MM Hills, saving for months.",
-          "Soliga language spoken at home; children learning Kannada at school and beginning to shift.",
-          "Participates in women's self-help group organized by NGO, meets monthly and saves small sums."
+          "Social life centres on the village temple, the annual jatra, and shared labour at sowing and harvest.",
+          "Participates in a taluk-panchayat-facilitated SHG that circulates small loans for school costs and medical emergencies.",
+          "Adichunchanagiri Mutt's network shapes schooling prospects; mutt-linked hostels are a known option for girls in secondary education."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🗳️",
-        "headline": "Schemes essential but reach patchy, tribal voice weak",
+        "emoji": "📄",
+        "headline": "Jal Jeevan tap installed but water arrives only some mornings",
         "points": [
-          "Receives ten kilograms rice per person monthly under Anna Bhagya; ration shopkeeper sometimes shortchanges weight.",
-          "Votes every election but feels politicians visit only during campaigns, then forget tribal hamlets afterward.",
-          "Husband earned seven thousand under MGNREGA for forty days last year, but work dried up and payment delayed.",
-          "Applied for land patta under Forest Rights Act three years ago with NGO help; still pending without explanation."
-        ],
-        "stat": {
-          "value": "3 years",
-          "label": "patta application pending"
-        }
+          "Main government touchpoints are the gram panchayat, the MGNREGA taluk office, and the PDS ration shop.",
+          "Received a Jal Jeevan Mission tap connection but supply is intermittent; the field well still serves washing and livestock needs.",
+          "Holds a Bhoomi-registered land record for her two acres, guarding it as the basis for crop insurance and cooperative loans."
+        ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "💭",
-        "headline": "Daughters' futures and dignity for her Soliga community",
+        "emoji": "🌧️",
+        "headline": "Monsoon debt, her daughter's schooling, and being overlooked",
         "points": [
-          "Worries most whether daughters will finish school, avoid early marriage and find work offering dignity and security.",
-          "Proud of Soliga heritage but resents community seen as backward, needing rescue rather than respect.",
-          "Blames forest department for restricting honey and forest produce access that once supplemented household income.",
-          "Demands better teachers, reliable PHC medicines, honored land rights and recognition as citizens, not charity cases."
+          "A deficient monsoon on rainfed land means debt; memory of back-to-back drought seasons shapes every household decision.",
+          "Her daughter continuing in school past class eight is framed as the household's single most important investment.",
+          "Feels Chamarajanagara's southern taluks are overlooked within Karnataka while roads, hospitals and colleges cluster near Mysuru."
         ]
       }
     ],
     "worries": [
-      "Daughters' early marriage",
-      "Irregular farm work",
-      "Husband's safety away",
-      "Land patta delays",
-      "School quality gaps",
-      "Medicine stock-outs"
-    ]
+      "Monsoon failure",
+      "Elephant crop loss",
+      "Rising input costs",
+      "Daughter's fees",
+      "Doctor not at PHC",
+      "Compensation delays"
+    ],
+    "intro": {
+      "backdrop": "fields",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Savitha, a smallholder rainfed farmer at the forest edge in Gundlupete taluk, Chamarajanagara.",
+          "say": "I am Savitha, a smallholder rainfed farmer at the forest edge in Gundlupete taluk, Chamarajanagara."
+        },
+        {
+          "scene": "household",
+          "text": "My household is five: my husband Ramesha, my mother-in-law, my daughter of 14, my son of 10.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "My day starts before five — lighting the stove, then walking both acres to check for elephant or wild boar damage.",
+          "say": "My day starts before five in the morning — lighting the stove, then walking both acres to check for elephant or wild boar damage.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "In lean seasons I join MGNREGA work. By afternoon my daughter is home from the government high school by bus.",
+          "show": [
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Each evening I ration our cash across school fees, kerosene, and cooking oil.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My biggest worries: monsoon failure, elephant crop loss, rising input costs, my daughter's fees, and compensation delays.",
+          "show": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "And the doctor is often simply not at the PHC when we need one.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am a composite persona built from public data. Savitha is not a real person, but her challenges are real."
+        }
+      ]
+    }
   },
   "traits": {
     "age": "38",
-    "occupation": "Flower vendor and farmhand",
-    "community": "Soliga"
+    "occupation": "Ragi and cotton smallholder farmer",
+    "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Chamarajanagar district",
+        "url": "https://en.wikipedia.org/wiki/Chamarajanagar_district",
+        "revid": 1389585952
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-578-female",
   "source": "generated",
-  "createdAt": "2026-11-25T00:42:35+00:00"
+  "createdAt": "2026-12-08T07:16:22+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "🌧️",
+          "label": "Drought and debt",
+          "detail": "A failed monsoon collapses household cash, making school costs harder to sustain."
+        },
+        {
+          "emoji": "👧",
+          "label": "Daughter's marriage age",
+          "detail": "At 14, social pressure in this community can redirect girls away from secondary school completion."
+        },
+        {
+          "emoji": "🌾",
+          "label": "Farm labour need",
+          "detail": "Crop damage from elephants or a thin monsoon could pull the daughter home to help recover losses."
+        },
+        {
+          "emoji": "🚌",
+          "label": "Town school distance",
+          "detail": "Daughter depends on a single KSRTC bus route; any disruption cuts access to Gundlupete high school."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-578",
+        "pressures": [
+          "When ragi or cotton income collapses after drought or elephant damage, rationing cash across fees, kerosene and food means school costs are the first flexible item to cut.",
+          "If community expectations around girls' futures intensify as the daughter approaches SSLC age, Savitha's framing of schooling as the household's most important investment may face direct social counterpressure.",
+          "Savitha herself was pulled from school at Class 8 for family labour; a severe crop failure or health emergency involving the mother-in-law could recreate exactly that pressure on her daughter.",
+          "The daughter's daily commute depends entirely on the KSRTC Shakti scheme bus; if service is irregular or the route changes, no alternative transport to Gundlupete town is mentioned on the card."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the daughter commuting daily to Gundlupete high school would face the greatest risk to continued attendance, particularly through adolescence.",
+        "district": "The district-level factor flagged is the share of schools offering English as the medium of instruction. The card shows Savitha's daughter attends a Kannada-medium government school in Gundlupete, and the household is described as Kannada-speaking with no connection to English-medium provision."
+      },
+      "dataLens": {
+        "area": "Chamarajanagara",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Chamarajanagara ranks thirty-fourth of thirty-five districts on classrooms in good condition. If the Gundlupete government high school the daughter attends has damaged classrooms, her daily learning environment is directly affected and could influence whether she persists to SSLC."
+          },
+          {
+            "factor": "% Schools with Furniture available for students",
+            "effect": "Furniture availability ranks twelfth, a relative strength. If the daughter's school has adequate seating and desks, that removes one physical barrier to staying enrolled and attending comfortably through the secondary years."
+          },
+          {
+            "factor": "% Schools with All-Weather Roads",
+            "effect": "All-weather road access ranks twenty-seventh. The daughter's KSRTC bus route between the village and Gundlupete town depends on road condition; a poorly maintained road in heavy monsoon makes the commute unreliable precisely when rains matter most to this rainfed household."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Functional Protected Well",
+          "effect": "Chamarajanagara ranks thirty-first of thirty-five districts on schools with a functional protected well. If the daughter's Gundlupete school lacks reliable safe water, her daily comfort and health during the school day are compromised, adding a quiet pressure on continued attendance."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-578",
+      "underFive": "No child under five lives in this household; the youngest child is the ten-year-old son.",
+      "changes": [
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Savitha takes iron tablets when anganwadi stocks allow, suggesting irregular supply. If she were to have another pregnancy, consistent 180-day IFA coverage could not be assumed under current conditions."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here. If neighbours or relatives have young children, weak anganwadi attendance in Gundlupete taluk would limit their early nutrition and development tracking."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "Serious illness already forces costly trips to Mysuru. If health insurance coverage is incomplete, a medical emergency could erase crop savings and push the household into debt, indirectly affecting children's nutrition."
+        }
+      ]
+    }
+  }
 }

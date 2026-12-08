@@ -1,0 +1,294 @@
+{
+  "personaId": "29-575-female",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "768cf68b9a",
+      "evidenceItems": 10,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "In their district, supplementary nutrition programme shows significantly less progress than other districts; 149,400 children enrolled as of 2022.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3",
+            "E8"
+          ],
+          "claims": [
+            "Programme implementation gaps: District shows significantly less progress in supplementary nutrition programme compared to other districts, requiring urgent strengthening of service delivery",
+            "Anganwadi enrollment (2022): 149,400 kids"
+          ],
+          "sources": [
+            {
+              "title": "Stronger action against malnutrition, child marriage proposed in Dakshina Kannada",
+              "outlet": "thehansindia.com",
+              "url": "https://www.thehansindia.com/karnataka/stronger-action-against-malnutrition-child-marriage-proposed-in-dakshina-kannada-983078",
+              "date": "2025-06-27"
+            },
+            {
+              "title": "Admit 20 severely malnourished kids to NRC: ZP CEO K Anand | The New Indian Express Mangaluru - newspaper",
+              "outlet": "magzter.com",
+              "url": "https://www.magzter.com/stories/newspaper/The-New-Indian-Express-Mangaluru/ADMIT-20-SEVERELY-MALNOURISHED-KIDS-TO-NRC-ZP-CEO-K-ANAND",
+              "date": "2025-06-26"
+            },
+            {
+              "title": "25 Anganwadi centres in Dakshina Kannada to get Rs 1L each",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/25-anganwadi-centres-in-dakshina-kannada-to-get-rs-1l-each-1075840.html",
+              "date": "2022-01-29"
+            },
+            {
+              "title": "25 Anganwadi centres in Dakshina Kannada to get Rs 1L each",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2F25-anganwadi-centres-in-dakshina-kannada-to-get-rs-1l-each-1075840.html",
+              "date": "2022-01-29"
+            }
+          ]
+        },
+        "antenatal_care": {
+          "value": "In their district, 13,380 pregnant women received supplementary food through government programmes, indicating some antenatal support exists.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E9"
+          ],
+          "claims": [
+            "Pregnant women receiving food: 13,380 women"
+          ],
+          "sources": [
+            {
+              "title": "25 Anganwadi centres in Dakshina Kannada to get Rs 1L each",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/25-anganwadi-centres-in-dakshina-kannada-to-get-rs-1l-each-1075840.html",
+              "date": "2022-01-29"
+            },
+            {
+              "title": "25 Anganwadi centres in Dakshina Kannada to get Rs 1L each",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2F25-anganwadi-centres-in-dakshina-kannada-to-get-rs-1l-each-1075840.html",
+              "date": "2022-01-29"
+            }
+          ]
+        },
+        "distance_to_primary_health_facility": {
+          "value": "Four kilometres, on a road that becomes treacherous during July–August monsoon.",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is about four kilometres away on a road that becomes treacherous in the July–August monsoon when lateritic slopes slump."
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "10",
+          "basis": "persona",
+          "quote": "Chandrika studied through SSLC at the Kannada-medium government high school in Belthangady and did not pursue PUC."
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "If Billavas are classified as OBC or other recognised marginalised community in Karnataka, then yes; their official status is not confirmed in the persona.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:31+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "768cf68b9a",
+      "evidenceItems": 7,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "Income is irregular and volatile; not classified as below poverty line but faces chronic cash shortfalls.",
+          "basis": "persona",
+          "quote": "a good areca harvest can bring twenty to thirty thousand rupees in a season, but a Koleroga outbreak or a price slump cuts that sharply, and construction remittance from the city arrives irregularly"
+        },
+        "girl_at_marriage_risk": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The family's hope is that the daughter will clear PUC and attempt a nursing or paramedical entrance, given the visible employment that qualification brings."
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Chandrika heads a household of five: her mother-in-law, who is elderly and largely housebound, her two children — a daughter of fourteen and a son of eleven — and herself."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "In their district, hundreds of enrolled students are absent from SSLC papers each year: 329 missed day-one language paper in 2024; 233 missed third-language paper in 2026.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2",
+            "E6",
+            "E7"
+          ],
+          "claims": [
+            "Skipping SSLC papers: Hundreds of enrolled students are absent from SSLC language papers each year (329 on day one in 2024; 233 missed third-language papers in 2026).",
+            "Absent on first SSLC language paper, 2024: 329",
+            "Absent for third-language SSLC paper, 2026: 233"
+          ],
+          "sources": [
+            {
+              "title": "SSLC examination in Dakshina Kannada, Udupi: 41,814 students write first language paper",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/cities/Mangalore/sslc-examination-in-dakshina-kannada-udupi-41814-students-write-first-language-paper/article67991141.ece",
+              "date": "2024-03-25"
+            },
+            {
+              "title": "Mixed response from class 10 students to grading system  for third language in Karnataka",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/cities/Mangalore/mixed-response-from-class-10-students-to-grading-system-for-third-language-in-karnataka/article70807920.ece",
+              "date": "2026-03-31"
+            }
+          ]
+        },
+        "single_parent_or_absent_parent": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Her husband Suresh — a name already in use, so for internal coherence she simply calls him by family reference — is away most of the year doing construction work in Mangaluru city"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Chandrika is Billava, the numerically largest community in Dakshina Kannada, historically associated with toddy-tapping and with the Koti-Chennaya paddana epic tradition."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She regards this as a gap she does not want her children to repeat. Her daughter attends a private English-medium school in Belthangady town"
+        },
+        "non_kannada_speaking_household": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She speaks Tulu at home and Kannada at the CAMPCO centre and school."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Gender roles are pragmatic rather than contested: Chandrika runs the plantation, manages the bank account, and attends gram panchayat meetings alone."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:33+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "768cf68b9a",
+      "evidenceItems": 14,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Chandrika rises before six to check the arecanut grove her household tends on roughly two acres of lateritic hillside outside Belthangady town."
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "the monsoon arrives hard every June"
+        },
+        "has_migrant_member": {
+          "value": "yes-opportunity",
+          "basis": "persona",
+          "quote": "Her husband Suresh — a name already in use, so for internal coherence she simply calls him by family reference — is away most of the year doing construction work in Mangaluru city"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Chandrika studied through SSLC at the Kannada-medium government high school in Belthangady and did not pursue PUC"
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Chandrika pays in instalments and has taken a small SKDRDP SHG loan in a lean year to cover the balance."
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-crop-failure",
+          "basis": "persona",
+          "quote": "a Koleroga outbreak or a price slump cuts that sharply"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "road that becomes treacherous in the July–August monsoon when lateritic slopes slump"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She receives PM-KISAN instalments into her bank account, though the amount is modest against her input costs."
+        },
+        "land_holding": {
+          "value": "roughly two acres, rain-fed lateritic hillside",
+          "basis": "persona",
+          "quote": "the arecanut grove her household tends on roughly two acres of lateritic hillside outside Belthangady town"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — arecanut and coconut plantation management, CAMPCO member-grower procurement system",
+          "basis": "persona",
+          "quote": "She harvests areca nuts with a long-handled knife, sorts them, and periodically carries produce to the CAMPCO collection centre"
+        },
+        "non_farm_income": {
+          "value": "Irregular construction remittances from husband working in Mangaluru; occasional daily-wage estate work during peak harvest season",
+          "basis": "persona",
+          "quote": "construction remittance from the city arrives irregularly"
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, Mangaluru city hosts cashew factories, tile factories and an IT/services cluster; Belthangady taluk is inland, roughly 50+ km from that urban-industrial hub.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['50']",
+          "quote": "",
+          "evidence": [
+            "E3",
+            "E4",
+            "E5"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:06:40+00:00"
+    }
+  }
+}

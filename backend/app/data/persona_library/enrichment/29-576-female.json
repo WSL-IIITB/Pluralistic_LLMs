@@ -1,0 +1,243 @@
+{
+  "personaId": "29-576-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "e043545413",
+      "evidenceItems": 10,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "a fifteen-year-old daughter who boards at a school in Madikeri town for Class 10, and a ten-year-old son at the village primary school"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "her household's income, spanning coffee, pepper and homestay earnings, places her in a middle income bracket, comfortable by district standards"
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "she, her husband, their two children and her parents-in-law share the ainmane, with her mother-in-law helping with childcare and cooking"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "She lives in a joint household with her husband, his parents, and their two children"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "She is a Kodava woman, age 39, married into a patrilineal okka (clan) whose ancestral ainmane house and roughly eight-acre coffee-and-pepper estate lie in a village off the Madikeri-Napoklu road in Kodagu district"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She studied through PUC at a Madikeri college before marriage, and has sent her own daughter to board at a Madikeri town school from Class 8 onward"
+        },
+        "non_kannada_speaking_household": {
+          "value": "yes — primary home language is Kodava Takk, a distinct Dravidian language, not Kannada",
+          "basis": "persona",
+          "quote": "she and her husband speak Kodava Takk, a distinct, traditionally unwritten Dravidian language rather than a Kannada dialect, with each other and with the older generation"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "no — Kodava women documented as holding customary inheritance and mobility rights unusual among comparable South Indian communities",
+          "basis": "persona",
+          "quote": "Kodava women are documented as historically enjoying inheritance and property rights, and a degree of say in family and clan matters, that set the community apart from its Kannada-speaking neighbours"
+        }
+      },
+      "dropped": [
+        {
+          "key": "sslc_failure_or_hall_ticket_blocked",
+          "value": "no",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "she has sent her own daughter to board at a Madikeri town school from Class 8 onward",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T07:21:29+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "e043545413",
+      "evidenceItems": 6,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "No; household is explicitly described as middle income, comfortable by district standards",
+          "basis": "persona",
+          "quote": "Her household's income, spanning coffee, pepper and homestay earnings, places her in a middle income bracket, comfortable by district standards"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "14; she completed PUC (12 years of school plus 2 years of PUC) at a Madikeri college",
+          "basis": "persona",
+          "quote": "She studied through PUC at a Madikeri college before marriage"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [
+        {
+          "key": "child_marriage_in_household",
+          "value": "No; she is 39 with a 15-year-old daughter, implying marriage well after 18; Kodagu has among the lowest teenage pregnancies in Karnataka",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E2"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T07:21:31+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "e043545413",
+      "evidenceItems": 10,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Her household's income, spanning coffee, pepper and homestay earnings, places her in a middle income bracket, comfortable by district standards"
+        },
+        "farm_irrigated": {
+          "value": "If the estate follows the documented Kodagu pattern of rain-fed coffee-and-pepper cultivation, the land is rain-fed; no irrigation source is mentioned for this household.",
+          "basis": "conditional"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "she, her husband, their two children and her parents-in-law share the ainmane, with her mother-in-law helping with childcare and cooking"
+        },
+        "highest_education_level": {
+          "value": "diploma-vocational",
+          "basis": "persona",
+          "quote": "She studied through PUC at a Madikeri college before marriage"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, Kodagu's economy is documented as solely dependent on plantation agriculture and tourism, with no industrial estate or SEZ presence noted.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E9"
+          ],
+          "claims": [
+            "Economy tied to coffee and tourism: Reporting says Kodagu's economy solely depends on agricultural produce, mainly plantation and cash crops, and tourism, so shocks to either hit the whole district.",
+            "Per capita income Kodagu 2024-25: Rs 353,701, rank 6 of 31 districts; state average Rs 386,156. Economy: agriculture 41.0%, industry 13.2%, services 45.8%."
+          ],
+          "sources": [
+            {
+              "title": "Rain washes away tourism, trade in coffee bowl",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/rain-washes-away-tourism-trade-688870.html",
+              "date": "2018-08-22"
+            },
+            {
+              "title": "Economic Survey of Karnataka 2025-26",
+              "outlet": "Directorate of Economics and Statistics, Government of Karnataka",
+              "url": "https://des.karnataka.gov.in/uploads/Economic_Survey_2025-26_English_FinalMpdf_1772796504.pdf",
+              "date": "2026"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-natural-disaster",
+          "basis": "persona",
+          "quote": "She remembers the 2018 flood clearly -- the anxiety over whether Madikeri-Mangaluru and Madikeri-Mysuru roads would reopen, and whether her own children's school terms would be disrupted"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "the family judged the village school's options beyond middle school too limited and the daily commute on Kodagu's landslide-prone roads too unreliable to sustain through the higher secondary years"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Free bus travel for women and girls under Karnataka's Shakti scheme, in place since mid-2023, has made her daughter's occasional trips home from her Madikeri hostel and her son's local commute noticeably cheaper"
+        },
+        "land_holding": {
+          "value": "roughly eight-acre coffee-and-pepper estate",
+          "basis": "persona",
+          "quote": "roughly eight-acre coffee-and-pepper estate lie in a village off the Madikeri-Napoklu road in Kodagu district"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — coffee-and-pepper estate management and hospitality/homestay management",
+          "basis": "persona",
+          "quote": "She oversees breakfast and check-out for guests staying in two converted rooms of the ainmane, then walks the coffee-and-pepper plot with her husband and the estate's hired workers"
+        },
+        "non_farm_income": {
+          "value": "Homestay earnings from two converted guest rooms in the ancestral ainmane, managed entirely by her.",
+          "basis": "persona",
+          "quote": "Kodagu now has an estimated 800 registered homestays and more than 2,000 unregistered ones, a scale of informal tourism infrastructure that has made hospitality, alongside coffee and pepper, one of the district's three main sources of household income"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:21:46+00:00"
+    }
+  }
+}

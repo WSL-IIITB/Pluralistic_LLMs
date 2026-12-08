@@ -1,0 +1,352 @@
+{
+  "personaId": "29-578-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "c4b0c775fc",
+      "evidenceItems": 5,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "yes – Kamala was treated for anaemia during her last pregnancy, described as common among women in the hamlet",
+          "basis": "persona",
+          "quote": "Kamala underwent treatment for anaemia during her last pregnancy, a condition common among women in the hamlet."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "In their district, pre-school/Poshan attendance is very low at 7.07% (NFHS-6), and IFA coverage for 180+ days is only 31.0%, suggesting poor reach.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E5"
+          ],
+          "claims": [
+            "Under-5 stunting in Chamarajanagara: 28.0% (NFHS-6). NITI model's largest prescribed changes: Iron-folic acid 180+ days now 31.0%; Pre-school, age 3-6 (Poshan) now 7.07%; Health insurance cover now 53.7%."
+          ],
+          "sources": [
+            {
+              "title": "NITI Aayog stunting model workbook (NFHS-6)",
+              "outlet": "NITI Aayog",
+              "url": "",
+              "date": ""
+            }
+          ]
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "8 km",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is in Yelandur town, roughly eight kilometres away, and Girish's family depends on it for routine care."
+        },
+        "household_below_poverty_line": {
+          "value": "In their district, poverty and backwardness are officially noted as drivers of poor health and service-delivery failures.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3"
+          ],
+          "claims": [
+            "Poverty and backwardness: District's poverty and backwardness noted in connection with health issues and official service delivery failures"
+          ],
+          "sources": [
+            {
+              "title": "Chamarajanagar: Where poverty, ignorance waited to strike a deadly blow | Chamarajanagar: Where poverty, ignorance waited to strike a deadly blow",
+              "outlet": "deccanchronicle.com",
+              "url": "https://www.deccanchronicle.com/nation/current-affairs/231218/chamarajanagar-where-poverty-ignorance-waited-to-strike-a-deadly-blo.html",
+              "date": "2018-12-23"
+            }
+          ]
+        },
+        "safe_water_and_sanitation": {
+          "value": "Water only – household relies on a settlement hand-pump that becomes unreliable during monsoon; no toilet facility mentioned",
+          "basis": "persona",
+          "quote": "the settlement's hand-pump supply becomes unreliable ... the hand-pump in the settlement was repaired under one such drive."
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "yes – Soliga, a Scheduled Tribe; holds ST scholarship entitlements and forest-rights patta under the Forest Dwellers Act",
+          "basis": "persona",
+          "quote": "Girish belongs to the Soliga community, one of the principal forest-dwelling Scheduled Tribe groups of Chamarajanagara."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:07:30+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "c4b0c775fc",
+      "evidenceItems": 14,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "In their district, ~30 cases of parents sending children to field work were found; festival selling at MM Hills also draws children from classes.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3",
+            "E4",
+            "E11"
+          ],
+          "claims": [
+            "Parents sending children to field work: About 30 cases were found where parents made children leave school to work in fields; absenteeism is also reported in the MM Hills area.",
+            "Festival selling in MM Hills: Children sell puja items, flowers and incense around festivals at the Male Mahadeshwara Hills area, drawing them away from classes.",
+            "Parents forcing field work, 2024: About 30 cases"
+          ],
+          "sources": [
+            {
+              "title": "Chamarajanagar district faces alarmingly high school dropout rates",
+              "outlet": "News Karnataka",
+              "url": "https://newskarnataka.com/education/chamarajanagar-district-faces-alarmingly-high-school-dropout-rates/30102024/",
+              "date": "2024-10-30"
+            },
+            {
+              "title": "100 out of 228 dropout children return to school",
+              "outlet": "Patrika News",
+              "url": "https://patrika.com/en/education-news/100-out-of-228-dropout-children-return-to-school-19106540",
+              "date": "2024-10-29"
+            }
+          ]
+        },
+        "household_below_poverty": {
+          "value": "yes – income is irregular, entirely weather-dependent, with no formal contracts; lean months require PDS rations as essential support.",
+          "basis": "persona",
+          "quote": "Income is irregular and entirely weather-dependent; a dry spell that shrinks flowering reduces honey yield, and a failed ragi harvest cuts the casual wage pool at the same time."
+        },
+        "girl_at_marriage_risk": {
+          "value": "In their district, 3 child marriages were reported January–October 2025 and social customs in this tribal-dominated district are cited as a dropout reason.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E8"
+          ],
+          "claims": [
+            "Social customs in a tribal-dominated district: In a legislative reply, social customs were blamed as one reason for dropout in two tribal-dominated districts, Chamarajanagara and Chitradurga.",
+            "Child marriages reported, January-October 2025: 3"
+          ],
+          "sources": [
+            {
+              "title": "Poverty, migration to single parents one of reasons for school dropout in Karnataka",
+              "outlet": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/mysuru/poverty-migration-to-single-parents-one-of-reasons-for-school-dropout-in-karnataka/articleshow/124054037.cms",
+              "date": "2025-09-22"
+            },
+            {
+              "title": "Drastic fall in child marriage numbers in Old Mysuru region",
+              "outlet": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/mysuru/drastic-fall-in-child-marriage-numbers-in-old-mysuru-region/articleshow/125918000.cms",
+              "date": "2025-12-12"
+            }
+          ]
+        },
+        "household_migrates_seasonally": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, teacher recruitment for ashrama schools has stalled; 19 mostly forest-interior schools serve tribal communities with documented staffing problems.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E5",
+            "E14"
+          ],
+          "claims": [
+            "Remote forest ashram schools: Of 19 ashrama schools serving Soliga and other tribal communities, most lie inside forests; teacher recruitment has stalled and Covid closures pushed families towards tobacco picking.",
+            "Ashrama schools serving tribal communities: 19, mostly inside forest reserves"
+          ],
+          "sources": [
+            {
+              "title": "Bleak future ahead: COVID-19 pushes Karnataka's first generation Adivasi learners off schools",
+              "outlet": "Down To Earth",
+              "url": "https://www.downtoearth.org.in/governance/bleak-future-ahead-covid-19-pushes-karnataka-s-first-generation-adivasi-learners-off-schools-78637",
+              "date": "2021-08-25"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no – both Girish and Kamala are present in the household; widowed mother is also present but not the primary guardian.",
+          "basis": "persona",
+          "quote": "Girish lives with his wife Kamala, their two children, and his widowed mother in a small house at the edge of a Soliga settlement."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes – Girish completed primary schooling, is aware of schemes like Shakti and JSS hostels, and explicitly wants children to have more schooling than he did.",
+          "basis": "persona",
+          "quote": "He wants his children to have more schooling than he did, and he watches with cautious hope as government schemes for tribal students expand."
+        },
+        "non_kannada_speaking_household": {
+          "value": "Household uses a Soliga speech variety alongside Kannada; Kannada is not the sole home language, creating a potential medium-of-instruction gap.",
+          "basis": "persona",
+          "quote": "The Soliga have their own speech variety alongside Kannada and maintain festival traditions centred on forest deities and seasonal cycles."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "In their district, social customs in this tribal-dominated district are officially cited as a dropout reason; 38 of 101 ST dropouts are girls.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E6",
+            "E13"
+          ],
+          "claims": [
+            "Social customs in a tribal-dominated district: In a legislative reply, social customs were blamed as one reason for dropout in two tribal-dominated districts, Chamarajanagara and Chitradurga.",
+            "Social barriers in tribal hamlets: An expert cites poor academic environment, weak home support, remote living and social prejudice affecting adolescents; 101 ST dropouts were reported in the district.",
+            "ST dropouts reported, 2026 report: 101, including 38 girls"
+          ],
+          "sources": [
+            {
+              "title": "Poverty, migration to single parents one of reasons for school dropout in Karnataka",
+              "outlet": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/mysuru/poverty-migration-to-single-parents-one-of-reasons-for-school-dropout-in-karnataka/articleshow/124054037.cms",
+              "date": "2025-09-22"
+            },
+            {
+              "title": "ST student dropout rate rises sharply in Mysuru district",
+              "outlet": "News Karnataka",
+              "url": "https://newskarnataka.com/mysuru/st-student-dropout-rate-rises-sharply-in-mysuru-district/27082026/",
+              "date": "2026-08-27"
+            }
+          ]
+        }
+      },
+      "dropped": [
+        {
+          "key": "sslc_failure_or_hall_ticket_blocked",
+          "value": "In their district, SSLC pass rate fell to 61.4% (27th rank) in 2025; no specific record for this household's child, who is only 12.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['12']",
+          "quote": null,
+          "evidence": [
+            "E7",
+            "E12"
+          ]
+        },
+        {
+          "key": "tribal_or_forest_hamlet",
+          "value": "yes – Soliga ST household in a remote forest-edge hamlet near Yelandur taluk, with limited transport and forest-department-controlled access.",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "Girish is a composite of the Soliga community members who gather and trade non-timber forest produce while navigating the boundary between traditional forest life and the modern administrative world.",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T08:07:31+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "c4b0c775fc",
+      "evidenceItems": 11,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "self-employed",
+          "basis": "persona",
+          "quote": "collecting honey, dried amla, nelli and other non-timber forest produce sanctioned under forest-rights provisions. He sells through a small network of traders"
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "takes casual agricultural labour on nearby rainfed ragi and cotton farms, the main dryland crops of this semi-arid taluk"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Girish lives with his wife Kamala, their two children, and his widowed mother in a small house at the edge of a Soliga settlement"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "He completed his primary education there but could not go beyond the lower secondary level"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, a 1520-acre industrial park exists but most land lies vacant with very few operational units, so effective distance is large.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E6",
+            "E7"
+          ],
+          "claims": [
+            "Few industries, idle industrial park: The state set up a 1520-acre industrial park, but investors stayed away and most of the land lies vacant, so the district has far fewer industries and jobs than others.",
+            "Industrial park land in Chamarajanagara: 1520-acre",
+            "Share of park used by small industries, 2022: 30-40 percent"
+          ],
+          "sources": [
+            {
+              "title": "Industrialists shy away from backward Chamarajanagar",
+              "outlet": "assets.thehansindia.com",
+              "url": "https://assets.thehansindia.com/karnataka/industrialists-shy-away-from-backward-chamarajanagar-727806",
+              "date": "2022-02-05"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-crop-failure",
+          "basis": "persona",
+          "quote": "Income is irregular and entirely weather-dependent; a dry spell that shrinks flowering reduces honey yield, and a failed ragi harvest cuts the casual wage pool at the same time"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "she uses the state school bus arrangement on days it runs and walks otherwise, a journey that takes about half an hour each way"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He receives PDS rations through the fair-price shop in Yelandur and considers them essential during lean months. His children's schooling is partly subsidised by state ST scholarship payments"
+        },
+        "land_holding": {
+          "value": "Forest-rights patta under Forest Dwellers Act; no agricultural land holding stated",
+          "basis": "persona",
+          "quote": "His family holds a forest-rights patta issued under the Scheduled Tribes and Other Traditional Forest Dwellers Act, obtained after years of paperwork and follow-up with the taluk office"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — non-timber forest produce collection and honey harvesting, traditional Soliga forest knowledge",
+          "basis": "persona",
+          "quote": "The honey he collects is prized and fetches a reasonable price in season"
+        },
+        "non_farm_income": {
+          "value": "NTFP sales to periodic traders; Kamala's occasional daily wage during ragi sowing and harvest; ST scholarship payments received irregularly",
+          "basis": "persona",
+          "quote": "She sometimes earns a daily wage during ragi sowing and harvest on larger farms nearby"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:07:33+00:00"
+    }
+  }
+}

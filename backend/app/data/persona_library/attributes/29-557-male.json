@@ -1,0 +1,105 @@
+{
+  "personaId": "29-557-male",
+  "version": "5afa68ec9a",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "Shivanand is a composite portrait of a middle-aged Panchamasali Lingayat smallholder",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Shivanand is a composite portrait of a middle-aged Panchamasali Lingayat smallholder in the dry northern reaches of Sindgi taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village on Sindgi-Vijayapura road, Sindgi taluk",
+      "quote": "Shivanand lives in a modest cement-and-stone house in a village on the Sindgi-Vijayapura road",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer growing pomegranate, grapes and jowar",
+      "quote": "Shivanand tends just under four acres of pomegranate and half an acre of grapes on black-soil land his father left him",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Panchamasali Lingayat",
+      "quote": "Shivanand is a composite portrait of a middle-aged Panchamasali Lingayat smallholder",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Lingayat",
+      "quote": "Shivanand's Panchamasali Lingayat identity is lived through the village Shivalinga shrine",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "North Karnataka Kannada",
+      "quote": "Decisions about land, loans and children's futures are made jointly, usually at night after dinner, in the blunt North Karnataka Kannada of the household",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, elderly mother, son aged 16, daughter aged 12",
+      "quote": "Shivanand lives in a modest cement-and-stone house in a village on the Sindgi-Vijayapura road with his wife Savitrabai, his elderly mother, and two children",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: son of 16, daughter of 12",
+      "quote": "two children: a son of sixteen and a daughter of twelve",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Just under four acres pomegranate, half acre grapes, one acre jowar",
+      "quote": "Shivanand tends just under four acres of pomegranate and half an acre of grapes on black-soil land his father left him near Sindgi town, supplemented by another acre of jowar",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Fluctuates between bare sufficiency and small surplus",
+      "quote": "His net income fluctuates between a bare sufficiency and a small surplus; in drought years like 2023 the surplus vanishes entirely",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied to Class 10, passed SSLC in late 1990s",
+      "quote": "Shivanand studied to Class 10 at the government high school in Sindgi and passed his SSLC in the late 1990s but could not continue to PU college",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Modest cement-and-stone house",
+      "quote": "Shivanand lives in a modest cement-and-stone house in a village on the Sindgi-Vijayapura road",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Jal Jeevan Mission tap connection, arrived two years ago",
+      "quote": "before the Jal Jeevan Mission tap connection arrived two years ago",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "KKRTC bus; road to Vijayapura city",
+      "quote": "His son attends the government PU college in Sindgi town, travelling by KKRTC bus each morning",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC 4km away; private hospital in Sindgi; BLDE Vijayapura",
+      "quote": "The nearest government primary health centre is four kilometres away; for anything serious the family goes to a private hospital in Sindgi town or, in emergencies, to BLDE Medical College and Hospital in Vijayapura city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Sindgi taluk, Vijayapura district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bijapur district, Karnataka",
+        "url": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka",
+        "revid": 1389826748
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:42:51+00:00",
+  "studyFraming": []
+}

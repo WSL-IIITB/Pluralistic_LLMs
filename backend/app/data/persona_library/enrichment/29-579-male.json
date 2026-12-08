@@ -1,0 +1,336 @@
+{
+  "personaId": "29-579-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "ecf5321fbf",
+      "evidenceItems": 10,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "Regular and reasonably reliable; village Anganwadi provided supplementary nutrition and growth monitoring under ICDS",
+          "basis": "persona",
+          "quote": "Basic child health and nutrition services passed through the village Anganwadi centre when his children were young, providing supplementary nutrition and growth monitoring under the Integrated Child Development Services scheme, which he considers reasonably reliable"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Lingayat community, not ST/SC",
+          "basis": "persona",
+          "quote": "He identifies as Lingayat, part of the community founded on the 12th-century teachings of Basavanna"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:22:27+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "ecf5321fbf",
+      "evidenceItems": 17,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "yes — older children help with cotton-picking during harvest weeks; in bad years this extends beyond weekends",
+          "basis": "persona",
+          "quote": "Cotton, sown on the remaining acreage, is picked by hand over several weeks in winter, work that draws in his wife, his mother, and, in bad years, older children during weekends."
+        },
+        "household_below_poverty": {
+          "value": "yes — household cash income well below state per-capita average, dependent on volatile tur-dal and cotton prices, supplemented by MGNREGA and SHG loans",
+          "basis": "persona",
+          "quote": "household cash income fluctuates sharply with tur-dal and cotton prices and falls well below the state per-capita average typical of Kalaburagi district."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "yes — father previously migrated to Hyderabad for construction during a drought year; evidence documents poor families moving to cities, interrupting children's schooling",
+          "basis": "persona",
+          "quote": "once travelled to Hyderabad -- a natural draw for Kalaburagi's border taluks given shared Dakhni Urdu and Telugu ties -- for a season of construction work when a poor monsoon left him with almost no harvest."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, schools are documented as having two-teacher combined classes, high teacher vacancies, and scarce water leaving toilets unusable, causing girls to leave at lunch and not return",
+          "basis": "district-evidence",
+          "evidence": [
+            "E4",
+            "E7"
+          ],
+          "claims": [
+            "Teacher shortage and absenteeism: A Kalaburagi school teacher describes two-teacher schools with combined classes and unpenalised teacher absence; an RTE activist says teacher vacancies are highest in Kalyana Karnataka districts including Kalaburagi.",
+            "Water and toilet shortages: A Kalaburagi teacher says scarce water leaves school toilets unusable, so girls go home at lunch and do not return. Reported as a single teacher's account."
+          ],
+          "sources": [
+            {
+              "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+              "outlet": "The South First",
+              "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+              "date": "2025-05-10"
+            },
+            {
+              "title": "Deep-Rooted Gaps Hinder Educational Progress in Kalyana Karnataka",
+              "outlet": "News Karnataka",
+              "url": "https://newskarnataka.com/education/deep-rooted-gaps-hinder-educational-progress-in-kalyana-karnataka/10052025/",
+              "date": "2025-05-10"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "In their district, the 2025 SSLC pass rate was 42.4%, the lowest of 35 educational districts, linked to poverty, stunting and anaemia among children",
+          "basis": "district-evidence",
+          "evidence": [
+            "E5",
+            "E14"
+          ],
+          "claims": [
+            "SSLC failure and poverty: District finished last in the 2025 SSLC at 42.43%; sources link weak results to poverty, stunting and anaemia among children, though no study ties these to dropout directly.",
+            "SSLC pass percentage, 2025: 42.4%, lowest of 35 educational districts"
+          ],
+          "sources": [
+            {
+              "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+              "outlet": "The South First",
+              "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+              "date": "2025-05-10"
+            },
+            {
+              "title": "Karnataka CM Orders For Action Against School Education Dept Officials For Low SSLC Pass Percentage",
+              "outlet": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/!state/karnataka-cm-action-against-school-education-dept-officials-low-sslc-pass-percentage-enn25053102263",
+              "date": "2025-05-31"
+            }
+          ]
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no — both parents present in household; father has migrated temporarily in the past but returns",
+          "basis": "persona",
+          "quote": "He lives with his wife, his elderly mother, and three children in a modest tiled house"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no — household is Lingayat, a non-tribal community in a village near Aland taluk town with bus access",
+          "basis": "persona",
+          "quote": "He is a man in his mid-forties from the Lingayat community, the largest social bloc in Kalaburagi and Bidar districts"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — father completed schooling to class 8, explicitly states daughter must finish SSLC before any marriage discussion, and considers Article 371(J) quota for sons' futures",
+          "basis": "persona",
+          "quote": "he intends his daughter to finish at least her SSLC (class 10) before any marriage discussion, a position he attributes to seeing educated women in the village earn steadier incomes"
+        },
+        "non_kannada_speaking_household": {
+          "value": "no — household primary language is Kannada; father also understands Dakhni Urdu and some Telugu but speaks Kannada",
+          "basis": "persona",
+          "quote": "He is Kannada-speaking but understands Dakhni Urdu and some Telugu, as is common in his border taluk."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If community norms around early marriage and fears of elopement apply to this Lingayat household, girls' continued schooling beyond puberty could face social pressure, as documented among Kalaburagi families generally",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "girl_at_marriage_risk",
+          "value": "yes — household has a daughter; district records 128 child marriages prevented in one year and teachers report girls married at 16–17 instead of completing school",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E1",
+            "E6"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T07:22:30+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "ecf5321fbf",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "farming a rainfed holding of roughly three to four acres split between tur dal (pigeon pea), the district's signature crop, and cotton"
+        },
+        "farm_irrigated": {
+          "value": "borewell-irrigated (partial: cotton patch only; tur dal is rain-fed)",
+          "basis": "persona",
+          "quote": "he depends on a diesel pump-set to draw groundwater from a shared borewell for the cotton patch, since there is no canal command in his part of Aland taluk"
+        },
+        "has_migrant_member": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "highest_education_level": {
+          "value": "secondary (incomplete; up to class 8 only)",
+          "basis": "persona",
+          "quote": "He himself studied only up to around class 8 in the village Kannada-medium government school before leaving to help on the family farm"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, no new industry has set up in seven years despite an operational airport; no nearby industrial zone documented.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3",
+            "E5",
+            "E11"
+          ],
+          "claims": [
+            "Few industries and services: The state Economic Survey attributes lower income in Kalyana Karnataka largely to limited industry and services. Asianet adds that no new industry has set up in seven years despite the airport.",
+            "Big projects stuck on paper: Asianet says textile and solar parks exist only on paper and the airport brought no investors. The PM MITRA park was sanctioned in 2023 but was still at DPR revision in 2026.",
+            "New industries since airport opened in 2019: not one in seven years"
+          ],
+          "sources": [
+            {
+              "title": "Kalaburagi Economy Hit: Per Capita Income Drops, District Ranks Last in Karnataka",
+              "outlet": "newsable.asianetnews.com",
+              "url": "https://newsable.asianetnews.com/amp/gallery/karnataka-news/kalaburagi-per-capita-income-shows-negative-growth-for-first-time-in-history-7tv5gpg",
+              "date": "2026-03-18"
+            },
+            {
+              "title": "Karnataka’s economic survey lays bare a 500% income gulf between its richest and poorest districts",
+              "outlet": "theprint.in",
+              "url": "https://theprint.in/india/karnatakas-economic-survey-lays-bare-a-500-income-gulf-between-its-richest-and-poorest-districts/2874071",
+              "date": "2026-03-10"
+            },
+            {
+              "title": "KIADB To Develop First Phase of Kalaburagi PM MITRA Textile Park: MB Patil",
+              "outlet": "deccanchronicle.com",
+              "url": "https://www.deccanchronicle.com/southern-states/karnataka/kiadb-to-develop-first-phase-of-kalaburagi-pm-mitra-textile-park-mb-patil-1958530",
+              "date": "2026-05-23"
+            },
+            {
+              "title": "Centre sanctions mega textile park to Kalaburagi",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/state/kalaburagi/centre-sanctions-mega-textile-park-to-kalaburagi-1201135.html",
+              "date": "2023-03-17"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "formal crop loans rarely cover his full input cost"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "In their district, all 11 taluks were drought-declared in 2023, heavy rain damaged tur in 2024, and sowing failed again in 2026, causing widespread debt.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2",
+            "E8"
+          ],
+          "claims": [
+            "Repeated drought and excess-rain crop losses: All 11 taluks were declared drought-hit in 2023, then heavy rain damaged tur in 2024, and by 2026 sowing again failed on deficit rainfall, leaving farmers in debt.",
+            "Rainfall deficit in August 2023: 82 per cent"
+          ],
+          "sources": [
+            {
+              "title": "Heavy rains wash away Kalaburagi farmers' hopes of good tur yield",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/bengaluru/heavy-rains-wash-away-kalaburagi-farmers-hopes-of-good-tur-yield-3201958",
+              "date": "2024-09-23"
+            },
+            {
+              "title": "Erratic rainfall leaves farmers of tur belt in dire straits",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/erratic-rainfall-leaves-farmers-of-tur-belt-in-dire-straits-2688774",
+              "date": "2023-09-16"
+            },
+            {
+              "title": "Crop loss drives farmers to suicide in Karnataka's tur belt",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/crop-loss-drives-farmers-to-suicide-in-tur-belt-2714825",
+              "date": "2023-10-06"
+            }
+          ]
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "he would likely name better last-mile rural roads and more predictable KKRTC bus schedules as doing as much for his children's school attendance as any single new building or scheme"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He receives free cooking gas refills and food grain under the state's Anna Bhagya guarantee, and his household electricity bill has been reduced under the Gruha Jyothi scheme"
+        },
+        "land_holding": {
+          "value": "roughly three to four acres, rain-fed (cotton patch partially borewell-irrigated)",
+          "basis": "persona",
+          "quote": "farming a rainfed holding of roughly three to four acres split between tur dal (pigeon pea), the district's signature crop, and cotton"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "non_farm_income": {
+          "value": "MGNREGA wages (irregular, often delayed); mother's state old-age pension; wife's SHG-linked small loans; occasional hired farm labour wages",
+          "basis": "persona",
+          "quote": "He has registered for MGNREGA job-card work through the gram panchayat, which he and neighbours describe as useful but insufficient, since guaranteed days rarely stretch to the full 100 and payments are often delayed"
+        }
+      },
+      "dropped": [
+        {
+          "key": "has_migrant_member",
+          "value": "yes-distress",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "once travelled to Hyderabad -- a natural draw for Kalaburagi's border taluks -- for a season of construction work when a poor monsoon left him with almost no harvest",
+          "evidence": null
+        },
+        {
+          "key": "sector_specific_skill_or_craft",
+          "value": "yes — tur dal and cotton smallholder farming; occasional hired agricultural labour and construction work",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "he has in the past taken up hired agricultural labour on a neighbouring larger holding, and once travelled to Hyderabad for a season of construction work",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T07:22:46+00:00"
+    }
+  }
+}

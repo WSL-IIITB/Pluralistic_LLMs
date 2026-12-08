@@ -1,0 +1,280 @@
+{
+  "personaId": "29-580-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "bc166eca86",
+      "evidenceItems": 16,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "girl_at_marriage_risk": {
+          "value": "not applicable — household's only girl is aged nine, below the 13–17 risk range for this use case",
+          "basis": "persona",
+          "quote": "three children: two sons aged sixteen and twelve, and a daughter aged nine."
+        },
+        "household_migrates_seasonally": {
+          "value": "no — household is settled in Gurmitkal; Mallikarjun works locally at the cement plant and on his own land",
+          "basis": "persona",
+          "quote": "Mallikarjun rises before five and walks to the contractor's yard near the cement plant on the edge of Gurmitkal, where he joins a gang loading clinker and limestone bags onto trucks."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, teacher shortages are documented as most severe in Kalyana Karnataka districts including Yadgir, with absent teachers going unpenalised.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E7"
+          ],
+          "claims": [
+            "Teacher vacancies: An RTE activist says teacher shortages are most severe in Kalyana Karnataka districts including Yadgir; a teacher also describes absent teachers going unpenalised across the region."
+          ],
+          "sources": [
+            {
+              "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+              "outlet": "The South First",
+              "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+              "date": "2025-05-10"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "If the eldest son sits the SSLC exam, he faces a district pass rate of only 51.6–54.43%, making failure a substantial risk.",
+          "basis": "conditional"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no — both parents present in the household; Mallikarjun is principal earner, Savitrabai manages the household",
+          "basis": "persona",
+          "quote": "Mallikarjun lives in a four-room house on the edge of Gurmitkal town with his wife Savitrabai, his elderly mother, and three children."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no — household belongs to Madiga Scheduled Caste community, not a Scheduled Tribe; lives in Gurmitkal town, not a remote forest hamlet",
+          "basis": "persona",
+          "quote": "Mallikarjun belongs to the Madiga community, one of the larger Scheduled Caste communities across all seven Kalyana Karnataka districts."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — Mallikarjun can read Kannada and sign his name; both parents actively want the eldest to clear SSLC and pursue a government job",
+          "basis": "persona",
+          "quote": "Mallikarjun and Savitrabai want the eldest to clear his SSLC and try for a government job under the Article 371(J) local-recruitment quota."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no — household's primary language is Kannada, with Urdu and Telugu loanwords; children attend Kannada-medium government school",
+          "basis": "persona",
+          "quote": "The district's Kannada carries Urdu and Telugu loanwords he uses without thinking."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "In their district, girls are documented as withdrawn from school and married off, with a Class 9 girl giving birth in a Shahapur residential school in August 2025 prompting a child rights inquiry.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E8"
+          ],
+          "claims": [
+            "Child marriage, girls' safety: A social worker describes girls withdrawn from school and married off; in August 2025 a Class 9 girl gave birth in a Shahapur residential school washroom, prompting a child rights inquiry."
+          ],
+          "sources": [
+            {
+              "title": "Failing the future: What is holding back school education in Kalaburgi and Yadgir districts of Karnataka?",
+              "outlet": "The South First",
+              "url": "https://thesouthfirst.com/news/failing-the-future-what-is-holding-back-school-education-in-kalaburgi-and-yadgir-districts-of-karnataka",
+              "date": "2025-05-10"
+            },
+            {
+              "title": "Subject teachers may lose hike over poor SSLC results in Karnataka",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fsubject-teachers-may-lose-hike-over-poor-sslc-results-3082353",
+              "date": "2024-06-27"
+            }
+          ]
+        }
+      },
+      "dropped": [
+        {
+          "key": "household_below_poverty",
+          "value": "yes — fluctuating piece-rate income, debt history, crop-loan waiver needed, budget stretched by tuition fees",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "his monthly take-home fluctuates but rarely crosses what a salaried worker would call modest. The family pays modest fees for extra tuition for the eldest, stretching the budget in months when plant work is slow.",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:07:59+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "bc166eca86",
+      "evidenceItems": 10,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "Married in early twenties (both Mallikarjun and Savitrabai)",
+          "basis": "persona",
+          "quote": "The couple married in their early twenties in a community arrangement; Savitrabai came from a Madiga family in a nearby village in Shahapur taluk."
+        },
+        "child_diet": {
+          "value": "PDS rice and wheat staples; red gram from own farm; kitchen garden vegetables; adequacy limited by poverty",
+          "basis": "persona",
+          "quote": "The household receives PDS rice and wheat through the ration shop."
+        },
+        "anganwadi_access_quality": {
+          "value": "In their district, 1.39 lakh children receive anganwadi food yet thousands still identified with anaemia, malnutrition and vitamin deficiencies, indicating poor quality outcomes.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E5",
+            "E8"
+          ],
+          "claims": [
+            "Inadequate nutrition services: Despite 1.39 lakh children receiving anganwadi food, many suffer malnutrition; screening identified anaemia, malnutrition, vitamin deficiencies among thousands",
+            "Anganwadi beneficiaries: 1.39 lakh children"
+          ],
+          "sources": [
+            {
+              "title": "Malnourishment among kids rings alarm bells",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fmalnourishment-among-kids-rings-alarm-2458455",
+              "date": "2011-11-29"
+            },
+            {
+              "title": "Over 8,700 children in Yadgir await treatment despite health screening",
+              "outlet": "ibcworldnews.com",
+              "url": "https://ibcworldnews.com/2026/05/20/over-8700-children-in-yadgir-await-treatment-despite-health-screening/",
+              "date": "2026-05-20"
+            }
+          ]
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "both",
+          "basis": "persona",
+          "quote": "The household holds a ration card, a Gruha Jyothi electricity connection and a Pradhan Mantri Awas Yojana-assisted toilet built a few years ago."
+        },
+        "child_marriage_in_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The couple married in their early twenties in a community arrangement; Savitrabai came from a Madiga family in a nearby village in Shahapur taluk."
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "yes — Madiga community, a Scheduled Caste",
+          "basis": "persona",
+          "quote": "Mallikarjun belongs to the Madiga community, one of the larger Scheduled Caste communities across all seven Kalyana Karnataka districts."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:08:02+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "bc166eca86",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "industry-salary",
+          "basis": "persona",
+          "quote": "Mallikarjun rises before five and walks to the contractor's yard near the cement plant on the edge of Gurmitkal, where he joins a gang loading clinker and limestone bags onto trucks."
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "he falls back on his roughly two acres of black-soil land where he grows red gram"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Mallikarjun is the principal earner; Savitrabai's wages supplement in a good season."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "His eldest son attends the government high school in Gurmitkal town"
+        },
+        "distance_to_industrial_zone": {
+          "value": "Less than 2 km; cement plant is on the edge of Gurmitkal town where household resides.",
+          "basis": "persona",
+          "quote": "walks to the contractor's yard near the cement plant on the edge of Gurmitkal"
+        },
+        "farm_debt_outstanding": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He was a beneficiary of the state's crop-loan waiver that followed the 2016-17 tur-dal crash, which cleared a kisan credit card debt."
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "he wants a proper lung-check camp at the plant and a metalled road to the SC colony that holds through the monsoon."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The household holds a ration card, a Gruha Jyothi electricity connection and a Pradhan Mantri Awas Yojana-assisted toilet built a few years ago."
+        },
+        "land_holding": {
+          "value": "roughly two acres, rain-fed black-soil land outside Gurmitkal",
+          "basis": "persona",
+          "quote": "his roughly two acres of black-soil land where he grows red gram"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — cement/limestone plant manual handling (clinker and bag loading, piece-rate and daily-wage contract work)",
+          "basis": "persona",
+          "quote": "he joins a gang loading clinker and limestone bags onto trucks. The work is piece-rate on most days and daily-wage on others"
+        },
+        "non_farm_income": {
+          "value": "Savitrabai's occasional daily wages during jowar harvest season; MGNREGA wages when panchayat activates scheme during drought or plant idle periods.",
+          "basis": "persona",
+          "quote": "Savitrabai manages the household, tends the kitchen garden, and occasionally takes daily-wage work on neighbouring farms during the jowar harvest."
+        }
+      },
+      "dropped": [
+        {
+          "key": "crop_or_income_shock_last3yr",
+          "value": "yes-natural-disaster",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E11"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:08:07+00:00"
+    }
+  }
+}

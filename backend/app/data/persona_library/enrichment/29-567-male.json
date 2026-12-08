@@ -1,0 +1,238 @@
+{
+  "personaId": "29-567-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1465269f7d",
+      "evidenceItems": 11,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Total household cash income across both activities is uneven, strongest during the cotton season, thin by April."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He is proud that his family has stayed in Jagalur rather than following the migrant trail to Bengaluru that has emptied several neighbouring hamlets of young men."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "If Ravi sits the SSLC exam, district pass rate of 66.09% in 2025 means roughly 1 in 3 candidates failed.",
+          "basis": "conditional"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Thippesha lives with his wife Savamma, his elderly mother, and their two children in a two-room concrete house."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Thippesha belongs to the Vokkaliga community, a prominent landholding community across Karnataka's central plains."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Thippesha hopes Ravi will clear the SSLC examination and go on to a polytechnic; Savamma is keener that Meena continue at least through the PUC stage."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He can read Kannada fluently and follows Prajavani's district pages."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "In their district, 194 child marriages were stopped in 2023 and 25 of 26 cases in April–May 2024, with officials citing poverty, tradition and low awareness as drivers.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3",
+            "E9",
+            "E10"
+          ],
+          "claims": [
+            "Child marriage driven by poverty: Officials said 194 child marriages were stopped in 2023 and 25 of 26 reported cases in April-May 2024, citing poverty, superstition, tradition and low awareness. Schooling status of the girls was not reported.",
+            "Child marriages prevented in 2023: 194 cases district-wide",
+            "Child marriages prevented, Apr-May 2024: 25 of 26 reported cases"
+          ],
+          "sources": [
+            {
+              "title": "Preventing child marriages in Davanagere, Karnataka: a success story",
+              "outlet": "NewsKarnataka",
+              "url": "https://newskarnataka.com/davanagere/preventing-child-marriages-in-davanagere-karnataka-a-success-story/09072024/",
+              "date": "2024-07-09"
+            },
+            {
+              "title": "Authorities foil 25 child marriages in April-May in Karnataka's Davanagere",
+              "outlet": "ETV Bharat",
+              "url": "https://etvbharat.com/en/!state/authorities-foil-25-child-marriages-in-april-may-in-karnataka-davanagere-enn24070806000",
+              "date": "2024-07-08"
+            }
+          ]
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:04:51+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1465269f7d",
+      "evidenceItems": 7,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Ragi and maize as staples; some greens and brinjal from kitchen garden; some milk from household cow",
+          "basis": "persona",
+          "quote": "he sows with ragi as the main crop and intercropped maize wherever the borewell holds out"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "Approximately 3 km",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is about three kilometres from Thippesha's house and handles routine ailments"
+        },
+        "household_below_poverty_line": {
+          "value": "If the family holds a ration card entitling them to subsidised rice and ragi, they may qualify under BPL criteria, but card type not explicitly stated.",
+          "basis": "conditional"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Vokkaliga community, described as a prominent landholding community, not an SC/ST or officially marginalised group.",
+          "basis": "persona",
+          "quote": "Thippesha belongs to the Vokkaliga community, a prominent landholding community across Karnataka's central plains"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:04:56+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1465269f7d",
+      "evidenceItems": 9,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "farm-wage",
+          "basis": "persona",
+          "quote": "divides his working life between seasonal loading work at a cotton ginning yard near Jagalur town and tending a small rainfed plot on which he grows ragi and some maize"
+        },
+        "farm_irrigated": {
+          "value": "borewell-irrigated",
+          "basis": "persona",
+          "quote": "intercropped maize wherever the borewell holds out. The borewell, drilled eight years ago, now produces only in the early morning hours; Thippesha irrigates by night when electricity is available."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He is proud that his family has stayed in Jagalur rather than following the migrant trail to Bengaluru that has emptied several neighbouring hamlets of young men"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "His son Ravi, now fifteen, is in the ninth standard at the government high school in Jagalur town"
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-crop-failure",
+          "basis": "persona",
+          "quote": "Groundnut was once part of the rotation but became too risky after two successive dry years."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "his son Ravi, now fifteen, is in the ninth standard at the government high school in Jagalur town, commuting each morning on a shared autorickshaw"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He has applied twice under the PM Kisan income-support scheme and receives the quarterly instalments, which he treats as a supplement toward input costs rather than a primary income."
+        },
+        "land_holding": {
+          "value": "2 acres, dryland (borewell-supplemented but largely rain-fed)",
+          "basis": "persona",
+          "quote": "he falls back on his two-acre dryland plot, which he sows with ragi as the main crop and intercropped maize wherever the borewell holds out"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — cotton ginning yard loading and grading, agricultural labour (ragi/maize cultivation)",
+          "basis": "persona",
+          "quote": "He works as a loader and yard hand, lifting bales, tallying sacks and helping sort fibre grades under the yard owner's direction."
+        },
+        "non_farm_income": {
+          "value": "Seasonal daily wages from cotton ginning yard (Oct–Feb); PM-KISAN quarterly instalments; milk sales from milch cow to neighbourhood tea stall.",
+          "basis": "persona",
+          "quote": "Total household cash income across both activities is uneven, strongest during the cotton season, thin by April."
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, the main industrial base is cotton ginning and rice milling concentrated in Davanagere city, roughly 60 km from Jagalur.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['60']",
+          "quote": "",
+          "evidence": [
+            "E1",
+            "E5",
+            "E7"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:05:01+00:00"
+    }
+  }
+}

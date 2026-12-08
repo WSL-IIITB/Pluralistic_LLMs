@@ -3,235 +3,378 @@
   "districtName": "Yadgir",
   "regionId": "kalyana-karnataka",
   "gender": "female",
-  "name": "Parvati",
-  "place": "Surpur taluk, Yadgir district",
-  "definition": "Parvati is a composite portrait of a Scheduled Caste woman in Yadgir district, navigating the daily pressures of wage labour, water scarcity and her children's schooling in Karnataka's lowest-literacy district. She embodies the lived realities of the region's Article 371(J) promise alongside persistent poverty, drought and seasonal migration.",
+  "name": "Renuka",
+  "place": "Gurmitkal taluk, Yadgir district",
+  "definition": "Renuka is a composite portrait of a Madiga woman in her late thirties living near Gurmitkal town in Yadgir district, one of Karnataka's least urbanised and lowest-HDI districts. She is a composite portrait of the women who combine casual contract work at one of the district's cement-linked stone-processing units with a small plot of black-soil land where she grows red gram and leafy vegetables for household use and modest sale.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Parvati wakes before dawn to fetch water from the hand-pump two lanes away, filling three brass pots before the queue lengthens. She works as a domestic helper in three households in Surpur town, sweeping, washing vessels and clothes, earning around four thousand rupees a month. During the cotton-picking and tur-harvest seasons she joins gangs of labourers on surrounding farms, earning a daily wage of two hundred and fifty to three hundred rupees when work is available. Her husband drives an auto-rickshaw on the Surpur-Yadgir route but income is irregular, especially in the summer months when diesel costs rise and passengers are fewer. The household survives on her combined earnings, his occasional fares, MGNREGA work when the gram panchayat sanctions it, and the ten kilos of subsidised rice they collect under Anna Bhagya each month. Parvati budgets every rupee: milk for the children, vegetables twice a week, kerosene for the stove, mobile recharge to stay in touch with her sister who migrated to Hyderabad years ago. Drought years mean fewer farm-labour days and deeper debt to the town's small moneylender, whose interest she pays monthly without touching the principal."
+      "profile": "Renuka wakes before five to cook jowar rotti and shenga chutney, the household staple, before walking to a stone-processing yard on the edge of Gurmitkal that supplies material to one of the cement-cluster operations the district is known for. Her contract wage is paid fortnightly and fluctuates with orders; in slack weeks she returns to the half-acre of black-cotton soil behind the house, where she tends a stand of red gram — the dal that earns Yadgir its reputation as the state's dal bowl — alongside a small bed of leafy greens she sells at the weekly shandy. Income from both streams combined rarely feels stable. Transport to the yard is on foot or, since the Shakti scheme began, by KKRTC bus when the timing aligns, which saves her the auto fare she used to pay. Afternoons she collects water, since the Jal Jeevan Mission tap in the neighbourhood runs for only a short window, and manages the household before her husband returns from daily agricultural labour on a larger farm nearby."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Parvati lives with her husband, her mother-in-law, her thirteen-year-old daughter Kaveri and ten-year-old son Raju in a two-room house on the edge of Surpur town. Her husband's younger brother left for construction work in Bengaluru five years ago and sends money irregularly. Her mother-in-law, now frail and partially blind, mostly stays home minding the house and preparing the afternoon meal of jowar rotti and chutney. Parvati was married at sixteen, soon after she stopped attending school in Class Seven; her own schooling ended when her parents could not afford the bus fare to the high school in the next village. She hopes her daughter will finish at least SSLC. Kaveri now studies in Class Eight at the government high school in Surpur town, travelling by the morning KKRTC bus under the Shakti scheme, which costs the family nothing. Raju attends the Urdu-medium primary school near their lane. Parvati's days are shaped by the double burden of paid work and all household tasks: cooking, washing, fetching water, and caring for her mother-in-law. Her husband helps occasionally but sees domestic work as her domain. Gender roles are firmly set and Parvati negotiates them quietly, knowing that open argument brings trouble."
+      "profile": "Renuka lives with her husband Irappa, who works as an agricultural labourer on neighbouring farms growing red gram and jowar, and their three children — a daughter of fourteen, a son of eleven, and a younger daughter of seven. Her mother-in-law, now in her sixties and hard of hearing, also lives with them and minds the younger children when both parents are away. Renuka carries the dominant share of domestic work: cooking, water-fetching, washing and tending the small plot fall mainly to her. Irappa contributes wages but decisions about household spending, the children's schooling fees, and medical costs are negotiated together, though Renuka says she must argue her case. The family rents its house; owning land of their own, even a site under a housing scheme, is a goal they discuss every year."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Parvati studied in the village government Kannada school until Class Seven, learning to read and write but leaving before she could appear for the high school entrance. She still regrets not finishing, feeling the gap every time she needs to read a government notice or help Kaveri with homework. Kaveri now attends the government girls' high school in Surpur town, a four-kilometre ride on the KKRTC bus each morning under the Shakti free-travel scheme, which removed the single biggest expense that would have forced Parvati to pull her daughter out. The school charges no fees under the Right to Education Act but there are hidden costs: notebooks, pens, the annual thirty-rupee exam fee, the grey uniform skirt and white blouse that must be bought new each year as Kaveri grows. Raju studies at the local Urdu-medium school because it is closer and several neighbours' children go there; Parvati worries he will struggle later if he needs to switch to Kannada-medium high school. She dreams that Kaveri will pass SSLC, perhaps even study further and find a government job under the Article 371(J) reservation, though she does not fully understand how the system works. The school headmistress once mentioned scholarships for SC students and Parvati means to ask again, but the paperwork intimidates her and she has no time to chase it during the day."
+      "profile": "Renuka studied only through Class 7 at a government Kannada-medium school in a nearby village; her own schooling ended when her parents could no longer manage transport and fees for the upper classes. She speaks of that gap plainly, without self-pity. Her eldest daughter attends a Kasturba Gandhi Balika Vidyalaya residential school in Gurmitkal taluk, which Renuka regards as a stroke of luck — the residential arrangement removes distance as a barrier and the midday meal eases the food burden. The two younger children attend the local government primary school. Renuka pays for notebooks, uniforms and shoes from her stone-yard wages, which she tracks carefully. She hopes her daughter will pass the SSLC and qualify for a government ITI or nursing course; under Article 371(J), local-domicile candidates from this region have reserved seats in professional admissions, and Renuka has heard of this from her SHG meetings, though the paperwork required for domicile certificates is a source of anxiety."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Parvati's own health is worn down by years of hard labour and poor nutrition. She suffers from chronic joint pain in her knees and lower back, likely worsened by carrying heavy water pots and bending over cotton rows, but she has never taken a full day's rest or consulted a doctor about it. When pain flares she buys a strip of paracetamol from the shop near the bus stand. Her mother-in-law's eyesight has dimmed with age and untreated cataracts; the family was told at the Primary Health Centre that free surgery is available at the district hospital in Yadgir town under a government scheme, but arranging the trip, the escort and the days off work has proven impossible so far. Kaveri and Raju have been given routine vaccinations and deworming tablets at school. Parvati worries about the well water and hand-pump water in Surpur, which sometimes tastes bitter and leaves a white stain on vessels; she has heard talk of fluoride in the groundwater and seen a few older people in the area with bent backs and stained teeth, though no official has come to test their water or explain the risk. The 108 ambulance service is known and once took a neighbour's child to Yadgir during a fever emergency, but Parvati prays she will never need it. She relies on the anganwadi for basic advice and the government hospital in Surpur for fevers and minor complaints, knowing that anything serious means a costly trip to Kalaburagi or Raichur."
+      "profile": "The nearest government primary health centre is in Gurmitkal town, and Renuka uses it for the children's vaccinations and for her mother-in-law's blood-pressure checks. For anything more serious the family travels to Yadgir town's district hospital, a journey of roughly forty kilometres that costs both time and money. Renuka has heard about fluoride in some bore-well water in this belt — her SHG leader mentioned a government survey — and she tries to use the tap supply when it runs, though she is not certain it is tested regularly. The stone-processing yard where she works is dusty; she ties a cloth over her nose but worries about the long-term effect, especially for the men who run the cutting machines. She relies on Ayushman Bharat and Arogya Karnataka cards for hospitalisation; she renewed them last year with help from the ward member. Maternal care for her last delivery was at a taluk hospital; she was glad the 108 ambulance reached her in time."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Parvati belongs to the Madiga community, one of the region's largest Scheduled Caste groups, whose traditional leather-work occupation her family left behind a generation ago in search of less stigmatised wage labour. The Madiga colony sits at the edge of Surpur town, a cluster of thirty-odd households that share water pumps, a small neighbourhood temple to Yellamma and a collective memory of caste insult and exclusion. Parvati and her family worship Yellamma and also visit the Hanuman temple in the town centre during festivals, though she is conscious of the subtle caste distance maintained by some upper-caste townspeople. Her husband and several neighbours are members of the Ambedkar Sangha, which occasionally organises meetings and community meals on Ambedkar Jayanti. Parvati draws strength from the company of other women in the colony who work similar jobs and share similar struggles; they gather in the evenings to chat, exchange news and sometimes collectively confront an employer who withholds wages. The Shakti bus scheme has given her new mobility and a sense that the government occasionally notices people like her. She speaks Kannada at home and at work, though she understands a little Urdu from her son's schoolmates and the town's Muslim shopkeepers. Religion and caste shape her daily interactions, but she tries to shield her children from the worst of it, hoping education and a government job might give them a different life."
+      "profile": "Renuka belongs to the Madiga community, one of the principal Scheduled Caste communities across this region. The family observes the annual jatra at a local Yellamma shrine on the edge of the village, and she participates in the Bhima-river-bank rituals during Ugadi. The neighbourhood is mixed — Lingayat families own most of the larger farms, and there are a few Muslim households near the main road whose men work in the Yadgir town market. Renuka's closest social institution is her women's SHG affiliated to the district's KKRDB-supported micro-credit network; meetings happen fortnightly and are where she learns about government schemes, shares anxieties about wages and crop prices, and occasionally takes a small loan. Caste-based slights are not absent from daily life — she mentions that Madiga families are still seated separately at some village events — but she describes her SHG as a space where such hierarchies are, at least formally, set aside."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Parvati interacts with the government mainly through ration-card collection at the fair-price shop, where she receives ten kilos of rice and two kilos of sugar each month under Anna Bhagya, and through MGNREGA job cards that her husband holds for both of them. Work under MGNREGA is irregular; the gram panchayat sanctions it in short bursts for road repair or tank desilting, and wages often arrive months late in their bank account. She has heard of Article 371(J) and the special status for Kalyana Karnataka but does not fully understand what it means for her family, beyond a vague promise of local jobs and reservations that educated people might access. The Shakti free-bus scheme is the government benefit she feels most directly: it has kept Kaveri in school by removing the daily travel cost. She has never attended a gram sabha meeting; such spaces feel remote and male-dominated, and her working hours leave no time. Officials and local leaders rarely visit the colony except at election time. When a government health worker came last year to register families for Ayushman Bharat cards, Parvati gave her details but has not received the card yet and does not know whom to ask. The state feels distant, occasionally helpful through schemes like Shakti and Anna Bhagya, but mostly indifferent to daily struggles like water scarcity, wage theft and her mother-in-law's untreated cataracts."
+      "profile": "Renuka's main contact with government is through the SHG's gram panchayat link, the ration shop, and the taluk office where she went last year to renew the family's BPL card and chase a pending Gruha Lakshmi cash transfer that had stalled in her husband's account. She receives the monthly Gruha Lakshmi credit when it comes through and considers it one of the few predictable household incomes. Anna Bhagya rice from the PDS covers the family's staple food need. She is aware that KKRDB funds are supposed to reach Gurmitkal for road repair and school buildings, but she says the new classroom block at the primary school has been 'sanctioned for three years' without completion. The NITI Aayog Aspirational District status of Yadgir is something she has heard officials mention on the radio; she says it has meant more inspections by officers but is not sure it has changed daily life yet. She voted in the 2023 assembly elections and the 2024 Lok Sabha polls without saying for whom."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Parvati worries constantly about money: whether the month's earnings will cover rice, vegetables, school costs and the moneylender's interest payment. She worries about water, especially in summer when the hand-pump runs dry by mid-morning and she must walk further to the borewell near the highway. She worries about Raju's future, knowing that boys without education end up as daily labourers or auto-drivers like his father, trapped in the same cycle. Parvati is proud that she has kept both children in school so far, longer than her own parents managed for her, and proud of Kaveri's report card and the teacher's praise. She blames the lack of jobs, the drought and the cost of everything for the hardship her family faces, and she blames caste prejudice for the small humiliations and wage discrimination she encounters. She does not blame herself or her children. She demands water supply in the colony, regular MGNREGA work at fair wages paid on time, and a government that remembers Yadgir district exists. She has heard officials call Yadgir the most backward district in Karnataka and while the label angers her—because it sounds like blame—she also uses it to argue that the government owes her family more. She wants Kaveri to finish school, find a government job and escape the life of domestic and farm labour. She knows the odds are against them but she works every day toward that hope, carrying water, washing dishes, picking cotton, and counting every rupee."
+      "profile": "Renuka's deepest worry is water — the bore well runs saline in summer and the tap supply is unreliable, and she fears for her children's teeth given what she has heard about fluoride. Her second worry is her daughter's future: she wants her to stay in school and not be married early, as happened to Renuka herself. She is proud that Yadgir produces the red gram that feeds the whole state and finds it galling that this same district is always cited as the most backward, the least literate, the lowest on every index. This resentment, which is widely reported among Yadgir residents in regional Kannada press such as Prajavani's Kalaburagi edition, is not abstract for her — it is the feeling that the district's real contribution goes unrecognised while its deficits are constantly advertised. She pushes back against the idea, sometimes heard from people in Bengaluru, that this region is not properly Kannada; she speaks Kannada at home, with Telugu words woven in naturally near the Telangana border, and sees that mixture as normal, not a deficiency."
     }
   ],
   "card": {
-    "name": "Parvati",
-    "ageLabel": "30s",
-    "emoji": "👩🏾",
-    "role": "Domestic helper and farm labourer",
-    "place": "Surpur taluk, Yadgir district",
+    "name": "Renuka",
+    "ageLabel": "Late thirties",
+    "emoji": "👩",
+    "role": "Stone-yard worker and smallholder",
+    "place": "Gurmitkal, Yadgir district, Karnataka",
     "community": "Madiga (Scheduled Caste)",
-    "tagline": "Wakes before dawn, works three jobs, counts every rupee so her daughter can finish school.",
+    "tagline": "She works stone, soil, and home to hold her family steady.",
     "household": [
       {
-        "who": "Husband (auto-rickshaw driver)",
-        "emoji": "👨🏾"
+        "who": "Irappa, husband",
+        "emoji": "👨"
       },
       {
-        "who": "Mother-in-law (frail, partially blind)",
-        "emoji": "👵🏾"
+        "who": "Daughter, 14",
+        "emoji": "👧"
       },
       {
-        "who": "Kaveri (daughter, 13, Class Eight)",
-        "emoji": "👧🏾"
+        "who": "Son, 11",
+        "emoji": "👦"
       },
       {
-        "who": "Raju (son, 10, primary school)",
-        "emoji": "🧒🏾"
+        "who": "Daughter, 7",
+        "emoji": "👧"
+      },
+      {
+        "who": "Mother-in-law, 60s",
+        "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly domestic work earnings",
-        "value": "₹4,000"
+        "label": "Land tended",
+        "value": "Half-acre black-cotton soil"
       },
       {
-        "label": "Daily farm wage (seasonal)",
-        "value": "₹250-300"
+        "label": "Distance to district hospital",
+        "value": "~40 km"
       },
       {
-        "label": "Subsidised rice (Anna Bhagya)",
-        "value": "10 kg/month"
+        "label": "Schooling completed",
+        "value": "Class 7"
+      },
+      {
+        "label": "JJM tap window",
+        "value": "Short daily window only"
       }
     ],
     "dayInLife": [
       {
-        "when": "Before dawn",
+        "when": "Before 5 am",
         "emoji": "🌅",
-        "text": "Fetches water from hand-pump two lanes away, filling three brass pots before the queue grows."
+        "text": "Cooks jowar rotti and shenga chutney before the household stirs."
       },
       {
         "when": "Morning",
-        "emoji": "🧹",
-        "text": "Works in three households in Surpur town, sweeping floors, washing vessels and clothes for employers."
+        "emoji": "🚶‍♀️",
+        "text": "Walks or takes Shakti-scheme KKRTC bus to stone-processing yard on Gurmitkal's edge."
+      },
+      {
+        "when": "Slack days",
+        "emoji": "🌱",
+        "text": "Returns to her half-acre, tending red gram and leafy greens for the weekly shandy."
       },
       {
         "when": "Afternoon",
-        "emoji": "🍚",
-        "text": "Returns home to cook jowar rotti, check on mother-in-law, help Kaveri with homework if time permits."
-      },
-      {
-        "when": "Cotton season",
-        "emoji": "🌾",
-        "text": "Joins labour gangs on surrounding farms when harvest work is available, earning daily wage cash."
+        "emoji": "🪣",
+        "text": "Collects water during the brief window the Jal Jeevan Mission tap runs."
       },
       {
         "when": "Evening",
-        "emoji": "💬",
-        "text": "Chats with colony women, exchanges news, budgets every rupee for milk, vegetables, kerosene and mobile recharge."
+        "emoji": "👨‍👩‍👧‍👦",
+        "text": "Manages cooking, washing and household before Irappa returns from farm labour."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "💼",
-        "headline": "Three jobs, irregular wages, every rupee budgeted tight",
+        "emoji": "⛏️",
+        "headline": "Two unstable income streams keep the household afloat",
         "points": [
-          "Works as domestic helper in three Surpur households; earns four thousand rupees a month sweeping, washing vessels and clothes.",
-          "Joins cotton-picking and tur-harvest gangs during season, earning two hundred fifty to three hundred rupees daily when work available.",
-          "Husband drives auto-rickshaw on Surpur-Yadgir route; income irregular, especially summer when diesel costs rise and passengers fewer.",
-          "Household survives on her combined earnings, his fares, MGNREGA work when sanctioned, and ten kilos subsidised rice under Anna Bhagya.",
-          "Drought years mean fewer farm-labour days and deeper debt to town moneylender, whose interest she pays monthly without touching principal."
-        ],
-        "stat": {
-          "value": "₹250-300",
-          "label": "daily farm wage"
-        }
+          "Contract wage at the stone yard is paid fortnightly and falls in slow-order weeks.",
+          "Half-acre plot yields red gram and greens sold at the weekly shandy market.",
+          "Shakti free-bus scheme saves the auto fare she previously paid every morning."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
         "emoji": "🏠",
-        "headline": "Two-room house, four dependents, double burden of work",
+        "headline": "Five people, one rented house, shared decisions",
         "points": [
-          "Lives with husband, mother-in-law, daughter Kaveri (thirteen, Class Eight) and son Raju (ten) in two-room house at edge of town.",
-          "Mother-in-law, frail and partially blind, stays home minding house and preparing afternoon meal of jowar rotti and chutney.",
-          "Married at sixteen, stopped schooling in Class Seven when parents could not afford bus fare to high school in next village.",
-          "Days shaped by double burden: paid work plus all household tasks—cooking, washing, fetching water, caring for mother-in-law.",
-          "Gender roles firmly set; husband helps occasionally but sees domestic work as her domain, and open argument brings trouble."
+          "Mother-in-law minds younger children when both parents are away working.",
+          "Renuka carries most cooking, water-fetching, washing and plot work herself.",
+          "Owning even a housing-scheme site is a goal the couple revisits every year."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "🎓",
-        "headline": "Daughter in Class Eight; hopes she will finish SSLC",
+        "emoji": "📓",
+        "headline": "Eldest daughter in residential school; Renuka tracks every notebook cost",
         "points": [
-          "Studied in village Kannada school until Class Seven; still regrets not finishing, feels gap when reading notices or helping with homework.",
-          "Kaveri attends government girls' high school in Surpur town, travelling by morning KKRTC bus under Shakti free-travel scheme at no cost.",
-          "School charges no fees under Right to Education Act but hidden costs: notebooks, pens, thirty-rupee exam fee, grey uniform bought new yearly.",
-          "Raju studies at local Urdu-medium school because closer; worries he will struggle later if switching to Kannada-medium high school.",
-          "Dreams Kaveri will pass SSLC, perhaps study further and find government job under Article 371(J) reservation, though does not fully understand system."
-        ],
-        "stat": {
-          "value": "Class 7",
-          "label": "her own schooling ended"
-        }
+          "Renuka's own schooling stopped at Class 7 when transport and fees became unmanageable.",
+          "Eldest attends Kasturba Gandhi Balika Vidyalaya; residential setting removes the distance barrier.",
+          "Renuka hopes daughter clears SSLC and enters an ITI or nursing course via Article 371J seats."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
         "emoji": "🏥",
-        "headline": "Chronic pain, untreated conditions, distant health system",
+        "headline": "Dusty yard and uncertain water raise quiet long-term fears",
         "points": [
-          "Suffers chronic joint pain in knees and lower back, worsened by carrying water pots and bending over cotton rows; never consulted doctor.",
-          "Mother-in-law's eyesight dimmed with untreated cataracts; told free surgery available at district hospital but arranging trip proven impossible.",
-          "Worries about well water and hand-pump water in Surpur, which sometimes tastes bitter; heard talk of fluoride in groundwater.",
-          "Relies on anganwadi for basic advice and government hospital in Surpur for fevers; anything serious means costly trip to Kalaburagi or Raichur.",
-          "Kaveri and Raju given routine vaccinations and deworming tablets at school; 108 ambulance service known but prays never to need it."
-        ]
+          "District hospital in Yadgir town is roughly forty kilometres away, costing time and money.",
+          "Fluoride in some bore-well water worries her; she uses the tap supply when it runs.",
+          "Relies on Ayushman Bharat and Arogya Karnataka cards; renewed them last year via ward member."
+        ],
+        "stat": {
+          "value": "40 km",
+          "label": "distance to district hospital"
+        }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🙏🏾",
-        "headline": "Madiga colony, Yellamma worship, collective memory of exclusion",
+        "emoji": "🤝",
+        "headline": "SHG meetings are the one space caste hierarchy loosens",
         "points": [
-          "Belongs to Madiga community, one of region's largest Scheduled Caste groups; family left traditional leather-work occupation a generation ago.",
-          "Madiga colony sits at edge of Surpur town, cluster of thirty-odd households sharing water pumps, small Yellamma temple and memory of caste exclusion.",
-          "Worships Yellamma and visits Hanuman temple in town during festivals, conscious of subtle caste distance maintained by some upper-caste townspeople.",
-          "Draws strength from company of other colony women who work similar jobs; they gather evenings to chat, exchange news and sometimes collectively confront employers.",
-          "Speaks Kannada at home and work, understands a little Urdu; tries to shield children from worst of caste prejudice, hoping education gives them different life."
+          "Family observes the Yellamma jatra and Bhima-river-bank Ugadi rituals each year.",
+          "Fortnightly SHG linked to KKRDB micro-credit is where she learns schemes and shares worries.",
+          "Caste-based seating still happens at some village events; SHG formally sets that aside."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🏛️",
-        "headline": "Shakti scheme most felt; Article 371(J) promise remains vague",
+        "emoji": "🗳️",
+        "headline": "Gruha Lakshmi credit and PDS rice are her most reliable government links",
         "points": [
-          "Interacts with government mainly through ration-card collection: ten kilos rice and two kilos sugar monthly under Anna Bhagya.",
-          "MGNREGA work irregular; gram panchayat sanctions short bursts for road repair or tank desilting, wages often arrive months late in bank account.",
-          "Heard of Article 371(J) and special status for Kalyana Karnataka but does not fully understand what it means for her family.",
-          "Shakti free-bus scheme is government benefit she feels most directly: it has kept Kaveri in school by removing daily travel cost.",
-          "Never attended gram sabha meeting; such spaces feel remote and male-dominated, and working hours leave no time for participation."
-        ],
-        "stat": {
-          "value": "10 kg",
-          "label": "rice per month (Anna Bhagya)"
-        }
+          "Monthly Gruha Lakshmi transfer, when it clears, is one of the few predictable incomes.",
+          "Anna Bhagya PDS rice covers the family's staple food need each month.",
+          "Primary school classroom block has been sanctioned for three years without completion."
+        ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
         "emoji": "💭",
-        "headline": "Proud she kept children in school longer than her parents managed",
+        "headline": "Proud of Yadgir's dal and angry it is only known for its deficits",
         "points": [
-          "Worries constantly about money: whether month's earnings will cover rice, vegetables, school costs and moneylender's interest payment.",
-          "Worries about water, especially in summer when hand-pump runs dry by mid-morning and must walk further to borewell near highway.",
-          "Proud she has kept both children in school so far and proud of Kaveri's report card and teacher's praise.",
-          "Blames lack of jobs, drought and cost of everything for family hardship; blames caste prejudice for small humiliations and wage discrimination.",
-          "Wants Kaveri to finish school, find government job and escape life of domestic and farm labour; works every day toward that hope."
+          "Water is her deepest worry: bore well runs saline in summer, tap supply is unreliable.",
+          "She is determined her daughter will not marry early as Renuka herself did.",
+          "Resents that Yadgir's red-gram contribution goes unrecognised while its poverty is constantly advertised."
         ]
       }
     ],
     "worries": [
-      "Month's earnings covering costs",
-      "Water scarcity in summer",
-      "Raju's future without education",
-      "Moneylender's interest payment",
-      "Kaveri finishing SSLC",
-      "Caste prejudice and exclusion"
-    ]
+      "Unsafe water supply",
+      "Daughter's schooling",
+      "Dust at stone yard",
+      "Stalled government payments",
+      "Early marriage pressure",
+      "Unstable contract wages"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Renuka — a stone-yard worker and smallholder in Yadgir district, Karnataka.",
+          "show": []
+        },
+        {
+          "scene": "household",
+          "text": "Five of us share one rented house: my husband Irappa, our three children, and my mother-in-law.",
+          "show": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I am up before five to cook jowar rotti, then head to the stone-processing yard.",
+          "say": "I am up before five in the morning to cook jowar rotti, then head to the stone-processing yard.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "On slack days I tend my half-acre of red gram and greens for the weekly shandy.",
+          "show": [
+            2
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "In the afternoon I collect water during the brief window the Jal Jeevan Mission tap runs.",
+          "show": [
+            3
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "The district hospital is roughly 40 kilometres away — every trip costs money and half a day.",
+          "say": "The district hospital is roughly forty kilometres away — every trip costs money and half a day.",
+          "topic": "health_and_wellbeing"
+        },
+        {
+          "scene": "worries",
+          "text": "Unsafe water and stone-yard dust sit quietly at the back of my mind every day.",
+          "show": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "I worry about my daughter's schooling, early marriage pressure, and wages that arrive late or not at all.",
+          "show": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Renuka — a composite persona built from public data to represent real lives. I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
     "age": "38",
-    "occupation": "Domestic worker and farm labourer",
-    "community": "Madiga"
+    "occupation": "Cement factory contract worker, vegetable grower",
+    "community": "Madiga (Scheduled Caste)"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Yadgir district",
+        "url": "https://en.wikipedia.org/wiki/Yadgir_district",
+        "revid": 1386876551
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-580-female",
   "source": "generated",
-  "createdAt": "2026-11-24T23:06:35+00:00"
+  "createdAt": "2026-12-08T07:31:23+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💍",
+          "label": "Early marriage risk",
+          "detail": "Renuka herself married early; she fears the same path awaits her 14-year-old daughter."
+        },
+        {
+          "emoji": "💸",
+          "label": "Chronic income instability",
+          "detail": "Fortnightly stone-yard wages and stalled government payments leave no buffer for school costs."
+        },
+        {
+          "emoji": "👩‍🏫",
+          "label": "Teacher absence pressure",
+          "detail": "Documented teacher shortages in Yadgir mean children may lose learning continuity and motivation."
+        },
+        {
+          "emoji": "🏠",
+          "label": "Domestic labour load",
+          "detail": "With both parents working, the 14-year-old could be pulled into household and caregiving duties."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-580",
+        "pressures": [
+          "If community or family pressure to marry the eldest daughter grows, her KGBV residential placement could be overridden before she completes SSLC, ending Renuka's stated hope for ITI or nursing entry.",
+          "When stone-yard wages are delayed and the Gruha Lakshmi transfer stalls simultaneously, even notebook costs and bus fares for the younger children may become unmanageable, risking irregular attendance.",
+          "Underprepared or absent teachers in local schools could leave the 11-year-old son and 7-year-old daughter falling behind, reducing their chance of continuing confidently into secondary classes.",
+          "If Renuka or the mother-in-law is unwell, the eldest daughter at KGBV may be recalled home; the younger daughter at 7 could begin absorbing domestic tasks that crowd out study time as she grows."
+        ],
+        "sanitation": "If the household lacked a proper toilet, the 14-year-old daughter's safety and privacy concerns could make continued school attendance harder, adding to the early-marriage pressure Renuka already fears.",
+        "district": "The district-level factor flagged is the share of schools using English as the instruction medium. Renuka's card shows a Kannada-primary household near the Telangana border; the eldest attends a Kannada-medium KGBV, and Renuka tracks SSLC and ITI pathways without mentioning English instruction as a goal or barrier."
+      },
+      "dataLens": {
+        "area": "Yadagiri",
+        "changes": [
+          {
+            "factor": "% Schools with Functional Total Toilets",
+            "effect": "If functional toilets reach every school the 11-year-old son and 7-year-old daughter attend, the younger daughter's safe daily attendance becomes easier to sustain through the years before secondary school."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Classrooms in poor condition in local schools where the younger two children study could mean disrupted schedules; improved classroom quality would reduce days lost and keep the progression toward secondary school intact."
+          },
+          {
+            "factor": "% Schools with CCE Implemented",
+            "effect": "If CCE is not consistently implemented, the younger children lose the continuous internal assessment that flags learning gaps early; fuller CCE rollout would help Renuka track whether her son and younger daughter are on course."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Library",
+          "effect": "With Yadgir ranking last in Karnataka on school library access, the eldest daughter's preparation for SSLC and any ITI entrance requirement rests heavily on what KGBV provides; the younger children in local schools have little supplementary reading material to fall back on."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-580",
+      "underFive": "No child under five lives in this household; the youngest child is seven years old.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here now. If a neighbour or relative has a young child, low pre-school enrolment in Yadgir means that child may miss early nutrition tracking and supplementary feeding."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "Renuka holds Ayushman Bharat and Arogya Karnataka cards, supporting coverage. The forty-kilometre distance to the district hospital still limits how readily the family can use that cover."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Renuka or a close relative were to become pregnant, the district's gap in sustained iron-folic acid uptake would pose a direct risk of maternal anaemia and subsequent child stunting."
+        }
+      ]
+    }
+  }
 }

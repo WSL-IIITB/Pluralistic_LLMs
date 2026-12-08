@@ -1,0 +1,103 @@
+{
+  "personaId": "29-573-male",
+  "version": "5b4442a9f4",
+  "attributes": {
+    "age": {
+      "value": "44 years old",
+      "quote": "He is 44 years old and farms roughly 2.5 acres of KRS-canal-fed land in Malavalli taluk",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Puttaswamy is a composite portrait of a smallholder cultivator in Mandya district's Cauvery-irrigated core",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Malavalli taluk, Mandya district",
+      "quote": "He is 44 years old and farms roughly 2.5 acres of KRS-canal-fed land in Malavalli taluk",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Sugarcane and paddy farmer, also dairy and informal labour contractor",
+      "quote": "growing sugarcane and paddy in rotation, supplemented by two milch cows sold through a Nandini-affiliated dairy cooperative",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "He belongs to the Vokkaliga community, which Census-based and political-analysis sources describe as numerically dominant across Mandya",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (Shaiva-Vaishnava mixed)",
+      "quote": "Religious life in the household follows the mainstream Hindu, Shaiva-Vaishnava mixed calendar common in Vokkaliga farming families of the district",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Chaitra, his daughter, completed government Kannada-medium schooling through the tenth standard in the village",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter 16, son 13",
+      "quote": "a sixteen-year-old daughter in the tenth standard, and a thirteen-year-old son in the eighth standard",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "2.5 acres KRS-canal-fed land owned",
+      "quote": "farms roughly 2.5 acres of KRS-canal-fed land in Malavalli taluk, growing sugarcane and paddy in rotation",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Rarely exceeds roughly one and a half lakh rupees annually",
+      "quote": "annual cash income, after diesel, fertiliser and labour costs, rarely exceeds roughly one and a half lakh rupees",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied only up to seventh standard",
+      "quote": "Puttaswamy studied only up to the seventh standard in the village government school before his father needed him full-time in the fields",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "KRS canal irrigation; intermittent electricity requires diesel pump",
+      "quote": "Diesel-pump irrigation, since electricity to agricultural feeders is intermittent, is a recurring cost he cannot avoid even when the KRS reservoir is full",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "KSRTC bus (Shakti scheme free travel noted for daughter)",
+      "quote": "Puttaswamy now treats a free, subsidised KSRTC bus service to the taluk town as the deciding factor in letting Chaitra pursue PU college",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre for ordinary illness; Mandya district hospital or Mysuru referral hospitals for serious care",
+      "quote": "relies on the primary health centre serving his village cluster, staffed by a doctor who visits on fixed days, and travels to the district hospital in Mandya town or, for anything requiring surgery or specialist care, to Mysuru's referral hospitals",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "household",
+      "value": "Wife, elderly parents, daughter (16), son (13); joint three-generation family",
+      "quote": "he and Rathnamma, his parents, a sixteen-year-old daughter in the tenth standard, and a thirteen-year-old son in the eighth standard, in a joint household"
+    }
+  ],
+  "placeCheck": {
+    "place": "Malavalli taluk, Mandya district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Mandya district",
+        "url": "https://en.wikipedia.org/wiki/Mandya_district",
+        "revid": 1374537344
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:09:54+00:00",
+  "studyFraming": [
+    "worry: Children leaving school"
+  ]
+}

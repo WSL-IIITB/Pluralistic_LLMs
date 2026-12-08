@@ -3,229 +3,390 @@
   "districtName": "Bidar",
   "regionId": "kalyana-karnataka",
   "gender": "female",
-  "name": "Nasreen",
-  "place": "Bidar city, Bidar district",
-  "definition": "Nasreen is a composite portrait of a Bidriware artisan and workshop assistant from Bidar city, Bidar district, in the Kalyana Karnataka region. She represents the lived experience of women in traditional craft families navigating workshop labour, household responsibilities, children's schooling aspirations and the economic pressures facing Bidar's centuries-old silver-inlay metalwork trade.",
+  "name": "Zareena",
+  "place": "Humnabad taluk, Bidar district",
+  "definition": "Zareena is a composite portrait of a Muslim smallholder woman farming tur dal and jowar on a few acres of rainfed black-cotton soil in Humnabad taluk, where the Karanja river basin shapes both the land and the limits of irrigation. She is also a composite portrait of the many women in Bidar's semi-arid interior who manage household food security and credit obligations across seasons that swing between a reasonable kharif harvest and near-total crop failure.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Nasreen works in her family's small Bidriware workshop in one of the old neighbourhoods near Bidar Fort, where the craft has been practised for generations. She assists with the black-oxidation finishing and polishing stages after the men complete the inlay work, earning around four to five thousand rupees a month when orders are steady. The workshop depends on government emporium orders, tourist purchases and occasional export consignments arranged through craft cooperatives, but demand has become unpredictable. Her husband, also a Bidriware craftsman, works on the silver-wire inlay, and together they manage household expenses that include rent, food, children's school fees and healthcare. Mornings begin early with cooking and sending the children to school, then she reaches the workshop by nine. Work continues until late afternoon, interrupted by breaks for namaz at home. She buys vegetables and provisions from the weekly market near the Dargah-e-Shareef, where Dakhni Urdu is the common language of bargaining. Income fluctuates with tourist seasons and craft-fair bookings, and the family has taken small loans from relatives during lean months when orders dry up."
+      "profile": "Zareena works a small plot of around three acres on the outskirts of Humnabad town, most of it under tur dal with a strip of jowar for household consumption. She wakes before dawn to manage the cooking fire and water, then spends the morning hours in the field — weeding, checking for pod-borer damage, and monitoring whether the rabi season has enough soil moisture to push the crop to maturity. Her husband works the same land alongside her but also takes casual masonry work in Humnabad town when farming is slack. Income is deeply seasonal: a decent tur harvest sold at the local APMC can clear input loans and leave a modest surplus, but the memory of years when market prices crashed — as they did badly in the 2016-17 tur glut, which left growers across the Kalaburagi-Bidar belt with unsold stocks — makes her cautious about expanding the crop. Groundnut on a small portion diversifies slightly. The family uses a hired tractor for tillage, one of the larger recurring cash expenses before the season even begins."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Nasreen lives with her husband, two daughters aged twelve and nine, and a seven-year-old son in a rented two-room house in Bidar city's old quarter. Her husband's elderly mother lives with them and helps with cooking and minding the younger child when Nasreen is at the workshop. Marriage was arranged when Nasreen was nineteen, and she moved from her parents' home in a nearby lane to her husband's household. Her own schooling stopped after Class 7 when her parents needed her to help at home and saw no path forward for girls in their community beyond marriage. She is determined that her daughters finish at least their SSLC and perhaps continue to PUC, though the costs worry her. Her older daughter attends the government Urdu-medium high school nearby, and Nasreen walks her there each morning before heading to work. Her son studies at a Kannada-medium school that charges a small fee, chosen because the family hopes he might find government work someday. Household chores—cooking, washing, fetching water when the tap runs dry—fall mostly to Nasreen and her mother-in-law. Her husband's income is pooled with hers, but decisions about spending rest largely with him and his mother."
+      "profile": "Zareena lives in a joint household with her husband Rashid, their three children, and his widowed mother. The older two children are a daughter of fourteen and a son of eleven; the youngest, a daughter, is six. Rashid's mother manages the household when Zareena is in the field and plays a central role in decisions about food, guests and religious observance. Zareena does most of the cooking and water-fetching in addition to field labour, though her mother-in-law has taken over grinding and some cooking as her own mobility has declined. Marriage negotiations for Zareena's elder daughter are a distant but present worry — the family hopes to defer them until the girl finishes at least Class Ten. Gender roles are conventional in the household's public face, but Zareena keeps the season's cash and manages the kirana credit account, which gives her practical authority over daily finances."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Nasreen's own schooling ended at Class 7 in an Urdu-medium government school, a common path for girls in her neighbourhood at the time. She can read Urdu fluently and some Kannada, and she regrets not continuing to high school, feeling it limits her ability to help her children with homework or navigate official forms. Her older daughter, in Class 7 now, attends the same government Urdu-medium girls' high school Nasreen once did, and the girl is a good student, regularly bringing home marks above seventy percent. The school charges no tuition, but Nasreen pays for textbooks, uniform cloth and the annual exam fee, amounting to around two thousand rupees a year. She dreams her daughter might study further, perhaps become a teacher, though the cost of PUC college and the question of whether the family can spare her labour at home loom large. Her younger daughter, in Class 4, studies at the same school. Her son, in Class 2, attends a nearby Kannada-medium school that charges a nominal fee; Nasreen and her husband chose Kannada for him hoping it opens government-job pathways under the Article 371(J) local-recruitment quota."
+      "profile": "Zareena herself studied until Class Eight at the Urdu-medium government school in Humnabad before her marriage was arranged. She can read Urdu comfortably and manages basic Kannada. Her elder daughter attends the government high school in Humnabad, travelling by KKRTC bus — a trip that has become far less financially burdensome since the Shakti free-travel scheme came into effect. Her son goes to the Kannada-medium primary school nearby. The youngest will join the same school next year. The family pays for notebooks, uniforms and private tuition for the high-school daughter, whose mathematics coaching costs around three hundred rupees a month. Zareena and Rashid hope the daughter will clear her SSLC well and, if Article 371(J) local-quota seats in a nursing or paramedical course can be secured, pursue something beyond Class Ten. The KKRDB-funded residential school at the taluk level is discussed among neighbours as an option if fees become unmanageable."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Nasreen delivered all three children at the government district hospital in Bidar city, and she takes them there for vaccinations and when they fall ill, though she sometimes consults a local Unani practitioner for minor ailments. The hospital is within walking distance, but waiting times are long and medicines often need to be purchased from outside pharmacies. Her mother-in-law has diabetes and high blood pressure, managed with tablets from the government hospital's outpatient clinic, though the family sometimes struggles to afford the prescribed diet. Nasreen herself has experienced recurrent back pain from long hours bending over workshop tasks, but she rarely takes time off to see a doctor unless the pain becomes unbearable. The family is enrolled under Ayushman Bharat, and the card came in useful when her husband needed minor surgery two years ago, covering much of the hospital bill. Drinking water comes from a municipal tap in the lane, and Nasreen boils it during summer when stomach infections spread. She worries about her daughters' health as they grow older, particularly menstrual hygiene, which is rarely discussed openly at home. The workshop's dust and chemical fumes bother her lungs sometimes, but she has no protective equipment and considers it part of the craft's unavoidable conditions."
+      "profile": "The nearest government primary health centre is in Humnabad town, adequate for fever, minor injuries and antenatal visits, but anything requiring a specialist means the district hospital in Bidar city, roughly forty kilometres away. Zareena delivered her youngest daughter at the district hospital under the Janani Suraksha Yojana cash-transfer scheme. Her mother-in-law has persistent joint pain and takes ayurvedic preparations from a local practitioner alongside occasional government-pharmacy painkillers. Zareena herself worries about fatigue and anaemia — common among women doing both field and household labour in this belt — but rarely seeks care for herself unless symptoms are acute. The 108-ambulance number is pinned to the wall near the door. Dust storms in April and May aggravate respiratory problems for the children; the youngest had bronchitis last summer. Ayushman Bharat cards are held by the household, though navigating the paperwork for reimbursement at private empanelled hospitals has proved difficult in practice."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Nasreen's family belongs to Bidar's Muslim community, which has lived in the city for generations, tracing roots back to the Bahmani Sultanate period and the city's centuries as a Deccani cultural centre. The neighbourhood around the Bidar Fort and the old bazaar lanes is predominantly Muslim, with Urdu and Dakhni spoken at home and in the market. Her family visits the Dargah-e-Shareef of Khwaja Bande Nawaz in Kalaburagi once a year during the urs, a journey by KKRTC bus that the whole household looks forward to. Daily prayers structure the rhythm of life: her mother-in-law prays five times a day at home, and Nasreen joins for Fajr and Maghrib when workshop hours allow. Her husband sometimes attends Friday prayers at the neighbourhood mosque. Community ties are dense—relatives live within walking distance, and the lane's families have known each other for decades. Weddings, Eid celebrations and condolence gatherings bring everyone together. Nasreen's circle includes other Bidriware artisan families, and women gather in the afternoons to chat, share news and help with each other's children. She is acutely aware of the stereotypes that outsiders sometimes hold about the region being \"not really Kannada\" because of its multilingual character, and she feels both pride in Bidar's Deccani heritage and frustration that this history is sometimes read as foreignness rather than as rooted Karnataka identity."
+      "profile": "Humnabad has a substantial Muslim population with a long Dakhni-speaking presence rooted in the Hyderabad State era, and Zareena's daily social world is shaped by neighbourhood mosque ties, women's Quran-reading circles that meet on Thursday evenings, and the annual Muharram observances. Dakhni Urdu is her mother tongue and the language of the household; she switches to a Kannada laced with Urdu loanwords in the market and at school meetings. The local Sufi dargah at the edge of Humnabad is visited for blessings before each sowing season, a practice shared across communities in the taluk. Social ties with neighbouring Lingayat and Scheduled Caste farming families are cordial and expressed through reciprocal labour and lending arrangements at harvest. The Guru Nanak Jhira Sahib Gurudwara in Bidar city is known to her as a prominent landmark and place of pilgrimage that draws visitors from outside the district, something she associates with Bidar's layered identity."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Nasreen has a ration card and an Aadhaar card, and the family collects subsidised rice and kerosene each month from the ration shop near the market. She enrolled for the Gruha Lakshmi scheme when it was announced, and the monthly two thousand rupees deposited directly into her bank account has become an important cushion for household expenses, though she wishes it were indexed to inflation. The family's Ayushman Bharat card came through the local Asha worker's help, and Nasreen keeps it carefully for hospital visits. She has heard of Article 371(J) and the special status meant for Kalyana Karnataka, and she hopes her son might one day benefit from the local-recruitment quota in government jobs, though she does not fully understand the domicile-certificate process. Her husband applied for a loan under a craft-cooperative scheme, but the paperwork took months and the amount granted was less than hoped. Nasreen has never voted separately from her family's collective decision, usually guided by her husband and his brothers, though she is registered as a voter. She is aware of the annual September 17th event marked by some as Liberation Day and by others in her community as Integration Day, and the contested framings of Hyderabad State's end make her wary of political rhetoric that pits one memory against another. She has little direct interaction with the taluk office or the municipal corporation, except when renewing ration-card details or getting a birth certificate for her youngest child."
+      "profile": "Zareena's household receives PDS ration cards and draws subsidised food grain monthly; Anna Bhagya top-up rice is a meaningful supplement given the gap between harvest months. Gruha Lakshmi cash transfers come into her account directly, which she describes as the first government money that arrived without having to negotiate with an intermediary. The gram panchayat is the first contact for MGNREGA work registration in lean months, and Rashid has taken MGNREGA days during dry spells. KKRDB-funded road improvements to Humnabad's approach roads are visible and discussed approvingly. She filed a Jal Jeevan Mission tap-water connection application two years ago; it is listed as approved but the pipeline to her lane has not yet reached the last row of houses. The 371(J) domicile-certificate requirement came up concretely when a neighbour's son tried to apply for a state government post — the certificate process was confusing and required multiple trips to the taluk office."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Nasreen worries most about money—whether the workshop will get enough orders, whether the children's school fees can be paid on time, whether a medical emergency will force the family into debt. She is proud of her craft and the centuries of skill it represents, but frustrated that Bidriware's reputation does not translate into steady income for artisans like her family. She wants her daughters to have choices she did not, and she is determined they finish schooling even if it means tight budgets and borrowing from relatives. She blames the government for not doing enough to support traditional crafts beyond token awards and exhibitions, and for letting tourist interest wane without serious marketing. She resents the way Bidar and the larger Kalyana Karnataka region are labelled \"most backward\" in reports, a phrase that feels like an insult rather than a diagnosis calling for remedy. She sees the multilingual, multi-faith character of her neighbourhood as a strength, not a deficit, and she bristles when outsiders imply the region is less authentically Kannadiga because Urdu and Dakhni are spoken here. She takes pride in Bidar Fort, the city's heritage and the memory of the Bahmani court, and she wishes her children knew more of this history in their textbooks. She hopes Article 371(J) will eventually deliver real opportunities for local youth, but she has seen enough schemes come and go to remain cautious. Above all, she wants her children to have a stable future, whether through education, craft or government work, and she is prepared to work as hard as necessary to give them that chance."
+      "profile": "Zareena's deepest practical worry is the tur price at harvest time: she understands that the APMC rate can halve between sowing and sale, and she has lived through one season when the crop was good but the price collapse meant the family cleared barely enough to repay the input loan. Drought declarations bring some relief through loan rescheduling but the paperwork exhausts. She is quietly proud that her elder daughter is in high school, something Zareena herself was not able to complete. She holds a matter-of-fact view that Bidar district is perennially underfunded relative to districts in southern Karnataka — a view she has heard articulated in KKRTC buses, at APMC yards and by the local masjid committee, and which tracks the widespread regional sentiment documented in Kalyana Karnataka reporting — though she does not frame it in constitutional terms. The 17 September observances are noted but not central to her year; she is aware that opinion in the community is divided between those who call it Liberation Day and those who call it Integration Day, and she does not press the point either way."
     }
   ],
   "card": {
-    "name": "Nasreen",
-    "ageLabel": "30s",
-    "emoji": "👩🏽",
-    "role": "Bidriware artisan and workshop assistant",
-    "place": "Bidar city, Bidar district",
-    "community": "Muslim artisan family, Deccani heritage, Urdu-speaking neighbourhood near Bidar Fort",
-    "tagline": "She polishes silver-inlay metalwork by day and dreams her daughters will finish school and choose their own paths.",
+    "name": "Zareena",
+    "ageLabel": "Adult woman, smallholder farmer",
+    "emoji": "🧕",
+    "role": "Smallholder farmer, Humnabad taluk",
+    "place": "Humnabad, Bidar district, Karnataka",
+    "community": "Muslim farming household, Dakhni Urdu-speaking, Humnabad taluk",
+    "tagline": "She keeps the season's cash and the household running, harvest to harvest.",
     "household": [
       {
-        "who": "Husband, Bidriware craftsman",
-        "emoji": "👨🏽"
+        "who": "Rashid, husband",
+        "emoji": "👨‍🌾"
       },
       {
-        "who": "Daughter, 12, Class 7 student",
-        "emoji": "👧🏽"
+        "who": "Daughter, 14",
+        "emoji": "👧"
       },
       {
-        "who": "Daughter, 9, Class 4 student",
-        "emoji": "👧🏽"
+        "who": "Son, 11",
+        "emoji": "🧒"
       },
       {
-        "who": "Son, 7, Class 2 student",
-        "emoji": "👦🏽"
+        "who": "Youngest daughter, 6",
+        "emoji": "🐣"
       },
       {
-        "who": "Mother-in-law, helps at home",
-        "emoji": "👵🏽"
+        "who": "Mother-in-law, widowed",
+        "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly income (when steady)",
-        "value": "₹4,000–5,000"
+        "label": "Farm size",
+        "value": "~3 acres, rainfed"
       },
       {
-        "label": "Daughter's school marks",
-        "value": "Above 70%"
+        "label": "Main crops",
+        "value": "Tur dal + jowar"
       },
       {
-        "label": "Annual school expenses per child",
-        "value": "~₹2,000"
+        "label": "Tuition cost",
+        "value": "₹300/month"
       },
       {
-        "label": "Gruha Lakshmi monthly support",
-        "value": "₹2,000"
+        "label": "Hospital distance",
+        "value": "~40 km to Bidar"
       }
     ],
     "dayInLife": [
       {
-        "when": "Early morning",
-        "emoji": "🍳",
-        "text": "Cooks breakfast and sends the children to school, daughter walked to Urdu-medium high school nearby."
+        "when": "Before dawn",
+        "emoji": "🔥",
+        "text": "Lights the cooking fire, fetches water before the household stirs."
       },
       {
-        "when": "9 AM",
-        "emoji": "✨",
-        "text": "Reaches family workshop near Bidar Fort, begins black-oxidation finishing and polishing after men complete silver inlay."
+        "when": "Morning",
+        "emoji": "🌱",
+        "text": "Heads to the field — weeds, checks for pod-borer, reads soil moisture."
+      },
+      {
+        "when": "Midday",
+        "emoji": "🏘️",
+        "text": "Returns home; mother-in-law holds the household while Zareena was out."
       },
       {
         "when": "Afternoon",
-        "emoji": "🕌",
-        "text": "Breaks for namaz at home, resumes workshop tasks until late afternoon despite recurring back pain."
+        "emoji": "📒",
+        "text": "Manages the kirana credit account; tracks what the season still owes."
       },
       {
-        "when": "Evening",
-        "emoji": "🛒",
-        "text": "Buys vegetables from weekly market near Dargah-e-Shareef, speaking Dakhni Urdu with vendors."
-      },
-      {
-        "when": "Night",
-        "emoji": "👨‍👩‍👧‍👦",
-        "text": "Household chores with mother-in-law, helps children with homework despite her own Class 7 schooling ending early."
+        "when": "Thursday evening",
+        "emoji": "📖",
+        "text": "Joins the neighbourhood women's Quran-reading circle near the mosque."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🛠️",
-        "headline": "Silver-inlay craft in Bidar's old workshop lanes",
+        "emoji": "🌾",
+        "headline": "A tur harvest can clear loans — or barely cover them.",
         "points": [
-          "Works on black-oxidation finishing and polishing after husband completes silver-wire inlay in family workshop.",
-          "Income depends on unpredictable government emporium orders, tourist purchases and occasional craft-cooperative export consignments.",
-          "Family has taken small loans from relatives during lean months when craft-fair bookings and orders dry up completely."
+          "Three acres of rainfed black-cotton soil, mostly tur dal with a jowar strip for home use.",
+          "Husband Rashid farms alongside her and takes casual masonry work in town during slack periods.",
+          "The 2016-17 tur price collapse left growers across the belt with unsold stocks — she has not forgotten."
         ],
         "stat": {
-          "value": "₹4,000–5,000",
-          "label": "monthly earnings when steady"
+          "value": "3 acres",
+          "label": "farm size"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
         "emoji": "🏠",
-        "headline": "Two-room rented home in Bidar's old quarter",
+        "headline": "She manages the cash; her mother-in-law manages the kitchen.",
         "points": [
-          "Lives with husband, three children and mother-in-law who helps with cooking and minding the younger child.",
-          "Married at nineteen, her own schooling stopped at Class 7 when parents needed her home and saw no path for girls.",
-          "Household chores fall mostly to her and mother-in-law; spending decisions rest largely with husband and his mother."
+          "Joint household of five across three generations, with Rashid's widowed mother central to daily decisions.",
+          "Zareena keeps the season's cash and the kirana credit account — practical authority over daily finances.",
+          "The family hopes to defer marriage talks for the elder daughter until she finishes at least Class Ten."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "📚",
-        "headline": "Daughters in Urdu school, son in Kannada medium",
+        "emoji": "🎒",
+        "headline": "Shakti free bus travel made the high school commute affordable.",
         "points": [
-          "Older daughter attends same government Urdu-medium girls' high school Nasreen once did, regularly scoring above seventy percent marks.",
-          "Son studies at Kannada-medium school chosen hoping it opens government-job pathways under Article 371(J) local-recruitment quota.",
-          "Dreams daughter might study further and become a teacher, though PUC costs and sparing her labour at home loom large."
+          "Zareena studied to Class Eight at the Urdu-medium government school before her marriage was arranged.",
+          "Elder daughter travels by KKRTC bus to Humnabad high school; Shakti scheme removed the fare burden.",
+          "Family pays roughly three hundred rupees a month for the daughter's private mathematics coaching."
         ],
         "stat": {
-          "value": "~₹2,000",
-          "label": "annual school expenses per child"
+          "value": "₹300/month",
+          "label": "maths tuition cost"
         }
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
         "emoji": "🏥",
-        "headline": "Government hospital visits and workshop dust worries",
+        "headline": "She worries about herself last; the 108 number is on the wall.",
         "points": [
-          "Delivered all three children at government district hospital, takes them for vaccinations though waiting times are long and medicines need outside purchase.",
-          "Mother-in-law manages diabetes and high blood pressure with government clinic tablets, family struggles to afford prescribed diet.",
-          "Recurrent back pain from workshop bending and lung irritation from dust and chemical fumes, no protective equipment available."
-        ]
+          "Specialist care means the district hospital forty kilometres away in Bidar city.",
+          "Youngest daughter had bronchitis last summer; April dust storms regularly aggravate children's breathing.",
+          "Ayushman Bharat cards are held, but navigating private-hospital reimbursement paperwork has proved difficult."
+        ],
+        "stat": {
+          "value": "40 km",
+          "label": "distance to district hospital"
+        }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
         "emoji": "🕌",
-        "headline": "Muslim neighbourhood rooted in Bahmani Sultanate heritage",
+        "headline": "Dakhni roots, dargah blessings, cordial ties across communities.",
         "points": [
-          "Family belongs to Bidar's generations-old Muslim community, Urdu and Dakhni spoken at home and in market lanes.",
-          "Visits Dargah-e-Shareef of Khwaja Bande Nawaz in Kalaburagi once a year during urs by KKRTC bus with whole household.",
-          "Feels pride in Bidar's Deccani heritage and frustration that multilingual character is read as foreignness rather than rooted Karnataka identity."
+          "Dakhni Urdu is the household tongue; she shifts to Kannada mixed with Urdu loanwords in market and school.",
+          "The local Sufi dargah is visited for blessings before each sowing — a habit shared across community lines.",
+          "Reciprocal labour and lending at harvest connects her to neighbouring Lingayat and SC farming families."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🆔",
-        "headline": "Ration card, Ayushman Bharat and Gruha Lakshmi support",
+        "emoji": "🗳️",
+        "headline": "Gruha Lakshmi arrived without an intermediary — a first.",
         "points": [
-          "Collects subsidised rice and kerosene monthly from ration shop, enrolled for Gruha Lakshmi scheme's monthly two thousand rupees cushion.",
-          "Ayushman Bharat card came through local Asha worker's help, covered much of husband's minor surgery bill two years ago.",
-          "Hopes son might benefit from Article 371(J) local-recruitment quota, though does not fully understand domicile-certificate process yet."
-        ],
-        "stat": {
-          "value": "₹2,000",
-          "label": "monthly Gruha Lakshmi deposit"
-        }
+          "Gruha Lakshmi cash transferred directly to her account — the first government money with no go-between.",
+          "Jal Jeevan Mission tap-water connection is listed as approved; the pipeline has not yet reached her lane.",
+          "MGNREGA registration goes through the gram panchayat; Rashid takes days during dry farming spells."
+        ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
         "emoji": "💭",
-        "headline": "Craft pride and daughters' futures drive daily determination",
+        "headline": "Good crop, bad price — she has lived that season already.",
         "points": [
-          "Worries most about money, whether workshop orders will come, whether children's school fees can be paid on time.",
-          "Proud of centuries-old Bidriware skill but frustrated reputation does not translate into steady artisan income beyond token awards.",
-          "Determined daughters finish schooling and have choices she did not, resents 'most backward' label that feels like insult not remedy."
+          "The APMC rate can halve between sowing and sale; one good harvest still barely cleared the input loan.",
+          "She holds a matter-of-fact view that Bidar is perennially underfunded compared with southern Karnataka districts.",
+          "Quietly proud her elder daughter is in high school — something Zareena herself was not able to complete."
         ]
       }
     ],
     "worries": [
-      "Workshop orders drying up",
-      "School fees and costs",
-      "Medical emergency debt",
-      "Daughters' future choices",
-      "Craft income instability",
-      "Being labelled backward"
-    ]
+      "Tur price collapse",
+      "Daughter's marriage timing",
+      "Pipeline not arriving",
+      "Anaemia, own fatigue",
+      "Loan repayment pressure",
+      "Specialist care access"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Zareena — a smallholder farmer in Humnabad taluk, Bidar district, Karnataka.",
+          "show": []
+        },
+        {
+          "scene": "household",
+          "text": "My husband Rashid and I farm together. We have three children and his mother lives with us — five in all.",
+          "show": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before dawn I light the cooking fire and fetch water.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Mornings I am in the field — checking for pod-borer, reading the soil.",
+          "show": [
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Afternoons I manage the kirana credit account, tracking what this season still owes us.",
+          "show": [
+            3
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "We farm about 3 acres of rainfed black-cotton soil — mostly tur dal, with a jowar strip for home use.",
+          "say": "We farm about three acres of rainfed black-cotton soil — mostly tur dal, with a jowar strip for home use.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "world",
+          "text": "One bad price year can wipe a good harvest. The 2016-17 tur collapse — I have not forgotten it."
+        },
+        {
+          "scene": "worries",
+          "text": "Tur prices, loan repayment, my daughter's future, a water pipeline that has not arrived — these weigh on me.",
+          "show": [
+            0,
+            4,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My own fatigue and anaemia I worry about last. Specialist care is 40 km away in Bidar.",
+          "say": "My own fatigue and anaemia I worry about last. Specialist care is forty kilometres away in Bidar.",
+          "show": [
+            3,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Zareena — a composite persona built from public data to represent voices like mine. I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "34",
-    "occupation": "Bidriware artisan and workshop assistant",
-    "community": "Muslim"
+    "age": "38",
+    "occupation": "Tur and sorghum dryland smallholder",
+    "community": "Muslim (Dakhni-speaking)"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Bidar district",
+        "url": "https://en.wikipedia.org/wiki/Bidar_district",
+        "revid": 1389838526
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-558-female",
   "source": "generated",
-  "createdAt": "2026-11-24T23:03:31+00:00"
+  "createdAt": "2026-12-08T07:28:49+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💍",
+          "label": "Marriage pressure",
+          "detail": "Family hopes to defer marriage talks until daughter finishes at least Class Ten."
+        },
+        {
+          "emoji": "📐",
+          "label": "Tuition cost",
+          "detail": "Three hundred rupees monthly for maths coaching strains a harvest-dependent household budget."
+        },
+        {
+          "emoji": "🌧️",
+          "label": "Harvest income risk",
+          "detail": "A tur price collapse or poor rain can erase the cash that keeps school fees paid."
+        },
+        {
+          "emoji": "🗣️",
+          "label": "Language barrier",
+          "detail": "Dakhni Urdu is the household tongue; Zareena manages only basic Kannada for school dealings."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-558",
+        "pressures": [
+          "Marriage negotiations are already a present worry for the fourteen-year-old; a bad harvest season or family pressure could move the timeline forward and end her schooling before SSLC.",
+          "When loan repayment looms after a poor tur harvest, three hundred rupees a month for private coaching becomes a visible cut to make, directly threatening the daughter's mathematics preparation for SSLC.",
+          "The 2016-17 price collapse is a live memory; if input loans go unpaid, pulling the daughter from school to reduce costs or hasten a marriage settlement becomes a household logic.",
+          "If school communications, forms or parent meetings arrive only in Kannada or English, Zareena's limited Kannada creates distance between her and her daughter's schooling, reducing her ability to advocate or intervene."
+        ],
+        "sanitation": "If the high school Zareena's daughter attends lacked a proper toilet, a fourteen-year-old girl managing a daily bus commute would face a direct and private reason to stop attending.",
+        "district": "The district-level factor flagged is the share of schools offering English as an instruction medium. The card shows the household's primary language is Dakhni Urdu, with only basic Kannada managed by Zareena, and says nothing about English use or access in the household."
+      },
+      "dataLens": {
+        "area": "Bidar",
+        "changes": [
+          {
+            "factor": "% Schools with Functional Total Toilets",
+            "effect": "If functional toilets are missing at her daughter's high school, a fourteen-year-old girl making a daily bus commute to Humnabad high school faces a direct and private reason to stop attending before SSLC."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Classrooms described as being in good condition would matter to the son and youngest daughter as they move into higher classes, but the card does not indicate the current state of their specific school buildings."
+          },
+          {
+            "factor": "% Schools with Library",
+            "effect": "If the high school her daughter attends had a library with Urdu or basic Kannada materials, it could support home study in a household where Zareena reads Urdu and coaches from a position of Class Eight literacy."
+          }
+        ],
+        "lag": {
+          "factor": "% Teachers Trained in ICT/Computers",
+          "effect": "With ICT-trained teachers scarce in Bidar, the daughter sitting SSLC and any future child entering secondary school would have limited exposure to computer skills, narrowing options beyond farming in a district Zareena already considers underfunded."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-558",
+      "underFive": "No child under five is listed in this household; the youngest daughter is six.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "The youngest daughter is six, just past this window. If Zareena has a future pregnancy, ensuring that child attends Anganwadi from age three would matter directly."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Zareena notes her own anaemia and fatigue. If she were to have another pregnancy, sustained iron-folic acid adherence would be critical given her existing iron burden."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The family holds Ayushman Bharat cards but finds reimbursement paperwork hard to navigate, limiting effective coverage despite being nominally insured."
+        }
+      ]
+    }
+  }
 }

@@ -1,0 +1,96 @@
+{
+  "personaId": "29-575-male",
+  "version": "64c42d968a",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "a composite portrait of a middle-aged Billava man from Puttur taluk",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "a middle-aged Billava man from Puttur taluk who oversees a cashew processing shed",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Puttur taluk",
+      "quote": "a middle-aged Billava man from Puttur taluk",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Floor supervisor at cashew processing unit; manages arecanut holding",
+      "quote": "oversees a cashew processing shed and manages a small arecanut holding on the family land",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Billava",
+      "quote": "Suresh belongs to the Billava community, the most numerous among Tulu communities in Dakshina Kannada",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Tulu",
+      "quote": "He speaks Tulu at home and in the community",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, two children, widowed mother",
+      "quote": "Suresh lives with his wife Shanthi, their two children, and his widowed mother",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 17, son aged 13",
+      "quote": "elder child is a daughter of seventeen now in Pre-University College in Puttur town; the younger is a son of thirteen",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "One-acre arecanut garden on family land",
+      "quote": "what the family's one-acre arecanut garden brings in after selling to CAMPCO's local collection point",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Modest monthly salary plus arecanut garden income",
+      "quote": "his household as surviving without comfort to spare",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to Pre-University level",
+      "quote": "Suresh studied up to Pre-University level in Puttur before joining the cashew trade",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Mid-sized laterite-walled tiled house",
+      "quote": "Suresh leaves his tiled house among arecanut and cashew trees",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "State bus service",
+      "quote": "He uses the state bus for travel to Mangaluru",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "health_access",
+      "value": "Nearby PHC; Puttur government hospital; Mangaluru for specialist care",
+      "quote": "nearest government primary health centre is a few kilometres from the house... family travels to Puttur town's government hospital or... to Mangaluru"
+    }
+  ],
+  "placeCheck": {
+    "place": "Puttur taluk, Dakshina Kannada",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Mangaluru District",
+        "url": "https://en.wikipedia.org/wiki/Mangaluru_District",
+        "revid": 1388615751
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:42+00:00",
+  "studyFraming": []
+}

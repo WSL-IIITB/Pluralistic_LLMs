@@ -1,0 +1,204 @@
+{
+  "personaId": "29-575-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "64c42d968a",
+      "evidenceItems": 10,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Household grows arecanut and bananas; Shanthi tends kitchen garden of vegetables; staples likely supplemented with vegetables and fruit from garden.",
+          "basis": "persona",
+          "quote": "Shanthi manages the household, tends a small kitchen garden of vegetables and banana, and joins the cashew harvest on the family plot in season."
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "A few kilometres from the house to the nearest government PHC.",
+          "basis": "persona",
+          "quote": "The nearest government primary health centre is a few kilometres from the house, adequate for fevers, minor injuries and regular check-ups."
+        },
+        "household_below_poverty_line": {
+          "value": "Economic pressure constant but not acute; no BPL card mentioned. Covered under Ayushman Bharat–Arogya Karnataka.",
+          "basis": "persona",
+          "quote": "Economic pressure is constant but not acute; he describes his household as surviving without comfort to spare."
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "Billava community, a Tulu OBC community; not Scheduled Tribe or Scheduled Caste.",
+          "basis": "persona",
+          "quote": "Suresh belongs to the Billava community, the most numerous among Tulu communities in Dakshina Kannada, with historical roots in toddy-tapping and long organised as a politically active caste."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:41+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "64c42d968a",
+      "evidenceItems": 7,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no — household has steady dual income and land; economic pressure described as constant but not acute",
+          "basis": "persona",
+          "quote": "Economic pressure is constant but not acute; he describes his household as surviving without comfort to spare."
+        },
+        "girl_at_marriage_risk": {
+          "value": "no — daughter aged 17 is enrolled in PU college; no mention of marriage pressure",
+          "basis": "persona",
+          "quote": "his daughter Ankitha he and Shanthi have made a conscious effort: she attends a private English-medium PU college in Puttur town"
+        },
+        "household_migrates_seasonally": {
+          "value": "no — Suresh works locally year-round; family is settled in their own house in Puttur taluk",
+          "basis": "persona",
+          "quote": "Suresh has stayed back, partly because his mother needed care after his father died, partly because he felt he lacked the right contacts to arrange a Gulf visa."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no — both parents present in household; widowed mother also co-resident",
+          "basis": "persona",
+          "quote": "Suresh lives with his wife Shanthi, their two children, and his widowed mother in a mid-sized laterite-walled house"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no — Billava community, not Scheduled Tribe; lives in settled laterite-walled house near Puttur town",
+          "basis": "persona",
+          "quote": "Suresh belongs to the Billava community, the most numerous among Tulu communities in Dakshina Kannada, with historical roots in toddy-tapping"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — Suresh studied to PU level and consciously invests in both children's schooling, aiming for salaried employment",
+          "basis": "persona",
+          "quote": "The family's hope is that at least one child secures salaried employment outside the cashew trade."
+        },
+        "non_kannada_speaking_household": {
+          "value": "yes — household speaks Tulu at home; Kannada used at work, not as primary home language",
+          "basis": "persona",
+          "quote": "He speaks Tulu at home and in the community, switches to Kannada at the processing unit"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "no — daughter travels daily by state bus to PU college in Puttur town without stated restriction",
+          "basis": "persona",
+          "quote": "she attends a private English-medium PU college in Puttur town, travelling by the state bus service each day"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:44+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "64c42d968a",
+      "evidenceItems": 14,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "industry-salary",
+          "basis": "persona",
+          "quote": "His monthly salary is modest, supplemented by what the family's one-acre arecanut garden brings in after selling to CAMPCO's local collection point."
+        },
+        "farm_irrigated": {
+          "value": "If the arecanut garden relies on the heavy Western Ghats monsoon rainfall typical of Puttur taluk lateritic foothills, it is rain-fed; no irrigation source is mentioned.",
+          "basis": "conditional"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Suresh has stayed back, partly because his mother needed care after his father died, partly because he felt he lacked the right contacts to arrange a Gulf visa."
+        },
+        "highest_education_level": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_industrial_zone": {
+          "value": "Within a few kilometres; Suresh commutes daily to a cashew processing unit on the outskirts of Puttur town.",
+          "basis": "persona",
+          "quote": "Suresh leaves his tiled house among arecanut and cashew trees around six each morning and reaches the processing unit on the outskirts of Puttur town by seven."
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Suresh sometimes borrows short-term from a Billava community credit society to cover term payments."
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-crop-failure",
+          "basis": "persona",
+          "quote": "Koleroga or mahali fruit rot has damaged a portion of their garden in wet years, and the cost of fungicide and hired pruning labour eats into the margin."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "he notes that buses on some routes near the ghats are irregular."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Suresh is covered under the Ayushman Bharat–Arogya Karnataka scheme, which he has used once to cover a minor surgery his mother required."
+        },
+        "land_holding": {
+          "value": "1 acre, arecanut garden on family land",
+          "basis": "persona",
+          "quote": "the family's one-acre arecanut garden brings in after selling to CAMPCO's local collection point."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — cashew processing (grading, moisture checking, despatch management as floor supervisor)",
+          "basis": "persona",
+          "quote": "checking moisture, grading quality, and managing despatch records."
+        },
+        "non_farm_income": {
+          "value": "Monthly salary as cashew processing unit floor supervisor; supplementary supervisory wages at paddy-storage shed in off-season.",
+          "basis": "persona",
+          "quote": "During the off-season, when cashew arrivals slow, Suresh picks up supervisory work at a paddy-storage shed run by a Puttur trader, keeping income steady through the year."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:49+00:00"
+    }
+  }
+}

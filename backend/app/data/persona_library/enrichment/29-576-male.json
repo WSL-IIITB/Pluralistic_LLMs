@@ -1,0 +1,253 @@
+{
+  "personaId": "29-576-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "40b4c373c5",
+      "evidenceItems": 10,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Rathan lives with his wife Susheela, their two children, and his widowed mother in a modest tiled house."
+        },
+        "girl_at_marriage_risk": {
+          "value": "In their district, 10 child marriages were recorded January–October 2025 and a Class X girl faced early-marriage pressure requiring Child Helpline intervention in 2024.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E4",
+            "E6"
+          ],
+          "claims": [
+            "Girls under marriage pressure: A 2024 case involved a Class X girl whose families had agreed to defer marriage after Child Helpline intervention, showing early-marriage pressure on schoolgirls.",
+            "Child marriages, January-October 2025: 10"
+          ],
+          "sources": [
+            {
+              "title": "Karnataka horror: Kodagu man decapitates Class X girl after engagement called off",
+              "outlet": "The Week",
+              "url": "https://www.theweek.in/news/india/2024/05/10/crime-news-karnataka-horror-kodagu-man-decapitates-class-x-girl-after-engagement-called-off-flees-with-victim-s-head.amp.html",
+              "date": "2024-05-10"
+            },
+            {
+              "title": "Drastic fall in child marriage numbers in Old Mysuru region",
+              "outlet": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/mysuru/drastic-fall-in-child-marriage-numbers-in-old-mysuru-region/articleshow/125918000.cms",
+              "date": "2025-12-12"
+            }
+          ]
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Rathan rises before six most mornings and walks roughly two kilometres along a red-mud track to reach the estate where he has worked for nearly fifteen years."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Rathan lives with his wife Susheela, their two children, and his widowed mother in a modest tiled house."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Rathan belongs to the Arebhashe Gowda community, whose members speak Are Bhashe — a language distinct from both standard Kannada and Kodava Takk."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Rathan completed his SSLC from a Kannada-medium government high school in Virajpet town, then stopped formal education when his father fell ill."
+        },
+        "non_kannada_speaking_household": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Rathan belongs to the Arebhashe Gowda community, whose members speak Are Bhashe — a language distinct from both standard Kannada and Kodava Takk."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:45+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "40b4c373c5",
+      "evidenceItems": 6,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "4 km",
+          "basis": "persona",
+          "quote": "The family's nearest primary health centre is about four kilometres away and is usually staffed, though a specialist is not always present."
+        },
+        "household_below_poverty_line": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He receives PM-KISAN payments for his small plot and has a ration card under the NPHH category."
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [
+        {
+          "key": "safe_water_and_sanitation",
+          "value": "water only",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "He has interacted with the gram panchayat mainly over the Jal Jeevan Mission tap-water connection, which reached his hamlet two years ago after a long wait.",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:06:47+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "40b4c373c5",
+      "evidenceItems": 10,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "farm-wage",
+          "basis": "persona",
+          "quote": "Rathan is a composite portrait of an Arebhashe Gowda man in his mid-forties living in a rural hamlet of Virajpet taluk, Kodagu, who works as a wage labourer on a mid-sized pepper and cardamom estate"
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "he grows paddy in the low-lying gadde land behind his house and keeps a small pepper vine nursery"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Rathan lives with his wife Susheela, their two children, and his widowed mother in a modest tiled house."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Rathan completed his SSLC from a Kannada-medium government high school in Virajpet town, then stopped formal education when his father fell ill"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, Kodagu's economy is based on plantation agriculture and tourism with no industrial estate mentioned; industry is only 13.2% of district economy.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E9"
+          ],
+          "claims": [
+            "Economy tied to coffee and tourism: Reporting says Kodagu's economy solely depends on agricultural produce, mainly plantation and cash crops, and tourism, so shocks to either hit the whole district.",
+            "Per capita income Kodagu 2024-25: Rs 353,701, rank 6 of 31 districts; state average Rs 386,156. Economy: agriculture 41.0%, industry 13.2%, services 45.8%."
+          ],
+          "sources": [
+            {
+              "title": "Rain washes away tourism, trade in coffee bowl",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/rain-washes-away-tourism-trade-688870.html",
+              "date": "2018-08-22"
+            },
+            {
+              "title": "Economic Survey of Karnataka 2025-26",
+              "outlet": "Directorate of Economics and Statistics, Government of Karnataka",
+              "url": "https://des.karnataka.gov.in/uploads/Economic_Survey_2025-26_English_FinalMpdf_1772796504.pdf",
+              "date": "2026"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-natural-disaster",
+          "basis": "persona",
+          "quote": "a bull elephant destroyed most of his paddy crop one October — and he is still waiting for the ex-gratia compensation to be fully disbursed"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "he demands from government, stated plainly at panchayat meetings, is faster compensation for wildlife damage, better bus frequency on the estate road"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He receives PM-KISAN payments for his small plot and has a ration card under the NPHH category."
+        },
+        "land_holding": {
+          "value": "Quarter-acre own plot (paddy and pepper nursery), rain-fed gadde land",
+          "basis": "persona",
+          "quote": "he supplements income by working a quarter-acre plot of his own where he grows paddy in the low-lying gadde land behind his house"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — pepper and cardamom estate cultivation (harvesting, sorting, tending cardamom clumps, nursery management)",
+          "basis": "persona",
+          "quote": "he tends cardamom clumps in the lower shaded gulley, weeds, prunes, and applies fertiliser under the estate supervisor's direction"
+        },
+        "non_farm_income": {
+          "value": "No non-farm income stated; Susheela's self-help group via SKDRDP provides some financial access but no stated cash income beyond estate wages.",
+          "basis": "persona",
+          "quote": "Susheela chairs a local self-help group linked through SKDRDP, which gives her a degree of financial independence and social standing"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:06:59+00:00"
+    }
+  }
+}

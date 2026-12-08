@@ -1,0 +1,299 @@
+{
+  "personaId": "29-559-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "726066e5b1",
+      "evidenceItems": 14,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Yallappa's dominant worry is the widening distance between his mill wage and the cost of his elder daughter's education, including bus passes beyond the Shakti scheme's coverage, stationery and examination fees."
+        },
+        "girl_at_marriage_risk": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The elder daughter has entered government pre-university college, the first in Yallappa's immediate family to reach that stage, a fact he mentions with quiet insistence in every neighbourhood conversation."
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Yallappa lives in a rented two-room house in a predominantly Madiga locality on the southern edge of Sindhanur town with his wife Sumitra, their two daughters aged fifteen and eleven, and his widowed mother."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, government high schools have documented vacant teacher posts; Mallata Government High School had 6 allocated posts unfilled since 2017-18, and 2025 SSLC results of 52% cited missing teachers.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3",
+            "E5",
+            "E14"
+          ],
+          "claims": [
+            "SSLC failure and exam-related exits: Raichur passed only 52 percent in SSLC 2025, among the weakest in the state; experts cited missing teachers and infrastructure. Results recovered to 94.41 percent in 2026, ranked 21st of 35.",
+            "Zero-teacher government high schools: Mallata Government High School in Raichur has had no permanent teachers since it opened in 2017-18, with six posts vacant, though it still reported a 90 percent SSLC pass in 2021-22.",
+            "Vacant posts at Mallata high school, 2023: 6 allocated teaching posts unfilled since 2017-18"
+          ],
+          "sources": [
+            {
+              "title": "Karnataka CM Orders For Action Against School Education Dept Officials For Low SSLC Pass Percentage",
+              "outlet": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/!state/karnataka-cm-action-against-school-education-dept-officials-low-sslc-pass-percentage-enn25053102263",
+              "date": "2025-05-31"
+            },
+            {
+              "title": "Karnataka SSLC Result 2026 District Rank List Out: Dakshina Kannada Tops with 98.4%",
+              "outlet": "Inya Trust (results blog)",
+              "url": "https://www.inyatrust.co.in/2026/04/karnataka-sslc-result-2026-district-rank-list-pass-percentage.html",
+              "date": "2026-04"
+            },
+            {
+              "title": "Karnataka girls studying in zero-teacher schools want to become teachers",
+              "outlet": "The News Minute",
+              "url": "https://www.thenewsminute.com/amp/story/karnataka/karnataka-girls-studying-in-zero-teacher-schools-want-to-become-teachers",
+              "date": "2023-10-11"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Yallappa lives in a rented two-room house in a predominantly Madiga locality on the southern edge of Sindhanur town with his wife Sumitra, their two daughters aged fifteen and eleven, and his widowed mother."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Yallappa belongs to the Madiga Scheduled Caste community, one of the numerically significant Dalit groups across Raichur district."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Yallappa studied up to the eighth standard in a Kannada-medium government school in a nearby village before his father's illness pulled him into daily labour; he can read Kannada and do basic arithmetic."
+        },
+        "non_kannada_speaking_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If prevailing community norms around adolescent girls' mobility applied to this household, it would affect Kaveri's daily bus commute; however, Sumitra actively supports the girls' schooling.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "non_kannada_speaking_household",
+          "value": "no",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "home_language: Kannada",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T08:02:50+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "726066e5b1",
+      "evidenceItems": 11,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "Yes — Sumitra had anaemia during her second pregnancy and still takes iron supplements from the PHC.",
+          "basis": "persona",
+          "quote": "Sumitra had anaemia during her second pregnancy and still attends the PHC periodically for iron supplements."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "If Sumitra received antenatal care, it was likely at the PHC, which she still attends for iron supplements post-delivery.",
+          "basis": "conditional"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "Yes — Madiga Scheduled Caste, one of the numerically significant Dalit groups in Raichur district.",
+          "basis": "persona",
+          "quote": "Yallappa belongs to the Madiga Scheduled Caste community, one of the numerically significant Dalit groups across Raichur district."
+        }
+      },
+      "dropped": [
+        {
+          "key": "child_diet",
+          "value": "PDS rice is the staple; household income of 12–14k is tight, suggesting limited pulses, milk or eggs routinely.",
+          "basis": "conditional",
+          "reason": "conditional value does not start with 'If'",
+          "quote": "",
+          "evidence": []
+        },
+        {
+          "key": "anganwadi_access_quality",
+          "value": "In their district, anganwadis serve one meal but persistent gaps mean 89,000 malnourished children and high stunting rates per E4, E11.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['11']",
+          "quote": "",
+          "evidence": [
+            "E3",
+            "E4",
+            "E11"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:02:57+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "726066e5b1",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "industry-salary",
+          "basis": "persona",
+          "quote": "Yallappa rises before five o'clock every morning and walks to a mid-sized rice mill on the outskirts of Sindhanur town, where he supervises a team of loading workers"
+        },
+        "farm_irrigated": {
+          "value": "no-farm-land",
+          "basis": "persona",
+          "quote": "Yallappa lives in a rented two-room house in a predominantly Madiga locality on the southern edge of Sindhanur town"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Yallappa lives in a rented two-room house in a predominantly Madiga locality on the southern edge of Sindhanur town with his wife Sumitra, their two daughters aged fifteen and eleven, and his widowed mother"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "His elder daughter Kaveri attends a government pre-university college in Sindhanur town"
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "In their district, Sindhanur taluk was declared drought-hit and paddy-linked mill and APMC work faces losses when canal water is cut for dam repairs.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2",
+            "E8"
+          ],
+          "claims": [
+            "Paddy economy exposed to dam repairs: Raichur's rice belt, with mills, labour and APMC work tied to paddy, faces losses when canal water for the second crop is stopped for dam repairs.",
+            "Raichur taluks declared drought-hit, June 2019: Raichur, Sindhanur, Manvi, Devdurg and Lingsugur"
+          ],
+          "sources": [
+            {
+              "title": "Work on Tungabhadra dam's new gates may rob paddy farmers of rabi crop in Karnataka",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fwork-on-tungabhadra-dams-new-gates-may-rob-paddy-farmers-of-rabi-crop-in-karnataka-3805153",
+              "date": "2025-11-21"
+            },
+            {
+              "title": "After devastating flood, Raichur farmers face drought",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fafter-devastating-flood-raichur-farmers-face-drought-757751.html",
+              "date": "2019-08-29"
+            }
+          ]
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "His elder daughter Kaveri attends a government pre-university college in Sindhanur town and travels by KKRTC bus, using the Shakti free-travel scheme"
+        },
+        "government_scheme_recipient": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "land_holding": {
+          "value": "landless",
+          "basis": "persona",
+          "quote": "Yallappa lives in a rented two-room house in a predominantly Madiga locality on the southern edge of Sindhanur town"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — rice mill loading supervision and APMC cotton-weighing work",
+          "basis": "persona",
+          "quote": "he supervises a team of loading workers who shift paddy sacks from the drying yard onto trucks bound for wholesale markets in Raichur city and beyond"
+        },
+        "non_farm_income": {
+          "value": "Wife's hand-washing income from two neighbours; mother's elderly-widow state pension covering part of medicines",
+          "basis": "persona",
+          "quote": "Sumitra manages the household and supplements income by taking in clothes for hand-washing from two neighbouring households"
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "Within Sindhanur town outskirts; rice mill is walking distance; ginning units also present in district.",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E9"
+          ]
+        },
+        {
+          "key": "government_scheme_recipient",
+          "value": "yes",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "He has a ration card and accesses the PDS rice allocation at the fair-price shop each month, regarding Anna Bhagya rice as genuinely reducing household food expenditure",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:03:01+00:00"
+    }
+  }
+}

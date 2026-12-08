@@ -1,0 +1,86 @@
+{
+  "personaId": "29-558-female",
+  "version": "b06c5a69bb",
+  "attributes": {
+    "gender": {
+      "value": "Woman",
+      "quote": "Zareena is a composite portrait of a Muslim smallholder woman farming tur dal and jowar on a few acres of rainfed black-cotton soil",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Humnabad taluk",
+      "quote": "farming tur dal and jowar on a few acres of rainfed black-cotton soil in Humnabad taluk",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Muslim",
+      "quote": "Zareena is a composite portrait of a Muslim smallholder woman",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Islam",
+      "quote": "women's Quran-reading circles that meet on Thursday evenings, and the annual Muharram observances",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Dakhni Urdu",
+      "quote": "Dakhni Urdu is her mother tongue and the language of the household",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, three children, and widowed mother-in-law",
+      "quote": "Zareena lives in a joint household with her husband Rashid, their three children, and his widowed mother",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Three children: daughter 14, son 11, daughter 6",
+      "quote": "The older two children are a daughter of fourteen and a son of eleven; the youngest, a daughter, is six",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied until Class Eight",
+      "quote": "Zareena herself studied until Class Eight at the Urdu-medium government school in Humnabad before her marriage was arranged",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Pending Jal Jeevan Mission tap connection; currently fetches water",
+      "quote": "She filed a Jal Jeevan Mission tap-water connection application two years ago; it is listed as approved but the pipeline to her lane has not yet reached",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC in Humnabad; district hospital in Bidar for specialists",
+      "quote": "The nearest government primary health centre is in Humnabad town, adequate for fever, minor injuries and antenatal visits, but anything requiring a specialist means the district hospital in Bidar city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "occupation",
+      "value": "Smallholder farmer growing tur dal and jowar",
+      "quote": "She works a small plot of around three acres on the outskirts of Humnabad town, most of it under tur dal with a strip of jowar"
+    },
+    {
+      "key": "land",
+      "value": "Around three acres rainfed black-cotton soil",
+      "quote": "She works a small plot of around three acres on the outskirts of Humnabad town"
+    }
+  ],
+  "placeCheck": {
+    "place": "Humnabad, Bidar district, Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bidar district",
+        "url": "https://en.wikipedia.org/wiki/Bidar_district",
+        "revid": 1389838526
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:01+00:00",
+  "studyFraming": []
+}

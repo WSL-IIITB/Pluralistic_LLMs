@@ -1,0 +1,105 @@
+{
+  "personaId": "29-576-female",
+  "version": "e043545413",
+  "attributes": {
+    "age": {
+      "value": "39",
+      "quote": "She is a Kodava woman, age 39",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "She is a Kodava woman, age 39",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village off Madikeri-Napoklu road, Madikeri taluk, Kodagu",
+      "quote": "a village off the Madikeri-Napoklu road in Kodagu district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Coffee-and-pepper estate manager and homestay manager",
+      "quote": "she runs a small homestay the family began letting to tourists... She oversees breakfast and check-out for guests... then walks the coffee-and-pepper plot",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Kodava, patrilineal okka clan",
+      "quote": "married into a patrilineal okka (clan) whose ancestral ainmane house and roughly eight-acre coffee-and-pepper estate",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Kodava traditional practice alongside mainstream Hindu worship",
+      "quote": "Kodava deity shrines that anchor local religious practice alongside, rather than instead of, mainstream Hindu worship",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kodava Takk",
+      "quote": "she and her husband speak Kodava Takk, a distinct, traditionally unwritten Dravidian language rather than a Kannada dialect",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, parents-in-law, two children",
+      "quote": "She lives in a joint household with her husband, his parents, and their two children",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 15, son aged 10",
+      "quote": "a fifteen-year-old daughter who boards at a school in Madikeri town for Class 10, and a ten-year-old son at the village primary school",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly eight-acre coffee-and-pepper estate",
+      "quote": "roughly eight-acre coffee-and-pepper estate",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Middle income bracket, comfortable by district standards",
+      "quote": "places her in a middle income bracket, comfortable by district standards but exposed to coffee-price swings",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied through PUC at a Madikeri college",
+      "quote": "She studied through PUC at a Madikeri college before marriage",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Ancestral ainmane house",
+      "quote": "ancestral ainmane house and roughly eight-acre coffee-and-pepper estate",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Zilla Panchayat drinking-water schemes",
+      "quote": "her most regular civic dealings are with the Zilla Panchayat and the Madikeri taluk office over drinking-water schemes",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Road travel; Karnataka Shakti scheme free bus for children",
+      "quote": "Free bus travel for women and girls under Karnataka's Shakti scheme... has made her daughter's occasional trips home from her Madikeri hostel and her son's local commute noticeably cheaper",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Public PHCs, district hospital Madikeri; serious cases to Mysuru",
+      "quote": "For routine care her family relies on Kodagu's public health network... For anything beyond that... the family's understood plan is to travel to Mysuru",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Village off Madikeri-Napoklu road, Madikeri taluk, Kodagu",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Kodagu district",
+        "url": "https://en.wikipedia.org/wiki/Kodagu_district",
+        "revid": 1385643826
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:10:11+00:00",
+  "studyFraming": []
+}

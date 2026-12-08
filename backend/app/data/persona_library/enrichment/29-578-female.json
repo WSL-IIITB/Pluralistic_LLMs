@@ -1,0 +1,231 @@
+{
+  "personaId": "29-578-female",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "e80256d4d5",
+      "evidenceItems": 5,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "Anaemia likely; takes iron tablets from anganwadi when stocks available, suggesting known risk but inconsistent supplementation.",
+          "basis": "persona",
+          "quote": "Anaemia is common among women in the neighbourhood and she takes iron tablets distributed through the anganwadi when stocks are available."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Ragi as primary staple; brinjal and greens from kitchen garden; pulses and other items not explicitly mentioned.",
+          "basis": "persona",
+          "quote": "The ragi she sells at the Gundlupete weekly market, keeping a portion for home consumption as the staple grain"
+        },
+        "anganwadi_access_quality": {
+          "value": "Anganwadi renovated under Aspirational District programme; iron tablets available only when stocks permit, suggesting irregular supply quality.",
+          "basis": "persona",
+          "quote": "she takes iron tablets distributed through the anganwadi when stocks are available"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "8",
+          "basis": "persona",
+          "quote": "Savitha studied through class eight at the government Kannada-medium school in her village before the family needed her labour at home"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; Savitha belongs to the Vokkaliga community, an OBC agricultural community, not SC or ST.",
+          "basis": "persona",
+          "quote": "Savitha belongs to the Vokkaliga community, which has a visible presence in Gundlupete alongside the district's larger Scheduled Caste and Scheduled Tribe populations"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:07:16+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "e80256d4d5",
+      "evidenceItems": 14,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes; household cash can fall below subsistence after drought or crop loss, relying on MGNREGA as income floor",
+          "basis": "persona",
+          "quote": "Household cash rarely exceeds a few thousand rupees a month in a good season and can fall below subsistence after drought or crop loss."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no; household farms its own two acres and uses local MGNREGA work in lean seasons; no seasonal migration mentioned",
+          "basis": "persona",
+          "quote": "In lean monsoon years she enrolls in MGNREGA work on road-repair and tank-desilting projects organised through the gram panchayat, which provides a floor income when the crop is thin."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no; both parents present in household, husband does local wage labour in Gundlupete town",
+          "basis": "persona",
+          "quote": "Savitha lives in a plastered two-room house with her husband Ramesha, her mother-in-law, and two children, a daughter of fourteen and a son of ten."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no; Savitha is Vokkaliga, not Scheduled Tribe; household is at the forest edge but not a tribal hamlet or ashram-school catchment",
+          "basis": "persona",
+          "quote": "Savitha belongs to the Vokkaliga community, which has a visible presence in Gundlupete alongside the district's larger Scheduled Caste and Scheduled Tribe populations of Soliga, Jenu Kuruba and Betta Kuruba communities."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes; Savitha is literate through Class 8 and explicitly frames daughter's SSLC completion as the household's most important investment",
+          "basis": "persona",
+          "quote": "She is proud that her daughter is continuing in school past the point where she herself had to stop, and she frames that continuity as the household's most important investment."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no; household's primary language is Kannada; daughter attends Kannada-medium government school",
+          "basis": "persona",
+          "quote": "Savitha studied through class eight at the government Kannada-medium school in her village"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:07:17+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "e80256d4d5",
+      "evidenceItems": 11,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Savitha rises before five to light the stove with firewood gathered from the field boundary, then walks her two acres of rainfed land to check the ragi crop"
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "grows rainfed ragi and a small patch of cotton on inherited land at the edge of the Bandipur forest corridor"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Savitha lives in a plastered two-room house with her husband Ramesha, her mother-in-law, and two children, a daughter of fourteen and a son of ten"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Her daughter attends the government high school in Gundlupete town, travelling by KSRTC bus using the Shakti scheme"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, a 1,520-acre industrial park exists but most land lies vacant with very few operational industries, so effective distance to working industrial employment is large.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E6",
+            "E7"
+          ],
+          "claims": [
+            "Few industries, idle industrial park: The state set up a 1520-acre industrial park, but investors stayed away and most of the land lies vacant, so the district has far fewer industries and jobs than others.",
+            "Industrial park land in Chamarajanagara: 1520-acre",
+            "Share of park used by small industries, 2022: 30-40 percent"
+          ],
+          "sources": [
+            {
+              "title": "Industrialists shy away from backward Chamarajanagar",
+              "outlet": "assets.thehansindia.com",
+              "url": "https://assets.thehansindia.com/karnataka/industrialists-shy-away-from-backward-chamarajanagar-727806",
+              "date": "2022-02-05"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "she resents what she and her neighbours widely describe as Chamarajanagara being overlooked within Karnataka, with roads, hospitals and college infrastructure clustered toward Mysuru city"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "In lean monsoon years she enrolls in MGNREGA work on road-repair and tank-desilting projects organised through the gram panchayat, which provides a floor income when the crop is thin"
+        },
+        "land_holding": {
+          "value": "2 acres, rain-fed, inherited",
+          "basis": "persona",
+          "quote": "She has a Bhoomi-registered land record for her two acres, which she guards carefully as it determines her eligibility for crop insurance and bank loans"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — rainfed ragi and cotton smallholder farming, with knowledge of cooperative credit and crop insurance systems",
+          "basis": "persona",
+          "quote": "grows rainfed ragi and a small patch of cotton on inherited land"
+        },
+        "non_farm_income": {
+          "value": "Husband's occasional wage labour in Gundlupete town; MGNREGA earnings in lean monsoon years",
+          "basis": "persona",
+          "quote": "Her husband does occasional wage labour in Gundlupete town, and the combined income is carefully rationed across school fees, kerosene and cooking oil"
+        }
+      },
+      "dropped": [
+        {
+          "key": "crop_or_income_shock_last3yr",
+          "value": "yes-crop-failure",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": null,
+          "evidence": [
+            "E5"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:07:22+00:00"
+    }
+  }
+}

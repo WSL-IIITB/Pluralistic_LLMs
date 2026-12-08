@@ -83,14 +83,43 @@ A man and a woman for every district, kept independent of the dropout study
   `docs/persona-research/neutralized-deletions.md`). The study's reading of their household (school
   pressures, NITI data lens) lives in `src/lib/worldview/personaCards/studyLens/` and shows as a
   separate section.
-- **Generated** — LLM-written from the region's research brief for the empty slots
-  (`scripts/generate_district_personas.py --district 29-577` or `--all`). Not source-verified.
+- **Generated** — LLM-written for the empty district slots from the district's encyclopedia article (English
+  Wikipedia, pinned revision) and the region's research brief; the persona's taluk or town must lie in its
+  district (`scripts/generate_district_personas.py --district 29-577` or `--all`). Not source-verified. Each
+  carries its own dropout and stunting lenses and an intro script played with the browser's voice
+  (`scripts/build_persona_lenses.py`).
 - **Your persona** — created or fine-tuned in the tab (pick region, district, taluk/town and traits,
   generate, edit, save). Stored in `backend/app/data/persona_library/custom/` (git-ignored).
 
 "Ask a question" answers the same question twice with identical evidence — without a persona and as
 the persona — and shows how far they differ. Generating, saving and asking need the backend; the
 static site shows the library read-only (`public/data/persona-library.json`).
+
+### Base personas, use-case enrichment and evaluation
+
+Four steps, each checked, with every failure listed (`docs/persona-eval/REPORT.md`):
+
+1. **Encyclopedia corpus** — `scripts/fetch_encyclopedia.py` fetches the Wikipedia article for each district (two for
+   Ballari's map area), the region articles that exist, and the list of Karnataka's taluks into
+   `backend/app/data/encyclopedia/` (`app/encyclopedia.py` reads them).
+2. **Base attributes** — `scripts/build_persona_attributes.py` restates every persona's basic facts (age, occupation,
+   community, household, land, income, schooling, water, transport, health care…) in 16 fixed keys, each backed by a
+   quote found word for word in the persona's text, and checks the persona's place against the taluk list
+   (`backend/app/data/persona_library/attributes/`, log in `docs/persona-research/base-attributes.md`). The researched
+   cards still carry a few dropout-framed worry chips because the recorded intros speak them; they are listed there.
+3. **Use-case enrichment** — `scripts/enrich_personas.py schema` proposes at most 12 household fields per use case
+   from the district research (reviewed in `docs/persona-enrichment/*.schema.json`); `enrich_personas.py fill` fills them
+   for each persona from its own text and its district's evidence, marking each value *stated*, *district evidence*,
+   *conditional* or *unknown* (`backend/app/data/persona_library/enrichment/`).
+4. **Evaluation** — `scripts/eval_persona_region_match.py` asks Gemma how well each persona fits encyclopedia
+   descriptions of its own and other places (1–10), with place names shown and hidden, at region and district level,
+   plus ranking tests; TF-IDF on the same pairs for comparison (`backend/app/data/persona_eval/{baseline,after}.json`,
+   `docs/persona-eval/manual_sample.csv` for human scoring). `scripts/write_persona_eval_report.py` writes the report.
+
+The Personas tab shows each persona's use-case attributes for the use case on screen, its base attributes, its fit
+score and the evaluation summary (`GET /api/persona-library/extras/<id>`, `GET /api/persona-eval`; static:
+`public/data/persona-extras/`, `public/data/persona-eval.json`). The scripts that call Claude take the deployment from
+`AZURE_ANTHROPIC_DEPLOYMENT` (they were run with `claude-sonnet-4-6`).
 
 ## District income gap (use case)
 

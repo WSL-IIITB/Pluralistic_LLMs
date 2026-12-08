@@ -1,0 +1,96 @@
+{
+  "personaId": "29-569-male",
+  "version": "cf24d91368",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "a composite portrait of a middle-aged Billava man employed at a small coconut oil mill",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "a composite portrait of the men who stayed, tending machines and sorting copra",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village on edge of Kundapura taluk",
+      "quote": "Vitthal lives with his wife Sumithra, their two children, and his widowed mother in a laterite-walled house in a village on the edge of Kundapura taluk",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Worker at a small coconut oil mill",
+      "quote": "Vitthal reports each morning before seven to a small coconut oil mill on the outskirts of Kundapura town",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Billava",
+      "quote": "Vitthal belongs to the Billava community, one of Kundapura taluk's larger social groups",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Tulu",
+      "quote": "Tulu is the language of daily exchange at home and at the mill, though Kannada handles official business",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, two children, and widowed mother",
+      "quote": "Vitthal lives with his wife Sumithra, their two children, and his widowed mother in a laterite-walled house",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter 15, son 11",
+      "quote": "Their elder child is a daughter of fifteen and their younger is a son of eleven",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly half an acre of coconut palms on family land",
+      "quote": "He also tends roughly half an acre of coconut palms on family land a few kilometres away",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Modest daily wage paid fortnightly, plus irregular land income",
+      "quote": "His daily wage, paid fortnightly, is modest and varies with the volume of copra arrivals",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to tenth standard, Kannada-medium government high school",
+      "quote": "Vitthal studied up to the tenth standard at a Kannada-medium government high school near Kundapura",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Laterite-walled house",
+      "quote": "a laterite-walled house in a village on the edge of Kundapura taluk",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Two-wheeler (implied); daughter uses state bus",
+      "quote": "he has spoken to him about the condition of the village road, which deteriorates badly each monsoon season, making the route to the main road difficult for two-wheelers",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "health_access",
+      "value": "Government primary health centre; Udupi city or Manipal for serious cases",
+      "quote": "he relies on the government primary health centre at the nearest town for routine ailments. For anything more serious the family travels to Udupi city or, if referred, to a hospital in Manipal"
+    }
+  ],
+  "placeCheck": {
+    "place": "Kundapura taluk, Udupi",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Udupi district",
+        "url": "https://en.wikipedia.org/wiki/Udupi_district",
+        "revid": 1389708083
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:00+00:00",
+  "studyFraming": []
+}

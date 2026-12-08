@@ -1,0 +1,106 @@
+{
+  "personaId": "29-562-female",
+  "version": "e124739bec",
+  "attributes": {
+    "gender": {
+      "value": "Woman",
+      "quote": "Kokila is a composite portrait of a working-class Vokkaliga woman in Annigeri town",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Annigeri town, Dharwad district",
+      "quote": "a composite portrait of a working-class Vokkaliga woman in Annigeri town, Dharwad district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Part-time worker in puffed-rice processing unit; home stitching",
+      "quote": "Kokila walks to a small puffed-rice unit on the outskirts of Annigeri four mornings a week",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "a composite portrait of a working-class Vokkaliga woman in Annigeri town",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (participates in temple jatra)",
+      "quote": "Kokila participates in the annual temple jatra with her household, contributing to the collective cooking of prasad",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Kokila herself studied through Class nine at a Kannada-medium government school in a village near Annigeri",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, two children, widowed mother-in-law",
+      "quote": "Kokila and Ramanna share a two-room house with their two children, a daughter of fourteen and a son of ten, and with Ramanna's widowed mother",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 14, son aged 10",
+      "quote": "their two children, a daughter of fourteen and a son of ten",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Just under two acres of dryland owned",
+      "quote": "Her husband Ramanna cultivates just under two acres of their own dryland, growing jowar and onions",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Modest and irregular household income",
+      "quote": "Taken together, the household income is modest and irregular, and a poor harvest or a week of illness can disrupt the monthly budget noticeably",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied through Class 9, no formal qualification",
+      "quote": "Kokila herself studied through Class nine at a Kannada-medium government school in a village near Annigeri before her family could not easily manage the costs of continuing",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Two-room house",
+      "quote": "Kokila and Ramanna share a two-room house",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Ward tap connection, intermittent supply",
+      "quote": "Kokila has registered a complaint at the taluk office about the intermittent water supply to their ward",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walks to work; uses Shakti free-bus scheme",
+      "quote": "She is aware of the Shakti free-bus scheme and uses it herself when she travels to Dharwad city",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC in Annigeri; referrals to Dharwad or Hubballi",
+      "quote": "The family uses the government primary health centre in Annigeri for routine illness and maternal care",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "age",
+      "value": "Not stated",
+      "quote": ""
+    }
+  ],
+  "placeCheck": {
+    "place": "Annigeri, Dharwad district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Dharwad district",
+        "url": "https://en.wikipedia.org/wiki/Dharwad_district",
+        "revid": 1387995003
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:25+00:00",
+  "studyFraming": []
+}

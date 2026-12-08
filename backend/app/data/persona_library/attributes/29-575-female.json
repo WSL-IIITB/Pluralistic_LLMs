@@ -1,0 +1,85 @@
+{
+  "personaId": "29-575-female",
+  "version": "768cf68b9a",
+  "attributes": {
+    "gender": {
+      "value": "Woman",
+      "quote": "Chandrika is a composite portrait of a Billava woman smallholder in the mid-ghat fringe of Belthangady taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Belthangady taluk",
+      "quote": "Chandrika is a composite portrait of a Billava woman smallholder in the mid-ghat fringe of Belthangady taluk",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder plantation worker, arecanut and coconut grower",
+      "quote": "Chandrika rises before six to check the arecanut grove her household tends on roughly two acres of lateritic hillside",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Billava",
+      "quote": "Chandrika is Billava, the numerically largest community in Dakshina Kannada",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Tulu",
+      "quote": "She speaks Tulu at home and Kannada at the CAMPCO centre and school",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Herself, mother-in-law, daughter aged 14, son aged 11; husband away",
+      "quote": "Chandrika heads a household of five: her mother-in-law, who is elderly and largely housebound, her two children — a daughter of fourteen and a son of eleven — and herself",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter aged 14, son aged 11",
+      "quote": "her two children — a daughter of fourteen and a son of eleven",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly two acres of lateritic hillside",
+      "quote": "the arecanut grove her household tends on roughly two acres of lateritic hillside outside Belthangady town",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Twenty to thirty thousand rupees in a good areca season; irregular",
+      "quote": "a good areca harvest can bring twenty to thirty thousand rupees in a season, but a Koleroga outbreak or a price slump cuts that sharply",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied through SSLC at Kannada-medium government high school",
+      "quote": "Chandrika studied through SSLC at the Kannada-medium government high school in Belthangady and did not pursue PUC",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "State bus; road becomes treacherous in monsoon",
+      "quote": "the journey is easier since the state bus runs that route",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "PHC four kilometres away; government district hospital in Mangaluru for serious illness",
+      "quote": "The nearest primary health centre is about four kilometres away on a road that becomes treacherous in the July–August monsoon",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Belthangady taluk, Dakshina Kannada",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Mangaluru District",
+        "url": "https://en.wikipedia.org/wiki/Mangaluru_District",
+        "revid": 1388615751
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:23+00:00",
+  "studyFraming": []
+}

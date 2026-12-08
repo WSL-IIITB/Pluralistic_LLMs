@@ -1,0 +1,105 @@
+{
+  "personaId": "29-568-male",
+  "version": "ddda34abef",
+  "attributes": {
+    "age": {
+      "value": "Mid-career adult (age not specified)",
+      "quote": "Pradeep is a composite portrait of a mid-career industrial worker rooted in Bhadravathi's long manufacturing belt",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Pradeep is a composite portrait of a mid-career industrial worker rooted in Bhadravathi's long manufacturing belt",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Bhadravathi town",
+      "quote": "Pradeep lives with his wife Sumithra, their two children, and his widowed mother in a concrete house in a Lingayat-majority neighbourhood of Bhadravathi town",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Pattern-maker and machinist at private foundry",
+      "quote": "He works as a pattern-maker and machinist, shaping wooden and metal patterns used to cast iron components for agricultural equipment and vehicle parts",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Lingayat",
+      "quote": "Pradeep belongs to the Lingayat community, which maintains a visible presence in Bhadravathi's trading and artisan neighbourhoods",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Veerashaiva / Lingayat",
+      "quote": "The local Veerashaiva math is the site of community gatherings for births, deaths and the Shivaratri observances the family marks carefully",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "His daughter attends a Kannada-medium government pre-university college in Bhadravathi for her second PUC science combination",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, two children, widowed mother",
+      "quote": "Pradeep lives with his wife Sumithra, their two children, and his widowed mother in a concrete house",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter 17, son 13",
+      "quote": "The elder child, a daughter of seventeen, and a son of thirteen make up the rest of the household",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Small kitchen garden at home",
+      "quote": "Sumithra manages the household and tends a small kitchen garden of chillis, greens and a single arecanut sapling her father-in-law planted years ago",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Monthly foundry wage plus weekend contract work",
+      "quote": "His monthly wage from the foundry, supplemented by occasional weekend contract work repairing machinery for a rice mill on the town's outskirts, keeps the household steady but rarely comfortable",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "PU college science stream, then ITI diploma in machining",
+      "quote": "Pradeep studied up to PU college in Bhadravathi, completing his pre-university science stream, before an ITI diploma in machining gave him his trade",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Concrete house",
+      "quote": "Pradeep lives with his wife Sumithra, their two children, and his widowed mother in a concrete house in a Lingayat-majority neighbourhood of Bhadravathi town",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Water pump for kitchen garden mentioned; not stated for drinking",
+      "quote": "Decisions about major purchases — a two-wheeler repair, a water pump for the garden — are made jointly",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Cycles to work",
+      "quote": "Pradeep wakes before six and cycles to a mid-sized private foundry in the KIADB Nidige Industrial Area outside Bhadravathi town",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government taluk hospital in Bhadravathi; referrals to McGann Hospital Shivamogga",
+      "quote": "The family relies primarily on the government hospital for routine illness; Pradeep's mother was treated there for a fracture two years ago, though delays in orthopaedic consultation meant a referral to McGann Hospital in Shivamogga city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Bhadravathi town, Shivamogga district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Shimoga district",
+        "url": "https://en.wikipedia.org/wiki/Shimoga_district",
+        "revid": 1390060878
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:02+00:00",
+  "studyFraming": []
+}

@@ -3,221 +3,367 @@
   "districtName": "Kolar",
   "regionId": "bayaluseeme",
   "gender": "male",
-  "name": "Venkatesh",
-  "place": "Bangarpet, Kolar",
-  "definition": "Venkatesh is a composite portrait of a tomato commission agent in his late thirties working in Bangarpet market, Kolar district, one of Karnataka's major tomato trading centres. He navigates the daily volatility of farm-gate prices, coordinates lorry loads to Bengaluru and beyond, and balances brokerage income against the pressures of advancing credit to farmers and absorbing crop-glut losses.",
+  "name": "Nagesh",
+  "place": "Srinivasapura taluk, Kolar district",
+  "definition": "Nagesh is a composite portrait of a middle-aged Vokkaliga mango orchard owner and trader in Srinivasapura taluk, one of Karnataka's most prominent mango-growing belts, where Totapuri and other varieties move through commission agents toward pulp-processing units and distant markets. He is also a portrait of the anxiety that grips a borewell-dependent farmer when the water table drops another foot each dry season and the price his fruit fetches at the gate bears no reliable relationship to what it costs him to grow it.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Venkatesh begins his day before dawn at the Bangarpet tomato market yard, where lorries arrive from surrounding villages—Srinivaspur, Malur, and even from across the Andhra border. He brokers deals between growers and wholesale buyers, charging a 7-8 per cent commission on each transaction. During the peak harvest months from December to March, he can handle fifteen to twenty tonnes a day; in the lean season, turnover falls to a trickle and his income shrinks. The work is entirely cash-based and recorded in dog-eared ledgers. Price swings are brutal: a crate fetching ₹600 one week may crash to ₹80 the next, wiping out both the farmer's margin and his own advance. He owns no land himself but rents a small godown near the yard and employs two daily-wage loaders. His phone never stops ringing—buyers in Bengaluru, transporters on the highway, farmers asking for credit. By mid-morning the floor is slick with crushed tomatoes; by noon the trade is done and he retreats to settle accounts. Economic pressure is constant: defaults, delayed payments from city wholesalers, diesel-price hikes and the ever-present risk that a glut will leave him holding worthless stock."
+      "profile": "Nagesh wakes before five and walks his two-and-a-half-acre mango orchard on the outskirts of Srinivasapura town, checking the drip lines and the health of Totapuri trees his father planted three decades ago. By seven he is at the taluk's small but busy mango assembly point, haggling with commission agents and pulp-unit buyers from the Krishnagiri side of the Tamil Nadu border. The Srinivasapura belt is well known across Karnataka as one of the state's principal mango corridors, and during the April-to-June harvest flush the roadside is lined with laden lorries. Outside the harvest window, income drops sharply; Nagesh supplements it by selling a small quantity of tomatoes grown on a leased plot nearby. He owns a second-hand Mahindra pickup that doubles as a transport vehicle during peak season and sits mostly idle the rest of the year. Fuel costs, fertiliser prices and the erratic behaviour of pulp-company buyers who renegotiate rates at the last moment are his daily economic pressures. A good year nets him perhaps enough to repay the loan he took for a deepened borewell; a bad year does not."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Venkatesh lives with his wife Vasantha, their two sons aged fourteen and ten, and his widowed mother in a modest tiled house on the edge of Bangarpet town. Vasantha manages the household and a small kitchen garden; she once worked as a school helper but left the job after their younger son was born. His elder son studies in ninth standard at the government high school in town; the younger is in fifth. Venkatesh's father, a small mango grower near Srinivaspur, died eight years ago, and the family orchard—three acres—was split between Venkatesh and his two brothers. He sold his share to fund the initial capital for the commission business. His mother helps with cooking and watches the boys when Vasantha visits her parents in Malur. Gender roles remain traditional: Vasantha handles all domestic work, while Venkatesh makes financial decisions and maintains external business relationships. The marriage was arranged within the Vokkaliga community eighteen years ago. Extended family gatherings happen at festival times—Ugadi, Deepavali—and at weddings, though the demands of the market mean he often arrives late or leaves early."
+      "profile": "Nagesh lives in a pucca house in a village on the edge of Srinivasapura town with his wife Savithramma, their two children, and his widowed mother. Savithramma manages the household, looks after the older woman, and during harvest season joins the orchard work alongside hired labourers from nearby hamlets. Nagesh's younger brother migrated to Bengaluru a decade ago and works in a logistics firm; he sends money home occasionally but the two families now live separately. The household decisions about credit, land and children's schooling are made jointly by Nagesh and Savithramma, though it is Nagesh who travels to Kolar town for bank visits and to the taluk office for land records. His mother, in her late seventies, has lived her whole life in this village and remembers the orchard as bare scrubland before her husband cleared and planted it. Gender roles in the household are conventional but not rigid; Savithramma keeps the household accounts in a notebook and her opinion on spending decisions carries real weight."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Venkatesh himself studied up to second PUC in Bangarpet before his father called him home to help with mango harvests; he never enrolled in college, a fact he quietly regrets. Both his sons attend the government Kannada-medium high school in town. Fees are minimal, but textbooks, uniforms, and the elder boy's demand for a smartphone for online homework add up. The school is a fifteen-minute walk from home, crowded but functional; the headmaster is strict and SSLC results have been improving. Venkatesh hopes his elder son will finish PUC and get into a BCom course in Kolar or even Bengaluru, something he frames as 'a steady job path, not this daily tension.' The boy is a decent student, ranking in the top third of his class, but Venkatesh worries about the cost of private coaching if he aims for competitive exams. The younger son is more playful, less studious. Vasantha insists both boys will finish schooling no matter what; she has seen too many families pull children out for work. The family spends around ₹8,000 a year on education, counting everything. Venkatesh also quietly funds the school fees of a cousin's daughter in Srinivaspur whose father is a struggling dryland farmer."
+      "profile": "Nagesh studied up to pre-university college in Srinivasapura town, the first in his family to go that far, before returning to help his father in the orchard when his father's health declined. He reads Kannada fluently and uses a smartphone for mango-market price alerts and weather apps. His elder child, a daughter of sixteen, studies in a Kannada-medium government higher-secondary school in Srinivasapura town and commutes by town bus each morning. Nagesh and Savithramma hope she will complete her degree and perhaps sit for a competitive examination; they are willing to send her to Bengaluru for a good college if she qualifies. The younger child, a boy of eleven, is in a private Kannada-medium primary school in the village, whose fees strain the household during lean months. Nagesh pays the fees by tightening other expenses rather than by borrowing. The family regards education as the clearest path out of the volatility that farming brings, and both children are expected to study seriously."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Venkatesh's mother has skeletal fluorosis—bowed legs, joint pain—from decades of drinking borewell water in Srinivaspur; she now relies on bottled water, but the damage is done. The family buys twenty-litre cans for drinking, though cooking and washing still use the municipal tap supply, which itself is borewell-fed and high in fluoride. Venkatesh himself suffers from chronic acidity and occasional chest pain, which he attributes to stress and the habit of skipping breakfast during peak market hours. He visited the government hospital in Kolar town twice last year for ECG tests; the doctor advised weight loss and less tension—easier said than done. Vasantha and the boys are generally healthy, though both children have dental mottling, an early sign of fluorosis. Healthcare for minor illnesses means the nearby private clinic; anything serious requires a trip to R.L. Jalappa Hospital in Tamaka or even Bengaluru. Venkatesh has no health insurance; a heart procedure or major surgery would mean selling assets or borrowing. He smokes five or six beedis a day—a habit he knows he should quit—and drinks occasionally with fellow traders. The fear of a sudden illness that stops him working, leaving the family without income, haunts him more than the market's daily ups and downs."
+      "profile": "The groundwater in this part of Kolar district carries elevated fluoride, and Nagesh has noticed his mother's teeth and joints show the signs that neighbours call the \"borewell disease.\" He now buys drinking water from a private RO-unit vendor in the village rather than using the borewell tap, which adds a small but steady cost to the household. He himself suffers seasonal back pain from long hours of orchard work and driving the pickup on rough tracks. The nearest government primary health centre is in Srinivasapura town; for anything serious, he travels to the government hospital in Kolar town or, if funds allow, to Sri Devaraj Urs Medical College at Tamaka, which serves as the district's principal referral facility. Pesticide exposure during spraying season is an acknowledged hazard; Nagesh uses a hand-pump sprayer without consistent protective gear, knowing he should use gloves and a mask but finding them cumbersome in the heat. Heat stress during the April harvest peak affects both him and his hired labourers."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Venkatesh is Vokkaliga, the dominant landowning community in Kolar, though his family's small mango plot hardly makes them big farmers. Caste identity matters in business—most of his trusted contacts in the tomato trade are also Vokkaliga—and in marriage alliances. Social ties are dense: the weekly trade brings him into contact with hundreds of farmers, transporters and buyers, and reciprocal favours oil every transaction. He is a member of the Bangarpet Tomato Merchants' Association, which lobbies for better yard facilities and helps settle disputes. Religious life centres on the Someshwara temple in town; Venkatesh makes offerings during Shivaratri and before the start of the harvest season. His mother is more devout, visiting the temple weekly and observing fasts. The family also attends the annual jatre at Avani, an hour away. Venkatesh has heard of the Siddaganga Mutt's free hostels and wishes something similar existed closer by for poorer farmers' children. He contributes modestly to community functions—temple repairs, school prize days—and lends money interest-free within his extended family circle. Trust and reputation are everything in his trade; a broken promise can close doors across the district."
+      "profile": "Nagesh belongs to the Vokkaliga community, which has a strong landowning presence across Kolar district's agricultural belt. His village has a Gowda caste association that meets informally during festivals and sometimes mediates local disputes before they reach the panchayat. The family observes the summer Karaga, one of Kolar's most distinctive festivals with ancient roots, and attends the Avani temple fair when time permits, Avani being a Ramayana-linked sacred site within the district. The local Vokkaliga mutt in Srinivasapura town runs a small reading room and helped organise a water-conservation awareness meeting last year. Nagesh is not particularly observant in a formal sense but maintains the household puja room and keeps the major festivals. His children participate in school cultural programmes linked to Ugadi and Rajyotsava. Social ties in the village remain strong along caste and neighbourhood lines, with inter-community relations generally cordial but with underlying competition over land and water access that occasionally surfaces at gram sabha meetings."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Venkatesh's direct dealings with government are limited but recurring. He has a GST registration for the commission business, which means monthly filings he outsources to a local accountant for ₹1,500 a year. The market yard itself is run by the APMC, and he has lobbied—unsuccessfully so far—for better drainage and a cold-storage facility to buffer price crashes. His wife uses the Shakti bus pass for trips to Malur and Kolar, saving the family a couple of hundred rupees a month. The KC-Valley treated-wastewater scheme has refilled some tanks near Bangarpet, bringing more tomato acreage under reliable irrigation—good for his trade, though farmers grumble about the water quality and the scheme's upkeep. Venkatesh himself has no land to benefit directly. He distrusts most politicians, viewing them as responsive only during election season, but respects local leaders who get roads repaired or transformers fixed. The Yettinahole project is a distant promise he has heard about for years; he will believe it when water actually flows. His main expectation from government is simpler: stable electricity, passable roads for lorries, and fair weighbridge practices at checkposts."
+      "profile": "Nagesh has a Bhoomi-registered land record for his orchard and uses the Seva Sindhu portal when renewing documents, though he relies on a local operator in town to navigate the system. He received a partial subsidy on drip-irrigation installation through the state horticulture department several years ago, and the scheme saved him water during drought years even if the paperwork took months to clear. The gram panchayat in his village has applied for a Jal Jeevan Mission household tap connection; Nagesh is waiting to see whether the water supplied will be reliably safe, given the fluoride problem in local groundwater. He has attended gram sabha meetings where the KC-Valley treated-water scheme was discussed as a possible source for tank recharge, though residents remain uncertain about water quality for direct use. MGNREGA work is taken up by landless labourers in the village during the slack season, which provides some relief to neighbours. He is aware of crop-insurance schemes but has had mixed experience with claim settlements after hail damage two years ago."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Venkatesh is proud of his ability to read the market—when to hold, when to push a deal—and of keeping his sons in school despite the tomato trade's volatility. He worries most about a sudden price collapse that leaves him unable to recover advances given to farmers, a situation that has happened twice in the past five years and cost him a lakh each time. He blames the absence of proper cold storage and processing units for the worst of the price swings, and wishes government or private investors would build them. He resents big wholesale traders in Bengaluru who delay payments and squeeze his margins, but sees no alternative—that is where the demand is. Venkatesh also worries privately about his heart, his mother's worsening mobility, and the fluoride in every glass of water his children drink. He demands better: a functional APMC cold chain, insurance schemes that actually cover small traders, reliable treated water or a piped Cauvery supply to replace the failing borewells, and schools with enough teachers so his sons do not need expensive private tuition. What keeps him going is the hope that the next season will be kinder, and the belief that education will lift his sons out of the daily price lottery that defines his own life."
+      "profile": "Nagesh's deepest worry is the borewell: each year the water table in Srinivasapura taluk drops, and sinking a new bore costs more than a harvest might return. He is proud that Srinivasapura's Totapuri mangoes reach pulp factories and export markets, and resentful that the price farmers receive at the gate rarely reflects the value the fruit commands elsewhere. He reads Vijaya Karnataka and occasionally Prajavani, and follows mango-market news on a WhatsApp group shared with traders and growers across the taluk. He resents the assumption, common among Bengaluru buyers, that Kolar means only gold mines and the film franchise built around them; to him, Kolar means orchards, tanks, and a farming culture that has survived drought and price crashes through sheer stubbornness. He wants the Yettinahole water promise to materialise into actual flow in Kolar's tanks rather than remaining a recurring election-season subject. He worries about whether his daughter will find a future here or whether the orchard will simply not be viable by the time his son is old enough to inherit it."
     }
   ],
   "card": {
-    "name": "Venkatesh",
-    "ageLabel": "Late thirties",
-    "emoji": "🍅",
-    "role": "Tomato commission agent",
-    "place": "Bangarpet, Kolar district",
+    "name": "Nagesh",
+    "ageLabel": "Middle-aged",
+    "emoji": "🥭",
+    "role": "Mango orchard owner and trader",
+    "place": "Srinivasapura taluk, Kolar district",
     "community": "Vokkaliga",
-    "tagline": "Navigates daily price swings, advances credit to farmers, and dreams his sons escape the market's lottery.",
+    "tagline": "He tends orchards his father planted, watching water tables fall each dry season.",
     "household": [
       {
-        "who": "Vasantha, wife",
-        "emoji": "👩"
+        "who": "Savithramma, wife",
+        "emoji": "👩‍🌾"
       },
       {
-        "who": "Elder son, 14",
+        "who": "Daughter, 16, school student",
+        "emoji": "👧"
+      },
+      {
+        "who": "Son, 11, school student",
         "emoji": "👦"
       },
       {
-        "who": "Younger son, 10",
-        "emoji": "🧒"
-      },
-      {
-        "who": "Widowed mother",
+        "who": "Mother, widowed, late 70s",
         "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Commission rate",
-        "value": "7-8%"
+        "label": "Orchard size",
+        "value": "2.5 acres"
       },
       {
-        "label": "Peak daily volume",
-        "value": "15-20 tonnes"
+        "label": "Mango variety",
+        "value": "Totapuri"
       },
       {
-        "label": "Annual education cost",
-        "value": "₹8,000"
+        "label": "Orchard age",
+        "value": "3 decades"
+      },
+      {
+        "label": "Harvest season",
+        "value": "April to June"
       }
     ],
     "dayInLife": [
       {
-        "when": "Before dawn",
-        "emoji": "🌄",
-        "text": "Arrives at market yard as lorries roll in from surrounding villages and across Andhra border."
+        "when": "Before 5 am",
+        "emoji": "🌅",
+        "text": "Walks the orchard checking drip lines and tree health before dawn."
       },
       {
-        "when": "Morning",
-        "emoji": "📞",
-        "text": "Brokers deals between growers and buyers; phone rings constantly with Bengaluru wholesalers, transporters, and credit-seeking farmers."
+        "when": "By 7 am",
+        "emoji": "🤝",
+        "text": "At the mango assembly point, haggling with commission agents and pulp-unit buyers."
       },
       {
-        "when": "Mid-morning",
-        "emoji": "💰",
-        "text": "Floor slick with crushed tomatoes; handles transactions recorded in dog-eared ledgers, all cash-based."
+        "when": "Midday",
+        "emoji": "🚛",
+        "text": "Moves fruit by pickup truck; peak season brings laden lorries lining the roadside."
       },
       {
-        "when": "Noon",
-        "emoji": "📒",
-        "text": "Trade wraps up; retreats to godown to settle accounts and tally the day's commissions."
+        "when": "Afternoon",
+        "emoji": "📱",
+        "text": "Checks mango-price alerts and weather apps; monitors WhatsApp trader group."
       },
       {
         "when": "Evening",
-        "emoji": "🏠",
-        "text": "Returns home to family, worries about defaults and next season's prices lingering over dinner."
+        "emoji": "📒",
+        "text": "Savithramma reviews household accounts; both discuss spending and school costs."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🍅",
-        "headline": "Brokers tomato deals in Bangarpet's volatile cash market",
+        "emoji": "🌳",
+        "headline": "Harvest flush brings lorries; off-season brings sharp income drops.",
         "points": [
-          "Starts before dawn, handling fifteen to twenty tonnes during peak December-March harvest; lean season brings trickle income.",
-          "Charges seven to eight per cent commission; brutal price swings—₹600 crate can crash to ₹80—wipe out advances and margins.",
-          "Rents small godown, employs two loaders; phone never stops with buyers, transporters, farmers; constant risk of holding worthless stock."
+          "Supplements mango income by growing tomatoes on a leased plot nearby during lean months.",
+          "Owns a second-hand Mahindra pickup that works hard at harvest and sits idle most of the year.",
+          "Pulp-company buyers who renegotiate rates at the last moment are a daily economic pressure."
         ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👦‍👦",
-        "headline": "Lives with wife, two sons, and widowed mother",
+        "emoji": "🏡",
+        "headline": "Decisions are joint; Savithramma's notebook tracks every rupee spent.",
         "points": [
-          "Vasantha manages household and kitchen garden; left school-helper job after younger son born; marriage arranged eighteen years ago.",
-          "Elder son in ninth standard, younger in fifth at government Kannada-medium school; father died eight years ago, orchard sold.",
-          "Traditional gender roles; Venkatesh makes financial decisions, Vasantha handles domestic work; extended family gathers at festivals, weddings."
+          "Younger brother migrated to Bengaluru a decade ago, works in logistics, sends money occasionally.",
+          "Nagesh handles bank visits and taluk-office paperwork; Savithramma manages home and accounts.",
+          "His mother remembers the orchard land as bare scrubland before her husband cleared and planted it."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Sons in government school; dreams of BCom degree",
+        "headline": "Education seen as the clearest escape from farming's volatility.",
         "points": [
-          "Venkatesh studied to second PUC, never enrolled in college—a quiet regret; hopes elder son finishes PUC, pursues BCom.",
-          "Elder son decent student, top third of class; younger more playful; Vasantha insists both finish schooling no matter what.",
-          "Family spends around ₹8,000 yearly on textbooks, uniforms, smartphone; also funds cousin's daughter's fees in Srinivaspur."
-        ],
-        "stat": {
-          "value": "₹8,000",
-          "label": "yearly education cost"
-        }
+          "Nagesh reached pre-university college, the first in his family to go that far.",
+          "Daughter, 16, commutes by town bus to a government higher-secondary school daily.",
+          "Son's private school fees strain the household in lean months; Nagesh tightens other expenses rather than borrow."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Fluorosis, acidity, and no health insurance shadow family",
+        "emoji": "💧",
+        "headline": "Fluoride in groundwater and pesticide exposure are unresolved household hazards.",
         "points": [
-          "Mother has skeletal fluorosis from borewell water; family buys bottled cans for drinking, both children show dental mottling.",
-          "Venkatesh suffers chronic acidity, chest pain from stress and skipped meals; visited Kolar hospital twice for ECG tests.",
-          "No health insurance; major surgery would mean selling assets; smokes five or six beedis daily, fears sudden illness stopping work."
+          "Buys drinking water from a private RO vendor to protect family from high-fluoride borewell water.",
+          "Sprays pesticides with a hand-pump sprayer without consistent gloves or mask in peak heat.",
+          "Serious illness means a trip to Kolar town or Sri Devaraj Urs Medical College at Tamaka."
         ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕉️",
-        "headline": "Vokkaliga identity shapes trade trust and social ties",
+        "emoji": "🙏",
+        "headline": "Caste ties remain strong; festivals and the mutt anchor village life.",
         "points": [
-          "Most trusted trade contacts are Vokkaliga; member of Bangarpet Tomato Merchants' Association lobbying for better yard facilities.",
-          "Religious life centres on Someshwara temple; makes offerings at Shivaratri, before harvest season; family attends Avani jatre.",
-          "Trust and reputation everything in trade; contributes to temple repairs, school prize days; lends interest-free within extended family."
+          "The local Vokkaliga caste association mediates disputes informally before they reach the panchayat.",
+          "Family observes the summer Karaga and attends the Avani temple fair when the season permits.",
+          "Underlying competition over land and water occasionally surfaces at gram sabha meetings."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "GST filings, APMC dealings, and unfulfilled cold-storage hopes",
+        "headline": "Drip-irrigation subsidy helped; crop-insurance claim after hail damage disappointed.",
         "points": [
-          "Has GST registration, outsources monthly filings to accountant for ₹1,500 yearly; lobbies APMC for better drainage, cold storage.",
-          "Wife uses Shakti bus pass for trips; KC-Valley scheme refilled tanks, boosting tomato acreage though farmers complain about quality.",
-          "Distrusts politicians; expects stable electricity, passable roads for lorries, fair weighbridge practices; Yettinahole project a distant promise."
-        ],
-        "stat": {
-          "value": "₹1,500",
-          "label": "yearly accountant fee"
-        }
+          "Received a partial drip-irrigation subsidy from the state horticulture department years ago, though paperwork took months.",
+          "Waiting to see whether Jal Jeevan Mission tap water will truly be safe given the local fluoride problem.",
+          "Uses Seva Sindhu portal through a local operator in town; navigates it himself only with help."
+        ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "🌾",
-        "headline": "Proud of market instinct, haunted by price collapse risk",
+        "emoji": "😟",
+        "headline": "Proud of Totapuri's reach; resentful farmers see none of the final price.",
         "points": [
-          "Worries most about sudden collapse wiping out farmer advances—lost one lakh twice in five years; blames lack of cold storage.",
-          "Resents Bengaluru wholesalers who delay payments, squeeze margins; worries privately about heart, mother's mobility, fluoride in children's water.",
-          "Demands functional APMC cold chain, insurance for small traders, treated Cauvery water, schools with enough teachers to avoid private tuition."
-        ],
-        "stat": {
-          "value": "₹1 lakh",
-          "label": "twice lost in price crashes"
-        }
+          "The falling water table is his deepest worry; a new borewell can cost more than a full harvest returns.",
+          "Wants Yettinahole water to actually flow into Kolar's tanks rather than resurface only at election time.",
+          "Wonders whether the orchard will still be viable by the time his son is old enough to inherit it."
+        ]
       }
     ],
     "worries": [
-      "Price collapse losses",
-      "Heart health fears",
+      "Water table falling",
+      "Gate price vs. costs",
+      "Borewell drilling costs",
       "Fluoride in water",
-      "Delayed buyer payments",
-      "Sons' tuition costs",
-      "No health insurance"
-    ]
+      "Daughter's future here",
+      "Buyers renegotiating rates"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Nagesh, a mango orchard owner and trader in Srinivasapura taluk, Kolar district.",
+          "say": "I am Nagesh, a mango orchard owner and trader in Srinivasapura taluk, Kolar district."
+        },
+        {
+          "scene": "hello",
+          "text": "My family tends 2.5 acres of Totapuri mango trees my father planted three decades ago.",
+          "say": "My family tends two and a half acres of Totapuri mango trees my father planted three decades ago."
+        },
+        {
+          "scene": "household",
+          "text": "At home are my wife Savithramma, our 16-year-old daughter, our 11-year-old son, and my widowed mother.",
+          "say": "At home are my wife Savithramma, our sixteen-year-old daughter, our eleven-year-old son, and my widowed mother.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before five in the morning I walk the orchard checking drip lines and tree health.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "By seven I am at the assembly point, haggling with commission agents and pulp-unit buyers.",
+          "show": [
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Afternoons I watch price alerts and the trader WhatsApp group while Savithramma reviews the household accounts.",
+          "show": [
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "Water tables fall every dry season, and drilling a new borewell can cost more than a full harvest.",
+          "show": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "Buyers renegotiate rates at the last moment, and fluoride in the groundwater forces us to buy drinking water.",
+          "show": [
+            5,
+            3
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am a composite persona built from public data. Nagesh is not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "38",
-    "occupation": "Tomato commission agent",
+    "age": "44",
+    "occupation": "Mango orchard owner and trader",
     "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Kolar district",
+        "url": "https://en.wikipedia.org/wiki/Kolar_district",
+        "revid": 1386821220
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-581-male",
   "source": "generated",
-  "createdAt": "2026-11-25T00:02:12+00:00"
+  "createdAt": "2026-12-08T07:19:15+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Fee strain seasons",
+          "detail": "Son's private school fees press hardest when mango income drops to nothing off-season."
+        },
+        {
+          "emoji": "🚌",
+          "label": "Daughter's daily commute",
+          "detail": "A 16-year-old commuting daily by town bus creates safety and reliability concerns each school day."
+        },
+        {
+          "emoji": "📉",
+          "label": "Harvest work pull",
+          "detail": "April-to-June harvest overlaps with the academic calendar, pulling household attention and labour."
+        },
+        {
+          "emoji": "🏫",
+          "label": "Government school gaps",
+          "detail": "If the daughter's government higher-secondary school lacks subject teachers, her SSLC or PU results suffer."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-581",
+        "pressures": [
+          "In lean months Nagesh tightens all other expenses to protect school fees, but a prolonged income gap or an expensive borewell could force a choice between the son's private school and other needs.",
+          "If bus service is disrupted or feels unsafe, Savithramma and Nagesh may weigh withdrawing their daughter rather than risk daily travel, even though no community norm formally restricts her mobility.",
+          "During peak harvest from April to June, both parents are consumed by orchard logistics and trading; children may miss school days helping load fruit or simply because no adult is available to enforce attendance.",
+          "The district record of a government high school with only four teachers for eighty-six students and no Science or Hindi teacher, leading to all SSLC candidates failing, makes the quality of the daughter's government higher-secondary schooling an open and serious question."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the 16-year-old daughter commuting daily to a government school would face compounded risk, as district records show government schools with severe teacher and facility gaps.",
+        "district": "Kolar's dominant schooling factor is the share of schools using English as the instruction medium. Nagesh's household uses Kannada at home, and his children attend government and private Kannada-medium schools, so the dominance or scarcity of English-medium provision in the district shapes what options the family can realistically reach."
+      },
+      "dataLens": {
+        "area": "Kolar",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "If classroom conditions in Kolar's government schools improve further from their current middling state, the daughter's daily government higher-secondary school would become a more reliable learning environment, reducing Nagesh's pressure to find costlier private alternatives."
+          },
+          {
+            "factor": "% of female teachers",
+            "effect": "With nearly two-thirds of district teachers already female, the daughter's government school is more likely to have women staff, which Nagesh and Savithramma may regard as a reassurance for a 16-year-old girl commuting alone each day."
+          },
+          {
+            "factor": "% Population Living in Households with Improved Sanitation",
+            "effect": "Kolar's improved sanitation coverage is already relatively high, and if that reach extends fully to the daughter's school, it removes a practical barrier that can quietly drive adolescent girls away from attending consistently."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Playground",
+          "effect": "With Kolar ranking last among all thirty-five Karnataka districts for the share of schools with a playground, the son's primary school and the daughter's higher-secondary school are both likely to lack outdoor space, narrowing the non-academic reasons children want to stay enrolled each day."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-581",
+      "underFive": "No child under five lives in this household; the youngest child is eleven years old.",
+      "changes": [
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Nagesh's daughter or daughter-in-law becomes pregnant in future, consistent iron-folic acid uptake would directly shape the nutrition and growth outcomes of that child."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six is in this household. If neighbours or relatives have young children, local anganwadi attendance quality affects whether those children avoid early stunting."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "Nagesh's household faces pesticide exposure and fluoride risk. If a pregnancy occurs, health insurance coverage would determine whether a mother accesses timely, adequate antenatal care without financial strain."
+        }
+      ]
+    }
+  }
 }

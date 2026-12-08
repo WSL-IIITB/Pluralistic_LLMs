@@ -1,0 +1,256 @@
+{
+  "personaId": "29-558-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "2e3dc50656",
+      "evidenceItems": 11,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Prakash farms roughly four acres of rain-fed black-cotton soil in a village off the Humnabad-Bidar road, splitting the land between tur (red gram) and Bengal gram across the kharif and rabi seasons."
+        },
+        "girl_at_marriage_risk": {
+          "value": "In their district, officials form special teams around festivals like Akshaya Tritiya to stop parents withdrawing Class 8–9 daughters for marriage.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1"
+          ],
+          "claims": [
+            "Festival-linked child marriage: Child marriages spike around festivals such as Akshaya Tritiya, so officials form special teams to stop parents withdrawing daughters from Class 8-9."
+          ],
+          "sources": [
+            {
+              "title": "Ahead of Akshaya Tritiya, Bidar steps up vigil with special teams to prevent child marriages",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/karnataka/ahead-of-akshaya-tritiya-bidar-steps-up-vigil-with-special-teams-to-prevent-child-marriages/article70874386.ece",
+              "date": "2026-04-17"
+            }
+          ]
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Prakash belongs to a Lingayat farming family that has worked the same land for three generations"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, missing teachers and infrastructure are cited as drivers of poor Kalyana Karnataka SSLC performance; Bidar ranked 28th of 35 districts in 2026.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E6",
+            "E3"
+          ],
+          "claims": [
+            "Regional teacher and infrastructure gaps: Reporting on the 2025 SSLC results cites missing teachers and infrastructure as drivers of poor Kalyana Karnataka performance. Bidar is not named in that article, so this is regional context rather than district evidence.",
+            "Weak SSLC outcomes in district: Bidar ranked 28th of 35 educational districts in the 2026 SSLC results with a 92.17 percent pass rate, below the state figure of 94.1 percent, per a results aggregator. Exam failure is a recognised exit point at Class 10."
+          ],
+          "sources": [
+            {
+              "title": "Karnataka CM Orders For Action Against School Education Dept Officials For Low SSLC Pass Percentage",
+              "outlet": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/!state/karnataka-cm-action-against-school-education-dept-officials-low-sslc-pass-percentage-enn25053102263",
+              "date": "2025-05-31"
+            },
+            {
+              "title": "Karnataka SSLC Result 2026 District Rank List Out: Dakshina Kannada Tops with 98.4%",
+              "outlet": "Inya Trust (results blog)",
+              "url": "https://www.inyatrust.co.in/2026/04/karnataka-sslc-result-2026-district-rank-list-pass-percentage.html",
+              "date": "2026-04"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Prakash lives in a joint household with his wife Savitribai, their two children, and his widowed mother."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Prakash belongs to a Lingayat farming family that has worked the same land for three generations"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He carries a mild regret about this and is firm that his children will study further."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "speak a Kannada laced with Dakhni Urdu and Marathi borrowings"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "His daughter attends the government PU college in Humnabad for her Class 11 science stream; she uses the KKRTC bus with the Shakti free-travel pass"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:02:29+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "2e3dc50656",
+      "evidenceItems": 10,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Likely ragi, rice, jowar; pulses (tur dal, Bengal gram grown on farm); some milk from household buffaloes",
+          "basis": "persona",
+          "quote": "His wife manages the kitchen garden, tends a pair of milking buffaloes and handles the daily milk sale to a local cooperative collection point"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "6 km",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is about six kilometres away in Humnabad"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "water only",
+          "basis": "persona",
+          "quote": "Groundwater from the open well on the farm is what the family mostly drinks; they have heard of fluoride problems in some parts of Bidar and Yadgir but do not know if their well has been tested."
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Prakash belongs to a Lingayat farming family that has worked the same land for three generations"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:02:35+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "2e3dc50656",
+      "evidenceItems": 12,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Prakash farms roughly four acres of rain-fed black-cotton soil in a village off the Humnabad-Bidar road, splitting the land between tur (red gram) and Bengal gram across the kharif and rabi seasons."
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "Prakash farms roughly four acres of rain-fed black-cotton soil in a village off the Humnabad-Bidar road, splitting the land between tur (red gram) and Bengal gram across the kharif and rabi seasons."
+        },
+        "has_migrant_member": {
+          "value": "yes-distress",
+          "basis": "persona",
+          "quote": "Prakash's brother migrated to Pune for construction work about eight years ago and sends remittances irregularly; the two families share the ancestral house but live in separate rooms."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Prakash studied up to Class 10 at the government high school in Humnabad town, passing his SSLC in a year when the taluk's results were unremarkable, and then returned to the farm."
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, no operational industrial zone exists; a planned NIMZ was approved in 2013 but shifted to Telangana, and no large industry materialised in Bidar.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E2"
+          ],
+          "claims": [
+            "Little large-scale industry: Bidar is described as a district long criticised for lack of industrial growth; absence of major industries has meant decades of unemployment.",
+            "Industrial zone never materialised: A National Investment and Manufacturing Zone approved in principle in 2013 had land identified in Bidar and Bhalki taluks but shifted to Telangana; a helicopter unit went to Tumakuru."
+          ],
+          "sources": [
+            {
+              "title": "Zaheerabad smart city puts neglected Bidar back on the map",
+              "outlet": "siasat.com",
+              "url": "https://www.siasat.com/zaheerabad-smart-city-puts-neglected-bidar-back-on-the-map-3475281/",
+              "date": "2026-05-22"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Some years he borrows short-term from a cooperative credit society to buy hybrid seed and urea; in drought years he has had to roll the loan over."
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-price-crash",
+          "basis": "persona",
+          "quote": "the memory of the 2016-17 tur-dal price crash, when mandi prices collapsed well below the declared MSP, sits with him as a permanent caution."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "What he wants is a reliable MSP enforcement mechanism at the local APMC, a metalled road to the main highway that does not wash out every monsoon."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He applied for the PM-KISAN income-support transfer and receives it, though a year's instalment arrived late and required a trip to the taluk kacheri to verify his bank-seeding."
+        },
+        "land_holding": {
+          "value": "roughly four acres, rain-fed black-cotton soil",
+          "basis": "persona",
+          "quote": "Prakash farms roughly four acres of rain-fed black-cotton soil in a village off the Humnabad-Bidar road."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — dryland pulse cultivation (tur dal and Bengal gram); wife practises dairy husbandry and milk cooperative marketing",
+          "basis": "persona",
+          "quote": "His wife manages the kitchen garden, tends a pair of milking buffaloes and handles the daily milk sale to a local cooperative collection point, which provides a small but reliable daily income."
+        },
+        "non_farm_income": {
+          "value": "Daily milk sales to cooperative by wife; irregular remittances from brother in Pune; small jowar surplus sold occasionally",
+          "basis": "persona",
+          "quote": "His wife manages the kitchen garden, tends a pair of milking buffaloes and handles the daily milk sale to a local cooperative collection point, which provides a small but reliable daily income."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:02:44+00:00"
+    }
+  }
+}

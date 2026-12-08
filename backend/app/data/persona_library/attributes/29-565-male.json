@@ -1,0 +1,110 @@
+{
+  "personaId": "29-565-male",
+  "version": "7bbe041d63",
+  "attributes": {
+    "age": {
+      "value": "Mid-career (age not specified)",
+      "quote": "Nagesha is a composite portrait of a mid-career clerical worker employed at a private weighbridge checkpoint",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Nagesha is a composite portrait of a mid-career clerical worker employed at a private weighbridge checkpoint on a mining transport corridor",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Kurugodu taluk",
+      "quote": "a small market settlement in Kurugodu taluk",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Clerical worker at private weighbridge checkpoint",
+      "quote": "a mid-career clerical worker employed at a private weighbridge checkpoint on a mining transport corridor in Kurugodu taluk",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Nagesha belongs to the Vokkaliga community, a minority in the Ballari-Sandur belt",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (Shaivite)",
+      "quote": "He attends the local Basaveshwara temple for Shivaratri and accompanies his family to the Kumaraswamy temple at Sandur",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada (mixed with Telugu and Urdu)",
+      "quote": "colleagues speak Kannada with Telugu and Urdu words woven in, the natural dialect of this belt",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, fourteen-year-old son, ten-year-old daughter",
+      "quote": "Nagesha lives with his wife Sumitra, their fourteen-year-old son Kiran, and their ten-year-old daughter Anitha in a rented two-room house",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: son aged 14, daughter aged 10",
+      "quote": "their fourteen-year-old son Kiran, and their ten-year-old daughter Anitha",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Two shared acres of rainfed dryland (ancestral, shared with brother)",
+      "quote": "cotton farming on his ancestral two-acre dryland plot",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Fixed monthly salary; erratic farm income",
+      "quote": "he earns a fixed monthly salary with occasional overtime",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to pre-university college, no degree",
+      "quote": "Nagesha studied up to pre-university college in Ballari city, travelling daily by bus, but did not proceed to a degree",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Rented two-room house",
+      "quote": "a rented two-room house",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Hand-pump near house; packaged water in summer",
+      "quote": "a hand-pump near their house sometimes yields water that smells faintly mineral and they buy packaged water during the summer months",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "KKRTC bus",
+      "quote": "He uses the Ayushman Bharat and Arogya Karnataka cards for hospital visits and took Sumitra to the district hospital in Ballari city for a gynaecological check-up last year, covering travel by KKRTC bus",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Nearby PHC; district hospital in Ballari city",
+      "quote": "The family's nearest primary health centre is a few kilometres away and is usually stocked with basic medicines",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Kurugodu taluk, Ballari district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Ballari district",
+        "url": "https://en.wikipedia.org/wiki/Ballari_district",
+        "revid": 1387667568
+      },
+      {
+        "title": "Vijayanagara district",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_district",
+        "revid": 1388167321
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:44+00:00",
+  "studyFraming": []
+}

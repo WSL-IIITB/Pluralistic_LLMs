@@ -1,0 +1,95 @@
+{
+  "personaId": "29-561-male",
+  "version": "61970c5dae",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "a composite portrait of a middle-aged Panchamasali Lingayat smallholder",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Devendrappa farms about four acres of his own black-soil land",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village about eight kilometres from Ron town, Ron taluk, Gadag district",
+      "quote": "Devendrappa lives in a joint household in a village about eight kilometres from Ron town.",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer growing cotton and onion",
+      "quote": "He grows cotton on the larger portion and onion on the rest, gambling each kharif season on how much rain the district will receive.",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Panchamasali Lingayat",
+      "quote": "Devendrappa belongs to the Panchamasali sub-sect of Lingayats, the numerically significant community in Ron and surrounding taluks.",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Lingayat",
+      "quote": "a composite portrait of a middle-aged Panchamasali Lingayat smallholder",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, widowed mother, son, daughter, younger brother (seasonal)",
+      "quote": "His wife Savitri manages the kitchen, the two milch buffaloes, and the household accounts with quiet authority. His widowed mother stays in the main room.",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: son aged sixteen, daughter aged thirteen",
+      "quote": "They have two children: a son of sixteen and a daughter of thirteen.",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Four acres owned, two acres sharecropped",
+      "quote": "Devendrappa farms about four acres of his own black-soil land and sharecrop two more acres from a neighbour near Ron town.",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Irregular; large lump sums at harvest, long dry months between",
+      "quote": "He earns irregularly, with large lump sums at harvest and long dry months in between.",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to SSLC, passed on second attempt",
+      "quote": "Devendrappa studied up to the SSLC at the government high school in Ron town, passing on his second attempt.",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Shared borewell via diesel pump",
+      "quote": "A diesel pump draws water from the shared borewell, and the electricity bill is a constant low-level anxiety.",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Second-hand tractor; tempo rides to market",
+      "quote": "he may drive his second-hand tractor to the Ron taluk APMC yard or hitch a ride on a tempo to the Gadag market.",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "PHC four kilometres away; government hospital and GIMS in Gadag-Betageri",
+      "quote": "The nearest government primary health centre is four kilometres away; serious illness means a trip to the government hospital in Gadag-Betageri, where GIMS is the main public referral point.",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Ron taluk, Gadag district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Gadag district",
+        "url": "https://en.wikipedia.org/wiki/Gadag_district",
+        "revid": 1387441883
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:25+00:00",
+  "studyFraming": []
+}

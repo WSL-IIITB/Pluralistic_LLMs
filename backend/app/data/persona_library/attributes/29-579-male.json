@@ -1,0 +1,105 @@
+{
+  "personaId": "29-579-male",
+  "version": "ecf5321fbf",
+  "attributes": {
+    "age": {
+      "value": "Mid-forties",
+      "quote": "He is a man in his mid-forties from the Lingayat community",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "He is a man in his mid-forties from the Lingayat community",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village near Aland, Kalaburagi, Kalyana Karnataka",
+      "quote": "His village sits in the Aland-Chincholi belt near the Telangana border, a short bus ride from Kadaganchi",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer growing tur dal and cotton",
+      "quote": "farming a rainfed holding of roughly three to four acres split between tur dal (pigeon pea), the district's signature crop, and cotton",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Lingayat",
+      "quote": "He is a man in his mid-forties from the Lingayat community, the largest social bloc in Kalaburagi and Bidar districts",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Lingayat (Hindu)",
+      "quote": "He identifies as Lingayat, part of the community founded on the 12th-century teachings of Basavanna at nearby Basavakalyan in Bidar district",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "He is Kannada-speaking but understands Dakhni Urdu and some Telugu, as is common in his border taluk",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, widowed mother, two sons and a daughter",
+      "quote": "himself, his wife, his widowed mother, and three children -- two sons and a daughter -- sharing a two-room tiled house",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Three children: two sons and one daughter",
+      "quote": "three children -- two sons and a daughter",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly three to four acres rainfed, family land",
+      "quote": "farming a rainfed holding of roughly three to four acres split between tur dal (pigeon pea), the district's signature crop, and cotton",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Well below state per-capita average; fluctuates with crop prices",
+      "quote": "household cash income fluctuates sharply with tur-dal and cotton prices and falls well below the state per-capita average typical of Kalaburagi district",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to around class 8",
+      "quote": "He himself studied only up to around class 8 in the village Kannada-medium government school before leaving to help on the family farm",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Two-room tiled house with attached cattle shed",
+      "quote": "sharing a two-room tiled house with an attached cattle shed",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Shared borewell via diesel pump-set",
+      "quote": "he depends on a diesel pump-set to draw groundwater from a shared borewell for the cotton patch",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Bus; tempo trucks for farm produce",
+      "quote": "moving tur dal and cotton to market still depends heavily on tempo trucks and the APMC's own logistics rather than rail",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "PHC in taluk town; private clinic; KIMS Kalaburagi for tertiary care",
+      "quote": "For routine illness his family relies on a primary health centre in the taluk town and a private clinic run by a local doctor for anything the PHC cannot handle",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Village near Aland, Kalaburagi, Kalyana Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Kalaburagi district",
+        "url": "https://en.wikipedia.org/wiki/Kalaburagi_district",
+        "revid": 1388132391
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:10:25+00:00",
+  "studyFraming": []
+}

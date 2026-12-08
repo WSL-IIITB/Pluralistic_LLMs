@@ -13,6 +13,12 @@ import { useEffect, useMemo, useState } from "react";
 
 import { PersonaAsk } from "@/components/persona/PersonaAsk";
 import { PersonaEditor } from "@/components/persona/PersonaEditor";
+import {
+  BaseAttributesSection,
+  PersonaEvalSummarySection,
+  PlaceFitSection,
+  UseCaseAttributesSection,
+} from "@/components/persona/PersonaExtrasViews";
 import { PersonaIntro } from "@/components/persona/PersonaIntro";
 import { StuntingDistrictView } from "@/components/stunting/StuntingViews";
 import { useTheme } from "@/lib/theme";
@@ -29,6 +35,7 @@ import {
   useDistrictResearch,
   useExplorerStore,
   useNitiPrescriptive,
+  usePersonaExtras,
   usePersonaLibrary,
   useWorldviewStore,
   type Gender,
@@ -51,7 +58,8 @@ const SOURCE_BADGE: Record<string, { label: string; title: string }> = {
   curated: { label: "Researched", title: "Hand-researched from cited public sources" },
   generated: {
     label: "Generated",
-    title: "Written by an LLM from the region's research brief; not source-verified",
+    title:
+      "Written by an LLM from the district's encyclopedia article and the region's research brief; not source-verified",
   },
   custom: { label: "Your persona", title: "Created or fine-tuned in this dashboard" },
   draft: { label: "Draft", title: "Not saved yet" },
@@ -895,7 +903,12 @@ function PersonaView({ persona, onFineTune }: { persona: LibraryPersona; onFineT
   const ref = persona.curatedRef ?? null;
   const card = persona.card ?? (ref ? personaCard(ref.regionId, ref.personaId) : null);
   const region = KARNATAKA_REGIONS.find((r) => r.id === persona.regionId);
-  const lens = ref ? studyLens(ref.regionId, ref.personaId) : null;
+  // Researched personas keep their lenses in personaCards/; district personas carry their own.
+  const lens = ref ? studyLens(ref.regionId, ref.personaId) : (persona.lenses?.dropout ?? null);
+  const stLens = ref
+    ? stuntingLens(ref.regionId, ref.personaId)
+    : (persona.lenses?.stunting ?? null);
+  const extras = usePersonaExtras(persona.id);
   const [showDescription, setShowDescription] = useState(false);
   const anchor = `persona-card-${persona.id}`;
   const topic = useExplorerStore((s) => s.topic);
@@ -917,12 +930,13 @@ function PersonaView({ persona, onFineTune }: { persona: LibraryPersona; onFineT
       key={persona.id}
       className="space-y-6 animate-in fade-in slide-in-from-bottom-2 duration-300"
     >
-      {card.intro && ref ? (
+      {card.intro ? (
         <PersonaIntro
           key={`intro-${persona.id}`}
           card={card}
-          regionId={ref.regionId}
-          personaId={ref.personaId}
+          regionId={ref?.regionId ?? persona.regionId}
+          personaId={ref?.personaId ?? persona.id}
+          gender={persona.gender}
           color={region.color}
           regionName={region.shortName}
           onExplore={() =>
@@ -1032,16 +1046,24 @@ function PersonaView({ persona, onFineTune }: { persona: LibraryPersona; onFineT
         <StuntingDataSection
           districtId={persona.districtId}
           districtName={persona.districtName}
-          lens={ref ? stuntingLens(ref.regionId, ref.personaId) : null}
+          lens={stLens}
           color={region.color}
         />
       ) : (
         topic === "dropout" &&
-        lens &&
-        ref && (
-          <StudyLensSection card={card} lens={lens} regionId={ref.regionId} color={region.color} />
+        lens && (
+          <StudyLensSection
+            card={card}
+            lens={lens}
+            regionId={ref?.regionId ?? persona.regionId}
+            color={region.color}
+          />
         )
       )}
+      <UseCaseAttributesSection extras={extras} topic={topic} color={region.color} />
+      <BaseAttributesSection extras={extras} color={region.color} />
+      <PlaceFitSection extras={extras} />
+      <PersonaEvalSummarySection />
     </div>
   );
 }

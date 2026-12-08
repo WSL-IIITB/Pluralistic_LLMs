@@ -3,229 +3,364 @@
   "districtName": "Shivamogga",
   "regionId": "malnad",
   "gender": "male",
-  "name": "Dinesh",
-  "place": "Thirthahalli taluk, Shivamogga",
-  "definition": "Dinesh is a composite portrait of a Vokkaliga pepper-curing unit supervisor living in Thirthahalli taluk, Shivamogga district, in the Malnad region. He represents families who bridge plantation and processing work, earning modest but regular incomes while facing the pressure of ghat-road disruptions, youth outmigration and the uncertainties of crop prices.",
+  "name": "Pradeep",
+  "place": "Bhadravathi taluk, Shivamogga",
+  "definition": "Pradeep is a composite portrait of a mid-career industrial worker rooted in Bhadravathi's long manufacturing belt, navigating the slow contraction of public-sector heavy industry while holding onto a skilled trade in the town's private foundry and engineering workshops. He is a composite portrait of a Lingayat family man whose working life straddles the remnants of Bhadravathi's steel and paper-mill era and the smaller private foundries that have partly filled the gap left by VISL and Mysore Paper Mills.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Dinesh works at a small pepper-curing unit on the edge of Thirthahalli town, where black pepper harvested from estates across the taluk arrives for drying, grading and packing. His day begins at seven in the morning, checking the boiling vats and drying racks, supervising three labourers who turn the berries on concrete floors under the sun. During peak season from December to February he works ten-hour days, coordinating lorry loads from estates in Hosanagara and Sringeri taluks and ensuring each batch meets the grade buyers in Mangaluru demand. His monthly salary is around fourteen thousand rupees, with a small bonus at year-end if the unit meets its target. Income is stable compared to daily farm labour but far below what estate owners earn. Monsoon months bring lighter loads and shorter hours; he uses that time to help his brother repair their family's small areca garden. Pepper prices swung wildly in recent years—peaks near six hundred rupees per kilogram followed by crashes to three hundred—and that volatility trickles down: when prices fall, the unit owner delays bonuses and talks of cutting shifts. Dinesh keeps an eye on Coffee Board bulletins and trader gossip, knowing his livelihood hinges on crop cycles he does not control."
+      "profile": "Pradeep wakes before six and cycles to a mid-sized private foundry in the KIADB Nidige Industrial Area outside Bhadravathi town. He works as a pattern-maker and machinist, shaping wooden and metal patterns used to cast iron components for agricultural equipment and vehicle parts. The shop floor runs two shifts and Pradeep oversees a small team during the morning one, checking tolerances and supervising mould preparation. His monthly wage from the foundry, supplemented by occasional weekend contract work repairing machinery for a rice mill on the town's outskirts, keeps the household steady but rarely comfortable. Fuel and raw-material costs have eaten into the foundry's margins in recent years, and the owner has delayed promised wage revisions twice. Pradeep remembers when VISL and Mysore Paper Mills were the dominant employers and his father's generation could expect lifetime security there; the private units offer no such certainty. He eats lunch brought from home in a steel tiffin carrier and returns by four, stopping at the vegetable market near Bhadravathi's main road before reaching the house."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Dinesh lives in a tile-roofed house in a Vokkaliga-majority neighbourhood a kilometre from the curing unit, sharing the compound with his wife Suma, their two children, his widowed mother and his unmarried younger brother. Suma works part-time as a tailor from home, stitching blouses and school uniforms for neighbours, adding three to four thousand rupees a month to the household budget. Their elder child, a daughter aged sixteen, is in second PUC at the government junior college in Thirthahalli town; their son, thirteen, attends eighth standard at the nearby high school. Dinesh's mother, now seventy, manages the kitchen and the small vegetable patch behind the house. His brother drives an auto-rickshaw on the Thirthahalli-Sringeri route and contributes to household expenses. Dinesh's father died eight years ago, leaving a half-acre areca garden that the brothers now maintain together, hiring labour for the annual harvest. Household decisions—what to plant, whether to repair the roof, how much to spend on the daughter's college fees—are made collectively over evening tea. Suma's earnings give her a voice in those discussions, though Dinesh's salary remains the anchor. Gender roles are conventional: Suma cooks, cleans and sews, Dinesh handles outside work and dealings with the unit owner, but the line blurs when harvest or festival demands call everyone into the garden."
+      "profile": "Pradeep lives with his wife Sumithra, their two children, and his widowed mother in a concrete house in a Lingayat-majority neighbourhood of Bhadravathi town. Sumithra manages the household and tends a small kitchen garden of chillis, greens and a single arecanut sapling her father-in-law planted years ago. His mother, now in her early seventies, has mild arthritis and depends on Sumithra for daily care; Pradeep's older brother lives in Shivamogga city and visits monthly. The elder child, a daughter of seventeen, and a son of thirteen make up the rest of the household. Decisions about major purchases — a two-wheeler repair, a water pump for the garden — are made jointly, though Pradeep holds the savings account and manages dealings with the bank. Sumithra runs a small account through the neighbourhood self-help group linked to SKDRDP, which she uses for modest credit when school fees or medical bills press."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Dinesh completed his SSLC in 1998 at the government high school in Thirthahalli, then worked for two years before attempting first PUC; he dropped out after failing twice, unable to manage studies alongside wage work his family needed. He learned pepper-curing on the job, starting as a labourer and rising to supervisor over fifteen years. His children's schooling is the household's clearest aspiration. His daughter travels three kilometres by KSRTC bus to the junior college every morning, studying the science stream with hopes of a nursing diploma or a BSc; the family spends around two thousand rupees per month on her college fees, textbooks and bus fare under the Shakti free-ride scheme, which helps but does not cover private tuition she takes for physics and chemistry. His son's school is closer, fees are nominal, but Dinesh worries about the boy's attention—he is more interested in his uncle's auto than in homework. The family hopes the daughter will finish PUC, secure a seat in a nursing college in Shivamogga or Manipal, and earn a steady job. Dinesh knows that path requires money they barely have; a government nursing seat costs upwards of fifty thousand rupees for three years, and private seats are out of reach. He has no savings earmarked for it yet."
+      "profile": "Pradeep studied up to PU college in Bhadravathi, completing his pre-university science stream, before an ITI diploma in machining gave him his trade. He regards that vocational path as practical but sometimes wonders whether a full degree would have opened more doors. His daughter attends a Kannada-medium government pre-university college in Bhadravathi for her second PUC science combination; the family pays modest fees and buys additional guides for physics and chemistry, hoping she will clear the KCET and secure a seat in an engineering or pharmacy college. The son studies at a local government high school a short walk from home. Pradeep's mother insists on the children completing homework before the television is switched on. The family's main aspiration is that the daughter qualify for a government college seat in Shivamogga city or Davangere so they avoid expensive private-college capitation fees, which are well beyond what a machinist's wage can absorb."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Dinesh's health is generally sound, though he has begun to feel joint pain in his knees from years of standing on concrete floors, and a persistent cough from inhaling pepper dust during peak-season boiling and drying. He avoids doctors unless the pain becomes unbearable; a visit to the government taluk hospital in Thirthahalli costs him a lost day's wages. His mother has diabetes and high blood pressure, managed with tablets from the primary health centre, but the family spent eight thousand rupees last year when she needed an ECG and specialist consultation at McGann Hospital in Shivamogga town, a two-hour bus ride away. His daughter had dengue two monsoons ago, requiring a week's hospitalisation at a private clinic in Thirthahalli; the bill came to eighteen thousand rupees, borrowed from a self-help-group contact of Suma's and still being repaid. The household's main health anxieties are twofold: the cost of any serious illness that the government hospital cannot handle, and the seasonal risk of waterborne disease in the monsoon when the well water turns cloudy. Dinesh knows families in forest-fringe villages near Sringeri who lost members to Kyasanur Forest Disease and snakebite, but Thirthahalli town feels removed from that; still, every January when KFD cases appear in the newspapers, his mother mutters prayers. No one in the household is covered by health insurance; Dinesh applied for Ayushman Bharat but his card has not arrived. Suma's tailoring gives her chronic neck and eye strain; she refuses to spend money on spectacles."
+      "profile": "The foundry environment exposes Pradeep to metal dust, heat and periodic noise, and he has developed a mild recurring cough that the government doctor at the Bhadravathi taluk hospital links to dust exposure. He wears a cloth mask on the shop floor but adequate protective equipment is inconsistent. The family relies primarily on the government hospital for routine illness; Pradeep's mother was treated there for a fracture two years ago, though delays in orthopaedic consultation meant a referral to McGann Hospital in Shivamogga city. The region's history with malaria still shapes seasonal habits: the family uses mosquito nets and Sumithra is careful about stagnant water during the June-to-October rains. Kyasanur Forest Disease is not an immediate concern in Bhadravathi town itself, but Pradeep has colleagues from forested taluks who have spoken of losing family members to the tick-borne illness, and the reminder is never far. The mother's arthritis medications are a steady monthly cost."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Dinesh's family is Vokkaliga, the dominant landowning community across much of Hassan and southern Shivamogga, though Thirthahalli's population also includes Havyaka Brahmins tied to the areca economy, Kurubas, Scheduled Castes, a small Muslim trading community and migrant labourers from north Karnataka and Odisha who work the estates. Dinesh attends the Rama temple near the taluk office for major festivals—Ugadi, Dasara—and his mother insists on a daily lamp at the household shrine. The family observes Sankranti with sugarcane and sesame sweets, and his mother makes a pilgrimage to Sringeri Sharada Peetham every two years. Community ties are dense: Dinesh's neighbours are mostly Vokkaliga families he has known since childhood, and mutual aid—borrowing rice, lending a vehicle for a wedding, helping with harvest labour—is routine. Suma's self-help group, linked to a local NGO and SKDRDP credit, meets twice a month; it is as much a social institution as a financial one, a space where women discuss children's schooling and arbitrate neighbourhood disputes. Caste surfaces in marriage alliances and in the unspoken preference for Vokkaliga tenants when his brother considers renting out a room, but day-to-day interactions at the curing unit, in the market and on the bus are functionally caste-blind. Dinesh is proud of Kuvempu's Thirthahalli connection and of the Keladi Nayaka heritage taught in school, though he admits he has never visited the Keladi museum."
+      "profile": "Pradeep belongs to the Lingayat community, which maintains a visible presence in Bhadravathi's trading and artisan neighbourhoods. The local Veerashaiva math is the site of community gatherings for births, deaths and the Shivaratri observances the family marks carefully. Pradeep is not deeply orthodox but attends the math's monthly sabha and contributes a small amount to its maintenance fund. Bhadravathi's social fabric also includes a substantial Muslim population, whose older families he knows through the foundry and market; relations are neighbourly and unremarkable in daily life. Workers at the foundry come from several communities — Lingayat, Vokkaliga, some from Scheduled Caste families — and caste is rarely invoked on the shop floor, though it surfaces in marriage discussions. Pradeep's mother maintains a small puja room with Basavanna's image and a brass nandi, and she observes Monday fasts; the children participate out of respect rather than strong personal conviction."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "He accessed the Vidya Nidhi scholarship scheme to help cover his daughter's first-year PUC fees but found the disbursement delayed by four months, forcing him to borrow short-term. Suma's self-help group helped her secure a small loan to buy a sewing machine, and Dinesh credits SKDRDP for being more reliable than the taluk panchayat office, where clerks demand repeat visits for simple certificates. The household does not qualify for a BPL card—Dinesh's salary pushes them just above the line—so they miss ration-shop subsidies and are ineligible for some housing and health schemes. Dinesh's most direct government interaction is the ESI dispensary at the curing unit, which provides basic medicines but nothing more. He has never attended a gram sabha, seeing it as the domain of landed farmers, but he joined a small roadside protest last year when the Thirthahalli-Sringeri road remained unrepaired through the monsoon, blocking pepper and coffee lorries for weeks. He expects little from officials unless pressure is applied collectively. The September 2026 legislature resolution on the Kasturirangan ESA, which he read about in Prajavani, reassured him that farm and plantation land would be protected, but he remains wary of any notification from Bengaluru that could redraw boundaries or restrict his brother's areca garden."
+      "profile": "Pradeep has registered for the Ayushman Bharat Arogya Karnataka health scheme and used it once for his mother's hospitalisation, though he found the paperwork complicated and had to ask a local NGO worker for help navigating it. His ration card, updated after some effort at the taluk office, allows the family to draw subsidised rice and wheat under the PDS. He follows ward-council meetings intermittently and approached the ward member last year about a blocked storm-water drain that flooded the lane after the monsoon; the drain was cleared two months later. Pradeep is aware of the Malnad Area Development Board but has not directly benefited from any scheme he can name. He watches with concern the reports about VISL's uncertain revival prospects, since several of his neighbours are former VISL workers drawing pensions that the family says have been delayed at various points. He receives government SMS alerts about PM Vishwakarma scheme for artisans and has asked at the district industries office whether foundry pattern-makers are eligible."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Dinesh is proud to live in Thirthahalli, the taluk that gave Karnataka Kuvempu, and he takes quiet satisfaction in the greenness of Malnad, the reliability of the monsoon and the quality of the pepper and coffee that pass through his hands. But that pride coexists with a constant, low-grade anxiety about money and the future. His daughter's PUC fees and the dream of a nursing seat loom large; he calculates and recalculates what he can save, knowing it will not be enough. He resents the way Bengaluru and the coast get highways, airports and medical colleges while Malnad roads wash out every monsoon and the nearest decent hospital is two hours away. The Kasturirangan ESA notification, though softened by the September resolution, still feels like a threat—one more rule from the city that ignores how families like his make a living. At the same time, he blames estate owners and traders for squeezing labour and keeping wages low while pepper and coffee prices soar. He demands better roads, local colleges, job schemes for youth and reliable health clinics. He wants his children to have the choices he did not, and he fears they will leave the moment they do."
+      "profile": "Pradeep's central anxiety is economic stability: the private foundry is profitable in good years but vulnerable to steel input prices and fluctuating orders, and there is no provident fund or gratuity guarantee that he fully trusts. He is proud of Bhadravathi's industrial identity and resents the narrative that the town is merely a declining appendage of Shivamogga city. He admires Kuvempu as a district son and took the children to Kuppalli once, finding meaning in the connection between the Malnad landscape and the writer's work. The Kasturirangan ESA notification troubles him in the abstract — his relatives in Sagara taluk farm arecanut and fear land-use restrictions — though it does not directly threaten his own plot. He worries that his son will find neither a government job nor a stable private one, and that the daughter's college aspirations could founder on capitation costs. What he demands, without expecting much, is that the government stabilise industrial employment in Bhadravathi rather than letting the town's manufacturing past dissolve quietly."
     }
   ],
   "card": {
-    "name": "Dinesh",
-    "ageLabel": "Mid-40s",
-    "emoji": "🌿",
-    "role": "Pepper-curing unit supervisor",
-    "place": "Thirthahalli taluk, Shivamogga",
-    "community": "Vokkaliga",
-    "tagline": "Bridges plantation and processing work, earning modest wages while navigating crop-price swings and ghat-road disruptions.",
+    "name": "Pradeep",
+    "ageLabel": "Mid-career adult",
+    "emoji": "⚙️",
+    "role": "Pattern-maker and machinist, foundry",
+    "place": "Bhadravathi town, Shivamogga district",
+    "community": "Lingayat",
+    "tagline": "A skilled foundry hand keeping Bhadravathi's industrial heartbeat alive.",
     "household": [
       {
-        "who": "Suma, wife, part-time tailor",
-        "emoji": "🪡"
+        "who": "Sumithra, wife",
+        "emoji": "🌿"
       },
       {
-        "who": "Daughter, 16, second PUC student",
+        "who": "Daughter, 17",
         "emoji": "📚"
       },
       {
-        "who": "Son, 13, eighth standard",
+        "who": "Son, 13",
         "emoji": "🎒"
       },
       {
-        "who": "Mother, 70, widowed, manages kitchen",
-        "emoji": "👵"
-      },
-      {
-        "who": "Brother, auto-rickshaw driver",
-        "emoji": "🛺"
+        "who": "Mother, early 70s",
+        "emoji": "🪔"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly salary",
-        "value": "₹14,000"
+        "label": "Shifts overseen",
+        "value": "Morning shift, small team"
       },
       {
-        "label": "Suma's tailoring income",
-        "value": "₹3,000–4,000/month"
+        "label": "Weekend work",
+        "value": "Rice-mill machinery repairs"
       },
       {
-        "label": "Daughter's PUC expenses",
-        "value": "₹2,000/month"
+        "label": "Daughter's target",
+        "value": "KCET engineering or pharmacy seat"
+      },
+      {
+        "label": "Health scheme",
+        "value": "Ayushman Bharat Arogya Karnataka"
       }
     ],
     "dayInLife": [
       {
-        "when": "7:00 AM",
-        "emoji": "🌅",
-        "text": "Checks boiling vats and drying racks at the pepper-curing unit."
+        "when": "Before 6 AM",
+        "emoji": "🚲",
+        "text": "Wakes early, cycles to KIADB Nidige Industrial Area foundry."
       },
       {
         "when": "Morning",
-        "emoji": "🚚",
-        "text": "Supervises three labourers turning pepper berries on concrete floors under the sun."
+        "emoji": "🔩",
+        "text": "Checks tolerances, supervises mould prep and his small team."
       },
       {
-        "when": "Peak season",
-        "emoji": "⏰",
-        "text": "Works ten-hour days coordinating lorry loads from estates across taluks."
+        "when": "Midday",
+        "emoji": "🥘",
+        "text": "Eats lunch from a steel tiffin carrier brought from home."
+      },
+      {
+        "when": "4 PM",
+        "emoji": "🥦",
+        "text": "Returns, stops at the vegetable market on Bhadravathi's main road."
       },
       {
         "when": "Evening",
-        "emoji": "☕",
-        "text": "Household decisions made collectively over tea with Suma and his brother."
-      },
-      {
-        "when": "Monsoon months",
-        "emoji": "🌧️",
-        "text": "Lighter loads; helps brother repair their half-acre areca garden."
+        "emoji": "📖",
+        "text": "Mother ensures children finish homework before television is switched on."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🌶️",
-        "headline": "Supervising pepper curing amid price swings",
+        "emoji": "🏭",
+        "headline": "Skilled machinist steadies household amid foundry margin pressure.",
         "points": [
-          "Works seven to five, checking vats and racks, supervising three labourers drying and grading black pepper berries.",
-          "December to February peak season brings ten-hour days coordinating lorry loads from Hosanagara and Sringeri estates.",
-          "Pepper prices swing wildly—peaks near six hundred rupees per kilogram, crashes to three hundred—delaying bonuses and threatening shifts."
-        ],
-        "stat": {
-          "value": "₹14,000",
-          "label": "monthly salary"
-        }
+          "Works as pattern-maker shaping wooden and metal patterns for agricultural and vehicle-part castings.",
+          "Owner has delayed promised wage revisions twice as fuel and raw-material costs cut margins.",
+          "Weekend contract work repairing rice-mill machinery supplements a steady but rarely comfortable income."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
         "emoji": "🏠",
-        "headline": "Sharing compound with five family members",
+        "headline": "Five-member household balances care, savings and shared decisions.",
         "points": [
-          "Lives in tile-roofed house with wife Suma, two children, widowed mother and unmarried brother in Vokkaliga neighbourhood.",
-          "Suma stitches blouses and school uniforms from home, adding three to four thousand rupees monthly to household budget.",
-          "Brothers maintain half-acre areca garden left by father, hiring labour for annual harvest and making decisions collectively."
-        ],
-        "stat": {
-          "value": "6",
-          "label": "household members"
-        }
+          "Sumithra tends a kitchen garden and handles daily care for a mother-in-law with mild arthritis.",
+          "Major purchases decided jointly; Pradeep holds the savings account and manages bank dealings.",
+          "Sumithra uses a neighbourhood SKDRDP self-help group account for modest credit when fees press."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "🎓",
-        "headline": "Daughter's nursing dream stretches tight budget",
+        "headline": "Family pins hopes on daughter clearing KCET for a government seat.",
         "points": [
-          "Completed SSLC in 1998, dropped out of first PUC after failing twice while supporting family with wage work.",
-          "Daughter in second PUC science stream, hoping for nursing diploma; family spends two thousand rupees monthly on fees and tuition.",
-          "Government nursing seat costs upwards of fifty thousand rupees for three years; family has no savings earmarked yet."
-        ],
-        "stat": {
-          "value": "₹2,000",
-          "label": "monthly PUC expenses"
-        }
+          "Pradeep holds a PU science stream pass and an ITI diploma in machining.",
+          "Daughter in second PUC science at a Kannada-medium government college; family buys extra guides.",
+          "Goal is a government college seat in Shivamogga or Davangere to avoid capitation fees."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Joint pain and dengue bills drain savings",
+        "emoji": "😷",
+        "headline": "Dust exposure and steady medication costs weigh on the household.",
         "points": [
-          "Feels knee joint pain from years on concrete floors, persistent cough from pepper dust; avoids doctors unless unbearable.",
-          "Mother's diabetes and blood pressure managed with PHC tablets; specialist consultation in Shivamogga cost eight thousand rupees last year.",
-          "Daughter's dengue hospitalisation at private Thirthahalli clinic cost eighteen thousand rupees, borrowed from self-help group and still repaying."
-        ],
-        "stat": {
-          "value": "₹18,000",
-          "label": "dengue hospital bill"
-        }
+          "Pradeep has a mild recurring cough linked by a government doctor to metal-dust exposure.",
+          "Family relies on Bhadravathi taluk government hospital; mother's fracture required a referral to McGann Hospital, Shivamogga.",
+          "Mother's arthritis medications are a steady monthly cost; malaria nets used every monsoon season."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕉️",
-        "headline": "Vokkaliga ties and temple festivals anchor life",
+        "emoji": "🛕",
+        "headline": "Veerashaiva math anchors community life; shop floor stays caste-neutral.",
         "points": [
-          "Attends Rama temple for Ugadi and Dasara; mother insists on daily household lamp and pilgrimages to Sringeri Sharada Peetham.",
-          "Neighbours mostly Vokkaliga families known since childhood; mutual aid—borrowing rice, lending vehicles, helping with harvest—is routine.",
-          "Suma's self-help group meets twice monthly, arbitrating disputes and discussing schooling; Dinesh proud of Kuvempu's Thirthahalli connection."
+          "Attends the local Veerashaiva math's monthly sabha and contributes to its maintenance fund.",
+          "Foundry colleagues span Lingayat, Vokkaliga and Scheduled Caste families; caste rarely surfaces on the shop floor.",
+          "Mother keeps a puja room with Basavanna's image and observes Monday fasts; children participate out of respect."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🏛️",
-        "headline": "Vidya Nidhi delayed; SKDRDP more reliable",
+        "emoji": "🗳️",
+        "headline": "Navigates paperwork, drains and scheme eligibility with modest results.",
         "points": [
-          "Accessed Vidya Nidhi scholarship for daughter's first-year PUC fees, but disbursement delayed four months, forcing short-term borrowing.",
-          "Suma's self-help group secured small loan for sewing machine; Dinesh credits SKDRDP over taluk panchayat clerks demanding repeat visits.",
-          "Household ineligible for BPL card—salary just above line—missing ration subsidies and housing schemes; never attended gram sabha."
+          "Used Ayushman Bharat Arogya Karnataka once for mother's hospitalisation; needed NGO help with paperwork.",
+          "Approached ward member about a flooded storm-water drain; it was cleared two months later.",
+          "Enquired at district industries office whether foundry pattern-makers qualify for PM Vishwakarma scheme."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "🌄",
-        "headline": "Proud of Malnad, anxious about futures",
+        "emoji": "🔭",
+        "headline": "Proud of Bhadravathi's industrial identity; anxious about its quiet erosion.",
         "points": [
-          "Takes quiet satisfaction in Thirthahalli's greenness and the pepper and coffee passing through his hands, proud of Kuvempu's legacy.",
-          "Resents Bengaluru and coast getting highways and colleges while Malnad roads wash out every monsoon, nearest hospital two hours away.",
-          "Wants children to have choices he did not, fears they will leave the moment they do; daughter's nursing dream looms large."
+          "No provident fund or gratuity guarantee he fully trusts at the private foundry.",
+          "Took children to Kuppalli, finding meaning in Kuvempu's connection to the Malnad landscape.",
+          "Demands government stabilise industrial employment in Bhadravathi rather than let its manufacturing past dissolve."
         ]
       }
     ],
     "worries": [
-      "Daughter's college fees",
-      "Pepper price crashes",
-      "Monsoon road washouts",
-      "Youth outmigration",
-      "Medical emergencies",
-      "ESA land restrictions"
-    ]
+      "Foundry wage freeze",
+      "No PF guarantee",
+      "Capitation fee costs",
+      "Son's job prospects",
+      "VISL revival uncertainty",
+      "Kasturirangan ESA impact"
+    ],
+    "intro": {
+      "backdrop": "hills-forest",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I'm Pradeep, a pattern-maker and machinist at a foundry in Bhadravathi town, keeping this industrial town's heartbeat alive.",
+          "say": "I'm Pradeep, a pattern-maker and machinist at a foundry in Bhadravathi town, keeping this industrial town's heartbeat alive."
+        },
+        {
+          "scene": "household",
+          "text": "At home, there are five of us — my wife Sumithra, our 17-year-old daughter, 13-year-old son, and my mother in her early seventies.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I'm up before six, cycle to the foundry, check tolerances, and guide my small team through mould prep.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Lunch is from a steel tiffin from home. On the way back I stop at the vegetable market.",
+          "show": [
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Evenings, my mother makes sure the children finish homework before anyone touches the television.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "I worry about the foundry wage freeze, no guaranteed provident fund, and capitation fee costs if my daughter misses a government seat.",
+          "show": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My son's job prospects, uncertainty around VISL revival, and the Kasturirangan ESA impact also keep me up at night.",
+          "show": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I'm Pradeep — a composite persona built from public data to represent people like me. I'm not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "42",
-    "occupation": "Pepper-curing unit supervisor",
-    "community": "Vokkaliga"
+    "age": "44",
+    "occupation": "Foundry pattern-maker and machinist",
+    "community": "Lingayat"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Shimoga district",
+        "url": "https://en.wikipedia.org/wiki/Shimoga_district",
+        "revid": 1390060878
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-568-male",
   "source": "generated",
-  "createdAt": "2026-11-24T23:34:03+00:00"
+  "createdAt": "2026-12-08T07:23:20+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Capitation fee risk",
+          "detail": "If daughter misses KCET cutoff, private college fees could derail son's schooling too."
+        },
+        {
+          "emoji": "🏭",
+          "label": "Foundry wage freeze",
+          "detail": "Twice-delayed wage revision limits funds for guides, fees and exam coaching."
+        },
+        {
+          "emoji": "📐",
+          "label": "KCET exam pressure",
+          "detail": "Second PUC science demands paid guides; failure could discourage the son's aspirations."
+        },
+        {
+          "emoji": "🌫️",
+          "label": "Health cost drain",
+          "detail": "Steady arthritis medication and dust-linked illness costs compete with education spending."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-568",
+        "pressures": [
+          "If the daughter does not secure a government seat, the household would face capitation fees that could force borrowing through the SHG account and reduce what remains for the son's secondary schooling.",
+          "A wage freeze at the foundry means weekend rice-mill repair income carries heavier weight; a loss of that contract work would directly shrink the small budget for extra guides and exam fees.",
+          "Intensive KCET preparation consumes the household's discretionary spending on books; if she falls short, the visible outcome could reduce the son's own confidence in pursuing secondary school fully.",
+          "Monthly arthritis medication costs and any recurrence of Pradeep's dust-related cough requiring hospital visits draw from the same wage that covers school materials, creating recurring tension over priorities."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the daughter at second PUC and the son at secondary school would face the greatest disruption, particularly during exam preparation.",
+        "district": "Shivamogga district's dominant factor is the share of schools using English as the instruction medium. Pradeep's household shows the opposite orientation: the daughter attends a Kannada-medium government college and the family has not signalled any pressure toward English-medium schooling."
+      },
+      "dataLens": {
+        "area": "Shivamogga",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Good classroom conditions at the government college where the daughter studies second PUC science would directly support the focused environment her KCET preparation requires, and later benefit the son at secondary level."
+          },
+          {
+            "factor": "% Schools with All-Weather Roads",
+            "effect": "All-weather road access matters most for the son's daily travel to school and would matter further if the daughter moves to Shivamogga or Davangere for a government college seat after KCET."
+          },
+          {
+            "factor": "% Population Living in Households with Improved Sanitation",
+            "effect": "Improved sanitation at both children's institutions would reduce the health-related absences that can interrupt exam preparation cycles and compound the family's existing medical cost burden."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Computer/ICT Labs",
+          "effect": "With Shivamogga ranking low on schools having computer or ICT labs, the daughter's KCET science preparation and the son's secondary schooling both proceed without the digital practice that competitive exam coaching increasingly assumes."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-568",
+      "underFive": "No child under five lives in this household; the youngest child is thirteen years old.",
+      "changes": [
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Sumithra or the daughter face a future pregnancy, consistent iron-folic acid adherence for the full recommended period would directly shape the unborn child's growth and stunting risk."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child in this household falls in the age range, but neighbours' or relatives' young children could benefit if Pradeep's community advocates for stronger anganwadi attendance and Poshan Tracker enrolment."
+        },
+        {
+          "factor": "Women married before age 18, age 20–24",
+          "effect": "The seventeen-year-old daughter is not yet married; if she delays marriage until adulthood and completes her education, her future children would face meaningfully lower stunting risk."
+        }
+      ]
+    }
+  }
 }

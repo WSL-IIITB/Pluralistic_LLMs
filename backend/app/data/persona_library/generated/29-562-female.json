@@ -3,236 +3,371 @@
   "districtName": "Dharwad",
   "regionId": "kitturu-karnataka",
   "gender": "female",
-  "name": "Zainab",
-  "place": "Navalgund taluk, Dharwad district",
-  "definition": "Zainab is a composite portrait of a Muslim woman in Navalgund taluk, Dharwad district, who rolls beedis at home while managing household responsibilities and navigating the schooling aspirations of her children. She represents the experience of women balancing piecework income with family care in a town where Urdu medium schools serve the community but higher education requires difficult choices.",
+  "name": "Kokila",
+  "place": "Annigeri, Dharwad district",
+  "definition": "Kokila is a composite portrait of a working-class Vokkaliga woman in Annigeri town, Dharwad district, who balances part-time labour in one of the town's small puffed-rice processing units with the demands of running a household on an uncertain income. She is a composite portrait of the many women in this semi-urban taluk who move between subsidiary agricultural industries, domestic work and the rhythms of a town that sits midway between Hubballi's industrial bustle and the dryland farms stretching toward Gadag.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Zainab wakes before dawn for namaaz and begins her day rolling beedis at the small table in her two-room house near the Navalgund bus stand. She collects tobacco and tendu leaves from a contractor each Monday and returns filled bundles by Saturday, earning about forty to fifty rupees per thousand beedis, which translates to three to four thousand rupees in a good month when her fingers and eyes cooperate. The work is tedious and her thumbs ache by evening, but it allows her to stay home with her youngest child and contribute to household expenses. Her husband drives an auto-rickshaw on the Navalgund-Hubballi route, bringing in six to eight thousand rupees a month depending on diesel prices and passenger flow. Together they manage rent of two thousand five hundred, ration rice under Anna Bhagya, and careful spending on vegetables, kerosene and clothes. Zainab buys from the Thursday haat and saves on gas by cooking on a chulha when time permits. The joint income barely covers expenses, and any medical cost or school fee throws the month into arrears with the neighbourhood kirana shop."
+      "profile": "Kokila walks to a small puffed-rice unit on the outskirts of Annigeri four mornings a week, joining a handful of other women who clean, dry, and bag the finished product for sale to traders who pass through on their way toward the Hubballi APMC. The work pays daily wages that fluctuate with the season; in lean months, when jowar and maize harvests are thin and farm households buy less, the unit may operate only two days a week. On off-days she takes in stitching at home, hemming school uniforms and salwar sets. Her husband Ramanna cultivates just under two acres of their own dryland, growing jowar and onions, and supplements this with daily-wage labour on neighbours' fields during sowing and harvest. Taken together, the household income is modest and irregular, and a poor harvest or a week of illness can disrupt the monthly budget noticeably. She buys rice and pulses partly through the ration shop and partly from the weekly market in Annigeri, where she also sells any surplus papaya from the two trees in their yard."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Zainab lives with her husband, three children and her mother-in-law in a rented house in the Urdu-speaking mohalla of Navalgund. Her eldest daughter is fifteen and studies in Class 10 at the government Urdu medium high school, her son is twelve and in Class 7, and her youngest daughter is six and attending the anganwadi. Her mother-in-law, now in her sixties, was widowed young and worked as a domestic helper for decades; she now suffers from joint pain and helps with cooking and childcare when she can. Zainab was married at seventeen, shortly after her own schooling ended in Class 8 when her family could not afford the fees and uniform for high school. Her husband is a steady man but the auto earnings are unpredictable, and he worries about competition from app-based cabs in Hubballi. Zainab makes most day-to-day decisions about food and children's needs, though larger expenses and schooling choices are discussed together. She hopes her daughters will study further than she did, but fears the cost and distance if they must go to Hubballi for PU college."
+      "profile": "Kokila and Ramanna share a two-room house with their two children, a daughter of fourteen and a son of ten, and with Ramanna's widowed mother, who is in her mid-sixties and manages the cooking on the days Kokila is at the processing unit. The older woman's health is declining, and her care increasingly falls to Kokila in the evenings. Household decisions about spending are made jointly in practice, though Kokila defers to Ramanna on larger expenditures involving land or equipment. She manages the ration card, the SHG passbook, and the monthly Gruha Lakshmi transfer, which she tracks carefully and uses mainly for the children's school fees and stationery. Ramanna's mother speaks of a time when the family held more land before subdivision among brothers, and that history of reduced holdings weighs on how both Kokila and Ramanna talk about the future."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Zainab's eldest daughter attends the government Urdu medium high school in Navalgund, where she studies in Class 10 and prepares for her SSLC exams. The school is a ten-minute walk from home and there are no fees, though Zainab spends about fifteen hundred rupees a year on notebooks, pens, and the occasional tuition class for mathematics. Her daughter is a serious student and Zainab dreams of her becoming a teacher, but after SSLC the family will face a hard choice: Navalgund has only one PU college and it teaches in Kannada medium, which her daughter struggles with, while the Urdu-medium colleges are in Hubballi, requiring daily bus fare or hostel costs they cannot afford. The youngest girl goes to the anganwadi and will start Class 1 next year. Zainab attended school herself until Class 8 in a village near Gadag, learning to read Urdu and some Kannada, and she insists her children continue as long as possible. The free Shakti bus pass helps her daughter travel for exams or errands, and the midday meal keeps them in school, but Zainab knows that after SSLC the real costs and distances begin."
+      "profile": "Kokila herself studied through Class nine at a Kannada-medium government school in a village near Annigeri before her family could not easily manage the costs of continuing, and she completed no formal qualification beyond that. She is determined that her daughter Savani will finish her SSLC and go on to a PU college in Annigeri or, if necessary, Hubballi. Savani attends the government high school in Annigeri town, where fees are nominal but the family spends on books, uniform, and an occasional private tuition class in mathematics. The son Mahesh is in a government primary school nearby. Kokila is aware that the new free bus-pass scheme announced in mid-2026 could reduce what the family spends if Savani needs to travel to Hubballi for PU. The family's hope is that Savani sits the SSLC examination well, finds a place in a government PU college, and eventually qualifies for a nursing or government clerical post."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Zainab's mother-in-law has chronic knee pain and occasional breathlessness, visiting the government hospital in Navalgund for check-ups and tablets that sometimes run out before the next appointment. Zainab herself suffers from recurrent back pain from long hours hunched over the beedi work and poor eyesight that makes rolling harder each year; she has never had glasses fitted. Her youngest daughter was anaemic as a toddler, and the anganwadi worker advised eggs and greens, but eggs are costly and the family eats them only occasionally. When someone falls seriously ill they go to Hubballi, to KIMS or a private clinic, and the costs can run into thousands; two years ago her husband's accident required stitches and an X-ray that cost four thousand rupees, borrowed from relatives and still being repaid. The family is enrolled under Ayushman Bharat but navigating the hospital cashless process is confusing, and they often pay upfront and fail to claim reimbursement. Zainab boils neem leaves for fevers and uses home remedies her mother-in-law teaches her. She worries about her own health as she ages, knowing there is no pension or insurance if she cannot work, and that her daughters will have to bear the burden."
+      "profile": "The family uses the government primary health centre in Annigeri for routine illness and maternal care, though they know that anything more serious means a referral to the district hospital in Dharwad or, for emergencies, KIMS in Hubballi. Ramanna's mother has persistent joint pain and visits the PHC for monthly medication. Kokila herself experiences fatigue that she attributes partly to the physical nature of the puffed-rice work and partly to anaemia, which a nurse at an anganwadi camp flagged two years ago; she takes iron tablets inconsistently because the supply at the PHC is unreliable. The family has an Ayushman Bharat-Arogya Karnataka card and has used it once, for Ramanna's minor surgery, though navigating the paperwork required help from a neighbour who understood the process. Dengue is a worry during and after the rains, when standing water collects near the processing unit."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Zainab's family are Sunni Muslims and the rhythm of her week follows namaaz times, Friday visits to the masjid for her husband, and Ramzan fasting and Eid preparations that bring the mohalla together. The Urdu-speaking community in Navalgund is close-knit; neighbours lend small sums, share news of work or school admissions, and gather for weddings and condolence visits. Zainab's mother-in-law recalls the annual urus at Shishunala Sharif in nearby Shiggaon, where both Hindus and Muslims visit the dargah, and Zainab took her children there once. She values the respect the dargah commands across communities and wishes more people remembered that shared devotion. The Urdu medium school and madrasa are anchors of community life, though Zainab notes that some better-off families now send children to Kannada or English medium schools in Hubballi. She feels the double edge of being Muslim in a time of uncertain politics: proud of her faith and community solidarity, but wary of her children facing bias or being left behind if Urdu medium limits their opportunities. Her mother-in-law insists on modest dress and Quranic learning; Zainab herself wears a headscarf and prays daily, finding comfort in faith even when money is short."
+      "profile": "Annigeri has a Kalyani Chalukya-period Amriteshwara temple that anchors the town's ritual calendar, and Kokila participates in the annual temple jatra with her household, contributing to the collective cooking of prasad. The local Vokkaliga community in this part of Dharwad district is smaller than in southern Karnataka and mingles with Lingayat, Kuruba, and Muslim neighbours without sharp daily friction. Kokila belongs to a women's SHG affiliated with a local cooperative, through which she has taken two small loans in the past three years for household repairs and school expenses. The SHG meetings are held at a community hall near the taluk office and are attended by women across caste lines, which she values as a space where she hears about government schemes before her husband does. The Siddharoodha Math in Hubballi and the Lingayat mutts in the area run free dasoha meals that the family has used during lean years without any sense of shame."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Zainab's family has a ration card and receives Anna Bhagya rice each month, a staple she depends on. She receives Gruha Lakshmi payments, but the last two instalments were delayed and arrived together in August 2026, causing confusion about the schedule. Her daughter uses the Shakti free bus pass to travel to Hubballi for tuition once a fortnight, and Zainab sees it as a great help though the NWKRTC buses from Navalgund are often crowded. The family has not received direct crop compensation because they own no land, but the drought of 2023 and again in 2026 raised vegetable prices and hit the auto business as rural passengers made fewer trips. Zainab knows little about the Mahadayi water project or Almatti dam issues that dominate the newspapers her husband brings home, but she understands that Navalgund farmers are angry about delayed canal water and that this anger flows into every election. The winter session at Belagavi's Suvarna Soudha is a pride for North Karnataka, her husband says, but she wonders what it delivers for people like them. She has never visited a taluk office or dealt with Bhoomi or Seva Sindhu; her husband handles such matters. She trusts the anganwadi worker, who is kind and from the same mohalla, more than distant bureaucrats."
+      "profile": "Kokila's most direct dealings with government are through the ration shop, the PHC, and the panchayat office, where she has gone twice to inquire about Jal Jeevan Mission tap connections. The household received its Gruha Lakshmi transfer for most months since the scheme began, though there were delays of six to eight weeks on two occasions that caused her to borrow within the SHG. She is aware of the Shakti free-bus scheme and uses it herself when she travels to Dharwad city; she considers it genuinely useful. The family has heard about the Bhoomi portal and used it once to check their land record after a boundary dispute with a neighbour was raised at the gram panchayat level. Kokila has registered a complaint at the taluk office about the intermittent water supply to their ward, and a local elected member promised action that has not fully materialised. She pays attention to what the district panchayat and taluk office announce, less through news and more through the SHG network."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Zainab worries most about her children's future: whether her eldest daughter can continue to PU college and become a teacher, whether her son will stay in school or drift into unskilled work, and whether her youngest will have better chances than she did. She is proud that her daughter studies seriously and knows Urdu, Kannada and some English, but fears the Urdu medium will close doors in a job market that prizes Kannada or English. The delays in Gruha Lakshmi frustrate her because every month's budget is tight, and she resents hearing about corruption when basic services falter. She wishes Navalgund had better hospitals, an Urdu-medium PU college, and more beedi contractors so women could earn without travelling. Zainab admires the discipline of her mother-in-law's generation but sees the world changing fast: her daughter speaks of becoming independent, of work and choice, ideas that make Zainab both hopeful and anxious. She is proud of her faith and her community's resilience, and she wants outsiders to see Muslim families like hers as hardworking and rooted in Karnataka's soil, not as outsiders or threats. She dreams her children will not have to roll beedis or drive autos, that education will lift them, but every year the costs and distances remind her how hard that dream is to reach."
+      "profile": "Kokila worries most steadily about the puffed-rice unit's future: if the trader network shifts to processed units in Hubballi, the Annigeri operation could close, and she has no obvious alternative income nearby. She is proud of Annigeri's antiquity, the Amriteshwara temple and the town's association with the poet Pampa, and she mentions this easily when talking to anyone from outside the district. She finds it faintly insulting when people from Bengaluru lump Dharwad in with Kalyana Karnataka, or assume that Belagavi's Marathi politics define the whole of North Karnataka. She believes the region deserves a development board like the one Kalyana Karnataka has, and she has heard this argued at SHG meetings and at the panchayat. Her more immediate demand is a reliable water connection and a government PU college with science subjects that Savani can reach without an expensive commute."
     }
   ],
   "card": {
-    "name": "Zainab",
-    "ageLabel": "30s",
-    "emoji": "🧕",
-    "role": "Beedi roller and homemaker",
-    "place": "Navalgund taluk, Dharwad district",
-    "community": "Sunni Muslim, Urdu-speaking mohalla",
-    "tagline": "She rolls beedis at home, manages tight budgets, and dreams her daughters will study beyond Class 10.",
+    "name": "Kokila",
+    "ageLabel": "Working-age adult",
+    "emoji": "👩",
+    "role": "Puffed-rice worker and home stitcher",
+    "place": "Annigeri, Dharwad district",
+    "community": "Vokkaliga, semi-urban North Karnataka",
+    "tagline": "She holds a household together on wages that shift with every harvest.",
     "household": [
       {
-        "who": "Husband, auto-rickshaw driver",
-        "emoji": "🛺"
+        "who": "Ramanna, husband, dryland farmer and daily-wage labourer",
+        "emoji": "👨‍🌾"
       },
       {
-        "who": "Daughter, 15, Class 10 student",
-        "emoji": "📚"
-      },
-      {
-        "who": "Son, 12, Class 7 student",
-        "emoji": "🎒"
-      },
-      {
-        "who": "Daughter, 6, anganwadi",
+        "who": "Savani, daughter, age 14, government high school",
         "emoji": "👧"
       },
       {
-        "who": "Mother-in-law, 60s, former domestic helper",
+        "who": "Mahesh, son, age 10, government primary school",
+        "emoji": "🧒"
+      },
+      {
+        "who": "Ramanna's mother, widowed, mid-sixties, manages cooking",
         "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Beedi earnings",
-        "value": "₹3,000-4,000/month"
+        "label": "Land farmed",
+        "value": "Under 2 acres, dryland"
       },
       {
-        "label": "Husband's auto income",
-        "value": "₹6,000-8,000/month"
+        "label": "Work days per week",
+        "value": "4 mornings (lean months: 2)"
       },
       {
-        "label": "Monthly rent",
-        "value": "₹2,500"
+        "label": "Loans via SHG",
+        "value": "2 in past 3 years"
       },
       {
-        "label": "Beedi rate",
-        "value": "₹40-50 per 1,000"
+        "label": "Gruha Lakshmi delays",
+        "value": "2 occasions, 6–8 weeks each"
       }
     ],
     "dayInLife": [
       {
-        "when": "Before dawn",
-        "emoji": "🌙",
-        "text": "Wakes for namaaz, begins rolling beedis at the small table in her two-room house."
+        "when": "Early morning",
+        "emoji": "🚶‍♀️",
+        "text": "Walks to puffed-rice unit on the outskirts, joins other women cleaning and bagging."
       },
       {
-        "when": "Morning",
-        "emoji": "🍳",
-        "text": "Cooks breakfast, helps youngest daughter get ready for anganwadi, checks ration stocks."
+        "when": "Mid-morning",
+        "emoji": "🪡",
+        "text": "On off-days, sits at home hemming school uniforms and salwar sets for neighbours."
       },
       {
         "when": "Afternoon",
-        "emoji": "🤲",
-        "text": "Continues beedi work while mother-in-law rests; fingers and thumbs ache from rolling."
+        "emoji": "🛒",
+        "text": "Buys rice and pulses at the weekly Annigeri market; sells surplus papaya from yard trees."
       },
       {
         "when": "Evening",
-        "emoji": "🥘",
-        "text": "Prepares dinner on chulha to save gas, discusses children's schoolwork and expenses."
+        "emoji": "🤲",
+        "text": "Tends to her mother-in-law, whose joint pain and care needs fall to Kokila after work."
       },
       {
         "when": "Night",
-        "emoji": "📖",
-        "text": "Helps eldest daughter with homework, prays, worries about college costs after SSLC exams."
+        "emoji": "📒",
+        "text": "Checks SHG passbook and tracks the Gruha Lakshmi transfer for children's school fees."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🚬",
-        "headline": "Rolling beedis at home for three to four thousand monthly",
+        "emoji": "🌾",
+        "headline": "Wages shift with the harvest; stitching fills the gaps",
         "points": [
-          "Collects tobacco and tendu leaves Monday, returns bundles Saturday for forty to fifty rupees per thousand beedis.",
-          "Work is tedious, thumbs ache by evening, but allows her to stay home with youngest child.",
-          "Husband drives auto on Navalgund-Hubballi route; together they barely cover rent, ration, vegetables and kerosene.",
-          "Buys from Thursday haat, cooks on chulha to save gas, any medical cost throws month into kirana shop arrears."
-        ],
-        "stat": {
-          "value": "₹40-50",
-          "label": "per 1,000 beedis"
-        }
+          "Works four mornings a week at a puffed-rice unit; lean months cut this to two days.",
+          "Takes in stitching at home on off-days — school uniforms and salwar sets.",
+          "Ramanna farms jowar and onions and does daily-wage labour during sowing and harvest."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
         "emoji": "🏠",
-        "headline": "Five people in rented house, three children, aging mother-in-law",
+        "headline": "Five people, two rooms, one shrinking land inheritance",
         "points": [
-          "Lives with husband, three children and mother-in-law in Urdu-speaking mohalla near bus stand.",
-          "Eldest daughter fifteen in Class 10, son twelve in Class 7, youngest six at anganwadi.",
-          "Mother-in-law widowed young, worked as domestic helper, now suffers joint pain and helps with cooking.",
-          "Zainab married at seventeen after schooling ended in Class 8; makes daily decisions, discusses big expenses with husband."
+          "Household is two rooms shared by Kokila, Ramanna, two children, and his widowed mother.",
+          "Kokila manages the ration card, SHG passbook, and Gruha Lakshmi transfer herself.",
+          "Family land was reduced by subdivision among brothers; that history shapes how they talk about the future."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Daughter excels in Urdu medium but PU college choices are costly",
+        "headline": "Kokila stopped at Class nine; Savani must go further",
         "points": [
-          "Eldest daughter attends government Urdu high school, ten-minute walk, prepares for SSLC exams this year.",
-          "Zainab spends fifteen hundred rupees yearly on notebooks, pens, occasional maths tuition for daughter.",
-          "After SSLC, Navalgund PU college teaches Kannada medium; Urdu colleges in Hubballi require bus fare or hostel costs they cannot afford.",
-          "Dreams daughter will become teacher, insists children continue as long as possible despite costs and distances."
-        ],
-        "stat": {
-          "value": "₹1,500",
-          "label": "yearly school expenses"
-        }
+          "Kokila studied to Class nine in a Kannada-medium government school before costs forced her to stop.",
+          "Savani attends Annigeri government high school; family spends on books, uniform, and maths tuition.",
+          "A free bus-pass scheme announced in mid-2026 could reduce costs if Savani travels to Hubballi for PU."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Back pain from beedi work, mother-in-law's chronic pain, healthcare costs overwhelming",
+        "emoji": "🏥",
+        "headline": "Anaemia tablets arrive inconsistently; dengue looms every rains",
         "points": [
-          "Mother-in-law has knee pain and breathlessness; government hospital tablets sometimes run out before next appointment.",
-          "Zainab suffers back pain from hunched beedi work and poor eyesight, never had glasses fitted.",
-          "Husband's accident two years ago cost four thousand rupees for stitches and X-ray, borrowed from relatives, still repaying.",
-          "Enrolled under Ayushman Bharat but cashless process confusing; often pay upfront and fail to claim reimbursement."
-        ],
-        "stat": {
-          "value": "₹4,000",
-          "label": "accident treatment cost"
-        }
+          "Kokila has anaemia flagged two years ago but takes iron tablets inconsistently due to unreliable PHC supply.",
+          "Family holds an Ayushman Bharat-Arogya Karnataka card; used it once for Ramanna's surgery with a neighbour's help.",
+          "Ramanna's mother visits the PHC monthly for joint-pain medication; serious cases need Dharwad or Hubballi."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕌",
-        "headline": "Faith anchors life, Urdu community tight-knit, worried about bias and opportunities",
+        "emoji": "🛕",
+        "headline": "Temple jatra, SHG hall, and dasoha meals anchor community life",
         "points": [
-          "Sunni Muslim family; week follows namaaz times, Friday masjid, Ramzan fasting and Eid bring mohalla together.",
-          "Urdu-speaking neighbours lend small sums, share news of work and school, gather for weddings and condolence visits.",
-          "Recalls urus at Shishunala Sharif where Hindus and Muslims visit dargah; values shared devotion across communities.",
-          "Proud of faith but wary children face bias; worries Urdu medium limits opportunities as better-off families choose Kannada or English schools."
+          "Participates in the Amriteshwara temple jatra and collective prasad cooking each year.",
+          "SHG meetings at the taluk community hall draw women across caste lines; she hears scheme news there first.",
+          "Family has used Siddharoodha Math and Lingayat mutt dasoha meals during lean years without shame."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🎫",
-        "headline": "Anna Bhagya rice essential, Gruha Lakshmi delayed, Shakti pass helps daughter",
+        "emoji": "🗳️",
+        "headline": "She files complaints; promises come back half-fulfilled",
         "points": [
-          "Ration card and Anna Bhagya rice each month are staples she depends on for household.",
-          "Gruha Lakshmi payments delayed; last two instalments arrived together in August 2026, causing budget confusion.",
-          "Daughter uses Shakti free bus pass to travel to Hubballi for tuition once a fortnight, great help despite crowded NWKRTC buses.",
-          "No land so no crop compensation, but droughts in 2023 and 2026 raised vegetable prices and hit auto business as rural passengers made fewer trips."
+          "Uses the Shakti free-bus scheme to travel to Dharwad city and considers it genuinely useful.",
+          "Has gone twice to the panchayat office about Jal Jeevan Mission tap connections; action not fully delivered.",
+          "Family checked land records on the Bhoomi portal after a boundary dispute was raised at gram panchayat level."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "🌱",
-        "headline": "Dreams children will study beyond beedis and autos, fears costs and bias",
+        "emoji": "💭",
+        "headline": "Proud of Annigeri's antiquity; worried the unit will close",
         "points": [
-          "Worries eldest daughter cannot afford PU college to become teacher, son will drift into unskilled work.",
-          "Fears Urdu medium closes doors in job market that prizes Kannada or English education.",
-          "Wishes Navalgund had better hospitals, Urdu-medium PU college, more beedi contractors for women to earn locally.",
-          "Wants outsiders to see Muslim families as hardworking and rooted in Karnataka, not as outsiders or threats."
+          "Fears the puffed-rice unit may close if traders shift to larger Hubballi operations, leaving no nearby alternative.",
+          "Is proud of the Amriteshwara temple and Annigeri's link to the poet Pampa; mentions it readily to outsiders.",
+          "Believes North Karnataka deserves a development board and wants a local science PU college Savani can reach easily."
         ]
       }
     ],
     "worries": [
-      "Daughter's college costs",
-      "Urdu medium limits",
-      "Medical expenses",
-      "Gruha Lakshmi delays",
-      "Eyesight failing",
-      "Children facing bias"
-    ]
+      "Puffed-rice unit closing",
+      "Irregular daily wages",
+      "Savani's college commute",
+      "Unreliable water supply",
+      "Anaemia tablet shortage",
+      "Dengue near the unit"
+    ],
+    "intro": {
+      "backdrop": "fields",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Kokila, a puffed-rice worker and home stitcher in Annigeri, Dharwad district.",
+          "show": []
+        },
+        {
+          "scene": "hello",
+          "text": "I hold a household together on wages that shift with every harvest."
+        },
+        {
+          "scene": "household",
+          "text": "My husband Ramanna farms and takes daily-wage work. His mother manages our cooking.",
+          "show": [
+            0,
+            3
+          ]
+        },
+        {
+          "scene": "household",
+          "text": "Our daughter Savani is fourteen and in government high school; son Mahesh is ten.",
+          "show": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Early mornings I walk to the puffed-rice unit and clean and bag with other women.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "On off-days I hem school uniforms and salwar sets at home.",
+          "show": [
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "At night I check the SHG passbook and track the Gruha Lakshmi transfer for school fees.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My biggest fears: the puffed-rice unit closing, and irregular wages leaving us short.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "I also worry about Savani's college commute, our water supply, and anaemia tablet shortages.",
+          "show": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Kokila — a composite persona built from public data, not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "34",
-    "occupation": "Beedi roller and homemaker",
-    "community": "Muslim"
+    "age": "38",
+    "occupation": "Puffed rice unit worker and homemaker",
+    "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Dharwad district",
+        "url": "https://en.wikipedia.org/wiki/Dharwad_district",
+        "revid": 1387995003
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-562-female",
   "source": "generated",
-  "createdAt": "2026-11-24T23:17:38+00:00"
+  "createdAt": "2026-12-08T07:25:57+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Income unpredictability",
+          "detail": "Work days halve in lean months, cutting fees and tuition money for Savani."
+        },
+        {
+          "emoji": "🚌",
+          "label": "College access gap",
+          "detail": "No local science PU college means Savani must commute to Hubballi, raising costs."
+        },
+        {
+          "emoji": "🧺",
+          "label": "Domestic care load",
+          "detail": "Kokila's care of mother-in-law after work leaves little time to support children's study."
+        },
+        {
+          "emoji": "🏦",
+          "label": "Transfer delays",
+          "detail": "Gruha Lakshmi delayed twice, stalling school-fee planning when budgets are already stretched."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-562",
+        "pressures": [
+          "When Ramanna's wages fall and the puffed-rice unit cuts Kokila's days, maths tuition fees and book purchases compete directly with food and loan repayments, threatening Savani's continuity.",
+          "If Savani must travel to Hubballi for PU, daily transport costs could exceed what the household can sustain without the free bus-pass scheme materialising reliably, making dropout a real risk.",
+          "With Kokila tending to her mother-in-law each evening, homework supervision falls away; Savani at 14 may also be expected to absorb domestic tasks, reducing study time and motivation to continue.",
+          "Two delays of six to eight weeks each in Gruha Lakshmi transfers have already disrupted the family's school-fee planning cycle, and a third delay during an SSLC year could force Savani to pause or stop."
+        ],
+        "sanitation": "If Kokila's household lacked a proper toilet, Savani at 14 attending government high school would face the greatest risk of non-attendance, particularly during adolescence.",
+        "district": "The district-level factor flags the share of schools using English as the instruction medium. Kokila's card shows her children attend Kannada-medium government schools and she herself was schooled in Kannada medium, so English-medium provision is not the experience this household describes."
+      },
+      "dataLens": {
+        "area": "Dharwad",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Annigeri's government schools already rank well for classroom condition; for this household that means Savani and Mahesh study in physically functional spaces, reducing one practical reason families withdraw children."
+          },
+          {
+            "factor": "% Schools with CCE Implemented",
+            "effect": "A lower CCE implementation rank means Savani's school may rely more heavily on terminal exams; for a household where fees are tight and tuition is already a cost, repeated exam stress without formative support raises dropout risk."
+          },
+          {
+            "factor": "% of female teachers",
+            "effect": "A high share of female teachers in Dharwad schools matters directly for Savani: a female-majority staff environment at her government high school can raise her comfort and her parents' willingness to keep her enrolled through SSLC and beyond."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with SDMC as per Samagra Shiksha (No)",
+          "effect": "Where school development committees are absent or inactive, the panchayat complaints Kokila has already filed about water and infrastructure have no school-level counterpart pressing for follow-through, leaving gaps that affect attendance conditions for Savani and Mahesh."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-562",
+      "underFive": "No child under five lives in this household. Savani is 14 and Mahesh is 10.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged 3–6 is in this household. If Kokila or a close relative has a future child, irregular income and inconsistent PHC access could limit anganwadi attendance during those critical years."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Kokila has diagnosed anaemia and takes iron tablets inconsistently due to unreliable PHC supply. In a future pregnancy, this same supply gap could prevent her completing the full recommended course."
+        },
+        {
+          "factor": "Women married before age 18, age 20–24",
+          "effect": "Savani is 14. The family's concern about college commute costs and income pressure means early marriage could become a risk if affordable higher education options near Annigeri remain limited."
+        }
+      ]
+    }
+  }
 }

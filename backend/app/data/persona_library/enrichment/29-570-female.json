@@ -1,0 +1,261 @@
+{
+  "personaId": "29-570-female",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5478a9519a",
+      "evidenceItems": 5,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Household keeps vegetable patch and cows; rice cooked daily; pulses/eggs/meat not specifically mentioned.",
+          "basis": "persona",
+          "quote": "The household keeps a small vegetable patch and two cows whose milk is sold to the local KMF-Nandini collection point"
+        },
+        "anganwadi_access_quality": {
+          "value": "In their district, Anganwadi (Poshan) pre-school enrolment for ages 3-6 is only 13.92%, suggesting low or irregular access is common.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E5"
+          ],
+          "claims": [
+            "Under-5 stunting in Chikkamangaluru: 17.6% (NFHS-6). NITI model's largest prescribed changes: Iron-folic acid 180+ days now 67.8%; Pre-school, age 3-6 (Poshan) now 13.92%; Health insurance cover now 76.3%."
+          ],
+          "sources": [
+            {
+              "title": "NITI Aayog stunting model workbook (NFHS-6)",
+              "outlet": "NITI Aayog",
+              "url": "",
+              "date": ""
+            }
+          ]
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "About six kilometres to the nearest primary health centre.",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is about six kilometres away and Leelavathi uses it for routine matters"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "8",
+          "basis": "persona",
+          "quote": "Leelavathi completed Class Eight at the government Kannada-medium school in her village before her parents pulled her into full-time farm work"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Vokkaliga, the dominant landowning community, not an SC/ST or officially marginalised group.",
+          "basis": "persona",
+          "quote": "Leelavathi and her family are Vokkaliga, the dominant landowning community across much of the Chikkamagaluru plains and Hassan belt"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:26+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5478a9519a",
+      "evidenceItems": 13,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "No; persona explicitly states she holds a firm line that neither child misses school to help in the field, even during peak harvest.",
+          "basis": "persona",
+          "quote": "During the peak harvest weeks Leelavathi is careful that neither child misses school to help in the field, a line she holds firmly."
+        },
+        "household_below_poverty": {
+          "value": "No; household owns ~2 ha, sells milk daily, husband earns wages, though cash is tight most of the year outside harvest.",
+          "basis": "persona",
+          "quote": "Household cash is tight for most of the year outside the post-harvest flush."
+        },
+        "girl_at_marriage_risk": {
+          "value": "No indication of marriage pressure; 17-year-old Pooja attends pre-university college and plans to sit KCET for a BSc degree.",
+          "basis": "persona",
+          "quote": "Pooja wants to sit the KCET examination and study for a Bachelor of Science degree; Leelavathi supports this ambition."
+        },
+        "household_migrates_seasonally": {
+          "value": "No; the household is settled on its own land. It is the hired seasonal workers who migrate to them, not this family.",
+          "basis": "persona",
+          "quote": "she hires two or three seasonal workers, usually women from north Karnataka, to pick alongside herself and her mother-in-law."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, government schools in Chikkamagaluru are documented as lacking teachers and basic facilities, with calls for more appointments.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E7"
+          ],
+          "claims": [
+            "Government school teacher and facility gaps: Coverage around the child rights commission's dropout count notes that government schools in Chikkamagaluru lack teachers and basic facilities, with calls for more appointments."
+          ],
+          "sources": [
+            {
+              "title": "Education rights adalat made mandatory",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/education-rights-adalat-made-mandatory-2067930",
+              "date": ""
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "Husband Prakasha is regularly away for days driving a goods vehicle, leaving Leelavathi as the effective sole manager of household and farm.",
+          "basis": "persona",
+          "quote": "Prakasha drives a goods vehicle on the route between Tarikere and Chikkamagaluru town and is away from the farm for days at a stretch."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "No; household is Vokkaliga, settled in a small village on transitional slopes of Tarikere taluk, not a tribal forest hamlet.",
+          "basis": "persona",
+          "quote": "Leelavathi and her family are Vokkaliga, the dominant landowning community across much of the Chikkamagaluru plains and Hassan belt."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "Yes; Leelavathi completed Class 8, is literate, actively supports Pooja's KCET ambition and keeps both children enrolled without interruption.",
+          "basis": "persona",
+          "quote": "Leelavathi is proud of the fact that her family has held onto the land through difficult price cycles and that she has kept both children in school without interruption."
+        },
+        "non_kannada_speaking_household": {
+          "value": "No; household's home language is Kannada and children attend Kannada-medium government institutions.",
+          "basis": "persona",
+          "quote": "Leelavathi completed Class Eight at the government Kannada-medium school in her village."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If Vokkaliga community norms in Tarikere exert pressure on adolescent girls' continued education, that is not documented here; Pooja currently travels freely by bus.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:35+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5478a9519a",
+      "evidenceItems": 12,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_irrigated": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Prakasha drives a goods vehicle on the route between Tarikere and Chikkamagaluru town and is away from the farm for days at a stretch"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Pooja attends the government pre-university college in Tarikere town"
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "she sells through a local trader who advances credit against the standing crop"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-crop-failure",
+          "basis": "persona",
+          "quote": "Koleroga fruit rot, caused by Phytophthora, damaged part of her vines two seasons ago"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "She blames poor road connectivity between Tarikere's village hamlets and the town for the difficulty of getting inputs and reaching markets cheaply."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Leelavathi has accessed the Pradhan Mantri Fasal Bima Yojana crop-insurance scheme through her SHG's facilitation"
+        },
+        "land_holding": {
+          "value": "roughly two hectares, coffee and pepper, rain-fed",
+          "basis": "persona",
+          "quote": "her roughly two-hectare holding, which carries a mix of Arabica coffee plants under silver-oak shade and a few rows of pepper vines"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — coffee and pepper plantation management, including varietal knowledge, disease management and harvest coordination",
+          "basis": "persona",
+          "quote": "she supplements with Robusta on the lower patches. The annual harvest, running roughly from November into February, is the household's make-or-break period"
+        },
+        "non_farm_income": {
+          "value": "Husband's goods-vehicle driving wages; daily milk sale to KMF-Nandini collection point",
+          "basis": "persona",
+          "quote": "The household keeps a small vegetable patch and two cows whose milk is sold to the local KMF-Nandini collection point, adding a thin but reliable daily income."
+        }
+      },
+      "dropped": [
+        {
+          "key": "primary_livelihood_source",
+          "value": "own-farm",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "she tends a small coffee and pepper holding on the transitional slopes of Tarikere taluk",
+          "evidence": []
+        },
+        {
+          "key": "farm_irrigated",
+          "value": "rain-fed",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E10",
+            "E4"
+          ]
+        },
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, the Kadur industrial area covers 236.38 acres; Kadur town is roughly 40–50 km from Tarikere taluk.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['40', '50']",
+          "quote": "",
+          "evidence": [
+            "E9"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:05:35+00:00"
+    }
+  }
+}

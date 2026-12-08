@@ -1,0 +1,230 @@
+{
+  "personaId": "29-561-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "61970c5dae",
+      "evidenceItems": 5,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "4 km",
+          "basis": "persona",
+          "quote": "The nearest government primary health centre is four kilometres away"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "water only",
+          "basis": "persona",
+          "quote": "A diesel pump draws water from the shared borewell"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "If the Panchamasali Lingayat community's OBC 2A reclassification demand succeeds, the household would gain formally recognised marginalised status; currently OBC 3B.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:03:26+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "61970c5dae",
+      "evidenceItems": 12,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Devendrappa farms about four acres of his own black-soil land and sharecrop two more acres from a neighbour near Ron town."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Devendrappa lives in a joint household in a village about eight kilometres from Ron town."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "Approximately 8 km; daughter will need to travel daily to Ron by state bus for Class Nine.",
+          "basis": "persona",
+          "quote": "The daughter is in Class Eight at the government higher primary school in the village; the family is already thinking ahead to her Class Nine transition, when she will need to travel daily to Ron by the state bus."
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Devendrappa studied up to the SSLC at the government high school in Ron town, passing on his second attempt."
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Devendrappa lives in a joint household in a village about eight kilometres from Ron town. His wife Savitri manages the kitchen, the two milch buffaloes, and the household accounts with quiet authority."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Devendrappa belongs to the Panchamasali sub-sect of Lingayats, the numerically significant community in Ron and surrounding taluks."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He has always regretted not going further... His son now attends the government PU college in Ron... The family's quiet aspiration is that at least one child should land a government job."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Devendrappa belongs to the Panchamasali sub-sect of Lingayats, the numerically significant community in Ron and surrounding taluks."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If conservative Panchamasali Lingayat community norms apply, the daughter travelling 8 km daily to Ron for Class Nine may face social scrutiny, though no explicit restriction is stated.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "girl_at_marriage_risk",
+          "value": "In their district, child marriages were detected at mass weddings in Gadag in 2016–17; the daughter aged 13 faces some community-level risk though no family pressure is stated.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['13']",
+          "quote": null,
+          "evidence": [
+            "E2"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:03:31+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "61970c5dae",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Devendrappa farms about four acres of his own black-soil land and sharecrop two more acres from a neighbour near Ron town."
+        },
+        "farm_irrigated": {
+          "value": "borewell-irrigated",
+          "basis": "persona",
+          "quote": "A diesel pump draws water from the shared borewell, and the electricity bill is a constant low-level anxiety."
+        },
+        "has_migrant_member": {
+          "value": "yes-distress",
+          "basis": "persona",
+          "quote": "His younger brother works seasonally in Hubballi's APMC as a hamali and sends money home during lean months."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Devendrappa studied up to the SSLC at the government high school in Ron town, passing on his second attempt."
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, no operational industrial estate exists; a planned POSCO steel plant was abandoned and over 10000 jobs were lost.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E9"
+          ],
+          "claims": [
+            "No local industry: A 2024 report says the absence of industries leaves villagers idle and drives youth to cities; a planned POSCO steel plant was abandoned and villagers now seek KIADB support.",
+            "Jobs from abandoned POSCO steel plant: over 10000 jobs"
+          ],
+          "sources": [
+            {
+              "title": "Gadag Villages Struggle with Migration and Employment Challenges",
+              "outlet": "newskarnataka.com",
+              "url": "https://newskarnataka.com/karnataka/gadag/gadag-villages-struggle-with-migration-and-employment-challenges/17092024/",
+              "date": "2024-09-17"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "in bad years, like the drought stretch of 2023, he sold at a loss and borrowed from the Kanaginahal-linked credit cooperative."
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "in bad years, like the drought stretch of 2023, he sold at a loss and borrowed from the Kanaginahal-linked credit cooperative. Onion prices swing wildly, and in crash years the truckload hardly covers the cartage cost."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "He attends gram panchayat meetings occasionally and raised the broken road to his village with the elected member."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Devendrappa received his PM Kisan instalments, though one transfer was delayed for several months due to a land-record mismatch in the Bhoomi portal."
+        },
+        "land_holding": {
+          "value": "Four acres owned plus two acres sharecropped, borewell-irrigated, black-cotton soil",
+          "basis": "persona",
+          "quote": "Devendrappa farms about four acres of his own black-soil land and sharecrop two more acres from a neighbour near Ron town."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — cotton and onion farming, including APMC market navigation and cotton ginning shed transactions",
+          "basis": "persona",
+          "quote": "He grows cotton on the larger portion and onion on the rest, gambling each kharif season on how much rain the district will receive."
+        },
+        "non_farm_income": {
+          "value": "Younger brother's seasonal hamali wages from Hubballi APMC sent home during lean months; wife's Gruha Lakshmi transfers most months",
+          "basis": "persona",
+          "quote": "His younger brother works seasonally in Hubballi's APMC as a hamali and sends money home during lean months."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:03:37+00:00"
+    }
+  }
+}

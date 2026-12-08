@@ -1,0 +1,280 @@
+{
+  "personaId": "29-557-female",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "058e956df1",
+      "evidenceItems": 9,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "If the household receives Gruha Lakshmi (a low-income women's scheme) and relies on MGNREGA, it likely falls below or near the poverty line, though no BPL card is explicitly confirmed.",
+          "basis": "conditional"
+        },
+        "safe_water_and_sanitation": {
+          "value": "water only",
+          "basis": "persona",
+          "quote": "Her tanda's groundwater comes from borewells in a belt independently documented to carry elevated natural fluoride."
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "5",
+          "basis": "persona",
+          "quote": "Her own schooling stopped around Class 5, a common pattern for women of her generation in Lambani tandas."
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "Yes; Lambani (Banjara), officially grouped within Scheduled Castes in Karnataka's internal-reservation framework.",
+          "basis": "persona",
+          "quote": "In Karnataka's internal-reservation framework the Lambani/Banjara community is officially grouped within the Scheduled Castes, a classification the community's own leaders have publicly contested."
+        }
+      },
+      "dropped": [
+        {
+          "key": "child_diet",
+          "value": "Cereal-based (ragi, rice, jowar likely); limited dietary diversity documented in drought-prone belt; in their district, egg supplementation added to address acute nutritional gaps.",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": null,
+          "evidence": [
+            "E2",
+            "E4"
+          ]
+        },
+        {
+          "key": "anganwadi_access_quality",
+          "value": "In their district, Anganwadi access is documented but quality is unreliable; food safety lapses including 8 children ill from spoiled eggs at a Basavana Bagewadi centre are on record.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['8']",
+          "quote": null,
+          "evidence": [
+            "E3"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T07:22:07+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "058e956df1",
+      "evidenceItems": 15,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "yes — teenage daughter regularly engaged in domestic and care labour (cooking, water-fetching, sibling care) competing directly with school attendance",
+          "basis": "persona",
+          "quote": "her daughter is already relied upon for cooking and sibling care, competing directly with school and homework time, a pattern that migration research links closely to drought and seasonal male out-migration in landless Lambani and other agricultural households in this region"
+        },
+        "household_below_poverty": {
+          "value": "yes — landless daily-wage labourers with irregular income, dependent on MGNREGA, irregular remittances and state cash transfer to meet basic needs",
+          "basis": "persona",
+          "quote": "Her own cash income in a full working month, between field wages and MGNREGA days, rarely reaches a stable, predictable sum; the household's real financial cushion, when there is one, comes from her husband's remittances"
+        },
+        "girl_at_marriage_risk": {
+          "value": "yes — teenage daughter faces documented community pressure toward early marriage; parents resist but acknowledge the risk could increase if finances worsen",
+          "basis": "persona",
+          "quote": "she is conscious that early marriage remains a real possibility for her daughter's friends and cousins in the tanda if schooling stalls"
+        },
+        "household_migrates_seasonally": {
+          "value": "yes — husband migrates seasonally to Goa or Pune for construction work; household itself stays but his absence and irregular remittances destabilise schooling support",
+          "basis": "persona",
+          "quote": "her husband migrates seasonally to Goa or Pune for construction and borewell work, sending remittances irregularly"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "In their district, secondary school access requires travel to a neighbouring settlement; in one documented village the school ends at Class 8 and girls travel to a neighbouring village.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E8"
+          ],
+          "claims": [
+            "Secondary school distance: In Shegunashi village the school ends at Class 8, so students travel to a neighbouring village; the panchayat funded bus passes for seven girls."
+          ],
+          "sources": [
+            {
+              "title": "Samata Samachara, Issue 4",
+              "outlet": "Karnataka Health Promotion Trust",
+              "url": "https://strive.lshtm.ac.uk/sites/strive.lshtm.ac.uk/files/SAMATA%20Samachara%20%20May%202016.pdf",
+              "date": "2016-05"
+            }
+          ]
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, high-school teachers are diverted to census duty during the academic year, documented as disrupting classroom teaching in Vijayapura.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E6"
+          ],
+          "claims": [
+            "Census duty clashing with teaching: High-school teachers complained that census work clashes with the academic calendar; the Deputy Commissioner exempted Vijayapura's high-school teachers."
+          ],
+          "sources": [
+            {
+              "title": "High school teachers and PU lecturers say their academic calendar clashes with census work",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/karnataka/high-school-teachers-and-pu-lecturers-say-their-academic-calendar-clashes-with-census-work/article70822908.ece",
+              "date": "2026-04-04"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "yes — husband is absent for most of the year working in Goa or Pune; she effectively heads the household alone for extended periods",
+          "basis": "persona",
+          "quote": "With her husband away in Goa or Pune for much of the year, day-to-day household authority rests with her and her mother-in-law jointly"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "yes — lives in a Lambani tanda, a hamlet physically separated from the main revenue village, with limited institutional access; officially classified Scheduled Caste in Karnataka",
+          "basis": "persona",
+          "quote": "she lives with her husband when he is home, her two children, and her husband's parents in a one- or two-room kutcha house within the tanda, the term for a Lambani/Banjara settlement typically situated at some physical distance from the main revenue village"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — though herself literate only to Class 5, she actively wants her daughter to finish secondary school and resists marriage proposals to that end",
+          "basis": "persona",
+          "quote": "She and her husband have so far resisted any marriage talk for their daughter, wanting her to finish at least secondary school"
+        },
+        "non_kannada_speaking_household": {
+          "value": "If the household's primary home language is Lambani/Gor Boli rather than Kannada, a medium-of-instruction barrier would exist in government schools.",
+          "basis": "conditional"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [
+        {
+          "key": "community_norm_restricts_girls_mobility",
+          "value": "yes — community norm favouring marriage at 13 or 14 is documented in the district, and girls' dropout is recorded as much higher than boys' due to early marriage pressure",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E4",
+            "E1"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T07:22:11+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "058e956df1",
+      "evidenceItems": 12,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "farm-wage",
+          "basis": "persona",
+          "quote": "She works as a daily-wage agricultural laborer in the district's grape and pomegranate fields and takes up work under the Mahatma Gandhi National Rural Employment Guarantee Scheme when farm labour is scarce"
+        },
+        "farm_irrigated": {
+          "value": "no-farm-land",
+          "basis": "persona",
+          "quote": "domestic work, cooking, water collection, and care of her two children and, when he is home, her husband, falls almost entirely on her, on top of the wage labour, a double burden typical of women in landless agricultural households in this belt"
+        },
+        "has_migrant_member": {
+          "value": "yes-distress",
+          "basis": "persona",
+          "quote": "Seasonal male out-migration of this kind is documented specifically as an important livelihood strategy for Lambani households across north Karnataka, driven by the scarcity of local non-farm employment and recurring drought and crop failure"
+        },
+        "highest_education_level": {
+          "value": "primary",
+          "basis": "persona",
+          "quote": "Her own schooling stopped around Class 5, a common pattern for women of her generation in Lambani tandas"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, investment proposals including a Campa Cola bottling plant were only approved in 2025; no established industrial estate near Indi is documented.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E4",
+            "E6"
+          ],
+          "claims": [
+            "Industry slow to arrive: Investment proposals were only now being approved in 2025, when Campa Cola's bottling plant was approved and several companies came forward for the district.",
+            "Campa Cola plant investment approved, 2025: Rs 1622 crore"
+          ],
+          "sources": [
+            {
+              "title": "Karnataka govt approves Campa Cola’s Rs 1,622 crore project in Vijayapura",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/business/karnataka-govt-approves-campa-colas-rs-1622-crore-project-in-vijayapura-3665483",
+              "date": "2025-08-05"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "In officially recognised drought years, including widespread proposals for drought declaration across Belagavi division taluks in 2023 and again flagged in 2026, farm labour demand collapses and households like hers lean more heavily on the state's rural employment guarantee scheme"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "she is aware that the transport corporations serving this region have themselves reported large unreimbursed dues from the state government running into hundreds of crores of rupees, which she understands as one reason bus frequency on some rural routes remains limited"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Her most consistent point of contact with the state is the monthly Rs 2,000 cash transfer to women heads of low-income households under the Gruha Lakshmi scheme"
+        },
+        "land_holding": {
+          "value": "landless",
+          "basis": "persona",
+          "quote": "a double burden typical of women in landless agricultural households in this belt"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — Lambani embroidery (patchwork needlecraft with mirrors, cowrie shells, coin ornamentation), practised for household and ceremonial use, not primary cash income",
+          "basis": "persona",
+          "quote": "women in her own tanda practise related embroidery skills, mostly for household and ceremonial use rather than as a significant source of cash income"
+        },
+        "non_farm_income": {
+          "value": "MGNREGA daily wages, husband's irregular construction/borewell remittances from Goa or Pune, and Gruha Lakshmi monthly cash transfer of Rs 2,000",
+          "basis": "persona",
+          "quote": "the household's real financial cushion, when there is one, comes from her husband's remittances and, more recently, from the state's monthly cash transfer to women heads of low-income households"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:22:28+00:00"
+    }
+  }
+}

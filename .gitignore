@@ -63,3 +63,6 @@ docs/stunting-research/.page_cache/
 # income media research: agent drafts (contain verbatim quotes) and page cache
 docs/income-research/candidates/
 docs/income-research/.page_cache/
+
+# persona evaluation: Gemma judge cache (reruns only)
+backend/app/data/persona_eval/judge_cache.jsonl

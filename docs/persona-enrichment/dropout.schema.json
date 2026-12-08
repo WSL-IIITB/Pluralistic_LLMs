@@ -1,0 +1,157 @@
+{
+  "useCase": "dropout",
+  "label": "Secondary school dropouts (SDG 4)",
+  "outcome": "whether the household's children stay in secondary school (Classes 8-10) and finish the SSLC exam",
+  "status": "reviewed",
+  "note": "Proposed by the model from the district research digest, then reviewed: precise counts that persona profiles do not state were turned into descriptive fields.",
+  "proposedAt": "2026-12-08T07:15:48+00:00",
+  "districtsRead": 30,
+  "reasonCategories": {
+    "economic": 40,
+    "school-infrastructure": 27,
+    "gender": 40,
+    "social-norms": 18,
+    "migration": 16,
+    "governance": 35,
+    "other": 13,
+    "health": 2
+  },
+  "attributes": [
+    {
+      "key": "child_engaged_in_labour",
+      "label": "Child does paid work",
+      "definition": "Record whether any secondary-school-age child in the household is regularly engaged in paid or productive labour (farm, factory, harbour, cane field, scrap shop, catering, etc.) that competes with school attendance.",
+      "values": "yes / no / not stated",
+      "why": "Child labour is the single most cited economic reason for dropout across nearly every district, directly displacing school time.",
+      "reasonCategories": [
+        "economic"
+      ]
+    },
+    {
+      "key": "household_below_poverty",
+      "label": "Household is poor",
+      "definition": "Record whether the household faces severe or chronic poverty, including landlessness, dependence on daily wages, or inability to meet basic needs without children's income contributions.",
+      "values": "yes / no / not stated",
+      "why": "Poverty forces families to prioritise immediate survival income over schooling costs and opportunity costs, driving dropout across all districts.",
+      "reasonCategories": [
+        "economic",
+        "social-norms"
+      ]
+    },
+    {
+      "key": "girl_at_marriage_risk",
+      "label": "Girl faces marriage pressure",
+      "definition": "Record whether the household has a girl aged 13–17 who is under family or community pressure to marry early, has already been married, or was withdrawn from school for marriage.",
+      "values": "yes / no / not applicable / not stated",
+      "why": "Child marriage of girls is the most frequently documented gender reason for secondary dropout across every district in the study.",
+      "reasonCategories": [
+        "gender",
+        "social-norms"
+      ]
+    },
+    {
+      "key": "household_migrates_seasonally",
+      "label": "Household migrates seasonally",
+      "definition": "Record whether the household moves for seasonal agricultural or plantation labour (sugarcane, cotton, coffee, construction) during the academic year, uprooting children from their enrolled school.",
+      "values": "yes / no / not stated",
+      "why": "Seasonal migration interrupts enrolment, strips children of documents, and places them outside the tracking systems of any single school or district.",
+      "reasonCategories": [
+        "migration",
+        "governance"
+      ]
+    },
+    {
+      "key": "distance_to_secondary_school_km",
+      "label": "Distance to high school",
+      "definition": "Record the distance in kilometres from the household's residence to the nearest functioning government secondary school (Classes 8–10) with adequate teachers.",
+      "values": "distance in km",
+      "why": "Long or unreliable distances—especially after school mergers and closures—raise transport costs and safety concerns that push families to withdraw children, particularly girls.",
+      "reasonCategories": [
+        "school-infrastructure",
+        "gender"
+      ]
+    },
+    {
+      "key": "school_lacks_toilets_or_teachers",
+      "label": "School lacks basics",
+      "definition": "Record whether the school the household's child attends (or would attend) has documented shortages of toilets, functioning water, or regularly present subject teachers.",
+      "values": "yes / no / not stated",
+      "why": "Absent toilets deter girls especially; teacher vacancies and absenteeism directly undermine learning quality and SSLC pass rates.",
+      "reasonCategories": [
+        "school-infrastructure",
+        "governance"
+      ]
+    },
+    {
+      "key": "sslc_failure_or_hall_ticket_blocked",
+      "label": "SSLC access blocked",
+      "definition": "Record whether a child in the household previously failed the SSLC exam, was absent from it, had a hall ticket withheld (e.g. for unpaid fees), or was registered only as a private candidate.",
+      "values": "yes / no / not stated",
+      "why": "Exam failure or administrative denial of the hall ticket breaks school continuity and is a documented proximate trigger for permanent dropout.",
+      "reasonCategories": [
+        "governance",
+        "other"
+      ]
+    },
+    {
+      "key": "single_parent_or_absent_parent",
+      "label": "Single or absent parent",
+      "definition": "Record whether the household is headed by a single parent, a widowed guardian, or whether one or both parents are absent due to migration, death, or desertion.",
+      "values": "yes / no / not stated",
+      "why": "Single-parent households have reduced income and adult supervision, making children more likely to be withdrawn for domestic work, sibling care, or early marriage.",
+      "reasonCategories": [
+        "economic",
+        "gender",
+        "social-norms"
+      ]
+    },
+    {
+      "key": "tribal_or_forest_hamlet",
+      "label": "Tribal / forest hamlet",
+      "definition": "Record whether the household belongs to a Scheduled Tribe community residing in a remote forest hamlet, estate, or ashram-school catchment area with limited road or transport access.",
+      "values": "yes / no / not stated",
+      "why": "Tribal households in forest hamlets face compounded barriers: extreme school distance, targeted poverty, social customs, and weaker governance reach.",
+      "reasonCategories": [
+        "social-norms",
+        "school-infrastructure",
+        "economic"
+      ]
+    },
+    {
+      "key": "parent_literate_and_values_schooling",
+      "label": "Parent values schooling",
+      "definition": "Record whether at least one parent or guardian is literate and expresses awareness of the importance of completing secondary school and the SSLC certificate.",
+      "values": "yes / no / not stated",
+      "why": "Low parental awareness and illiteracy are repeatedly linked to passive acceptance of dropout, early marriage, and child labour as normal outcomes.",
+      "reasonCategories": [
+        "social-norms",
+        "economic"
+      ]
+    },
+    {
+      "key": "non_kannada_speaking_household",
+      "label": "Non-Kannada household",
+      "definition": "Record whether the household's primary language at home is not Kannada (e.g. Telugu, Tamil, Hindi, Urdu, or a tribal language), creating a medium-of-instruction barrier in Karnataka government schools.",
+      "values": "yes / no / not stated",
+      "why": "Language mismatch causes learning gaps that accumulate into SSLC failure risk and is especially acute for migrant and tribal families.",
+      "reasonCategories": [
+        "school-infrastructure",
+        "migration",
+        "governance"
+      ]
+    },
+    {
+      "key": "community_norm_restricts_girls_mobility",
+      "label": "Norm restricts girls",
+      "definition": "Record whether the household belongs to a community (caste, religious group, or estate culture) where prevailing norms restrict adolescent girls' travel, public presence, or continued education after puberty.",
+      "values": "yes / no / not stated",
+      "why": "Community norms that limit girls' mobility interact with school distance and marriage pressure to produce gendered dropout even when economic barriers are absent.",
+      "reasonCategories": [
+        "social-norms",
+        "gender"
+      ]
+    }
+  ],
+  "reviewedAt": "2026-12-08T07:17:22+00:00",
+  "reviewChanges": []
+}

@@ -1,0 +1,106 @@
+{
+  "personaId": "29-583-male",
+  "version": "9ef0fcc0e4",
+  "attributes": {
+    "age": {
+      "value": "Early twenties at marriage; current age not stated",
+      "quote": "The couple married in their early twenties in a customary Vokkaliga ceremony at the local Grama Devata temple",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Venkatesh is a composite portrait of a Vokkaliga smallholder farmer in Doddaballapura taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Doddaballapura town, Doddaballapura taluk",
+      "quote": "Venkatesh rises before five each morning to water his ragi crop on roughly three acres of dryland on the outskirts of Doddaballapura town",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer with dairy herd",
+      "quote": "cultivates ragi and seasonal vegetables on a few acres of dryland while maintaining a small dairy herd to supply the KMF Nandini cooperative",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Venkatesh belongs to the Vokkaliga community, which is numerically and socially dominant in Doddaballapura taluk",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (Vokkaliga, Grama Devata worship)",
+      "quote": "customary Vokkaliga ceremony at the local Grama Devata temple",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Venkatesh himself studied through SSLC in a Kannada-medium government school in Doddaballapura",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife Shantha, aging mother Puttamma, son Sunil, daughter Nandita",
+      "quote": "Venkatesh lives in a pucca house on the edge of Doddaballapura town with his wife Shantha, his aging mother Puttamma, and their two children",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: son aged 15, daughter aged 12",
+      "quote": "a fifteen-year-old son, Sunil, and a twelve-year-old daughter, Nandita",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly three acres of dryland",
+      "quote": "water his ragi crop on roughly three acres of dryland on the outskirts of Doddaballapura town",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Moderate, never comfortable",
+      "quote": "His total household income across crops, milk and occasional farm-labour hiring-out hovers around moderate, never comfortable",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied through SSLC, did not continue further",
+      "quote": "Venkatesh himself studied through SSLC in a Kannada-medium government school in Doddaballapura and did not continue further",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Pucca house",
+      "quote": "Venkatesh lives in a pucca house on the edge of Doddaballapura town",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Borewell; buys filtered water from community RO unit",
+      "quote": "The house has a borewell... the family buys filtered drinking water from a community RO unit",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre 4 km away; private clinic in town",
+      "quote": "The nearest primary health centre is about four kilometres from their home and is under-staffed, often without a resident doctor on weekdays. For routine illness the family relies on a private clinic in Doddaballapura town.",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "transport",
+      "value": "Not explicitly stated",
+      "quote": ""
+    }
+  ],
+  "placeCheck": {
+    "place": "Doddaballapura taluk, Bengaluru North",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bengaluru North district",
+        "url": "https://en.wikipedia.org/wiki/Bengaluru_North_district",
+        "revid": 1379681099
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:45:12+00:00",
+  "studyFraming": []
+}

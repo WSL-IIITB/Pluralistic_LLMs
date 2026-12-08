@@ -1,0 +1,100 @@
+{
+  "personaId": "29-583-female",
+  "version": "d339e97da2",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "Ambika is a composite portrait of a Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Ambika is a composite portrait of a Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Near Nelamangala",
+      "quote": "grows flowers and vegetables on a small plot near Nelamangala and sells her produce at the local weekly market",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder flower and vegetable farmer",
+      "quote": "she grows marigolds, chrysanthemums, and seasonal vegetables — tomatoes, beans, and leafy greens — to supply the Nelamangala town market",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Ambika belongs to the Vokkaliga community, which has a strong numerical and social presence across Nelamangala taluk",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "The family observes major Hindu festivals — Ugadi, Dasara, and Sankranti are the most important in the household calendar",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Ambika completed her SSLC from a government Kannada-medium school in Nelamangala taluk",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, two children, mother-in-law",
+      "quote": "Ambika lives with her husband Ravi, their two children — a daughter of fourteen and a son of ten — and her mother-in-law",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 14, son aged 10",
+      "quote": "their two children — a daughter of fourteen and a son of ten",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Half-acre plot",
+      "quote": "Ambika wakes before five each morning to tend her half-acre plot",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Roughly enough for monthly expenses, little saved",
+      "quote": "The household earns roughly enough to manage monthly expenses but has little saved",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed SSLC, did not pursue PU college",
+      "quote": "Ambika completed her SSLC from a government Kannada-medium school in Nelamangala taluk and did not pursue PU college",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Borewell; uses water filter at home",
+      "quote": "Ambika uses a water filter at home but is unsure how reliable it is against whatever is in the aquifer",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Autorickshaw to market",
+      "quote": "She loads produce onto an autorickshaw twice a week for the market",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC Nelamangala; private clinic; government hospital Bengaluru",
+      "quote": "she manages with occasional visits to the government primary health centre in Nelamangala but has not pursued sustained treatment",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Nelamangala taluk, Bengaluru North",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bengaluru North district",
+        "url": "https://en.wikipedia.org/wiki/Bengaluru_North_district",
+        "revid": 1379681099
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:45:09+00:00",
+  "studyFraming": []
+}

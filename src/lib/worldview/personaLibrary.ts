@@ -10,7 +10,7 @@
 import { create } from "zustand";
 
 import { apiUrl, assetUrl, STATIC_DATA } from "./api";
-import type { PersonaCard } from "./personaCards";
+import type { PersonaCard, PersonaStudyLens, PersonaStuntingLens } from "./personaCards";
 import type { StudyTopic } from "./stunting";
 
 export type PersonaSource = "curated" | "generated" | "custom" | "draft";
@@ -58,6 +58,13 @@ export interface LibraryPersona {
   provider?: string | null;
   createdAt?: string;
   version?: string;
+  /** District (generated) personas carry their own study lenses; curated ones have theirs in personaCards/. */
+  lenses?: { dropout?: PersonaStudyLens; stunting?: PersonaStuntingLens };
+  /** The encyclopedia articles a district persona was grounded in. */
+  groundedIn?: {
+    encyclopedia: { title: string; url: string; revid: number }[];
+    regionBrief?: boolean;
+  };
 }
 
 export interface AskAnswer {

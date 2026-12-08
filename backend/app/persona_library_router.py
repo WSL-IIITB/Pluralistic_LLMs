@@ -5,6 +5,7 @@ from __future__ import annotations
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
 
+from . import persona_eval
 from . import persona_library as lib
 from .config import get_settings
 from .connectors.llm import get_llm_client
@@ -33,6 +34,16 @@ def library(full: bool = False) -> dict:
         "districts": lib.districts(),
         "personas": records if full else [lib.summary(r) for r in records],
     }
+
+
+@router.get("/extras/{persona_id}")
+def extras(persona_id: str) -> dict:
+    """What sits beside a persona but is not part of it: its base attribute block, its use-case attributes (one
+    block per use case), and its scores in the persona-place evaluation."""
+    if lib.get_persona(persona_id) is None:
+        raise HTTPException(status_code=404, detail="no such persona")
+    return {"personaId": persona_id, "attributes": lib.attributes(persona_id), "enrichment": lib.enrichment(persona_id),
+            "evaluation": persona_eval.for_persona(persona_id)}
 
 
 @router.get("/{persona_id}")

@@ -1,0 +1,223 @@
+{
+  "personaId": "29-577-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "516a3e7ac3",
+      "evidenceItems": 18,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "His monthly salary, supplemented by a small performance allowance, keeps the household running but leaves little room."
+        },
+        "girl_at_marriage_risk": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sindhu attends government PU college and is preparing for the second-year science examination; the family hopes she might clear the common entrance test for a nursing or paramedical programme."
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Manju reaches the KSIC weaving shed off Mananthody Road by seven in the morning, well before most of Mysuru stirs."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Manju and Pushpa share a two-room house with a small front yard in a colony that grew up around a Veerashaiva math on the eastern approach to Mysuru city."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Manju's family belongs to the Lingayat community and observes its rituals without ostentation."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The family's broad hope is that both children finish at least degree-level education before thinking about work."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He reads Kannada fluently and follows English notices at work with some effort."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Sindhu now takes the free-travel Shakti pass on the city bus, which relieved the household of her daily commute cost."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:07:01+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "516a3e7ac3",
+      "evidenceItems": 12,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "Pushpa has been anaemic since Kiran's birth and takes iron tablets irregularly.",
+          "basis": "persona",
+          "quote": "Pushpa has been anaemic since Kiran's birth and takes iron tablets when she remembers."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Household grows ragi and leafy vegetables; diet likely includes ragi, rice, and seasonal vegetables from their plot.",
+          "basis": "persona",
+          "quote": "His wife Pushpa grows ragi and leafy vegetables on a quarter-acre plot on the taluk's southern fringe, selling the surplus at the K.R. Market on Tuesday mornings."
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "Mysore Medical College and Research Institute reachable by bus in under thirty minutes from their home.",
+          "basis": "persona",
+          "quote": "Mysore Medical College is reachable by bus in under thirty minutes, which the family considers a genuine advantage over what they hear from relatives in Heggadadevanakote taluk."
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [
+        {
+          "key": "scheduled_tribe_or_marginalised_group",
+          "value": "No; household is Lingayat, not SC/ST. In their district, tribal concentration and malnutrition burden are highest in H.D. Kote taluk per E3.",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": null,
+          "evidence": [
+            "E3"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:07:09+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "516a3e7ac3",
+      "evidenceItems": 12,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "industry-salary",
+          "basis": "persona",
+          "quote": "His monthly salary, supplemented by a small performance allowance, keeps the household running but leaves little room."
+        },
+        "farm_irrigated": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Manju and Pushpa share a two-room house with a small front yard in a colony that grew up around a Veerashaiva math on the eastern approach to Mysuru city."
+        },
+        "highest_education_level": {
+          "value": "diploma-vocational",
+          "basis": "persona",
+          "quote": "Manju studied through SSLC at a government Kannada-medium school in Mysuru taluk, then completed a two-year diploma in textile technology at the government polytechnic."
+        },
+        "distance_to_industrial_zone": {
+          "value": "Under 5 km; KSIC weaving shed off Mananthody Road is within Mysuru city, reachable by 7 AM daily.",
+          "basis": "persona",
+          "quote": "Manju reaches the KSIC weaving shed off Mananthody Road by seven in the morning, well before most of Mysuru stirs."
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-price-crash",
+          "basis": "persona",
+          "quote": "KSIC's order volumes fluctuate with fashion and foreign-exchange rates, so overtime is not guaranteed."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Both children use the KSRTC and BMTC feeder routes to reach their institutions; Sindhu now takes the free-travel Shakti pass on the city bus."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "the family has benefited from the PDS ration shop in their colony for rice and kerosene, the Ayushman card for hospital access."
+        },
+        "land_holding": {
+          "value": "Quarter-acre inherited plot on taluk's southern fringe, used for ragi and vegetable cultivation.",
+          "basis": "persona",
+          "quote": "His wife Pushpa grows ragi and leafy vegetables on a quarter-acre plot on the taluk's southern fringe, selling the surplus at the K.R. Market on Tuesday mornings."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — silk weaving / textile technology (Jacquard loom supervision, KSIC Mysore silk saree production)",
+          "basis": "persona",
+          "quote": "As a floor supervisor he is responsible for a section of Jacquard looms producing the crepe and brocade sarees the corporation is famous for, checking tension, counting picks per inch."
+        },
+        "non_farm_income": {
+          "value": "Manju's fixed KSIC salary plus small performance allowance; wife's irregular vegetable sales at K.R. Market.",
+          "basis": "persona",
+          "quote": "His monthly salary, supplemented by a small performance allowance, keeps the household running but leaves little room."
+        }
+      },
+      "dropped": [
+        {
+          "key": "farm_irrigated",
+          "value": "rain-fed",
+          "basis": "conditional",
+          "reason": "conditional value does not start with 'If'",
+          "quote": "",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:07:17+00:00"
+    }
+  }
+}

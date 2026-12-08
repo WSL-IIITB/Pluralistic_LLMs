@@ -3,106 +3,115 @@
   "districtName": "Udupi",
   "regionId": "karavali",
   "gender": "male",
-  "name": "Raghav",
-  "place": "Udupi town, Udupi",
-  "definition": "Raghav is a composite portrait of a skilled industrial worker navigating the coastal economy where processing exports and service-sector growth shape household opportunity. He embodies the pressures facing households dependent on seasonal factory wages in a district known for high literacy yet where migration, private-school competition and economic volatility alter what families can afford to plan for their children.",
+  "name": "Vitthal",
+  "place": "Kundapura taluk, Udupi",
+  "definition": "Vitthal is a composite portrait of a middle-aged Billava man employed at a small coconut oil mill near Kundapura town, whose working life is shaped by the coastal economy of arecanut, coconut and cashew, the rhythms of the heavy monsoon, and the quiet pressures of Gulf-era out-migration all around him. He is a composite portrait of the men who stayed, tending machines and sorting copra while brothers and neighbours built lives in Dubai or Muscat, anchoring a household that relies on mill wages, a small ancestral coconut holding, and careful daily calculation.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Raghav supervises the second shift—afternoon through late evening—at a medium-sized cashew-processing unit on the edge of Udupi town, one of a cluster that feeds the Mangaluru export hub. His day begins around noon: checking the roasting drums, ensuring the women on the peeling line meet tonnage targets, troubleshooting machinery breakdowns that can idle fifty workers at once. The unit processes raw cashew from Kerala and local estates; peak season runs October through March, then work thins for four months. He earns about eighteen thousand rupees a month during the season, dropping to twelve when orders slow, plus a modest Diwali bonus if the export price holds. His employer is better than most—wages arrive on time, the factory has fire exits—but dust and heat are constants, and the peeling women, many migrants from north Karnataka, work for daily rates he knows are low. Raghav walks or rides a scooter the three kilometres from home; fuel and vehicle repair are monthly headaches. The job is stable by Udupi's processing-sector standards, but cashew prices swing with global demand and currency rates, so layoffs and short-time are always possible. He worries the younger generation sees only IT jobs in Manipal or Bengaluru and scorns shop-floor work."
+      "profile": "Vitthal reports each morning before seven to a small coconut oil mill on the outskirts of Kundapura town, one of several such units operating in the district alongside cashew processing factories and coconut-product trade. His job spans two tasks: feeding dried copra through the expeller presses that extract oil, and hand-sorting incoming copra loads for moisture and quality before milling begins. The work is physically demanding, oily and loud, and the shed temperature climbs sharply once the presses run. His daily wage, paid fortnightly, is modest and varies with the volume of copra arrivals, which drop during the heaviest weeks of the June-to-September monsoon when road transport from surrounding villages slows. He also tends roughly half an acre of coconut palms on family land a few kilometres away, harvesting nuts every forty-five days with a hired climber. Income from the land is supplementary and irregular, pressed further by the rising cost of copra drying. Electricity costs for the mill worry his employer, and talk of reduced shifts resurfaces every lean season."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Raghav lives with his wife Jyothi, their two children—a daughter in Class 9 and a son in Class 6—and his widowed mother in a small rented house in one of the older residential lanes near the Udupi market. Jyothi worked in a garment unit years ago but left after their son was born; she now stitches blouses at home for a neighbourhood boutique, earning three to four thousand rupees a month. His mother, in her late sixties, manages the cooking and watches the children after school, a presence Raghav depends on entirely because his shift ends at ten-thirty at night. His elder brother migrated to Mumbai two decades ago and works in a hotel; remittances have dwindled as his brother's own children's expenses climbed, so Raghav shoulders most of the household budget. Decisions about schooling, especially whether their daughter will continue to PU college and beyond, are made jointly by Raghav and Jyothi, though his mother's voice—rooted in older expectations about marriage timing—carries weight. Gender roles are traditional: Jyothi manages money, food and the children's homework; Raghav handles rent, school fees and any encounter with government offices. The house has two rooms, a narrow kitchen and an attached toilet; privacy is scarce and tensions over study space and screen time common."
+      "profile": "Vitthal lives with his wife Sumithra, their two children, and his widowed mother in a laterite-walled house in a village on the edge of Kundapura taluk. His mother, now in her late sixties, manages the household cooking and tends the small kitchen garden of banana, drumstick and curry-leaf plants. Sumithra takes on most of the childcare and handles the household accounts; she occasionally earns additional income sorting cashew at a nearby processing unit during the peak months of February to April. Their elder child is a daughter of fifteen and their younger is a son of eleven. Vitthal's older brother left for the Gulf over a decade ago and sends remittances home to his own family in an adjacent village; the contrast between the two households is a quiet source of reflection for Vitthal. Marriage in the Billava community traditionally followed Aliyasantana matrilineal inheritance norms, though practice in his generation has become more mixed, and property questions occasionally arise between his mother's and his wife's sides of the family."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Raghav completed his SSLC at a Kannada-medium government high school in a taluk town and tried first-year PU but dropped out when his father fell ill and income was needed; he has always regretted not finishing. His daughter attends a private English-medium school near the town centre—fees are about twenty-five thousand a year with books and uniform, a quarter of his annual earnings—while his son is in a less expensive Kannada-medium aided school, a compromise driven by cost. The daughter is a steady student; Raghav and Jyothi hope she will reach degree level and perhaps teacher training, though anxiety about PU college fees and hostel costs if she must study away looms large. Udupi town has many private schools, some backed by trusts with reputations stretching back generations; the government school nearby is poorly enrolled, its playground shared with a bus stand. Tuition is assumed necessary from Class 8 onward—another three thousand rupees a month the household can barely meet. His daughter has asked to study science in PU, which would require coaching Raghav knows he cannot afford without borrowing."
+      "profile": "Vitthal studied up to the tenth standard at a Kannada-medium government high school near Kundapura and did not proceed to pre-university college, entering mill work in his early twenties. He reads Udayavani most evenings and follows local news on his phone. His daughter attends a private Kannada-English medium school in Kundapura town, travelling by the state bus each morning; since the Shakti scheme made women's bus travel free, the family's transport expenditure for her commute has dropped. School fees, stationery and private tuition in mathematics consume a noticeable share of monthly income. The family hopes she will complete her PUC and perhaps sit entrance examinations for a nursing or paramedical course at one of the colleges in Manipal or Udupi city. The younger son attends the local government primary school in the village. Vitthal and Sumithra discuss regularly whether to shift him to a private school once he reaches the fifth standard, aware that the district's private schools tend to show stronger SSLC results."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Health access in Udupi town is good on paper—a government taluk hospital, numerous private clinics and Manipal's big hospitals twenty minutes away by bus—but cost is the barrier. Raghav's mother has diabetes and high blood pressure; her monthly medication, even from a government hospital's pharmacy, costs about eight hundred rupees, and when supplies run out they buy from private chemists at double. A serious illness means referral to Manipal or Mangaluru, and while the household holds an Ayushman Bharat card, navigating the cashless system and securing a bed in empanelled hospitals has proven confusing and sometimes requires out-of-pocket deposits anyway. Jyothi suffered a complicated delivery with their son and needed a Caesarean at a private maternity home; they are still paying off that loan in small instalments to a relative. Raghav's work environment—heat, dust, noise—leaves him with a persistent cough he has never had properly investigated; factory health checks are cursory. The children are generally healthy, vaccinated through government drives at school, though dental care is unaffordable unless pain becomes unbearable. Household water comes from a municipal tap, safe enough, though summer shortages mean buying tanker water some years. Mental-health vocabulary is absent; stress and exhaustion are borne silently. The cashew factory has no health insurance scheme for supervisors, and accident or injury would devastate the family budget immediately."
+      "profile": "The oil mill environment exposes Vitthal to copra dust and machine noise over long shifts, and he notices a persistent cough each dry season that he attributes to the dust. He has not had a formal occupational health check and relies on the government primary health centre at the nearest town for routine ailments. For anything more serious the family travels to Udupi city or, if referred, to a hospital in Manipal, where the concentration of private medical colleges means specialist care is at least accessible, even if expensive. Ayushman Bharat-Arogya Karnataka cards cover the household and have been used once for his mother's cataract operation. The monsoon months bring their own risks: the heavy rainfall that averages well over four thousand millimetres annually across Udupi district causes flooding along low-lying roads, and Vitthal's route to work passes a stretch prone to waterlogging. His mother's knee pain is a steady concern, and her mobility limits the family's ability to leave her alone during long workdays."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Raghav's family is Hindu, loosely tied to a neighbourhood temple dedicated to a local deity where his mother goes for monthly pujas; there is no strong caste-organisation membership or ritual leadership role. Udupi town's public culture is visibly diverse—Jain basadis, the Krishna Matha complex, churches, mosques—but daily socialising remains within broad religious lines. Raghav has Muslim and Christian co-workers at the factory; relations are cordial, professional, with no memory of personal friction, though he is aware that communal rhetoric surfaces around elections and sometimes at college campuses. He does not participate in any Bhuta Kola or Yakshagana events personally, though he respects them as important local tradition and took his children once to a Yakshagana performance at Kateel. Social ties are anchored in the neighbourhood lane—borrowing, shared wedding invitations, children's friendships—and in the loose network of factory colleagues. His mother's generation speaks of communal harmony as Udupi's strength, yet Raghav has heard grumbles among co-workers after moral-policing incidents reported in Udayavani about couples harassed near the beach or college students targeted, discomfort that it tarnishes the town's image. The family has no land, no CAMPCO membership, no Gulf relatives—so the kinship safety nets that cushion other Udupi households are missing. Community is functional, not deep; support is neighbour-to-neighbour, case-by-case."
+      "profile": "Vitthal belongs to the Billava community, one of Kundapura taluk's larger social groups, historically associated with toddy-tapping and possessing its own rich oral tradition including the Koti-Chennaya paddana, a heroic twin-brothers narrative that the community recites and performs. Community associations organise annual recitations of this paddana, and Vitthal attends with his children. The family participates in Bhuta Kola rituals at the local daiva shrine, where the Panjurli spirit is propitiated; the ritual is organised by the village, with specific priestly lineages conducting it, and preparations absorb several days of collective effort. Vitthal's household observes the neer dosa and coconut-based coastal cuisine that marks Tulu-speaking coastal life, and Tulu is the language of daily exchange at home and at the mill, though Kannada handles official business. The community has a network of local Billava samaja organisations that assist with education scholarships and wedding costs for poorer families, and Vitthal has contributed small amounts to these funds."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Raghav's encounters with government are mostly bureaucratic frustrations. Obtaining his mother's diabetes medication requires monthly queues at the taluk hospital pharmacy, where stock-outs are common and counters open late. The family's ration card is functional—they draw subsidised rice and kerosene—but Aadhaar-linking glitches have caused payment delays twice, requiring hours at the taluk office to resolve. His children's school certificates and his own SSLC documents needed for a bank-loan application took weeks and small bribes to extract from the education-department record room. He has never attended a gram sabha or municipal ward meeting; politics feels distant, something decided by larger players. The Shakti free-bus scheme has been a real gain for Jyothi and his daughter, cutting travel cost for tuition and hospital visits. He has heard of Ayushman Bharat but finds the enrollment process and hospital empanelment opaque. No one in the household receives a pension or MGNREGA wages; the labour-department helpline for factory-worker grievances exists in theory but he would never risk his supervisor post by filing a complaint. Local municipal services—garbage collection, street lights—are acceptable in his lane, worse in the poorer migrant-labour colonies near the factory."
+      "profile": "Vitthal has applied through the village panchayat for a housing repair grant under a state scheme; the application has been pending for two seasons, stalled at the taluk office level, and he revisits it periodically. He holds a ration card and receives subsidised rice through the public distribution system. The oil mill is registered but Vitthal has no formal employment contract, which means he is not enrolled in the Employees' State Insurance scheme; he is aware of this gap but has not found a clear way to address it. The gram panchayat ward member is someone Vitthal knows personally and he has spoken to him about the condition of the village road, which deteriorates badly each monsoon season, making the route to the main road difficult for two-wheelers. He followed the discussions around the CAMPCO arecanut procurement system with interest because neighbours who grow areca depend on it, and price signals from CAMPCO affect everyone's sense of the local economy."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Raghav is proud that his children are studying in better schools than he did, and proud of Udupi's reputation—temples, Manipal's colleges, the cleanliness compared to other towns he has visited. But pride is shot through with anxiety: will his daughter's education lead to a job, or only to marriage and a demand for dowry he cannot meet? He worries about his own job security as younger men are willing to work for less, and worries that mechanisation or a bad export season could make him redundant. He blames no one villain but feels the system is rigged for those who already have—land, Gulf money, connections to get a government job. He respects education but resents its price, and resents that private schools treat parents like customers while government schools are seen as dumping grounds. He is angered by news of corruption and by the sight of political leaders' convoys while his lane's drainage remains broken, yet he does not believe any party will truly change things for a family like his. What he wants is stability—his job to continue, his daughter to finish PU without the family taking ruinous loans, his son to find some decent work, his mother's health to hold. He does not expect government help beyond ration and bus fare, but demands it function without humiliation: medicines in stock, certificates issued on time, school teachers who teach. He fears climate-linked disruption—floods have worsened in recent years, and one season the factory was waterlogged for a week—and fears the gap between his household and the Manipal-Mangaluru prosperity he sees around him will only widen."
+      "profile": "Vitthal is proud of Udupi district's reputation for high literacy and of the dense network of schools and colleges that means his daughter can reach good institutions without leaving the district. He points with quiet satisfaction to the Billava community's growing presence in education and professional fields compared with his parents' generation. His central worry is income instability: mill shifts can shorten without notice, and his coconut holding is small enough that a bad monsoon or a bout of Koleroga fruit rot can wipe out a season's income from the palms. He is uneasy about the future of small oil mills as larger processors consolidate the trade. The Gulf migration all around him is a source of mixed feeling: he recognises the prosperity it has brought to neighbours but also the years of absence from family that remittance life demands. He wants his daughter to have qualifications that give her choices he did not have, and he measures district progress by whether such choices are genuinely widening."
     }
   ],
   "card": {
-    "name": "Raghav",
-    "ageLabel": "Late 30s",
-    "emoji": "👨🏾‍🏭",
-    "role": "Cashew factory shift supervisor",
-    "place": "Udupi town, Karnataka",
-    "community": "Hindu, working-class neighbourhood near market",
-    "tagline": "Supervising machines and tonnage targets while stretching seasonal wages across two schools and his mother's medicines.",
+    "name": "Vitthal",
+    "ageLabel": "Middle-aged",
+    "emoji": "🥥",
+    "role": "Coconut oil mill worker",
+    "place": "Kundapura taluk, Udupi",
+    "community": "Billava community, coastal Karnataka",
+    "tagline": "He stayed, tends machines and palms, and counts on careful daily calculation.",
     "household": [
       {
-        "who": "Jyothi (wife), stitches blouses at home",
-        "emoji": "👩🏾"
+        "who": "Sumithra, wife",
+        "emoji": "👩"
       },
       {
-        "who": "Daughter, Class 9, English-medium school",
-        "emoji": "👧🏾"
+        "who": "Mother, widowed, late 60s",
+        "emoji": "👵"
       },
       {
-        "who": "Son, Class 6, Kannada-medium school",
-        "emoji": "👦🏾"
+        "who": "Daughter, 15",
+        "emoji": "👧"
       },
       {
-        "who": "Mother, late 60s, widowed, manages household",
-        "emoji": "👵🏾"
+        "who": "Son, 11",
+        "emoji": "🧒"
       }
     ],
     "vitals": [
       {
-        "label": "Peak season wage",
-        "value": "₹18,000/month"
+        "label": "Coconut holding",
+        "value": "~0.5 acre"
       },
       {
-        "label": "Daughter's annual school fees",
-        "value": "₹25,000"
+        "label": "Harvest cycle",
+        "value": "Every 45 days"
       },
       {
-        "label": "Mother's monthly medicines",
-        "value": "₹800+"
+        "label": "Annual rainfall",
+        "value": "4,000+ mm"
+      },
+      {
+        "label": "Daughter's school run",
+        "value": "Free under Shakti scheme"
       }
     ],
     "dayInLife": [
       {
-        "when": "Noon",
-        "emoji": "🛵",
-        "text": "Rides scooter three kilometres to the cashew processing unit on the edge of town."
+        "when": "Before 7 am",
+        "emoji": "🌅",
+        "text": "Arrives at the mill on the outskirts of Kundapura town before the presses start."
       },
       {
-        "when": "Afternoon shift",
-        "emoji": "🏭",
-        "text": "Checks roasting drums, monitors peeling line tonnage, troubleshoots machinery breakdowns affecting fifty workers."
+        "when": "Morning",
+        "emoji": "⚙️",
+        "text": "Hand-sorts incoming copra loads for moisture and quality, then feeds the expeller presses."
+      },
+      {
+        "when": "Midday",
+        "emoji": "🌡️",
+        "text": "Shed temperature climbs sharply; noise and copra dust fill the long shift."
       },
       {
         "when": "Evening",
-        "emoji": "🔧",
-        "text": "Manages heat, dust, noise; ensures women migrants meet daily targets as global cashew prices shift."
+        "emoji": "📰",
+        "text": "Reads Udayavani and follows local news on his phone after returning home."
       },
       {
-        "when": "10:30 PM",
-        "emoji": "🏠",
-        "text": "Returns home after shift; children asleep, mother has held the household together all evening."
+        "when": "Periodically",
+        "emoji": "🌴",
+        "text": "Visits the family coconut palms with a hired climber to harvest every forty-five days."
       }
     ],
     "topics": [
@@ -110,109 +119,244 @@
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
         "emoji": "🏭",
-        "headline": "Seasonal factory wages in a coastal export economy",
+        "headline": "Mill wages and half an acre of palms sustain the household",
         "points": [
-          "Supervises second shift at cashew-processing unit feeding Mangaluru export hub; peak season October to March.",
-          "Earns eighteen thousand during season, drops to twelve when orders slow; Diwali bonus depends on export prices.",
-          "Worries younger generation scorns shop-floor work, sees only IT jobs in Manipal or Bengaluru."
-        ],
-        "stat": {
-          "value": "₹18,000",
-          "label": "peak season wage"
-        }
+          "Sorts copra for quality and operates expeller presses; daily wage paid fortnightly and varies with copra arrivals.",
+          "Copra volumes drop in peak monsoon weeks as road transport from surrounding villages slows.",
+          "Rising copra-drying costs and talk of reduced shifts resurface every lean season."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👧‍👦",
-        "headline": "Five in two rented rooms near the market",
+        "emoji": "🏠",
+        "headline": "Five people, one laterite house, two income streams",
         "points": [
-          "Wife Jyothi stitches blouses at home for three to four thousand monthly; his mother cooks and watches children.",
-          "Elder brother in Mumbai sends fewer remittances; Raghav shoulders most household budget and decisions.",
-          "Traditional gender roles: Jyothi manages money and homework, Raghav handles rent, fees, government offices."
+          "Sumithra manages household accounts and earns extra income sorting cashew during February to April peak months.",
+          "His mother handles cooking and tends the kitchen garden of banana, drumstick and curry-leaf plants.",
+          "Older brother left for the Gulf over a decade ago; the contrast between both households is a quiet source of reflection."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "🎒",
-        "headline": "Private school fees swallow a quarter of income",
+        "emoji": "📚",
+        "headline": "Daughter commutes to town; family hopes for nursing or paramedical college",
         "points": [
-          "Daughter in English-medium private school at twenty-five thousand yearly; son in cheaper Kannada-medium aided school.",
-          "Hopes daughter reaches degree and teacher training; anxiety over PU college fees and hostel costs looms large.",
-          "Tuition assumed necessary from Class 8; daughter wants science stream, which requires coaching he cannot afford without borrowing."
-        ],
-        "stat": {
-          "value": "₹25,000",
-          "label": "daughter's annual fees"
-        }
+          "Vitthal studied to the tenth standard in a Kannada-medium government school and entered mill work in his early twenties.",
+          "Daughter travels by state bus to a private Kannada-English medium school; the Shakti scheme cut her commute cost.",
+          "Family weighs moving the younger son to a private school at the fifth standard for stronger SSLC results."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Good facilities nearby, but cost is the barrier",
+        "emoji": "🌧️",
+        "headline": "Copra dust, monsoon flooding and his mother's knees are steady concerns",
         "points": [
-          "Mother's diabetes and blood-pressure medication costs eight hundred monthly; stock-outs mean paying double at private chemists.",
-          "Ayushman Bharat card held but navigating cashless system confusing; empanelled hospital beds require out-of-pocket deposits anyway.",
-          "Still paying off wife's Caesarean loan to relative; Raghav's work cough never investigated; factory has no health insurance."
+          "Persistent dry-season cough attributed to copra dust; no formal occupational health check taken.",
+          "Ayushman Bharat-Arogya Karnataka cards have been used once, for his mother's cataract operation.",
+          "His route to work passes a stretch prone to waterlogging during annual rains that average over four thousand millimetres."
         ],
         "stat": {
-          "value": "₹800+",
-          "label": "monthly medicine cost"
+          "value": "4,000+ mm",
+          "label": "Annual rainfall, Udupi district"
         }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕉️",
-        "headline": "Hindu, loosely tied to neighbourhood temple rituals",
+        "emoji": "🥁",
+        "headline": "Paddana recitations, Bhuta Kola rituals and coconut-based coastal life",
         "points": [
-          "Mother attends monthly pujas; Udupi town visibly diverse but daily socialising stays within broad religious lines.",
-          "Cordial workplace relations across faiths; aware communal rhetoric surfaces around elections and college campuses.",
-          "No land, CAMPCO membership or Gulf relatives; community support is neighbour-to-neighbour, functional not deep."
+          "Attends community recitations of the Koti-Chennaya paddana, a heroic twin-brothers narrative central to Billava tradition.",
+          "Household participates in Bhuta Kola at the local daiva shrine, where Panjurli spirit is propitiated each village cycle.",
+          "Tulu is the language at home and at the mill; Kannada handles official business."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "Ration and bus fare work; else bureaucratic frustration",
+        "headline": "Housing grant pending two seasons; no formal employment contract",
         "points": [
-          "Monthly queues at taluk hospital pharmacy for mother's medicines; stock-outs and late counters common.",
-          "Aadhaar-linking glitches caused ration-payment delays twice; school certificates took weeks and small bribes to extract.",
-          "Shakti free-bus scheme cuts travel cost for wife and daughter; never attended ward meeting, politics feels distant."
+          "Housing repair grant application has been stalled at the taluk office for two seasons despite periodic follow-up.",
+          "Mill work is unregistered on his side, leaving him outside the Employees' State Insurance scheme.",
+          "Spoke to the panchayat ward member about the village road, which deteriorates badly every monsoon."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "⚖️",
-        "headline": "Pride in children's schooling, pierced by job insecurity",
+        "emoji": "🌐",
+        "headline": "He wants his daughter choices he never had",
         "points": [
-          "Proud of Udupi's reputation and children's better schools; anxious daughter's education leads only to dowry demand he cannot meet.",
-          "Worries mechanisation or bad export season makes him redundant; younger men willing to work for less.",
-          "Wants stability—job to continue, daughter to finish PU without ruinous loans—expects no government help beyond ration and bus."
+          "Proud of Udupi district's literacy reputation and that good colleges are reachable without leaving the district.",
+          "Worries that small oil mills will lose ground as larger processors consolidate the trade.",
+          "Gulf migration brings neighbours prosperity but also long family absences; he holds mixed feelings about the bargain."
         ]
       }
     ],
     "worries": [
-      "Job security",
-      "Daughter's PU fees",
-      "Mother's health",
-      "Export price swings",
-      "Mechanisation threat",
-      "Dowry demands"
-    ]
+      "Mill shifts cut short",
+      "Koleroga hitting palms",
+      "Daughter's tuition fees",
+      "No ESI coverage",
+      "Housing grant stalled",
+      "Road floods each monsoon"
+    ],
+    "intro": {
+      "backdrop": "coast",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Vitthal, a coconut oil mill worker in Kundapura taluk, Udupi. I stayed close to home, tend machines, and count on careful daily calculation.",
+          "say": "I am Vitthal, a coconut oil mill worker in Kundapura taluk, Udupi. I stayed close to home, tend machines, and count on careful daily calculation."
+        },
+        {
+          "scene": "household",
+          "text": "Five of us share one laterite house: my wife Sumithra, my widowed mother in her late sixties, my fifteen-year-old daughter, and my eleven-year-old son.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I arrive at the mill before seven, hand-sorting copra and feeding the expeller presses through a long, dusty, noisy shift.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Every forty-five days I visit our half-acre of coconut palms with a hired climber to bring in the harvest.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "Annual rainfall here tops four thousand millimetres. Monsoon floods my work route and slows copra transport from surrounding villages every year.",
+          "say": "Annual rainfall here tops four thousand millimetres. Monsoon floods my work route and slows copra transport from surrounding villages every year.",
+          "topic": "health_and_wellbeing"
+        },
+        {
+          "scene": "worries",
+          "text": "Shifts cut short, koleroga disease hitting the palms, my daughter's tuition fees, no ESI coverage, a stalled housing grant, and roads that flood every monsoon.",
+          "show": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I want my daughter choices I never had. I am a composite persona built from public data — not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "42",
-    "occupation": "Cashew factory shift supervisor",
-    "community": ""
+    "age": "44",
+    "occupation": "Coconut oil mill worker and copra sorter",
+    "community": "Billava"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Udupi district",
+        "url": "https://en.wikipedia.org/wiki/Udupi_district",
+        "revid": 1389708083
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-569-male",
   "source": "generated",
-  "createdAt": "2026-11-24T22:54:33+00:00"
+  "createdAt": "2026-12-08T07:21:47+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Tuition fee burden",
+          "detail": "Daughter's private school fees strain a fortnightly mill wage that varies with copra arrivals."
+        },
+        {
+          "emoji": "🌧️",
+          "label": "Monsoon road flooding",
+          "detail": "Annual rains exceed four thousand millimetres; flooded roads can interrupt the daughter's daily bus commute."
+        },
+        {
+          "emoji": "⚙️",
+          "label": "Shift cut risk",
+          "detail": "If mill shifts are reduced in lean seasons, the household's ability to fund private schooling weakens."
+        },
+        {
+          "emoji": "🌴",
+          "label": "Palm disease threat",
+          "detail": "If koleroga damages the coconut holding, the second income stream supporting school fees disappears."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-569",
+        "pressures": [
+          "Private school fees for the daughter and the considered move of the son to a private school at the fifth standard both depend on wage stability; a fee shortfall could force a switch back to government schooling or early exit.",
+          "If the state bus route is disrupted by monsoon waterlogging, the daughter loses the Shakti-scheme-covered commute and the family must find an alternative or keep her home, risking missed days that compound into dropout.",
+          "Reduced mill shifts would shrink the fortnightly wage that anchors household accounts; Sumithra's cashew-sorting income is seasonal and cannot fill the gap, putting the daughter's nursing or paramedical college ambition at risk.",
+          "Koleroga hitting the palms would eliminate copra harvest income across the forty-five-day cycle, leaving the household with one unstable income stream and making continued private schooling for two children very difficult to sustain."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the fifteen-year-old daughter's continued attendance at a private school in town would face an additional daily barrier to privacy and safety.",
+        "district": "The dominant district factor concerns the share of schools offering English as an instruction medium. The card shows Vitthal's daughter already attends a private Kannada-English medium school in town, suggesting the family has navigated toward bilingual provision independently."
+      },
+      "dataLens": {
+        "area": "Udupi",
+        "changes": [
+          {
+            "factor": "% Schools with Functional Protected Well",
+            "effect": "Udupi ranks first in Karnataka on schools with functional protected wells; if the daughter's private school or the son's future school holds that standard, waterborne illness disruptions to attendance are less likely for this household."
+          },
+          {
+            "factor": "% of female teachers",
+            "effect": "With nearly three in four teachers in the district being female, the daughter's private school is likely to have women teachers, which the family may view as reassuring for a fifteen-year-old girl commuting alone into town each day."
+          },
+          {
+            "factor": "% Teachers Trained in ICT/Computers",
+            "effect": "If teachers at the daughter's school or the son's considered private school have ICT training, it could strengthen the SSLC results the family is planning around, making nursing or paramedical college entrance more reachable without leaving the district."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Boundary Wall (No boundary walls)",
+          "effect": "Udupi ranks twenty-fourth of thirty-five districts on schools lacking boundary walls; if either child's school is among those without one, the open campus adds a safety concern that weighs on a household already watchful about the daughter's daily town commute."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-569",
+      "underFive": "No child under five is listed in Vitthal's household; the youngest members are his son aged eleven and daughter aged fifteen.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here. If a future pregnancy produces a child, timely Anganwadi enrolment could support early nutrition and development."
+        },
+        {
+          "factor": "Women married before age 18, age 20–24",
+          "effect": "Vitthal's fifteen-year-old daughter is in this household. Keeping her in school and delaying marriage protects her future pregnancies from early-marriage nutrition risks."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "No current pregnancy is noted. If Sumithra or the daughter faces a future pregnancy, sustained iron-folic acid intake would reduce risk of maternal anaemia and low birth weight."
+        }
+      ]
+    }
+  }
 }

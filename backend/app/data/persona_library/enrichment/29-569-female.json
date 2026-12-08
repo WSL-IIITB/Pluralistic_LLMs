@@ -1,0 +1,265 @@
+{
+  "personaId": "29-569-female",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "962d29b575",
+      "evidenceItems": 7,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "Approximately 6 km; Malpe is about six kilometres west of Udupi town, where the district hospital and PHC services are located.",
+          "basis": "persona",
+          "quote": "a fishing town about six kilometres west of Udupi town"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "Approximately 8 years (completed up to about Class 8).",
+          "basis": "persona",
+          "quote": "She completed schooling up to about Class 8 before family circumstances and, later, marriage ended her formal education"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:20:57+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "962d29b575",
+      "evidenceItems": 15,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "yes — 16-year-old son in Class 10 already spends weekends helping on boats and around the harbour",
+          "basis": "persona",
+          "quote": "a sixteen-year-old son in Class 10 at a government high school, who already spends weekends helping on boats and around the harbour"
+        },
+        "household_below_poverty": {
+          "value": "no — household income is modest and seasonal but not described as unable to meet basic needs; wife earns independently via cooperative",
+          "basis": "persona",
+          "quote": "Their household income is modest and highly seasonal, rising and falling with the catch, the state's annual monsoon fishing ban, and diesel and ice costs"
+        },
+        "girl_at_marriage_risk": {
+          "value": "not applicable — daughter is 12, in Class 7; no mention of marriage pressure",
+          "basis": "persona",
+          "quote": "a twelve-year-old daughter in Class 7"
+        },
+        "household_migrates_seasonally": {
+          "value": "no — household is settled in Malpe; husband goes to sea but family does not relocate seasonally",
+          "basis": "persona",
+          "quote": "a nuclear family of four in a small harbour-side house within walking distance of the Malpe fish-landing centre"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "yes — husband is away at sea for multiple days at a stretch, leaving her to manage household alone during those periods",
+          "basis": "persona",
+          "quote": "much of the household's day-to-day decision-making, budgeting and childcare falls to her alone during those periods"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no — Mogaveera Hindu fisherfolk community in Malpe, a large coastal fishing town near Udupi",
+          "basis": "persona",
+          "quote": "a woman in her late thirties from the Mogaveera community, the traditional fisherfolk of coastal Karnataka, living in Malpe"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "non_kannada_speaking_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If the general climate of scrutiny around girls' schooling in Udupi intensifies, it could affect daughter's continued education, though no specific Mogaveera norm restricting girls' mobility is stated",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "sslc_failure_or_hall_ticket_blocked",
+          "value": "no — son is currently enrolled in Class 10; no failure or block mentioned. In their district, 244 students failed SSLC in 2026 and 62 were absent for language papers.",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": null,
+          "evidence": [
+            "E8",
+            "E9"
+          ]
+        },
+        {
+          "key": "parent_literate_and_values_schooling",
+          "value": "yes — mother completed Class 8, husband finished SSLC; both express aspirations for children to stay in school through Class 10",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "her overriding practical worry, more than any single policy dispute, remains whether the catch, the weather and the monsoon fishing ban will leave enough income for her children, especially her son, to stay in school through Class 10",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T07:21:00+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "962d29b575",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "she works several months of the year at the harbour's fish auction and in the Malpe fisherwomen's cooperative drying yard, sorting, salting and curing fish for sale"
+        },
+        "farm_irrigated": {
+          "value": "no-farm-land",
+          "basis": "persona",
+          "quote": "Their household income is modest and highly seasonal, rising and falling with the catch, the state's annual monsoon fishing ban, and diesel and ice costs"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Her husband works on a multi-day mechanised trawler out of Malpe harbour, spending several days at sea at a stretch"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "her husband finished SSLC (Class 10) but did not continue to pre-university college"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, Udupi has only 92 industrial units as of 2026, and officials note limited industrial areas; Malpe is roughly 6 km west of Udupi town.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E9",
+            "E5"
+          ],
+          "claims": [
+            "Industrial units in Udupi, 2026: 92 industrial units",
+            "Modest local industry: The district has only a limited set of industrial units, and officials say more industrial areas and skilling are needed to stop skilled youth leaving for jobs elsewhere."
+          ],
+          "sources": [
+            {
+              "title": "Udupi DC directs officials to expedite four industrial areas",
+              "outlet": "newskarnataka.com",
+              "url": "https://newskarnataka.com/udupi/udupi-dc-directs-officials-to-expedite-four-industrial-areas/25102026/",
+              "date": "2026-10-25"
+            },
+            {
+              "title": "Udupi DC directs skill training to boost local industrial employment",
+              "outlet": "newskarnataka.com",
+              "url": "https://newskarnataka.com/udupi/udupi-dc-directs-skill-training-to-boost-local-industrial-employment/17062026/",
+              "date": "2026-06-17"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "In their district, fish catch value fell sharply—from Rs 4670.86 crore (2023-24) to Rs 3596.66 crore (2025-26)—and a weak monsoon hit fishermen, indicating recurring income shocks.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E7",
+            "E8",
+            "E4"
+          ],
+          "claims": [
+            "Udupi fish catch, 2023-24 season: 3.73 lakh tonnes of fish worth Rs 4670.86 crore",
+            "Udupi fish catch, 2025-26 season: 3.52 lakh tonnes valued at Rs 3596.66 crore",
+            "Volatile but large fisheries: Fish catch swings sharply: value fell in 2024-25 then partly recovered, and a weak monsoon in 2026 hit traditional fishermen, so the sector adds income but also instability."
+          ],
+          "sources": [
+            {
+              "title": "Coastal fishing season ends on a positive note",
+              "outlet": "newskarnataka.com",
+              "url": "https://newskarnataka.com/mangaluru/coastal-fishing-season-ends-on-a-positive-note/28052026/",
+              "date": "2026-05-28"
+            },
+            {
+              "title": "Weak monsoon leaves Udupi fishermen struggling as fish catch declines",
+              "outlet": "newskarnataka.com",
+              "url": "https://newskarnataka.com/udupi/weak-monsoon-leaves-udupi-fishermen-struggling-as-fish-catch-declines/24062026/",
+              "date": "2026-06-24"
+            }
+          ]
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The Shakti scheme, giving Karnataka women free travel on state-run buses since June 2023, is a welfare measure she uses regularly, whether for hospital visits to Udupi town, trips to the fisheries department office"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The Shakti scheme, which has given Karnataka women and girls free travel on state-run buses since June 2023 with no income or age test"
+        },
+        "land_holding": {
+          "value": "landless",
+          "basis": "persona",
+          "quote": "Their household income is modest and highly seasonal, rising and falling with the catch, the state's annual monsoon fishing ban, and diesel and ice costs"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — artisanal fish processing (salting, sun-drying, curing) and sea fishing via mechanised trawler",
+          "basis": "persona",
+          "quote": "she works several months of the year at the harbour's fish auction and in the Malpe fisherwomen's cooperative drying yard, sorting, salting and curing fish for sale"
+        },
+        "non_farm_income": {
+          "value": "Husband's trawler crew wages; wife's piece-rate earnings from fish auction and cooperative drying yard; both highly seasonal and fluctuating with catch and monsoon ban.",
+          "basis": "persona",
+          "quote": "Her income from the drying yard is piece-based and highly seasonal: it depends on how much fish comes in, on weather that allows sun-drying, and on demand from wholesale dried-fish buyers"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:21:15+00:00"
+    }
+  }
+}

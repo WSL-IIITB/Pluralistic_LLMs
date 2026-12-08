@@ -1,0 +1,106 @@
+{
+  "personaId": "29-556-female",
+  "version": "70272781ad",
+  "attributes": {
+    "age": {
+      "value": "Adult woman, married at nineteen (approximate age unstated)",
+      "quote": "she married at nineteen",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Kalavathi is a composite portrait of a working-class Panchamasali Lingayat woman",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Badami, Bagalkote district",
+      "quote": "around Badami, in the drought-prone northern reaches of Bagalkote district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Piece-rate stone carver in carving sheds",
+      "quote": "she walks to one of the small stone-carving sheds near the Badami cave-temple approach road",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Panchamasali Lingayat",
+      "quote": "Kalavathi belongs to the Panchamasali sub-group of Lingayats",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Lingayat (observes Shivaratri and Banashankari jatra)",
+      "quote": "She also attends, without contradiction, the annual Shivaratri celebrations at the Badami cave temples",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Her son, fourteen, attends the government high school in Badami town; the family pays for private Kannada-medium tuition classes",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Kalavathi, husband Shivaputrappa, mother-in-law, two children",
+      "quote": "The household has five members: Kalavathi, her husband Shivaputrappa, his elderly mother, and two children",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Three-acre dryland plot outside town",
+      "quote": "her husband before he leaves to tend their three-acre plot outside town",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Up to 250 rupees per day piece-rate, variable",
+      "quote": "on a good day she finishes enough items to earn perhaps two hundred and fifty rupees, but dust, her own pace and a supervisor's rejection of flawed pieces can cut that by a third",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed Class Eight at Kannada-medium government school",
+      "quote": "Kalavathi completed Class Eight at a Kannada-medium government school in a nearby village before her parents could not sustain the costs of further education",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Two rented rooms in a semi-pucca house",
+      "quote": "The household rents two rooms in a semi-pucca house",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Neighbourhood tap, runs one to two hours each morning",
+      "quote": "fetch water from a neighbourhood tap, since the household connection runs for only an hour or two each morning",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walks to stone-carving sheds; arranges transport to Bagalkote for hospital",
+      "quote": "By seven she walks to one of the small stone-carving sheds near the Badami cave-temple approach road",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "children",
+      "value": "Two children: son aged 14, daughter aged 11",
+      "quote": "Her son, fourteen, attends the government high school in Badami town. Her daughter, eleven, studies at a Kasturba Gandhi Balika Vidyalaya"
+    },
+    {
+      "key": "health_access",
+      "value": "Primary Health Centre in Badami; district hospital in Bagalkote (40 km)",
+      "quote": "The nearest Primary Health Centre is in Badami town, adequate for routine check-ups, but any serious case requires the family to arrange transport to the government district hospital in Bagalkote town, nearly forty kilometres away"
+    }
+  ],
+  "placeCheck": {
+    "place": "Badami taluk, Bagalkote district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bagalkot district",
+        "url": "https://en.wikipedia.org/wiki/Bagalkot_district",
+        "revid": 1387047421
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:42:57+00:00",
+  "studyFraming": []
+}

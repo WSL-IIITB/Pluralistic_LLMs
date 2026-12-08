@@ -1,0 +1,239 @@
+{
+  "personaId": "29-563-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "cdabcf1be5",
+      "evidenceItems": 8,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "PHC nearby used for antenatal care; private clinics in Sirsi town when affordable.",
+          "basis": "persona",
+          "quote": "the family relies on a primary health centre a few kilometres away for common illnesses, vaccination and antenatal care, and on private clinics in Sirsi town when they can afford them"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "In their district, child marriage among women is recorded at 4.6% (NFHS-6); no statement about this household.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E8"
+          ],
+          "claims": [
+            "Under-5 stunting in Uttara Kannada: 26.2% (NFHS-6). NITI model's largest prescribed changes: Pre-school, age 3-6 (Poshan) now 4.28%; Iron-folic acid 180+ days now 76.7%; Child marriage (women) now 4.6%."
+          ],
+          "sources": [
+            {
+              "title": "NITI Aayog stunting model workbook (NFHS-6)",
+              "outlet": "NITI Aayog",
+              "url": "",
+              "date": ""
+            }
+          ]
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "Approximately 8 years (schooling ended at middle-school stage, roughly Class 8).",
+          "basis": "persona",
+          "quote": "his wife's schooling ended even earlier, at the middle-school stage"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Havyaka Brahmin community, a traditionally landowning caste.",
+          "basis": "persona",
+          "quote": "He belongs to the Havyaka Brahmin community, a Kannada-dialect-speaking, traditionally landowning caste concentrated in Uttara Kannada's arecanut and spice-growing tracts"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:20:42+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "cdabcf1be5",
+      "evidenceItems": 11,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "Daughter helps sort and dry areca nuts after school during harvest weeks, but this is supplementary, not primary paid labour.",
+          "basis": "persona",
+          "quote": "the daughter, who helps sort and dry areca nuts after school during the harvest weeks"
+        },
+        "household_below_poverty": {
+          "value": "No; household owns 2.5 acres, sells through CAMPCO, earns Rs 1.5–3 lakh/year, though income is variable and loan-dependent.",
+          "basis": "persona",
+          "quote": "depend on a monsoon- and disease-sensitive income of roughly Rs 1.5-3 lakh a year after loan repayments"
+        },
+        "girl_at_marriage_risk": {
+          "value": "No; mother explicitly wants the fifteen-year-old daughter to finish secondary school and attend pre-university college in Sirsi.",
+          "basis": "persona",
+          "quote": "Her mother in particular wants her to finish secondary school and go on to a pre-university college in Sirsi"
+        },
+        "household_migrates_seasonally": {
+          "value": "No; the household is settled on its own plantation land; the father hires migrant labour in rather than migrating out.",
+          "basis": "persona",
+          "quote": "hires migrant labour from further inland for a few weeks each year when his own harvest peaks, a common pattern across Uttara Kannada's ghat-top arecanut belt"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "No; both parents are present in the household; elder son has left but parents remain together on the plantation.",
+          "basis": "persona",
+          "quote": "His household is a nuclear family of four sharing a tiled house on the plantation land his father and grandfather worked before him"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "No; household belongs to Havyaka Brahmin community, a landowning caste, not a Scheduled Tribe, living near Sirsi town.",
+          "basis": "persona",
+          "quote": "He belongs to the Havyaka Brahmin community, a Kannada-dialect-speaking, traditionally landowning caste concentrated in Uttara Kannada's arecanut and spice-growing tracts"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "Yes; father completed SSLC and mother, though her own schooling was truncated, explicitly wants daughter to finish school and attend PU college.",
+          "basis": "persona",
+          "quote": "Her mother in particular wants her to finish secondary school and go on to a pre-university college in Sirsi, a departure from her own truncated schooling"
+        },
+        "non_kannada_speaking_household": {
+          "value": "No; household speaks Havigannada, a Kannada dialect; no medium-of-instruction barrier in Karnataka government schools.",
+          "basis": "persona",
+          "quote": "Havyaka households in Uttara Kannada's ghat taluks speak their own Kannada dialect, Havigannada, distinct from both standard Kannada and the Tulu, Konkani and Beary speech of the coastal talukas"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:20:46+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "cdabcf1be5",
+      "evidenceItems": 11,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "He and his wife cultivate about two and a half acres of arecanut intercropped with pepper and cocoa, sell through the CAMPCO cooperative's Sirsi purchase centre, and depend on a monsoon- and disease-sensitive income of roughly Rs 1.5-3 lakh a year after loan repayments."
+        },
+        "farm_irrigated": {
+          "value": "borewell-irrigated",
+          "basis": "persona",
+          "quote": "His day starts before sunrise with a walk through the plantation to check the areca palms and the drip lines that carry water up from a small check-dam during the dry months."
+        },
+        "has_migrant_member": {
+          "value": "yes-distress",
+          "basis": "persona",
+          "quote": "He and his wife see their son's move partly as an economic necessity, since the family's small holding cannot support two adult sons, and partly as a source of pride and anxiety in roughly equal measure."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "He studied up to SSLC (Class 10) at a government high school and did not continue further because the nearest pre-university college was too far from his village and his father needed help on the plantation."
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He has lost part of a harvest to Koleroga twice in the past decade and has taken a cooperative-society loan both times to replant and spray."
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "daily life is shaped less by literacy than by terrain: poor ghat roads, seasonal forest-borne disease, and distance from hospitals, colleges and markets concentrated on the coast."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "the Karnataka government's Shakti scheme, which has given women free travel on state-run buses since June 2023 and is used by more than 75 lakh women daily statewide, is the one welfare measure the household expects to actually reduce this cost for her."
+        },
+        "land_holding": {
+          "value": "2.5 acres, check-dam drip-irrigated, arecanut intercropped with pepper and cocoa",
+          "basis": "persona",
+          "quote": "He and his wife cultivate about two and a half acres of arecanut intercropped with pepper and cocoa"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — arecanut and spice plantation farming, including curing chali and kempu grades; son in factory work in Bengaluru",
+          "basis": "persona",
+          "quote": "the crop cycle sets the rhythm of his year: pollination and irrigation through summer, disease-watch and harvest from October, and then weeks of husking, boiling and sun-drying the nuts into the cured chali and kempu grades that traders recognise."
+        },
+        "non_farm_income": {
+          "value": "Elder son sends money irregularly from Bengaluru factory job; occasional harvest-season wage work on neighbouring plantations",
+          "basis": "persona",
+          "quote": "their elder son sends money home irregularly from his factory job in Bengaluru, which helps cover input costs in a bad year."
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, only 6% of young workers hold good jobs (E7) and industry contributes 20.5% of district economy (E10), suggesting no major industrial zone near Sirsi's ghat interior.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['7', '10']",
+          "quote": "",
+          "evidence": [
+            "E7",
+            "E10"
+          ]
+        },
+        {
+          "key": "crop_or_income_shock_last3yr",
+          "value": "multiple",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E3"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T07:20:56+00:00"
+    }
+  }
+}

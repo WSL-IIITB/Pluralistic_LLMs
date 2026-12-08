@@ -3,225 +3,371 @@
   "districtName": "Bengaluru Rural",
   "regionId": "old-mysuru",
   "gender": "male",
-  "name": "Kiran",
+  "name": "Venkatesh",
   "place": "Doddaballapura taluk, Bengaluru North",
-  "definition": "Kiran is a composite portrait of a thirty-four-year-old Vokkaliga dairy farmer and milk-route operator living in a village near Doddaballapura taluk, Bengaluru North district. His working life balances the rhythm of his own eight milch cattle with the twice-daily collection run he makes to eighteen other farmers, delivering bulk milk to a Nandini society chilling centre before the morning Bengaluru traffic thickens.",
+  "definition": "Venkatesh is a composite portrait of a Vokkaliga smallholder farmer in Doddaballapura taluk, Bengaluru North district, who cultivates ragi and seasonal vegetables on a few acres of dryland while maintaining a small dairy herd to supply the KMF Nandini cooperative. He is a composite portrait of the many farming households in this rapidly changing district who straddle a traditional agrarian life and the economic pressures of a city's expanding edge.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Kiran wakes at four-thirty, milks his cows, then loads his small insulated van with cans from neighbouring farms, reaching the Nandini chilling centre by seven. The collection route earns him a margin per litre; his own eight cows bring in roughly twelve thousand rupees a month after fodder and veterinary costs. Afternoons he grazes the herd on common land near the village tank, repairs fencing or bargains for maize and cotton-seed cake at the Doddaballapura mandi. The Devanahalli aerospace park fifteen kilometres away has pushed up land prices and drawn his cousins into construction labour, but Kiran prefers cattle; milk income is steadier than rain-fed ragi, which his father farmed. Evenings he settles accounts with the society, checks his cattle's health and returns home for dinner. Diesel, fodder inflation and veterinary bills squeeze his margin; a sick cow can wipe out two months' profit. He dreams of expanding to twelve animals if he can lease another acre for fodder, but water is uncertain and borewell electricity expensive."
+      "profile": "Venkatesh rises before five each morning to water his ragi crop on roughly three acres of dryland on the outskirts of Doddaballapura town, where the soil runs reddish and thin. During the rabi season he rotates to tomatoes and leafy vegetables that his wife Shantha carries to the weekly sante, the local market. He keeps three crossbred cows whose milk goes daily to the KMF collection centre near the town, adding a modest but steadier income stream than crop sales alone provide. Ragi prices at the APMC vary enough that a poor monsoon can wipe out a season's margin. Labour for weeding and harvesting is increasingly expensive and hard to find since younger workers prefer the daily-wage jobs opening up in the new industrial estates around Devanahalli and Doddaballapura. Venkatesh sometimes hires two or three hands at harvest time but otherwise manages the land with his wife. His total household income across crops, milk and occasional farm-labour hiring-out hovers around moderate, never comfortable. Rising input costs — fertiliser, borewell electricity, tractor hire — eat steadily into what remains."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Kiran lives with his wife Kavitha, their two daughters aged eleven and eight, his widowed mother and his younger unmarried brother who works night shifts as a CNC operator in a Hoskote industrial estate. Kavitha manages the household, cooks, cares for Kiran's mother and helps with evening milking; she completed tenth standard and wanted to study further but her family could not afford it. Kiran's elder brother migrated to Bengaluru five years ago, working in a private bus depot, visiting only for festivals. Kiran's father died eight years ago; the family divided the three-acre holding, leaving Kiran with one-and-a-half acres and the cattle shed. His mother receives a widow pension and helps mind the children when Kavitha is busy. Gender roles are traditional: Kiran decides cropping and spending, Kavitha manages the kitchen and children's schooling. Extended family gatherings happen at Ugadi and Deepavali; his wife's parents live in a village near Nelamangala, a half-hour bus ride away."
+      "profile": "Venkatesh lives in a pucca house on the edge of Doddaballapura town with his wife Shantha, his aging mother Puttamma, and their two children: a fifteen-year-old son, Sunil, and a twelve-year-old daughter, Nandita. Puttamma manages the household and tends the cows while Shantha moves between the field and the market. The couple married in their early twenties in a customary Vokkaliga ceremony at the local Grama Devata temple; Shantha's natal village is nearby, so family support is close. Decisions about land, borrowing and large purchases rest largely with Venkatesh, though Shantha runs the daily milk accounts and the household budget. The house has a borewell, an LPG connection under a central scheme, and electricity, though power cuts are common during peak agriculture season. Puttamma's modest pension from an agricultural scheme supplements the household slightly. The family keeps a small kitchen garden of greens behind the house."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Kiran studied up to seventh standard in the village Kannada-medium government school, then dropped out to help his father with the herd and ragi harvest; his family needed his labour and saw little point in further schooling for a boy who would farm. His two daughters attend the same government primary school he did, now improved with a midday-meal kitchen and a computer donated by an NGO, though the teacher-student ratio remains stretched. The older girl will move to the high school in Doddaballapura town next year; the Shakti free-bus scheme has made the daily five-kilometre commute affordable, which relieves Kiran and Kavitha. They hope both daughters finish SSLC and perhaps PUC, imagining clerical or anganwadi jobs rather than the dairy life. Kiran regrets his own incomplete schooling but could not have done otherwise then; now he insists the girls attend every day, though harvest and festival seasons sometimes call them home to help. Coaching classes in town cost money the family cannot spare, so the girls rely entirely on school teaching."
+      "profile": "Venkatesh himself studied through SSLC in a Kannada-medium government school in Doddaballapura and did not continue further; he regrets not having had the chance for a PUC or diploma that might have opened non-farm options. His son Sunil attends a government high school in Doddaballapura town where the medium is Kannada; Venkatesh pays modest fees and covers uniform and notebook costs each year. His daughter Nandita is in the government upper primary school in their locality. The family has begun discussing whether Sunil should, after SSLC, go to a government PU college or try for an ITI so he can find work in one of the nearby industries rather than depend on the land. Venkatesh hopes the children will have salaried employment eventually but worries about the cost of a private college if government seats are limited. Shantha is firm that Nandita will continue schooling at least through PUC, and the KSRTC Shakti scheme has made Nandita's bus commute to town free, which the family regards as a practical relief."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Kiran and his family rely on the Doddaballapura taluk government hospital for fevers, injuries and his mother's blood-pressure check-ups; specialist care means a trip to Bengaluru, expensive and time-consuming. His mother's hypertension is managed with subsidised tablets from the hospital pharmacy. Kavitha delivered both daughters at the taluk hospital under a safe-motherhood scheme; the younger birth was complicated, requiring a referral ambulance to Bengaluru's district hospital, which the family remembers as frightening and costly despite Vajpayee Arogyashri coverage. Cattle health worries Kiran as much as his own: lumpy-skin disease swept the area two years ago, killing one of his cows and costing him vaccination and treatment fees he borrowed to cover. Drinking water comes from a borewell; the village hand-pump often runs dry in summer, and tanker water arrives irregularly. The children suffer seasonal coughs and stomach upsets. Kiran's back aches from years of lifting milk cans, but he has never consulted a doctor for it, dismissing it as the price of his work."
+      "profile": "The nearest primary health centre is about four kilometres from their home and is under-staffed, often without a resident doctor on weekdays. For routine illness the family relies on a private clinic in Doddaballapura town. Puttamma has chronic joint pain and mild hypertension; her medicines are partly covered through a government scheme but refills require a trip to the taluk hospital. Venkatesh himself was treated for a back injury two years ago — heavy lifting during harvest — and intermittently has pain that limits his field hours. The borewell water in the area has been flagged locally for high fluoride content, and the family buys filtered drinking water from a community RO unit. For anything serious, the family is directed toward Bengaluru's hospitals, a commute of roughly forty to fifty kilometres, which is costly both in transport and in lost working days. Venkatesh worries about a large medical emergency given they have no health insurance beyond the state Arogya Karnataka card, whose coverage they find limited in practice."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Kiran's family belongs to the Vokkaliga community, the dominant caste in the village; most of his milk-route clients are also Vokkaligas, though a few Kuruba and SC households keep one or two cows. The village has a small Anjaneya temple where Kiran offers coconuts on Hanuman Jayanti and during the sowing season, and a Gangamma shrine at the edge of the settlement where women gather for annual festivals. His mother is devout, fasting on Mondays and Saturdays; Kiran himself is less observant but accompanies the family to Melukote for Vairamudi every few years, a pilgrimage his father loved. Community ties are dense: milk collection binds him to eighteen families in daily exchange, and he joins cooperative society meetings, though leadership remains with a few older, larger farmers. Caste hierarchy is implicit rather than loudly asserted, but Dalit households live in a separate lane and draw water from a different borewell. Kiran participates in village temple renovation fund drives and reads Kannada newspapers when he finds time, keeping abreast of Cauvery politics and state elections."
+      "profile": "Venkatesh belongs to the Vokkaliga community, which is numerically and socially dominant in Doddaballapura taluk and across Bengaluru Rural more broadly. The Adichunchanagiri Mutt, associated with Nagamangala, carries institutional significance for Vokkaligas in the region, and Venkatesh's family contributes modestly to its annual fundraising when the mutt's representatives come to the village. The household observes Ugadi, Sankranti and the local Grama Devata festival, during which the extended family gathers and collective meals are cooked. Venkatesh participates in the village panchayat's informal farmer meetings. The taluk has a mixed population that includes Telugu-speaking households — Telugu is the second most common language in the district — and some Muslim families involved in trade and transport, with whom Venkatesh maintains easy commercial and neighbourly relations. He is a member of the local farmer co-operative and attends its meetings a few times a year."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Kiran is a member of the Nandini dairy cooperative society, which means monthly meetings, vote on office-bearers and negotiations over milk-fat pricing; this is his main interface with organised civic life. He holds a Bhoomi land record, digitised, though he once spent two frustrating days at the taluk office correcting an error in his survey number. His daughters receive midday meals and have been enrolled for bicycle schemes; Kavitha uses the Shakti bus pass to visit her parents and accompany the children to Doddaballapura. Kiran applied for a Kisan Credit Card to finance fodder purchases, a process that took six months and three visits to the bank. He has never attended a gram panchayat meeting, though he knows the panchayat president, a wealthier farmer with political party ties. MGNREGA job cards exist in the village but Kiran has never sought such work, viewing it as for the landless. Government veterinary service is free but often the stockman is unavailable, forcing Kiran to pay a private vet. He views officials with a mix of respect, wariness and resignation: necessary, sometimes helpful, often indifferent."
+      "profile": "Venkatesh registered his land under Bhoomi, the state's digitised land-records system, though he needed a local intermediary to navigate the online process and found one correction in the survey number took several visits to the taluk office. He receives the subsidised fertiliser allocation through the APMC-linked system and his family uses ration-card entitlements under the PDS, though the nearest fair-price shop is shared among several hamlets. The dairy cooperative's KMF affiliation means he interacts with cooperative officials monthly over milk quality standards and price revisions. He applied under the PM-KISAN scheme and receives direct benefit transfers, though delays in Aadhaar-linked verification held up one instalment. With Doddaballapura growing rapidly near the aerospace corridor, he is aware that land acquisition notices have appeared in neighbouring villages, and he watches the Zilla Panchayat's decisions closely. He holds that local officials are more accessible than those in Bengaluru city but that big decisions — road upgrades, the new industrial zone layout — are made far from his input."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Kiran worries most about water: summer borewells failing, delayed monsoons and the feeling that his village's water table is dropping as Bengaluru's periphery sprawls. He is proud of his dairy herd, the cleanliness of his shed and his reputation for punctual milk delivery, seeing himself as more reliable than farmers who have sold land to real-estate developers and taken factory jobs. He resents the land-price inflation that benefits sellers but raises costs for anyone trying to lease fodder acreage or buy adjoining plots. He blames middlemen and private dairies for undercutting cooperative prices, and believes the government should enforce floor pricing more strictly. Kiran wants his daughters educated so they escape the physical grind he endures, yet he cannot imagine the family without cattle; it is identity as much as income. He views Bengaluru as both opportunity—the city's milk demand sustains his route—and threat: it swallows villages, hires away labour and brings traffic, pollution and water stress. He demands better veterinary services, reliable electricity for borewell pumps and fair milk prices, and wishes his taluk's schools and hospital were as good as those in Bengaluru. He is wary of political promises but hopeful that his vote and his cooperative voice still count for something."
+      "profile": "Venkatesh's sharpest worry is that the farm will not be worth passing on. Land prices near Doddaballapura have risen sharply because of the Devanahalli aerospace park and the K-RIDE suburban rail proposals, but higher land value does not translate into better crop income — it only makes him a target for land brokers. He is proud that his family has kept working their own land for two generations, and he draws a quiet satisfaction from supplying the Nandini network. He resents that the state's attention goes overwhelmingly to Bengaluru's IT economy while taluk-level infrastructure — feeder roads to fields, reliable power for borewells, a functioning PHC — lags behind. He follows news about the Mekedatu project with interest, hoping it might eventually ease groundwater stress in the district's southern edge. The 2025 renaming of the district from Bengaluru Rural to Bengaluru North registers with him mainly as a paperwork irritant; in conversation he still says Bengaluru Rural, the name under which he registered his land."
     }
   ],
   "card": {
-    "name": "Kiran",
-    "ageLabel": "34 years old",
-    "emoji": "🧑‍🌾",
-    "role": "Dairy farmer and milk-route operator",
-    "place": "Village near Doddaballapura taluk",
+    "name": "Venkatesh",
+    "ageLabel": "Married, early twenties at wed",
+    "emoji": "👨‍🌾",
+    "role": "Smallholder farmer and dairy supplier",
+    "place": "Doddaballapura taluk, Bengaluru North",
     "community": "Vokkaliga",
-    "tagline": "Balances his eight milch cattle with twice-daily collection runs to eighteen neighbouring farms",
+    "tagline": "He farms his own land, sells milk daily, and hopes his children find steadier ground.",
     "household": [
       {
-        "who": "Kavitha (wife)",
+        "who": "Shantha, wife",
         "emoji": "👩"
       },
       {
-        "who": "Elder daughter, 11",
-        "emoji": "👧"
-      },
-      {
-        "who": "Younger daughter, 8",
-        "emoji": "👧"
-      },
-      {
-        "who": "Widowed mother",
+        "who": "Puttamma, aging mother",
         "emoji": "👵"
       },
       {
-        "who": "Younger brother, CNC operator",
-        "emoji": "👨‍🏭"
+        "who": "Sunil, son, 15",
+        "emoji": "🧑"
+      },
+      {
+        "who": "Nandita, daughter, 12",
+        "emoji": "👧"
       }
     ],
     "vitals": [
       {
-        "label": "Own cattle",
-        "value": "8 cows"
+        "label": "Land",
+        "value": "~3 acres dryland"
       },
       {
-        "label": "Monthly income from cattle",
-        "value": "₹12,000"
+        "label": "Dairy herd",
+        "value": "3 crossbred cows"
       },
       {
-        "label": "Farmers on collection route",
-        "value": "18"
+        "label": "Hospital distance",
+        "value": "40–50 km to Bengaluru"
       },
       {
-        "label": "Land holding",
-        "value": "1.5 acres"
+        "label": "PHC distance",
+        "value": "~4 km from home"
       }
     ],
     "dayInLife": [
       {
-        "when": "4:30 AM",
-        "emoji": "🌅",
-        "text": "Wakes to milk his cows before loading the insulated van with neighbours' cans"
+        "when": "Before 5 am",
+        "emoji": "💧",
+        "text": "Waters the ragi crop on reddish, thin dryland on the outskirts of Doddaballapura."
       },
       {
-        "when": "7:00 AM",
-        "emoji": "🚚",
-        "text": "Reaches Nandini chilling centre before Bengaluru traffic thickens"
-      },
-      {
-        "when": "Afternoon",
+        "when": "Morning",
         "emoji": "🐄",
-        "text": "Grazes herd near village tank, repairs fencing or bargains for fodder at mandi"
+        "text": "Collects milk from three cows; it goes to the KMF collection centre near town."
+      },
+      {
+        "when": "Market days",
+        "emoji": "🛒",
+        "text": "Shantha carries tomatoes and leafy vegetables from the rabi rotation to the weekly sante."
+      },
+      {
+        "when": "Harvest season",
+        "emoji": "👐",
+        "text": "Hires two or three day labourers; otherwise the couple works the land themselves."
       },
       {
         "when": "Evening",
-        "emoji": "📒",
-        "text": "Settles accounts with society, checks cattle health before heading home"
-      },
-      {
-        "when": "Night",
-        "emoji": "🏠",
-        "text": "Returns for dinner with family after a long day"
+        "emoji": "📋",
+        "text": "Shantha reconciles the milk accounts and household budget while Venkatesh rests his back."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🥛",
-        "headline": "Twice-daily milk runs and eight-cow herd management",
+        "emoji": "🌾",
+        "headline": "Ragi, vegetables, and milk keep the household running, barely.",
         "points": [
-          "Wakes at four-thirty, milks cows and runs collection route to Nandini chilling centre by seven",
-          "Earns margin per litre on route; own cows bring twelve thousand rupees monthly after costs",
-          "Diesel, fodder inflation and veterinary bills squeeze margins; sick cow wipes out two months' profit"
-        ],
-        "stat": {
-          "value": "₹12,000",
-          "label": "monthly from own cows"
-        }
+          "Ragi on roughly three acres; rotates to tomatoes and leafy vegetables each rabi season.",
+          "Milk sold daily to KMF cooperative gives steadier income than crop sales alone.",
+          "Rising costs for fertiliser, borewell electricity, and tractor hire eat into every season's margin."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👧‍👧",
-        "headline": "Six-member household with traditional gender roles",
+        "emoji": "🏠",
+        "headline": "A pucca house on the town's edge, shared across four generations.",
         "points": [
-          "Lives with wife Kavitha, two daughters, widowed mother and younger brother working night shifts",
-          "Kavitha manages household, cooks and helps with evening milking after completing tenth standard",
-          "Father died eight years ago; family divided three-acre holding, leaving Kiran one-and-a-half acres"
+          "Puttamma tends the cows and manages the house; Shantha moves between field and market.",
+          "House has a borewell, LPG connection, and electricity, though power cuts are common.",
+          "Puttamma's modest agricultural pension adds a small supplement to household income."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Hopes daughters finish SSLC and escape dairy life",
+        "headline": "SSLC was his ceiling; he wants more for his children.",
         "points": [
-          "Studied to seventh standard, then dropped out to help father with herd and harvest",
-          "Two daughters attend government school; elder moving to Doddaballapura high school next year",
-          "Shakti free-bus scheme makes five-kilometre commute affordable; family cannot spare coaching fees"
+          "Venkatesh completed SSLC in a Kannada-medium government school and regrets not reaching PUC.",
+          "Sunil attends government high school; family debates ITI versus PU college after SSLC.",
+          "Shakti scheme makes Nandita's bus commute to town free, a practical relief the family values."
         ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
         "emoji": "🏥",
-        "headline": "Government hospital for basics, cattle health equally urgent",
+        "headline": "Under-staffed PHC nearby; serious care means a costly city trip.",
         "points": [
-          "Relies on Doddaballapura taluk hospital for fevers, injuries and mother's blood-pressure check-ups",
-          "Lumpy-skin disease killed one cow two years ago, costing borrowed vaccination and treatment fees",
-          "Village hand-pump often runs dry in summer; children suffer seasonal coughs and stomach upsets"
-        ]
+          "Venkatesh has recurring back pain from a harvest injury two years ago, limiting field hours.",
+          "Local borewell water flagged for high fluoride; family buys water from a community RO unit.",
+          "Coverage under Arogya Karnataka card exists but the family finds it limited in practice."
+        ],
+        "stat": {
+          "value": "40–50 km",
+          "label": "to Bengaluru hospitals"
+        }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🛕",
-        "headline": "Vokkaliga community ties through daily milk exchange",
+        "emoji": "🙏",
+        "headline": "Vokkaliga roots, cooperative ties, and easy cross-community neighbourly relations.",
         "points": [
-          "Most milk-route clients are Vokkaligas; collects from few Kuruba and SC households too",
-          "Offers coconuts at Anjaneya temple on Hanuman Jayanti and during sowing season",
-          "Milk collection binds him to eighteen families; joins cooperative society meetings"
-        ],
-        "stat": {
-          "value": "18",
-          "label": "families on milk route"
-        }
+          "Family observes Ugadi, Sankranti, and the local Grama Devata festival with extended family gatherings.",
+          "Contributes modestly to Adichunchanagiri Mutt fundraising when representatives visit the village.",
+          "Maintains easy commercial and neighbourly relations with Telugu-speaking and Muslim households nearby."
+        ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "Cooperative society membership is main civic interface",
+        "headline": "Registered on Bhoomi, enrolled in PM-KISAN, watching land acquisition notices closely.",
         "points": [
-          "Member of Nandini dairy cooperative; attends monthly meetings and votes on office-bearers",
-          "Daughters receive midday meals and bicycles; Kavitha uses Shakti bus pass to visit parents",
-          "Kisan Credit Card application took six months and three bank visits to finance fodder"
+          "Bhoomi land registration needed an intermediary; correcting one survey number took several taluk visits.",
+          "PM-KISAN transfers delayed once due to Aadhaar-linked verification issues.",
+          "Land acquisition notices in neighbouring villages make him watch Zilla Panchayat decisions carefully."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "💭",
-        "headline": "Water scarcity and Bengaluru sprawl threaten village life",
+        "emoji": "🌐",
+        "headline": "Rising land prices help brokers, not farmers; he wants the farm to matter.",
         "points": [
-          "Worries most about summer borewells failing and water table dropping as Bengaluru sprawls",
-          "Resents land-price inflation that raises leasing costs while benefiting only sellers",
-          "Wants daughters educated to escape physical grind yet cannot imagine family without cattle"
+          "Higher land values near the aerospace corridor attract brokers but do not improve crop income.",
+          "Resents that taluk roads, borewell power, and the PHC lag while Bengaluru's IT economy is prioritised.",
+          "Still says Bengaluru Rural in conversation; the 2025 renaming to Bengaluru North feels like a paperwork irritant."
         ]
       }
     ],
     "worries": [
-      "Summer water scarcity",
-      "Fodder price inflation",
-      "Cattle disease outbreaks",
-      "Dropping water table",
-      "Veterinary costs",
-      "Unreliable electricity"
-    ]
+      "Farm not worth inheriting",
+      "Large medical emergency",
+      "Unreliable borewell power",
+      "Cost of private college",
+      "Land acquisition pressure",
+      "Scarce harvest labour"
+    ],
+    "intro": {
+      "backdrop": "fields",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Venkatesh, a smallholder farmer and dairy supplier in Doddaballapura taluk, Bengaluru North."
+        },
+        {
+          "scene": "household",
+          "text": "At home with me: my wife Shantha, my aging mother Puttamma, my son Sunil at 15, and daughter Nandita at 12.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before five in the morning I am already watering my ragi crop on about three acres of dryland.",
+          "say": "Before five in the morning I am already watering my ragi crop on about three acres of dryland.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "By morning I collect milk from my three cows and send it to the KMF collection centre.",
+          "show": [
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Come evening, Shantha reconciles the milk accounts while I rest my back.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "When I need serious medical care, the nearest hospital is 40 to 50 km away in Bengaluru. That is a costly trip.",
+          "say": "When I need serious medical care, the nearest hospital is forty to fifty kilometres away in Bengaluru. That is a costly trip.",
+          "topic": "health_and_wellbeing"
+        },
+        {
+          "scene": "worries",
+          "text": "My biggest fears: a large medical emergency, unreliable borewell power, and land acquisition pressure creeping closer.",
+          "show": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "I also worry whether this farm is worth leaving to my children, and whether I can afford their future.",
+          "show": [
+            0,
+            3
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Venkatesh — a composite persona built from public data to represent lives like mine. I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "34",
-    "occupation": "Dairy farmer and milk-route operator",
+    "age": "44",
+    "occupation": "Ragi and vegetable smallholder, dairy",
     "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Bengaluru North district",
+        "url": "https://en.wikipedia.org/wiki/Bengaluru_North_district",
+        "revid": 1379681099
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-583-male",
   "source": "generated",
-  "createdAt": "2026-11-25T00:06:58+00:00"
+  "createdAt": "2026-12-08T07:42:22+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Cost after SSLC",
+          "detail": "PU college or ITI fees strain a household where crop margins are already thin."
+        },
+        {
+          "emoji": "🌾",
+          "label": "Farm labour need",
+          "detail": "Sunil at fifteen could be pulled to cover scarce harvest labour or borewell work."
+        },
+        {
+          "emoji": "🏥",
+          "label": "Medical cost shock",
+          "detail": "A large medical emergency, a stated worry, could force a choice between fees and care."
+        },
+        {
+          "emoji": "🏗️",
+          "label": "Land acquisition threat",
+          "detail": "If land is acquired, sudden household disruption could interrupt both children's schooling."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-583",
+        "pressures": [
+          "Venkatesh regrets stopping at SSLC and is already debating ITI versus PU college for Sunil, meaning the cost decision arrives the moment Sunil finishes secondary school.",
+          "With Venkatesh's back pain limiting his field hours and only two or three day labourers hired seasonally, a fifteen-year-old son represents visible and available help on three acres of dryland.",
+          "The Arogya Karnataka card is described as limited in practice, and hospitals are forty to fifty kilometres away; an unplanned expense of that size could directly compete with school or college fees.",
+          "Watching acquisition notices in neighbouring villages, Venkatesh knows that if their own land were acquired, the settled routines that keep both children in school could be destabilised without warning."
+        ],
+        "sanitation": "If Sunil's government high school lacked a proper toilet, Nandita approaching secondary age would face the documented risk that girls disengage from schools without private facilities.",
+        "district": "The dominant district factor concerns English-medium instruction. Sunil attends a Kannada-medium government school and the card records no language barrier, suggesting this district-level pressure does not weigh on this household in the way it might on others."
+      },
+      "dataLens": {
+        "area": "Bengaluru Rural",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Sunil already attends a government school; if its classrooms are among those rated in good condition, the physical environment supports his staying through SSLC and reduces one practical argument for switching to a costlier private option."
+          },
+          {
+            "factor": "% of female teachers",
+            "effect": "With female teachers making up a large share of the district's teaching force, Nandita's transition from her current schooling into secondary school is more likely to find women teachers whose presence families in this community find reassuring for a twelve-year-old girl."
+          },
+          {
+            "factor": "% Women with 10+ Years Schooling",
+            "effect": "Shantha is the household member who reconciles accounts and carries produce to market; a district pattern of women reaching ten or more years of schooling signals that Nandita's continuation past secondary school would be locally legible and not socially unusual for this community."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Functional Protected Well",
+          "effect": "With functional protected wells rare across the district's schools, Sunil and Nandita's schools likely depend on borewells whose reliability Venkatesh already knows is tied to power cuts, the same unreliable electricity he cites as a daily farm worry."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-583",
+      "underFive": "No child under five lives in this household; Sunil is fifteen and Nandita is twelve.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six is in this household. If Venkatesh or Sunil were to have children, early enrolment in a local anganwadi would matter for nutrition tracking and cognitive development."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "No current pregnancy is recorded here. If a future pregnancy occurs in the household, consistent iron-folic acid intake for the full required period would be critical to reducing anaemia risk and supporting the child's growth."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The family holds an Arogya Karnataka card but finds coverage limited in practice. Gaps in effective insurance could leave a future infant or a neighbour's young child without timely, affordable care during critical early months."
+        }
+      ]
+    }
+  }
 }

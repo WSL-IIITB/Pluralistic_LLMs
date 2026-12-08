@@ -49,12 +49,14 @@ def get(path: str):
         return json.load(r)
 
 
-def write(name: str, data) -> None:
+def write(name: str, data, quiet: bool = False) -> None:
     os.makedirs(OUT, exist_ok=True)
     path = os.path.join(OUT, name)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
-    print(f"  {name}: {os.path.getsize(path) // 1024} KB")
+    if not quiet:
+        print(f"  {name}: {os.path.getsize(path) // 1024} KB")
 
 
 def write_persona_library() -> None:
@@ -63,6 +65,14 @@ def write_persona_library() -> None:
     lib = get("/api/persona-library?full=1")
     lib["personas"] = [p for p in lib["personas"] if p["source"] in ("curated", "generated")]
     write("persona-library.json", lib)
+    # one small file per persona, fetched only when that persona is opened: base attributes, use-case
+    # attributes and evaluation scores (GET /api/persona-library/extras/<id>)
+    total = 0
+    for p in lib["personas"]:
+        write(f"persona-extras/{p['id']}.json", get(f"/api/persona-library/extras/{p['id']}"), quiet=True)
+        total += os.path.getsize(os.path.join(OUT, "persona-extras", f"{p['id']}.json"))
+    print(f"  persona-extras/: {len(lib['personas'])} files, {total // 1024} KB")
+    write("persona-eval.json", get("/api/persona-eval"))
 
 
 STUNTING_QUERY = re.compile(r"stunt|malnutri|malnourish|undernutri|undernourish|child nutrition", re.I)
@@ -101,6 +111,8 @@ def main() -> None:
 
     chosen = None
     for summary in get("/api/worldview/runs?limit=60"):  # newest first
+        if STUNTING_QUERY.search(summary.get("query") or ""):
+            continue  # the dropout topic opens on a dropout run; stunting runs go to default-run-stunting.json
         run = get(f"/api/worldview/runs/{summary['id']}")
         if run.get("storyVsOfficial") and run.get("personaSimilarity"):
             chosen = run

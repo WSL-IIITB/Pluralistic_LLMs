@@ -1,0 +1,95 @@
+{
+  "personaId": "29-557-female",
+  "version": "058e956df1",
+  "attributes": {
+    "age": {
+      "value": "33 years old",
+      "quote": "a Lambani (Banjara) woman, about 33 years old",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "a Lambani (Banjara) woman, about 33 years old",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Tanda in Indi taluk, Vijayapura district",
+      "quote": "living in a tanda, a Lambani hamlet, on the drought-prone plains of Indi taluk in Vijayapura district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Daily-wage agricultural laborer and MGNREGA worker",
+      "quote": "She works as a daily-wage agricultural laborer in the district's grape and pomegranate fields and takes up work under the Mahatma Gandhi National Rural Employment Guarantee Scheme when farm labour is scarce",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Lambani (Banjara), officially grouped within Scheduled Castes",
+      "quote": "In Karnataka's internal-reservation framework the Lambani/Banjara community is officially grouped within the Scheduled Castes",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "her household observes mainstream Hindu festivals common across the Krishna-Almatti plains alongside occasions specific to Banjara community tradition",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband (when home), two children, husband's parents",
+      "quote": "She lives with her husband when he is home, her two children, and her husband's parents in a one- or two-room kutcha house within the tanda",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: a teenage daughter (Class 9 age) and a younger son",
+      "quote": "She has two children: a teenage daughter approaching the critical Class 9 transition, and a younger son in primary school",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Irregular; field wages plus MGNREGA plus husband's remittances plus Gruha Lakshmi Rs 2,000/month",
+      "quote": "Her own cash income in a full working month, between field wages and MGNREGA days, rarely reaches a stable, predictable sum",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Stopped around Class 5",
+      "quote": "Her own schooling stopped around Class 5, a common pattern for women of her generation in Lambani tandas",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "One- or two-room kutcha house in a tanda",
+      "quote": "a one- or two-room kutcha house within the tanda",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Local borewells with elevated natural fluoride",
+      "quote": "Her tanda's groundwater comes from borewells in a belt independently documented to carry elevated natural fluoride",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walking or cycling to fields; state transport buses (Shakti scheme)",
+      "quote": "walking or cycling to whichever grape, pomegranate or cotton field is hiring day labour that week",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Anganwadi for immunisation; taluk hospital Indi; BLDE hospital Vijayapura city",
+      "quote": "her contact with the formal health system is largely limited to her children's immunisation visits at the local anganwadi and, for anything more serious, a trip to the taluk hospital in Indi or, for major treatment, referral to a larger facility such as the BLDE medical college hospital in Vijayapura city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Tanda in Indi taluk, Vijayapura district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bijapur district, Karnataka",
+        "url": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka",
+        "revid": 1389826748
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:10:22+00:00",
+  "studyFraming": []
+}

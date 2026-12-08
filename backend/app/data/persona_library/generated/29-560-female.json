@@ -3,233 +3,380 @@
   "districtName": "Koppal",
   "regionId": "kalyana-karnataka",
   "gender": "female",
-  "name": "Renuka",
-  "place": "Gangavathi taluk, Koppal",
-  "definition": "Renuka is a composite portrait of a Scheduled Caste woman working in Gangavathi's groundnut and oilseed processing economy, navigating daily wage insecurity, school costs for three children, and the gap between Article 371(J) promises and lived opportunity in Koppal district. She represents the tension between canal-irrigated prosperity along the Tungabhadra Left Bank and the Scheduled Caste households who process the harvest but rarely own the land.",
+  "name": "Sumitra",
+  "place": "Koppala taluk, Koppal district",
+  "definition": "Sumitra is a composite portrait of a young Lingayat woman in Koppal town who earns piece-rate income painting and finishing Kinhal lacquerware toys while managing a rain-fed farm household. She is composite in that her daily negotiations between craft income, dryland farming uncertainty, and family expectations reflect the lived texture of many women in Koppal taluk's market-town fringe.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Renuka works the sorting and bagging line at a small groundnut oil mill on the Gangavathi-Munirabad road, six days a week when the mill runs at full capacity during the November-to-March crushing season. She earns two hundred and twenty rupees for an eight-hour shift, though the owner sometimes stretches the day to ten hours without extra pay when a large farmer's lorry arrives. In the lean months she takes daily-wage work weeding sunflower fields or loading onion sacks at the APMC yard, earning one-eighty to two hundred rupees a day. Her husband drives a rented auto-rickshaw on the Gangavathi town routes; on a good day he clears three hundred rupees after fuel and the daily rental of one-fifty to the owner. The household's joint income sits around twelve to fourteen thousand rupees a month during the oil-crushing season, dropping to eight or nine thousand in the summer lean months. They have no savings account with any real balance; every rupee is allocated before it arrives. Renuka leaves home at seven in the morning, returns by six, then cooks, helps her eldest daughter with schoolwork, and falls asleep by ten."
+      "profile": "Sumitra wakes before five to light the stove and prepare jolada rotti and shenga chutney, the household's daily staple, before her husband leaves for the fields. By mid-morning she sits cross-legged on the veranda of their two-room house on the edge of Koppal town, painting the distinctive red, green and black lacquer patterns on wooden Kinhal toy figures — horses, elephants and human forms — that a small cooperative workshop in the nearby Kinhal village area supplies to her on a piece-rate basis. The GI-tagged Kinhal toys have modest but steady demand from Karnataka Tourism outlets and the occasional tourist passing through toward Hampi, some thirty-eight kilometres away. Her daily earnings from the painting work range between eighty and one hundred and fifty rupees depending on the number of pieces she finishes. She also tends a small plot of dryland where her household grows sunflower and a little jowar. Drought years cut into the farm's yield sharply, making her craft income the household's more reliable buffer through the dry months."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Renuka lives with her husband, their three children—a daughter in Class 10 at the government high school in Gangavathi town, a son in Class 7 at the same school, and a younger daughter in Class 3 at the primary school in their colony—and her mother-in-law, who is in her late sixties and can no longer work. The household rents a one-room asbestos-roofed house with a shared tap and toilet in a Scheduled Caste colony on the edge of Gangavathi, paying twelve hundred rupees a month. Renuka was married at sixteen, shortly after she stopped school in Class 8; her own schooling ended because her parents needed her to work and saw no future return in keeping a daughter in school. She hopes her eldest daughter will finish SSLC and perhaps study further, though the cost and the pressure to marry her off early weigh on every conversation. Her husband's income is unpredictable, and his drinking on some evenings cuts into the week's budget. Renuka manages all the household money, plans every meal around the cheapest dal and vegetables, and absorbs the blame when there is not enough. Her mother-in-law helps with the younger children when Renuka is at work, but her health is declining and she needs medicines the household struggles to afford."
+      "profile": "Sumitra lives with her husband Shireesha, her mother-in-law, and two children — a daughter of nine and a son of six. Her mother-in-law is in her mid-sixties and still manages most of the cooking on days when Sumitra has a large painting order to complete. The household's gender division is fairly traditional: Sumitra's husband handles ploughing and market trips to the Koppal APMC, while Sumitra is responsible for the craft work, the children, and domestic provisioning. Decisions about farm input purchases are nominally the husband's, but Sumitra tracks the household budget carefully and her piece-rate income is what covers school fees and medical visits. There are no other earning members. The mother-in-law's presence helps with childcare, which is what allows Sumitra to sustain her painting work during school hours. Relations within the household are generally cooperative, though the pressure of a poor sunflower harvest causes tension about whether to take a crop loan."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Renuka's own schooling ended in Class 8 when her parents, both agricultural labourers, could not see the point of continuing and needed her to work. She can read Kannada slowly and write her name and basic lists, but she regrets not finishing school and is determined that her children, especially her daughters, will study further. Her eldest daughter attends the government high school in Gangavathi town, a four-kilometre ride on the KKRTC bus each day; the Shakti free-travel scheme has made that possible, saving the family about six hundred rupees a month in bus fare. The school charges no tuition, but Renuka spends around fifteen hundred rupees a term on books, uniforms, and exam fees. Her daughter is a steady student, ranking in the top half of her class, and dreams of becoming a teacher. Renuka has heard about the Article 371(J) reservation for college seats and government jobs, and the family hopes that quota will give her a chance. The youngest daughter attends the colony primary school, where the mid-day meal is often the best meal of her day. Renuka herself cannot help with homework beyond Class 5 level, so her eldest daughter tutors the younger two. The cost of private tuition, which many better-off families use, is completely out of reach."
+      "profile": "Sumitra studied through the seventh standard at a Kannada-medium government school in a village near Koppal before her family withdrew her to help at home; she can read Kannada and do basic arithmetic, which serves her well in checking her piece-rate accounts. Her daughter attends the government primary school in their ward and is in the fourth standard; the son has just entered the first standard at the same school. Sumitra is determined that her daughter continue at least through the SSLC, and she is aware that a Kasturba Gandhi Balika Vidyalaya residential school in the taluk offers boarding for girls at the upper-primary stage, which she might consider if the family's finances worsen. The children's schooling currently costs the household mainly in terms of uniforms, stationery and the occasional private tuition fee. Sumitra hopes her daughter might eventually qualify for one of the Article 371(J) reserved seats in a nursing or teacher-training course, which she has heard about from other mothers in her locality."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Renuka suffers from chronic lower-back pain, a legacy of years standing on the mill floor and bending to load sacks, but she has never taken a full day off for it because she cannot afford to lose the wage. She has an Ayushman Bharat card, but the nearest empanelled hospital is in Hosapete, over thirty kilometres away, and the cost and time of traveling there for anything less than an emergency feels impossible. For fever, stomach pain, or her back, she goes to a private clinic in Gangavathi where the doctor charges one-fifty for a consultation and writes a prescription she fills at the pharmacy next door, usually spending another two to three hundred rupees. Her mother-in-law has diabetes and high blood pressure; the government hospital in Gangavathi gives her medicines some months but not others, and when the stock runs out Renuka has to buy them at full price, which can cost six hundred rupees. Her eldest daughter had severe anaemia two years ago, diagnosed at a free school health camp; the anganwadi worker insisted Renuka get iron tablets, but sustaining the treatment and improving her diet proved difficult. Renuka herself has not had a full health check-up in years. She worries about her husband's drinking and the toll it takes on his liver and their household peace, but talking about it only leads to fights. The 108 ambulance service is known in the colony, but people say it is slow to arrive and sometimes does not come at all."
+      "profile": "The nearest government primary health centre is about three kilometres from their house and Sumitra uses it for the children's vaccinations and for routine illness. For anything more serious the family goes to the district government hospital in Koppal town. Sumitra delivered both children at the district hospital under Janani Suraksha Yojana. She has heard of fluoride-related water problems in some taluks but says the borewell water in their locality has not caused obvious concern so far; she still boils drinking water as a habit. Her main health worry is her mother-in-law's worsening knee pain, for which they occasionally spend on a private orthopaedic consultation in Koppal town — a cost that strains the budget. Sumitra herself suffers intermittent back pain from long hours in a crouched painting posture, something she treats with over-the-counter balm. The 108-ambulance number is saved on her husband's phone since a neighbour's emergency last year. The household holds an Ayushman Bharat card but has not yet needed to use it for inpatient care."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Renuka is Madiga, part of Gangavathi's substantial Scheduled Caste population working in the oilseed economy, construction labour and sanitation work. Her colony is exclusively Scheduled Caste, spatially separated from the main town and the dominant-caste neighborhoods; the colony has a shared water tap, irregular electricity, and a small Ambedkar statue at the entrance that the community gathers around on Ambedkar Jayanti every year. Renuka's family worships both Ambedkar and the village deity, and she visits the Anjaneya temple on the edge of town for her children's health and exam success. She is not deeply religious, but she observes the festivals—Ugadi, Diwali, Ambedkar Jayanti—and fasts occasionally for her children's well-being. The anganwadi worker in the colony is a helpful presence, running the feeding programme and connecting families to government schemes, though Renuka finds the paperwork for most schemes overwhelming. Caste shapes every dimension of her life: where she lives, the kind of work she can get, the way upper-caste people speak to her in the market, and her daughter's experience in a mixed-caste classroom. Renuka has heard about Basavanna and the Sharana movement's rejection of caste, taught as local pride in school textbooks, but she sees little of that equality in daily life."
+      "profile": "Sumitra belongs to the Lingayat community, which is numerically and socially prominent in Koppal and across the Kalyana Karnataka region. The local Lingayat mutt near Koppal town is a reference point for community events, and the annual Basava Jayanti is observed with a neighbourhood procession that Sumitra and her mother-in-law attend. She feels a diffuse pride in the Sharana and Basavanna heritage associated with this belt of Karnataka, though she has never visited Basavakalyan. The family also participates in the neighbourhood Devi Panchami festival. Because Koppal sits close to Anegundi and the Anjanadri hill — said to be associated with Hanuman's birthplace and drawing a growing pilgrimage crowd — there is a constant low hum of religious tourism around the district, and Sumitra occasionally sells a Kinhal horse figure to a pilgrim who wanders into the market. Her social life is partly organised through a local Stree Shakti self-help group that meets fortnightly, where small savings and information about government schemes circulate."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Renuka has a ration card, an Ayushman Bharat card, and her children's Aadhaar cards, but navigating the welfare system feels like a continuous maze of incomplete information and lost paperwork. The family receives subsidized rice and kerosene through the PDS, though the shop sometimes runs out or opens late. She has heard about the Kalyana Karnataka Region Development Board and Article 371(J) funds, but she has no sense of what that money has actually built in Gangavathi beyond a few school buildings and a hostel she has never seen inside. The local anganwadi worker helps her understand some schemes, but most government programmes feel designed for people who already know the system and have time to visit offices repeatedly. Renuka's husband once tried to get a loan under a self-employment scheme to buy his own auto, but the paperwork and the need for a guarantor defeated him. She respects the local MLA because he is seen in the town, but she has never met him or attended a party meeting. Renuka does not follow state politics closely, but she listens when neighbors talk about reservation quotas, job recruitment, and whether Scheduled Caste families are actually getting the promised share. She feels that the government talks about Kalyana Karnataka being special and backward, but the daily experience is just wage work, school fees, and waiting."
+      "profile": "Sumitra is a beneficiary of the Gruha Lakshmi cash transfer scheme, which deposits money into her Jan Dhan account each month; she uses it primarily for household provisions when the craft income is thin. The Shakti free-bus pass has changed her practical geography: she now travels to Koppal town by KKRTC bus without paying, which makes trips to the district hospital, the ration shop and the taluk office easier than they were even two years ago. She has applied through the gram panchayat for a Pradhan Mantri Awas Yojana house upgrade but the application has been pending across two financial years, which is a persistent frustration. Her SHG helped her navigate the paperwork for a KKRDB-linked skill-development inquiry, though that scheme had not disbursed when she last checked. The ward member of her gram panchayat is a woman, and Sumitra attends grama sabha meetings when they are announced, mainly to follow up on the housing application and on a request for a street light near the school path."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Renuka's deepest worry is her eldest daughter's future: whether she will finish SSLC with good marks, whether the family can afford to send her to college in Gangavathi or Hosapete, whether the Article 371(J) reservation will actually open a government job or college seat for a Scheduled Caste girl from a labour household, and whether they can hold off marriage pressure from relatives long enough for her to study. She is proud that her daughter is the first in the family to reach high school and determined that she will not repeat Renuka's own truncated schooling. She worries about money every single day—the rent, the monthly school costs, the medicines, the price of onions and dal, and what will happen when her mother-in-law needs serious medical care they cannot afford. She resents the way upper-caste people in Gangavathi still treat her and her family, the spatial segregation of the colony, and the gap between the Constitution's promise of equality and the reality of her daughter being made to sit separately in one classroom incident she will never forget. She blames the oil mill owner for underpaying workers, her husband for drinking, and the government for announcing schemes that never seem to reach her household in full. Renuka demands better: a permanent job with a real salary, her daughter's education funded properly, a hospital in Gangavathi that actually works, and respect in public spaces. She sees Gangavathi's irrigated wealth and wonders why her family, working in the heart of the groundnut economy, lives in a rented asbestos room with no savings and no security."
+      "profile": "Sumitra's dominant worry is price unpredictability: the sunflower crop fetches different rates each year at the Koppal APMC, and the Kinhal toy market is thin enough that a single bad festival season cuts her piece-rate orders sharply. She takes quiet pride in the craft itself — she tells her daughter that Kinhal toys carry a government GI tag and appear in tourism brochures — and resents that the actual painters and finishers earn far less than the cooperative's formal members who deal with buyers. She is aware that Koppal sits close to the Hampi UNESCO site and that tourists come from far away, but feels the economic benefit largely bypasses households like hers. Among the views she shares with neighbours is a broad sense that Kalyana Karnataka has been historically underserved compared with southern Karnataka, a feeling she describes in terms of roads, hospitals and college seats rather than in statistical language. She does not regard her region's dialect-inflected Kannada as less legitimate and bristles mildly when visitors treat it as unfamiliar."
     }
   ],
   "card": {
-    "name": "Renuka",
-    "ageLabel": "Mid-30s",
-    "emoji": "👩🏾",
-    "role": "Oil mill worker",
-    "place": "Gangavathi taluk, Koppal",
-    "community": "Madiga (Scheduled Caste)",
-    "tagline": "Sorting groundnuts in Gangavathi's oil economy, fighting for her daughter's education and a secure tomorrow.",
+    "name": "Sumitra",
+    "ageLabel": "Young adult woman",
+    "emoji": "🪆",
+    "role": "Kinhal lacquerware painter, farm household",
+    "place": "Koppal taluk, Koppal district, Karnataka",
+    "community": "Lingayat",
+    "tagline": "She keeps the household steady through craft, care, and careful counting.",
     "household": [
       {
-        "who": "Husband, auto-rickshaw driver",
-        "emoji": "🛺"
+        "who": "Shireesha, husband",
+        "emoji": "👨‍🌾"
       },
       {
-        "who": "Daughter, Class 10 student",
-        "emoji": "📚"
+        "who": "Mother-in-law, mid-60s",
+        "emoji": "👵"
       },
       {
-        "who": "Son, Class 7 student",
-        "emoji": "🎒"
+        "who": "Daughter, age 9",
+        "emoji": "👧"
       },
       {
-        "who": "Younger daughter, Class 3 student",
-        "emoji": "✏️"
-      },
-      {
-        "who": "Mother-in-law, late 60s",
-        "emoji": "👵🏾"
+        "who": "Son, age 6",
+        "emoji": "👦"
       }
     ],
     "vitals": [
       {
-        "label": "Daily wage (oil mill)",
-        "value": "₹220"
+        "label": "Daily craft earnings",
+        "value": "₹80–150 per day"
       },
       {
-        "label": "Household income (peak)",
-        "value": "₹12,000-14,000/month"
+        "label": "Distance to Hampi",
+        "value": "38 km"
       },
       {
-        "label": "Household income (lean)",
-        "value": "₹8,000-9,000/month"
+        "label": "PHC distance",
+        "value": "~3 km"
       },
       {
-        "label": "Monthly rent",
-        "value": "₹1,200"
+        "label": "Schooling completed",
+        "value": "Class 7"
       }
     ],
     "dayInLife": [
       {
-        "when": "7:00 AM",
-        "emoji": "🚶🏾‍♀️",
-        "text": "Leaves home for the groundnut oil mill on the Gangavathi-Munirabad road."
+        "when": "Before 5 am",
+        "emoji": "🔥",
+        "text": "Lights the stove, makes jolada rotti and shenga chutney before husband leaves for the fields."
       },
       {
-        "when": "Morning",
-        "emoji": "🥜",
-        "text": "Sorts and bags groundnuts on the mill line, eight to ten hours depending on the owner."
+        "when": "Mid-morning",
+        "emoji": "🎨",
+        "text": "Sits cross-legged on the veranda painting red, green and black lacquer patterns on Kinhal toy figures."
       },
       {
-        "when": "6:00 PM",
-        "emoji": "🏠",
-        "text": "Returns to the one-room asbestos house in the Scheduled Caste colony."
+        "when": "Afternoon",
+        "emoji": "🏫",
+        "text": "Tracks piece-rate count, manages school pickups, coordinates with mother-in-law on cooking."
       },
       {
         "when": "Evening",
-        "emoji": "🍲",
-        "text": "Cooks dinner, helps her eldest daughter with homework, manages every rupee."
+        "emoji": "💡",
+        "text": "Attends fortnightly Stree Shakti SHG meeting or follows up on housing application paperwork."
       },
       {
-        "when": "10:00 PM",
-        "emoji": "😴",
-        "text": "Falls asleep, planning the next day's dal and vegetables around the tightest budget."
+        "when": "Night",
+        "emoji": "📒",
+        "text": "Checks household budget; her earnings earmarked for school fees and next medical visit."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🥜",
-        "headline": "Sorting groundnuts for two-twenty a day",
+        "emoji": "🪆",
+        "headline": "Piece-rate painting is the household's most reliable income buffer.",
         "points": [
-          "Works the oil mill line six days a week during November-to-March crushing season, earning two hundred twenty rupees for eight hours, sometimes stretched to ten without extra pay.",
-          "In lean months, takes daily-wage work weeding sunflower fields or loading onion sacks at the APMC yard for one-eighty to two hundred rupees.",
-          "Every rupee is allocated before it arrives; no savings account with any real balance, just wage work and planning the next meal."
+          "She paints Kinhal horses, elephants and human forms supplied by a cooperative workshop near Kinhal village.",
+          "GI-tagged toys sell through Karnataka Tourism outlets and to occasional tourists heading toward Hampi.",
+          "Craft income is steadier than the sunflower farm, which is badly hit in drought years."
         ],
         "stat": {
-          "value": "₹220",
-          "label": "daily wage (8 hours)"
+          "value": "₹80–150",
+          "label": "earned per day from painting"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👧‍👦",
-        "headline": "Five people in a rented one-room house",
+        "emoji": "🏠",
+        "headline": "Mother-in-law's childcare makes sustained painting work possible.",
         "points": [
-          "Lives with husband, three children and mother-in-law in a one-room asbestos-roofed house in a Scheduled Caste colony, paying twelve hundred rupees monthly rent.",
-          "Married at sixteen, schooling ended in Class 8 when her parents needed her to work and saw no future return in keeping a daughter in school.",
-          "Manages all household money, plans every meal around the cheapest dal and vegetables, absorbs the blame when there is not enough."
-        ],
-        "stat": {
-          "value": "₹1,200",
-          "label": "monthly rent"
-        }
+          "Husband Shireesha handles ploughing and APMC market trips; Sumitra covers craft, children and provisions.",
+          "Sumitra tracks the budget carefully and her piece-rate income pays school fees and medical costs.",
+          "Tension rises after a poor sunflower harvest over whether to take a crop loan."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Determined her daughter will finish school",
+        "headline": "She is determined her daughter reaches at least SSLC.",
         "points": [
-          "Eldest daughter attends government high school in Gangavathi town, a four-kilometre bus ride made possible by the Shakti free-travel scheme, saving six hundred rupees monthly.",
-          "Spends around fifteen hundred rupees per term on books, uniforms and exam fees; daughter dreams of becoming a teacher and ranks in top half of class.",
-          "Hopes Article 371(J) reservation for college seats and government jobs will give her daughter a chance her own truncated schooling never allowed."
-        ],
-        "stat": {
-          "value": "₹1,500",
-          "label": "per term (books, uniforms, fees)"
-        }
+          "Sumitra studied to Class 7 in a Kannada-medium government school; she can read Kannada and do basic arithmetic.",
+          "Both children attend the government primary school in their ward, in Class 4 and Class 1.",
+          "She knows about the Kasturba Gandhi Balika Vidyalaya boarding option and Article 371(J) reserved seats for nursing or teacher training."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Chronic pain and no day off",
+        "emoji": "🏥",
+        "headline": "Household holds an Ayushman Bharat card; biggest cost is mother-in-law's knee.",
         "points": [
-          "Suffers chronic lower-back pain from years standing on the mill floor and loading sacks, but has never taken a full day off because she cannot afford to lose the wage.",
-          "Has Ayushman Bharat card, but nearest empanelled hospital is in Hosapete, over thirty kilometres away; goes to private clinic in Gangavathi for one-fifty consultation plus two to three hundred rupees for medicines.",
-          "Mother-in-law has diabetes and high blood pressure; government hospital gives medicines some months but not others, forcing Renuka to buy them at full price for six hundred rupees."
-        ],
-        "stat": {
-          "value": "₹600",
-          "label": "monthly medicines (mother-in-law)"
-        }
+          "Government PHC three kilometres away handles vaccinations and routine illness; serious cases go to the district hospital.",
+          "Both children were delivered at the district hospital under Janani Suraksha Yojana.",
+          "Sumitra has intermittent back pain from crouched painting posture, treated with over-the-counter balm."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🙏🏾",
-        "headline": "Madiga, living in a segregated colony",
+        "emoji": "🕌",
+        "headline": "Lingayat mutt, Basava Jayanti and a local SHG anchor her social world.",
         "points": [
-          "Lives in an exclusively Scheduled Caste colony on the edge of Gangavathi, spatially separated from main town and dominant-caste neighborhoods, with a small Ambedkar statue at the entrance.",
-          "Worships both Ambedkar and the village deity, visits the Anjaneya temple for her children's health and exam success, observes Ugadi, Diwali and Ambedkar Jayanti.",
-          "Caste shapes every dimension of her life: where she lives, the kind of work she can get, the way upper-caste people speak to her, and her daughter's experience in a mixed-caste classroom."
+          "The Lingayat mutt near Koppal town is a community reference point; Basava Jayanti is marked with a neighbourhood procession.",
+          "Pilgrims visiting Anjanadri hill near Koppal sometimes buy a Kinhal horse figure from her.",
+          "Her fortnightly Stree Shakti SHG circulates small savings and information about government schemes."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🏛️",
-        "headline": "Ration card, Ayushman, and endless paperwork",
+        "emoji": "🗳️",
+        "headline": "Gruha Lakshmi and Shakti bus pass have changed her practical reach.",
         "points": [
-          "Has ration card, Ayushman Bharat card and children's Aadhaar cards, but navigating the welfare system feels like a continuous maze of incomplete information and lost paperwork.",
-          "Receives subsidized rice and kerosene through PDS, though the shop sometimes runs out or opens late; anganwadi worker helps her understand some schemes.",
-          "Heard about Kalyana Karnataka Region Development Board and Article 371(J) funds, but has no sense of what that money has actually built in Gangavathi beyond a few school buildings and a hostel she has never seen inside."
+          "Gruha Lakshmi cash lands in her Jan Dhan account monthly and covers provisions when craft orders are thin.",
+          "The Shakti free-bus pass lets her reach the district hospital, ration shop and taluk office without paying fare.",
+          "Her PMAY house-upgrade application has been pending for two financial years, a persistent frustration."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "💭",
-        "headline": "Will her daughter finish school and escape?",
+        "emoji": "🌻",
+        "headline": "She takes pride in the craft but resents that painters earn far less than buyers.",
         "points": [
-          "Deepest worry is her eldest daughter's future: whether she will finish SSLC with good marks, whether the family can afford college, whether Article 371(J) reservation will actually open a government job or college seat.",
-          "Worries about money every single day—the rent, the monthly school costs, the medicines, the price of onions and dal, and what will happen when her mother-in-law needs serious medical care.",
-          "Sees Gangavathi's irrigated wealth and wonders why her family, working in the heart of the groundnut economy, lives in a rented asbestos room with no savings and no security."
+          "Sunflower prices at Koppal APMC vary each year; a weak festival season slashes her Kinhal piece-rate orders too.",
+          "She feels Hampi's tourist economy mostly bypasses households like hers despite Koppal's proximity.",
+          "She sees Kalyana Karnataka as historically underserved in roads, hospitals and college seats compared with southern Karnataka."
         ]
       }
     ],
     "worries": [
-      "Daughter's college fees",
-      "Medical emergencies",
-      "Losing daily wage",
-      "School costs",
-      "Rising food prices",
-      "Early marriage pressure"
-    ]
+      "Sunflower price swings",
+      "Thin toy-market demand",
+      "PMAY application pending",
+      "Mother-in-law's knee costs",
+      "Crop loan pressure",
+      "Daughter's schooling continuity"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Sumitra — a young adult woman, a Kinhal lacquerware painter and farm household member in Koppal taluk, Karnataka.",
+          "say": "I am Sumitra — a young adult woman, a Kinhal lacquerware painter and farm household member in Koppal taluk, Karnataka."
+        },
+        {
+          "scene": "household",
+          "text": "Home is four of us plus my mother-in-law: my husband Shireesha, our nine-year-old daughter, and our six-year-old son.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "My day starts before five in the morning at the stove.",
+          "say": "My day starts before five in the morning at the stove.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "By mid-morning I am cross-legged on the veranda, painting lacquer patterns on Kinhal toy figures.",
+          "show": [
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Afternoons I track my piece-rate count, handle school pickups, and coordinate with my mother-in-law.",
+          "show": [
+            2
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "At night I check the household budget — my earnings go straight to school fees and the next medical visit.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "Painting is our steadiest income buffer. I earn between eighty and one hundred fifty rupees a day from it.",
+          "say": "Painting is our steadiest income buffer. I earn between eighty and one hundred fifty rupees a day from it.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "Sunflower price swings, thin toy-market demand, and my PMAY application still pending — these weigh on me.",
+          "show": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My mother-in-law's knee costs, the crop loan, and my daughter's schooling continuity keep me counting carefully.",
+          "show": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Sumitra — a composite persona built from public data to represent lives like mine. I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
     "age": "34",
-    "occupation": "Groundnut oil mill worker",
-    "community": "Madiga"
+    "occupation": "Kinhal toy painter and piece-rate worker",
+    "community": "Lingayat"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Koppal district",
+        "url": "https://en.wikipedia.org/wiki/Koppal_district",
+        "revid": 1387071078
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-560-female",
   "source": "generated",
-  "createdAt": "2026-11-24T23:10:34+00:00"
+  "createdAt": "2026-12-08T07:30:06+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💰",
+          "label": "Fees under strain",
+          "detail": "Craft earnings of ₹80–150 daily must stretch to cover school fees alongside medical and loan costs."
+        },
+        {
+          "emoji": "👧",
+          "label": "Daughter's continuity",
+          "detail": "Sumitra explicitly names her daughter's schooling continuity as a worry, suggesting secondary transition feels fragile."
+        },
+        {
+          "emoji": "🌾",
+          "label": "Farm income shock",
+          "detail": "A poor sunflower harvest and crop loan pressure can abruptly drain the fund Sumitra earmarks for school fees."
+        },
+        {
+          "emoji": "🏫",
+          "label": "Weak district schools",
+          "detail": "Koppal's documented zero-teacher high schools and low SSLC pass rate mean secondary quality itself may push children out."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-560",
+        "pressures": [
+          "When craft orders thin and Gruha Lakshmi cash is stretched by medical bills, the school-fee fund Sumitra tracks nightly is the first to feel it, raising the risk of interrupted enrollment.",
+          "If secondary school demands fees, uniforms or private tuition that primary did not, the daughter whom Sumitra is determined to see reach SSLC faces the sharpest pressure at that transition point.",
+          "A weak sunflower season pushes the household toward a crop loan; repayment competes directly with the budget line Sumitra has assigned to school fees and next medical visits, compressing both.",
+          "If the nearest high school serving this ward is among those with zero or very few teachers documented in Koppal, low instructional quality could discourage continued attendance even when Sumitra is willing to pay fees."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the daughter aged nine and son aged six would face the privacy and safety barrier that the card's own district documents as a persistent gap at the high-school level.",
+        "district": "The dominant district factor is the share of schools offering English-medium instruction. The card shows Sumitra's children attend a Kannada-medium government primary school, which is consistent with Koppal's pattern rather than a contrast to it."
+      },
+      "dataLens": {
+        "area": "Koppal",
+        "changes": [
+          {
+            "factor": "% Schools with Functional Total Toilets",
+            "effect": "Koppal ranks thirty-third of thirty-five districts on functional total toilets. If the government primary school the children attend lacks adequate toilets, improving that directly reduces the dropout risk Sumitra already names for her daughter."
+          },
+          {
+            "factor": "% Schools with Library",
+            "effect": "Koppal ranks thirty-second on schools with libraries. A library at the children's school would give Sumitra's daughter, whose mother reads Kannada and values SSLC, access to materials that household income cannot currently buy."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Koppal ranks twenty-third on classrooms in good condition. Better-maintained classrooms at the government primary school would reduce the physical discomfort that, combined with piece-rate economic pressure, can tip a family toward early withdrawal."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Furniture available for students",
+          "effect": "Koppal ranks last in Karnataka on student furniture availability. Children sitting on floors across a full school day adds physical strain that, in a household already managing back pain and tight earnings, can quietly erode the attendance and engagement Sumitra is working to protect."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-560",
+      "underFive": "No child under five lives in this household; the younger child is age six.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "Both children are past this age band. If a future pregnancy produces a child aged three to six, enrolment in anganwadi or pre-school would directly shape that child's nutrition trajectory."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Sumitra has a future pregnancy, her access to the nearby PHC makes collecting iron-folic acid tablets feasible, though consistent adherence over the full course would need active follow-up."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The card shows an Ayushman Bharat card in the household, meaning this family already has coverage that could protect a future infant's nutrition-linked healthcare needs."
+        }
+      ]
+    }
+  }
 }

@@ -3,233 +3,372 @@
   "districtName": "Bengaluru Rural",
   "regionId": "old-mysuru",
   "gender": "female",
-  "name": "Nandini",
-  "place": "Devanahalli taluk, Bengaluru North",
-  "definition": "Nandini is a composite portrait of a woman from a Vokkaliga farming family in Devanahalli taluk, Bengaluru North district (formerly Bengaluru Rural), who operates a small daily milk collection and distribution business alongside managing her household's dairy herd. She represents the experience of women in the district's villages navigating the rapid transformation of the peri-urban belt around Kempegowda International Airport, balancing agrarian livelihoods with new opportunities and pressures from industrial and aerospace-park expansion.",
+  "name": "Ambika",
+  "place": "Nelamangala taluk, Bengaluru North",
+  "definition": "Ambika is a composite portrait of a Vokkaliga woman in her late thirties who grows flowers and vegetables on a small plot near Nelamangala and sells her produce at the local weekly market. She is a composite portrait of the many women in Bengaluru North's fast-changing rural-urban fringe who balance smallholder farming with the pressures of an expanding city at their doorstep.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Nandini begins her day at four in the morning, milking the family's eight crossbred cows and two buffaloes before loading the milk cans onto her Activa scooter. By six she has collected milk from twelve neighbouring households in her village, some of them kin, and delivers the combined morning run to the Nandini dairy chilling centre three kilometres away on the Devanahalli-Bangalore highway. She returns home to prepare breakfast, feed the calves, and clean the cattle shed before her older son leaves for school. In the afternoon she repeats a smaller evening collection round. Her husband manages their five-acre holding—hybrid ragi, a coconut grove, and fodder—and works intermittent contract labour at a nearby logistics warehouse serving the airport. The dairy business brings in roughly eight thousand rupees a month after deductions; the warehouse wage is irregular but sometimes adds another six thousand. Land values have risen sharply as aerospace firms and real-estate developers acquire plots, but selling would leave them without a livelihood, so they hold on. Diesel, cattle-feed prices, and veterinary costs have all climbed; the milk price the dairy pays has not kept pace."
+      "profile": "Ambika wakes before five each morning to tend her half-acre plot where she grows marigolds, chrysanthemums, and seasonal vegetables — tomatoes, beans, and leafy greens — to supply the Nelamangala town market and occasional flower contractors who source for Bengaluru's wholesale market at KR Market. Her husband Ravi manages the borewell irrigation while she handles harvesting and bundling. She loads produce onto an autorickshaw twice a week for the market and sometimes negotiates directly with a middleman who comes to the farm gate. Income is unsteady: a good marigold crop around festival seasons, especially Dasara and Sankranti, brings decent returns, but gluts from other farms in the district can crash prices. Rising input costs — fertiliser, pesticide, electricity for the borewell pump — eat into margins. The household earns roughly enough to manage monthly expenses but has little saved. The proximity of Nelamangala to Bengaluru means land values have risen sharply, creating both temptation and anxiety about whether to hold on to the plot."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Nandini lives in a joint household with her husband, their two sons (aged thirteen and nine), her mother-in-law, and her husband's unmarried younger brother. Her mother-in-law, now in her sixties, used to manage the cattle but arthritis has made milking painful, so Nandini took over the route seven years ago. Her husband's brother works night shifts at the airport as a baggage handler and sleeps during the day. Nandini's own parents farm in a village near Hoskote; she visits them every few months. Her marriage was arranged when she was twenty-one, after she finished second PUC. Household decisions—what to plant, whether to sell a calf, how much to spend on her sons' tuition—are made jointly with her husband, though her mother-in-law's voice still carries weight on domestic matters. Cooking, cleaning, and helping the boys with homework fall to Nandini. Her younger son has mild asthma; she watches his breathing carefully during the winter haze. The family speaks Kannada at home; her sons switch to English phrases picked up at school and from television."
+      "profile": "Ambika lives with her husband Ravi, their two children — a daughter of fourteen and a son of ten — and her mother-in-law, who is in her mid-sixties and manages most of the cooking. Ravi also does occasional daily-wage labour at construction sites when farm income dips, particularly in the dry months before the monsoon. Ambika manages the household budget and takes most decisions about schooling and health, though major choices about land or borrowing are made jointly. Her mother-in-law contributes by watching the younger child after school, freeing Ambika to spend long hours at the market or in the field. Gender roles are fairly traditional in domestic tasks but Ambika's direct role in selling produce gives her more economic standing and social visibility than many women in her community. She has a small savings account opened through a local self-help group affiliated with the taluk panchayat."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Nandini studied in the government Kannada-medium school in her natal village through tenth standard, then attended a government junior college in town for PUC, travelling by KSRTC bus. She did well enough in her second PUC exams to consider a BCom degree, but her parents could not afford hostel fees in Bangalore, and marriage came soon after. Her older son attends a private English-medium school in Devanahalli town; the fees are twelve thousand rupees a year, plus books, uniform, and transport. Her younger son is in the same school. She chose it because the village government school has frequent teacher vacancies and she worries the boys will not learn enough English to compete for jobs. The school runs a van; she pays fifteen hundred rupees per child per term. She wants both sons to finish degree college, ideally engineering, so they will not depend on farming or manual labour. Tuition classes cost another two thousand rupees a month for the older boy. The family has taken a small loan from a relative to cover this year's fees. She herself wishes she had continued to degree level; she feels the lack when helping with homework."
+      "profile": "Ambika completed her SSLC from a government Kannada-medium school in Nelamangala taluk and did not pursue PU college, as her family needed her labour at home. She sometimes regrets this, particularly now that she sees English-medium instruction as a gateway to better-paying jobs near the aerospace park and industrial corridors expanding around Devanahalli and Nelamangala. Her daughter attends a government high school in Nelamangala town, travelling by KSRTC bus using the Shakti scheme's free pass, which the family considers a genuine relief. She is a steady student and Ambika hopes she will clear SSLC well and join a PU college in town. The son studies at the local government primary school within walking distance of their village. Ambika and Ravi discuss whether to shift the children to a private Kannada-medium school that also teaches English as a subject, as they worry a purely government Kannada-medium education may limit options in Bengaluru's job market."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "The family depends on the government primary health centre in the village for vaccinations, fever, and minor injuries; the ANM visits monthly. For anything serious they go to the taluk hospital in Devanahalli town, a thirty-minute bus ride, or to a private clinic there if they can afford it. Nandini's younger son's asthma is managed with an inhaler prescribed by a private doctor; the monthly cost of the inhaler and check-ups runs to eight hundred rupees. Her mother-in-law's arthritis has worsened; government hospital doctors advised physiotherapy, but the nearest centre is in Bangalore and they cannot afford repeated trips. Nandini herself had an ovarian cyst diagnosed two years ago at a free health camp; surgery at the district hospital was free under Ayushman Bharat but follow-up was poor and she still has intermittent pain. She worries about her husband's occasional chest pain—he smokes beedis—but he refuses to see a doctor. The village borewell water has high nitrate levels according to a Jal Jeevan Mission test; they boil and filter drinking water. Truck traffic and dust from road-widening projects aggravate her son's asthma. She keeps tulsi and neem in the yard and uses home remedies for colds."
+      "profile": "Ambika's main health concern is chronic lower back pain from years of bending over crop rows and carrying heavy bundles of produce; she manages with occasional visits to the government primary health centre in Nelamangala but has not pursued sustained treatment. The PHC handles routine illness for the family, though for anything requiring tests or specialist attention they travel to a private clinic in Nelamangala town or, in serious cases, to a government hospital in Bengaluru. The family has an Ayushman Bharat card but Ambika is uncertain which private hospitals in Bengaluru actually accept it without hassle. Her mother-in-law has diabetes managed through monthly prescriptions. Groundwater quality around their village is a quiet worry: neighbours have reported the borewell water tasting odd and a few children in the area have had recurring stomach infections. Ambika uses a water filter at home but is unsure how reliable it is against whatever is in the aquifer."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Nandini's family belongs to the Vokkaliga community, which is numerically strong and socially dominant in the village. Caste ties shape whom they lend to, borrow from, and do business with; most of her milk-collection clients are Vokkaliga households. The village has a small Anjaneya temple where she lights a lamp on Saturdays, and a annual jatra in Chaitra for the gramadevata that draws everyone regardless of caste. Her mother-in-law observes all major festivals—Ugadi, Varamahalakshmi, Deepavali—and Nandini manages the cooking and preparations. The family has loose ties to the Adichunchanagiri Mutt in Nagamangala; they attended a mass-marriage event there once, years ago. Village social life revolves around family functions, the temple, and self-help-group meetings. Nandini joined a women's SHG four years ago; it meets monthly in the anganwadi and handles small savings and loans. She borrowed twenty thousand rupees from the group to repair the cattle shed. The SHG also organises health camps and government-scheme information sessions. Village elders, mostly older Vokkaliga men, still settle land and water disputes informally."
+      "profile": "Ambika belongs to the Vokkaliga community, which has a strong numerical and social presence across Nelamangala taluk and much of Bengaluru North district. The Adichunchanagiri Mutt's institutions are well regarded in her community for education and welfare, and she has attended events at the local mutt-linked community hall. The family observes major Hindu festivals — Ugadi, Dasara, and Sankranti are the most important in the household calendar. Dasara is felt as a significant shared event even at this distance from Mysuru, with the marigold crop timed partly to meet flower demand during the festival. The village has a small Vokkaliga association that mediates community disputes and organises temple festivals. Ambika's social life centres on the women's self-help group, which meets monthly and has helped her access a small working-capital loan. Relations with Telugu-speaking neighbours and families from Scheduled Caste communities in the village are generally cordial in day-to-day life."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Nandini's household receives subsidised rice and ragi under Anna Bhagya from the fair-price shop in the village; her Ayushman Bharat card covered her surgery. She has used the Shakti free-bus scheme occasionally to visit the district hospital or her parents, saving fifty or sixty rupees each trip, though the milk route still requires her scooter. Her husband gets some MGNREGA work during the monsoon when warehouse shifts dry up, but the job cards often show phantom muster rolls and payments are delayed. The gram panchayat has not held elections in years; the same unofficial headman, a retired teacher, liaises with the taluk office. She has never met the tahsildar or MLA. A Jal Jeevan Mission tap-connection promise from two years ago has not materialised; the panchayat says funds were diverted. The dairy payments come through her bank account; she opened it under a financial-inclusion drive and now uses it for SHG transactions. Land records are online under Bhoomi, but when a neighbour's boundary was disputed the tahsildar's office demanded a bribe she could not afford. She does not follow state politics closely but knows Siddaramaiah is chief minister and that the government has promised the five guarantees."
+      "profile": "Ambika's most direct dealings with government are through the taluk panchayat, where she once applied for a borewell-deepening subsidy under a horticulture scheme and spent several months following up before it came through. She is enrolled under PM Fasal Bima Yojana crop insurance but found the claim process confusing when a crop failed two years ago; a neighbour helped her file the forms. The Shakti free-bus scheme is the government benefit she speaks of most positively, as it has made her daughter's daily commute to school affordable without negotiation. She is aware that Bengaluru Rural district was renamed Bengaluru North in 2025 and that official documents now use that name, but in everyday speech she and her neighbours still say 'Bengaluru Rural'. The expansion of the Devanahalli aerospace corridor and the new industrial zones near Nelamangala are discussed at panchayat meetings, with some residents hoping for wage employment and others worried about losing agricultural land to acquisition."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Nandini is proud of her village's farming heritage and her family's ability to keep the dairy herd going despite rising costs and shrinking margins. She worries constantly about money—school fees, cattle feed, medical bills—and whether the land will stay in the family or be sold to a developer if her sons pursue city jobs and lose interest in farming. The airport and the aerospace park have brought jobs, but most go to outsiders with English and technical skills; local youth get only contract labour or security posts. She resents that milk prices have stagnated while everything else has become more expensive, and that the Nandini dairy's payments are sometimes delayed without explanation. She blames middlemen and government neglect of farmers, though she is grateful for Ayushman Bharat. Her greatest hope is that her sons will study well, get stable salaried jobs, and not have to depend on the weather or the mercy of a chilling centre. She fears her younger son's asthma will worsen with the air quality, and that her husband's occasional drinking and smoking will lead to serious illness they cannot afford to treat. She wishes she had more say in village decisions and that the gram panchayat were more accountable."
+      "profile": "Ambika's sharpest worry is land: as Bengaluru's growth pushes outward along the Tumakuru highway, real-estate agents have approached the family, and she fears that if pressure increases her husband may be tempted to sell while she believes the farm is their only stable foundation. She is proud that she has kept the floriculture going through difficult price years and that her daughter travels independently to school. She resents the middlemen who set flower prices at the wholesale end and feels farmers like her absorb all the risk. She is uneasy about groundwater depletion — the borewell has had to be deepened twice already — and worries the Bengaluru water crisis, widely reported in Kannada newspapers, will reach her village sooner than officials admit. She wants a vegetable cold-storage facility closer than Bengaluru so she can hold produce when prices collapse. She feels that the district's farming families are overlooked in state planning compared with the IT-corridor priorities, a view she says is widely shared among farmers in her taluk."
     }
   ],
   "card": {
-    "name": "Nandini",
-    "ageLabel": "30s",
-    "emoji": "👩🏾",
-    "role": "Dairy farmer and milk distributor",
-    "place": "Devanahalli taluk, Bengaluru North",
-    "community": "Vokkaliga farming family",
-    "tagline": "She runs the morning milk route while holding onto family land as the airport expands around her.",
+    "name": "Ambika",
+    "ageLabel": "Late thirties",
+    "emoji": "🌼",
+    "role": "Smallholder flower and vegetable farmer",
+    "place": "Nelamangala taluk, Bengaluru North",
+    "community": "Vokkaliga",
+    "tagline": "She grows marigolds on the city's edge and holds the household together.",
     "household": [
       {
-        "who": "Husband, farm manager and warehouse labourer",
-        "emoji": "👨🏾"
+        "who": "Ravi, husband",
+        "emoji": "👨‍🌾"
       },
       {
-        "who": "Older son, thirteen, in English-medium school",
-        "emoji": "👦🏾"
+        "who": "Daughter, age 14",
+        "emoji": "🎒"
       },
       {
-        "who": "Younger son, nine, with asthma",
-        "emoji": "🧒🏾"
+        "who": "Son, age 10",
+        "emoji": "📚"
       },
       {
-        "who": "Mother-in-law, sixties, former dairy manager",
-        "emoji": "👵🏾"
-      },
-      {
-        "who": "Brother-in-law, airport baggage handler",
-        "emoji": "👨🏾‍✈️"
+        "who": "Mother-in-law, mid-sixties",
+        "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Dairy herd",
-        "value": "8 cows, 2 buffaloes"
+        "label": "Plot size",
+        "value": "Half acre"
       },
       {
-        "label": "Monthly milk income",
-        "value": "₹8,000"
+        "label": "Market runs",
+        "value": "Twice a week"
       },
       {
-        "label": "Family landholding",
-        "value": "5 acres"
+        "label": "Education",
+        "value": "SSLC, Kannada medium"
       },
       {
-        "label": "School fees per child",
-        "value": "₹12,000/year"
+        "label": "Savings access",
+        "value": "Self-help group account"
       }
     ],
     "dayInLife": [
       {
-        "when": "4:00 AM",
-        "emoji": "🌙",
-        "text": "Begins milking the family's eight cows and two buffaloes before loading cans onto her Activa."
-      },
-      {
-        "when": "6:00 AM",
-        "emoji": "🛵",
-        "text": "Collects milk from twelve neighbouring households and delivers to the chilling centre three kilometres away."
+        "when": "Before 5 am",
+        "emoji": "🌱",
+        "text": "Rises early to tend marigolds, chrysanthemums, and seasonal vegetables on the plot."
       },
       {
         "when": "Morning",
-        "emoji": "🍳",
-        "text": "Returns home to prepare breakfast, feed calves, clean the cattle shed before her son's school."
+        "emoji": "✂️",
+        "text": "Harvests and bundles produce alongside Ravi, who manages borewell irrigation."
+      },
+      {
+        "when": "Market days",
+        "emoji": "🛺",
+        "text": "Loads produce onto an autorickshaw; sells at Nelamangala market or negotiates with farm-gate middlemen."
       },
       {
         "when": "Afternoon",
-        "emoji": "🥛",
-        "text": "Repeats a smaller evening collection round, then manages household chores and helps sons with homework."
+        "emoji": "🏫",
+        "text": "Mother-in-law watches the younger child after school, freeing Ambika for field or market work."
       },
       {
         "when": "Evening",
-        "emoji": "🪔",
-        "text": "Monitors her younger son's breathing, prepares dinner, and handles SHG savings and loan records."
+        "emoji": "📋",
+        "text": "Manages household budget and discusses schooling and health decisions with the family."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🥛",
-        "headline": "Running milk routes while costs rise and prices stagnate",
+        "emoji": "🌾",
+        "headline": "Festival seasons lift marigold income; gluts and costs cut margins",
         "points": [
-          "Milks ten animals twice daily, collects from twelve households, delivers to Nandini dairy chilling centre three kilometres away on the highway.",
-          "Dairy business brings roughly eight thousand rupees monthly after deductions; husband's warehouse wage adds irregular six thousand more.",
-          "Land values have soared as aerospace firms acquire plots, but selling would eliminate their livelihood so they continue farming."
+          "She grows marigolds, chrysanthemums, tomatoes, beans, and leafy greens for local and Bengaluru markets.",
+          "Dasara and Sankranti bring the strongest flower prices; district-wide gluts can crash them quickly.",
+          "Rising fertiliser, pesticide, and borewell-electricity costs steadily eat into household margins."
         ],
         "stat": {
-          "value": "₹8,000",
-          "label": "monthly dairy income"
+          "value": "Half acre",
+          "label": "farmed plot"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👦‍👦",
-        "headline": "Joint household where three generations navigate changing times",
+        "emoji": "🏡",
+        "headline": "Ambika controls the budget and gains standing through direct selling",
         "points": [
-          "Lives with husband, two sons aged thirteen and nine, mother-in-law with arthritis, and brother-in-law who works airport night shifts.",
-          "Took over the milk route seven years ago when mother-in-law's arthritis made milking too painful to continue.",
-          "Household decisions made jointly with husband, though mother-in-law's voice still carries weight on domestic matters and festivals."
+          "Ravi takes daily-wage construction work in dry months when farm income dips before the monsoon.",
+          "Ambika manages schooling and health decisions; land and borrowing choices are made jointly with Ravi.",
+          "Her self-help group savings account, opened through the taluk panchayat, gives her independent financial access."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "🎒",
-        "headline": "Investing in English education she never had herself",
+        "emoji": "📖",
+        "headline": "Shakti free bus pass makes daughter's school commute genuinely affordable",
         "points": [
-          "Finished second PUC but couldn't afford BCom hostel fees in Bangalore; marriage followed soon after at twenty-one.",
-          "Both sons attend private English-medium school in Devanahalli town; fees are twelve thousand rupees per child yearly plus transport.",
-          "Tuition classes cost another two thousand rupees monthly for older boy; family borrowed from relatives to cover this year's fees."
-        ],
-        "stat": {
-          "value": "₹12,000",
-          "label": "per child yearly"
-        }
+          "Ambika completed SSLC but did not attend PU college; she links English-medium schooling to better local jobs.",
+          "Her daughter travels by KSRTC bus to Nelamangala town high school using the Shakti free-pass scheme.",
+          "The family debates shifting to a private Kannada-medium school that teaches English as a subject."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "🏥",
-        "headline": "Managing asthma, arthritis and surgical follow-up on tight budgets",
+        "emoji": "🩺",
+        "headline": "Chronic back pain and groundwater quality are her quietest daily burdens",
         "points": [
-          "Younger son's asthma managed with inhaler from private doctor; monthly cost of inhaler and check-ups runs to eight hundred rupees.",
-          "Had ovarian cyst surgery at district hospital free under Ayushman Bharat two years ago, but poor follow-up and intermittent pain continue.",
-          "Village borewell water has high nitrate levels; they boil and filter drinking water while truck dust aggravates her son's asthma."
-        ],
-        "stat": {
-          "value": "₹800",
-          "label": "monthly asthma costs"
-        }
+          "Years of bending over crop rows have left Ambika with chronic lower back pain she manages without sustained treatment.",
+          "The family holds an Ayushman Bharat card but she is unsure which Bengaluru hospitals accept it without trouble.",
+          "Neighbours report odd-tasting borewell water and recurring stomach infections among children in the area."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕉️",
-        "headline": "Vokkaliga ties shape business and devotion anchors the year",
+        "emoji": "🪔",
+        "headline": "Self-help group and village association anchor her social and economic life",
         "points": [
-          "Family belongs to numerically strong Vokkaliga community; caste ties shape whom they lend to, borrow from, and do milk business with.",
-          "Lights lamp at village Anjaneya temple on Saturdays; mother-in-law observes all major festivals and Nandini manages cooking and preparations.",
-          "Joined women's SHG four years ago; meets monthly at anganwadi for small savings and loans, borrowed twenty thousand to repair cattle shed."
-        ],
-        "stat": {
-          "value": "₹20,000",
-          "label": "SHG loan taken"
-        }
+          "The Vokkaliga association mediates local disputes and organises temple festivals in the village.",
+          "Dasara is a key household festival and the marigold crop is timed partly to meet flower demand during it.",
+          "Her women's self-help group meets monthly and has helped her access a small working-capital loan."
+        ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "Guarantees help but panchayat promises go unfulfilled",
+        "headline": "Shakti scheme praised; crop insurance claim process felt confusing and slow",
         "points": [
-          "Household receives subsidised rice and ragi under Anna Bhagya; Ayushman Bharat card covered her surgery at district hospital.",
-          "Uses Shakti free-bus scheme occasionally to visit hospital or parents, saving fifty or sixty rupees per trip though milk route needs scooter.",
-          "Jal Jeevan Mission tap-connection promised two years ago has not materialised; panchayat says funds were diverted elsewhere."
+          "A borewell-deepening subsidy through a horticulture scheme took several months of follow-up to come through.",
+          "She is enrolled under PM Fasal Bima Yojana but needed a neighbour's help to file a claim after crop failure.",
+          "Industrial expansion near Nelamangala divides panchayat opinion between hopes for jobs and fears of land acquisition."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "🌾",
-        "headline": "Proud of farming heritage but fears sons will abandon land",
+        "emoji": "💭",
+        "headline": "She fears land sale pressure more than any other single threat",
         "points": [
-          "Worries constantly about school fees, cattle feed, medical bills and whether land will stay in family if sons pursue city jobs.",
-          "Airport and aerospace park brought jobs but most go to outsiders with English; local youth get only contract labour or security.",
-          "Greatest hope is sons will study well and get stable salaried jobs without depending on weather or chilling centre's mercy."
+          "Real-estate agents have approached the family as Bengaluru's growth moves along the Tumakuru highway.",
+          "The borewell has been deepened twice already; she worries the Bengaluru water crisis will reach her village soon.",
+          "She wants a vegetable cold-storage facility nearer than Bengaluru so she can hold produce when prices collapse."
         ]
       }
     ],
     "worries": [
-      "Rising school fees",
-      "Stagnant milk prices",
-      "Son's worsening asthma",
-      "Land sales pressure",
-      "Medical costs",
-      "Delayed dairy payments"
-    ]
+      "Husband selling the plot",
+      "Middlemen controlling prices",
+      "Groundwater depletion",
+      "Crop insurance confusion",
+      "Children's English-medium access",
+      "Land acquisition pressure"
+    ],
+    "intro": {
+      "backdrop": "fields",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I'm Ambika, a flower and vegetable farmer in my late thirties, working a half-acre plot on the city's edge.",
+          "say": "I'm Ambika, a flower and vegetable farmer in my late thirties, working a half-acre plot on the city's edge."
+        },
+        {
+          "scene": "household",
+          "text": "My husband Ravi and I work the land together. Our daughter is 14, our son is 10, and Ravi's mother lives with us.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I'm up before five to tend marigolds and vegetables. By morning, Ravi and I are harvesting and bundling together.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "On market days I load produce onto an autorickshaw and sell at the market or negotiate with farm-gate middlemen.",
+          "show": [
+            2
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Evenings I manage the household budget and talk with the family about schooling and health decisions.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "Festival seasons like Dasara lift marigold prices, but gluts and rising input costs steadily cut into our margins.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "My biggest fears: Ravi selling the plot, middlemen controlling prices, and groundwater drying up beneath us.",
+          "show": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "I also worry about crop insurance confusion, land acquisition pressure, and my children's access to English-medium schooling.",
+          "show": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I'm Ambika — a composite persona built from public data to represent voices like mine. I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "34",
-    "occupation": "Dairy farmer and milk-route operator",
+    "age": "38",
+    "occupation": "Floriculture farmer and vegetable seller",
     "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Bengaluru North district",
+        "url": "https://en.wikipedia.org/wiki/Bengaluru_North_district",
+        "revid": 1379681099
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-583-female",
   "source": "generated",
-  "createdAt": "2026-11-25T00:49:46+00:00"
+  "createdAt": "2026-12-08T07:15:08+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "🌸",
+          "label": "Harvest labour demand",
+          "detail": "Peak marigold seasons like Dasara may pull older children into bundling and market work."
+        },
+        {
+          "emoji": "🏫",
+          "label": "English-medium gap",
+          "detail": "Ambika worries current school does not give daughter English fluency needed for local jobs."
+        },
+        {
+          "emoji": "🏗️",
+          "label": "Land loss risk",
+          "detail": "If the plot were sold under acquisition pressure, household income disruption could stall schooling plans."
+        },
+        {
+          "emoji": "💸",
+          "label": "Income volatility",
+          "detail": "Crop price crashes and rising input costs can squeeze the budget that keeps both children in school."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-583",
+        "pressures": [
+          "During Dasara or Sankranti harvests, the daughter at fourteen is old enough to help bundle and load produce; sustained pressure across seasons could erode her attendance or study time.",
+          "Ambika completed SSLC in Kannada medium and links English fluency to better jobs; if neither the government nor the considered private school delivers that, she may feel secondary schooling beyond SSLC offers diminishing returns for her daughter.",
+          "Real-estate approaches have already reached the family; if Ravi agreed to sell, the household would lose its productive base, potentially forcing dependence on daily wages and making continued schooling for both children harder to prioritise financially.",
+          "When fertiliser, pesticide, and borewell-electricity costs eat into margins and flower prices crash district-wide, the household budget Ambika manages each evening tightens; the son at ten and daughter at fourteen both face the downstream effects of those squeezes."
+        ],
+        "sanitation": "If Ambika's daughter's school lacked a proper toilet, a teenage girl travelling independently by KSRTC bus to Nelamangala town high school would face a significant daily barrier to continued attendance.",
+        "district": "The district-level factor flagged is the share of schools offering English as the medium of instruction. Ambika's card shows this directly: she worries about her children's English-medium access, the family actively debates switching schools to gain English as a subject, and she ties English fluency to better local employment prospects."
+      },
+      "dataLens": {
+        "area": "Bengaluru Rural",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Ambika's daughter travels by bus to a town school; if her classrooms are in good condition, that physical environment supports her staying through SSLC and into PU college, which is exactly what Ambika hopes for."
+          },
+          {
+            "factor": "% of female teachers",
+            "effect": "A higher share of female teachers at the Nelamangala high school her daughter attends could make the daily commute and classroom experience feel safer and more encouraging for a fourteen-year-old girl travelling independently."
+          },
+          {
+            "factor": "% Women with 10+ Years Schooling",
+            "effect": "Ambika herself completed SSLC, and the card shows her actively shaping schooling decisions; a district with more women who have ten or more years of schooling reflects a norm that could reinforce her own determination to keep her daughter in secondary school."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Functional Protected Well",
+          "effect": "Ambika's household already flags borewell water quality and recurring stomach infections among neighbouring children; if her children's school also lacks a functional protected water source, illness-related absences become a quiet, cumulative drag on their schooling continuity."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-583",
+      "underFive": "No child under five lives in this household; the youngest child is ten years old.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here. If Ambika has a future pregnancy or neighbours' young children attend anganwadi, low pre-school enrolment in the district could affect their early nutrition tracking and feeding support."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "No current pregnancy is recorded. If Ambika becomes pregnant again, district-level gaps in sustained iron-folic acid adherence would be a direct risk to foetal growth and birth outcomes."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The household holds an Ayushman Bharat card, but Ambika is unsure which hospitals honour it without difficulty, limiting its practical value for accessing timely maternal or child health care."
+        }
+      ]
+    }
+  }
 }

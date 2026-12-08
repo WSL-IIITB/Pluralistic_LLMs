@@ -1,0 +1,256 @@
+{
+  "personaId": "29-568-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1987aa11b5",
+      "evidenceItems": 12,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "In a good year the garden covers household expenses with a slim surplus; in a bad monsoon or when Koleroga strikes hard, the family dips into savings or takes a short-term loan through a self-help group."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nandita handles most of the routine farm tasks herself when her husband takes casual daily-wage work elsewhere during the lean months."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The household includes Nandita, her husband Suresh, their two children, and Suresh's widowed mother, who is in her mid-sixties."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nandita belongs to the Havyaka Brahmin community, which has historically been the backbone of arecanut cultivation across the Malnad wet zone."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She views that early exit as a practical loss and is determined that her children finish at minimum PUC."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nandita completed her SSLC at a government high school in Tirthahalli town and went no further, as her family needed her back on the farm after Class 10."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [
+        {
+          "key": "school_lacks_toilets_or_teachers",
+          "value": "In their district, a tribal-majority government school in Sagar taluk had no permanent teachers for 8 years and lacked proper toilets for girls.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['8']",
+          "quote": "",
+          "evidence": [
+            "E7"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:04:57+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1987aa11b5",
+      "evidenceItems": 9,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "No BPL card stated; holds a ration card for subsidised rice, suggesting eligibility but BPL status not confirmed.",
+          "basis": "persona",
+          "quote": "The family's ration card entitles them to subsidised rice from the fair-price shop, which matters in lean months."
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "In their district, child marriage among women is recorded at 4.8% per NFHS-6 data cited in NITI model findings.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E9"
+          ],
+          "claims": [
+            "Under-5 stunting in Shivamogga: 24.9% (NFHS-6). NITI model's largest prescribed changes: Iron-folic acid 180+ days now 52.7%; Pre-school, age 3-6 (Poshan) now 9.97%; Child marriage (women) now 4.8%."
+          ],
+          "sources": [
+            {
+              "title": "NITI Aayog stunting model workbook (NFHS-6)",
+              "outlet": "NITI Aayog",
+              "url": "",
+              "date": ""
+            }
+          ]
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "10",
+          "basis": "persona",
+          "quote": "Nandita completed her SSLC at a government high school in Tirthahalli town and went no further, as her family needed her back on the farm after Class 10."
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; Nandita belongs to the Havyaka Brahmin community, an upper-caste Hindu group.",
+          "basis": "persona",
+          "quote": "Nandita belongs to the Havyaka Brahmin community, which has historically been the backbone of arecanut cultivation across the Malnad wet zone."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:00+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1987aa11b5",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Nandita rises before six to begin the day on the family's roughly two-acre arecanut garden near the Seetha river tributary"
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "the Phytophthora fungus that thrives in the high humidity of the June-to-October monsoon and can wipe out a season's harvest almost overnight"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The household includes Nandita, her husband Suresh, their two children, and Suresh's widowed mother"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Nandita completed her SSLC at a government high school in Tirthahalli town and went no further, as her family needed her back on the farm after Class 10."
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, the main industrial presence is VISL steel plant at Bhadravathi and a partly-let IT park in Shivamogga city; Tirthahalli is remote from both.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3",
+            "E4",
+            "E11"
+          ],
+          "claims": [
+            "Steel plant closure at Bhadravathi: The century-old VISL steel plant was slated for closure; its MP said about 10000 families depend on it, so its decline hits local industry jobs.",
+            "Weak IT and services pull: The IT park built in Shivamogga drew a lukewarm response from software firms; only part of its space was let, mostly to BPO companies.",
+            "Shivamogga IT park cost (2015): Rs 12.73-crore"
+          ],
+          "sources": [
+            {
+              "title": "Shivamogga MP urges SAIL to stop closure of VISL Bhadravathi plant",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/shivamogga-mp-urges-sail-to-stop-closure-of-visl-bhadravathi-plant-1227517.html",
+              "date": "2023-06-13"
+            },
+            {
+              "title": "VISL employees, families worried as India's first alloy steel plant faces closure",
+              "outlet": "The South First",
+              "url": "https://thesouthfirst.com/karnataka/visl-employees-families-worried-as-indias-first-alloy-steel-plant-faces-closure/",
+              "date": "2023-01-24"
+            },
+            {
+              "title": "Snubbed by software firms, Shivamogga IT park to woo insurance, banking cos",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/state/snubbed-by-software-firms-shivamogga-it-park-to-woo-insurance-banking-cos-439990.html",
+              "date": "2015-02-02"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-crop-failure",
+          "basis": "persona",
+          "quote": "in a bad monsoon or when Koleroga strikes hard, the family dips into savings or takes a short-term loan through a self-help group."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "during the worst weeks of the June monsoon, when the road through the ghats turns treacherous with slips and the bus service runs irregularly"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The family's ration card entitles them to subsidised rice from the fair-price shop, which matters in lean months."
+        },
+        "land_holding": {
+          "value": "roughly two acres, rain-fed arecanut and pepper plantation",
+          "basis": "persona",
+          "quote": "the family's roughly two-acre arecanut garden near the Seetha river tributary that cuts through the lower hills of Tirthahalli taluk."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — arecanut and pepper cultivation, including Koleroga disease management and multi-cropping practices specific to Malnad wet zone",
+          "basis": "persona",
+          "quote": "She and her husband Suresh tend several hundred areca palms and a scatter of pepper vines trained up the trunks, a multi-cropping pattern common to Havyaka households in the Malnad wet zone."
+        },
+        "non_farm_income": {
+          "value": "Suresh takes casual daily-wage work elsewhere during lean months; Nandita accesses SHG credit line through SKDRDP",
+          "basis": "persona",
+          "quote": "Nandita handles most of the routine farm tasks herself when her husband takes casual daily-wage work elsewhere during the lean months."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:05:10+00:00"
+    }
+  }
+}

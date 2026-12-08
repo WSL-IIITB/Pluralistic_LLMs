@@ -3,240 +3,373 @@
   "districtName": "Hassan",
   "regionId": "malnad",
   "gender": "male",
-  "name": "Suresh",
-  "place": "Holenarasipura taluk, Hassan",
-  "definition": "Suresh is a composite portrait of a middle-aged areca trader and commission agent working in Holenarasipura taluk, Hassan district, situated in the Malnad areca belt where grading, pricing and market intelligence shape daily life. He represents households that straddle agriculture and trade, earning from both their own small holdings and the margins they secure as intermediaries in the areca economy.",
+  "name": "Ramesha",
+  "place": "Channarayapattana taluk, Hassan district",
+  "definition": "Ramesha is a composite portrait of a Vokkaliga smallholder farmer in Channarayapattana taluk, Hassan district, whose livelihood depends on the interplay of potato, ragi and coconut cultivation across the semi-maidan lands east of the Western Ghats. He is a composite portrait of the men who navigate the district's Are Malenadu character — neither fully Malnad nor fully plain — managing seasonal crops, cooperative dairy ties and an anxious eye on government schemes while his children pursue schooling in a district town.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Suresh owns four acres of areca plantation near Holenarasipura town and operates as a commission agent in the town's areca market, grading and brokering loads brought in by smallholders from surrounding villages. His working day begins at dawn with a walk through his own plantation, checking for Koleroga fruit rot and Yellow Leaf Disease symptoms, then shifts to the market shed by eight o'clock where farmers unload sacks and haggle over moisture content and grade. He earns a two-to-three-percent commission on each transaction and also buys small lots outright when prices dip, holding them in a rented godown until rates improve. Income varies sharply with the harvest calendar and national areca prices, which have swung between ₹25,000 and ₹45,000 per quintal in recent years. Mobile apps now broadcast real-time prices from Mangaluru and Sirsi, tightening margins and forcing him to judge quality by touch and sight faster than younger traders scrolling phones. Expenses include godown rent, lorry hire for his own crop, pesticide and fertiliser for the plantation, and repayments on a ₹4 lakh loan taken from the district milk union's credit arm three years ago to expand storage space."
+      "profile": "Ramesha wakes before six and walks the boundary of his roughly three-acre plot, checking ragi seedlings in the wetter corner and the rows of potato mounds that dominate most of his land. Channarayapattana taluk sits in the drier, semi-maidan belt of Hassan district, where potato is a serious cash crop alongside ragi and a few coconut palms. He sells potato at the local market and occasionally through a commission agent who routes loads toward Arsikere and beyond. Income is deeply uneven: a good potato season covers school fees, fertiliser debt and household needs, but a hailstorm or glut year erases the margin. He supplements earnings by supplying milk from two crossbred cows to the taluk-level collection point linked to the district milk union under KMF-Nandini, a practice common among Vokkaliga households here. Cash arrives in small pulses — milk money fortnightly, crop money twice a year — and he budgets carefully against input costs for seeds, urea and hired labour during planting and harvest. By midday he is usually back at the house, sharpening tools or attending to the cows."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Suresh lives in a tile-roofed house on the edge of Holenarasipura town with his wife Savitha, who manages the household and keeps accounts for the trading business, their two sons aged nineteen and sixteen, and his widowed mother. Savitha's literacy and numeracy allow her to track commission slips and godown stock, a partnership Suresh credits for keeping the business transparent when disputes arise. Their elder son completed second-year PUC in Holenarasipura and now works as a sales assistant in a mobile-phone shop in Hassan town, sending ₹3,000 home each month but resisting any talk of returning to areca trading. The younger son is in first-year PUC at the same government college Suresh attended. His mother, in her late sixties, suffers from diabetes and high blood pressure, requiring monthly doctor visits in Hassan. Gender roles in the household follow a practical division: Savitha handles indoor work, market accounts and all interactions with women farmers who prefer dealing with her; Suresh handles field labour, godown management and lorry logistics. The family's marriage and caste networks tie them to other Vokkaliga farming and trading families across Holenarasipura and Channarayapatna taluks."
+      "profile": "Ramesha lives in a mid-sized tile-roofed house with his wife Ambika — she manages the dairy end of the household, the kitchen garden of beans and greens, and all cooking — and their two children, a daughter of seventeen and a son of thirteen. His widowed mother occupies the rear room and joins meals but no longer does field work. The household is run on a clear if unspoken division: Ramesha controls the field calendar and marketing decisions; his wife manages the dairy register and the monthly SHG meeting she attends in the neighbouring ward. Major expenditure decisions, including whether to buy an additional heifer or repair the well, are made jointly at the dinner table over several evenings. The daughter is considered old enough to help with cow-feeding on days school ends early, but Ramesha is firm that this should not cut into her study time. His mother-in-law visits once a year from her village near Holenarasipura and spends a month helping during the potato harvest."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Suresh studied up to tenth standard in Holenarasipura's government high school in the late 1990s, then discontinued after his father's sudden death forced him into managing the family plantation and trading work. He regrets not completing PUC, believing it would have given him confidence in bank negotiations and government-scheme paperwork. His elder son finished second PUC with modest marks—enough to avoid repeating the year but not enough for a veterinary or engineering seat—and chose immediate employment over a BCom course, citing the cost and uncertain job prospects. The younger son is studying in the science stream at the government PUC college in Holenarasipura, hoping for a pharmacy diploma or a BSc that might lead to a government job, though his father quietly doubts the feasibility. School fees are low—around ₹500 per year for PUC—but hostel and coaching expenses in Hassan would add ₹30,000 annually, a sum Suresh is unwilling to spend unless his son's grades improve. The family hopes education will spare the younger boy the weather-dependence and price volatility that define areca trading, but neither son has shown interest in taking over the plantation."
+      "profile": "Ramesha completed SSLC at the government high school in Channarayapattana town, then stopped formal education and returned to the farm when his father fell ill. He regrets not going further and talks about it plainly. His daughter attends a private aided high school in the taluk town, travelling by Karnataka State Road Transport Corporation bus each morning; the annual fee plus uniform and books costs the family close to eight thousand rupees, a sum he plans for from the first potato-sale proceeds of the year. She sits her PUC examination next year, and both Ramesha and his wife hope she will secure a seat in a degree college in Hassan town, perhaps pursuing science. His son studies at the government upper primary school in their hobli village; fees are minimal but the family spends on notebooks and tuition classes twice a week. Hassan district's 2025 SSLC pass rate of around ninety percent gives Ramesha some confidence that the local school system is functional, though he worries about the gap between passing and genuinely learning enough for further study."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Suresh's own health is generally sound, though he experiences chronic lower-back pain from years of lifting areca sacks and occasional breathlessness he attributes to pesticide exposure during spraying seasons. He consults a private GP in Holenarasipura for the back pain and takes over-the-counter painkillers rather than traveling to Hassan for scans he considers unnecessary. His mother's diabetes and hypertension require monthly check-ups at the government taluk hospital and a regimen of tablets that cost roughly ₹800 per month; the family enrolled her in Ayushman Bharat two years ago, which covered a brief hospitalisation for uncontrolled blood sugar but does not reduce the monthly medicine bill. Savitha's health is stable, though she complains of joint pain and fatigue during the peak areca harvest when she works long market hours alongside him. The household's main health anxieties centre on his mother's age and the risk of a stroke or kidney failure, scenarios they have seen among neighbours and that would exhaust savings quickly. Water quality in their locality is acceptable—piped supply from the town system—but during summer the tap runs dry for hours and they rely on a borewell, which Suresh suspects carries higher nitrate levels from surrounding fertiliser runoff. Snakebite and pesticide poisoning are recognised risks in the plantation, and Suresh keeps a basic first-aid kit and the number of the taluk hospital's casualty ward."
+      "profile": "The family's nearest primary health centre is a few kilometres from the village, adequate for routine ailments and childhood vaccinations but not for anything requiring a scan or specialist. For serious cases Ramesha takes the family to Hassan town's government district hospital, and once — when his mother had chest pain — they reached the Manipal referral chain in Mysuru. He is wary of pesticide exposure: potato cultivation demands repeated spraying of fungicides and insecticides, and he notices his eyes water and his skin itches during heavy spray seasons. He has never visited a doctor specifically for this but it sits at the back of his mind. Snakebite is a real hazard during monsoon weeding; a neighbour lost a son to a krait bite three seasons ago and that memory stays. The family uses the Ayushman Bharat/state health insurance card and was relieved to find it accepted at the district hospital during his wife's appendix surgery two years back. His mother manages diabetes with tablets from the taluk PHC's monthly camp."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Suresh belongs to the Vokkaliga community, the dominant farming and landowning group in Hassan district, and his family's social and economic networks are embedded in caste ties that shape credit access, marriage alliances and market trust. He is not outwardly religious but observes major festivals—Ugadi, Deepavali, Varamahalakshmi—and makes an annual visit to the Shravanabelagola Gomateshwara temple, more for family tradition than personal devotion. His wife is more devout, keeping a small puja corner in the house and fasting on Thursdays. Community ties matter practically: when his godown roof collapsed during heavy rain two years ago, it was fellow Vokkaliga traders who lent him tarpaulins and labour without formal agreement, and when his elder son needed a job reference, a cousin's husband in Hassan provided it. The local Farmers' Association, dominated by areca and coconut growers, is the arena where Suresh hears about new government schemes, price-support demands and pesticide-dealer complaints. He attends its monthly meetings irregularly but values the collective bargaining power it claims to wield with the Agriculture Department. Social hierarchy is felt but rarely discussed openly: he deals daily with Dalit labourers who load sacks in the market, Muslim traders who handle some of the Mangaluru export logistics, and Havyaka Brahmin growers from the ghat taluks whose areca he grades as premium quality, all within unspoken but understood boundaries of caste and economic power."
+      "profile": "Ramesha belongs to the Vokkaliga community, which dominates the landholding and political landscape of Channarayapattana and much of Hassan district's plains belt. Social life is organised around the community's local mutt, the grama panchayat, and the annual Hemavathi reservoir-bank festival near Gorur at which families from several villages gather. He is not deeply religious in a ritualistic sense but observes Ugadi, Sankranti and the annual paddy-planting puja with the seriousness of custom. The local Veerabhadra temple is the neighbourhood's social anchor, and Ramesha serves on the informal temple committee that organises the Karthika deepotsava. He maintains cordial relations with his Muslim neighbours — several lease adjacent garden plots — and regards the Urdu-speaking families of the taluk town as simply part of the landscape. The Vokkaliga cooperative and the dairy federation are as much social institutions as economic ones for him; he has known the dairy collection-point supervisor for twenty years."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Suresh's encounters with government revolve around the Agriculture Department's pesticide subsidies, the district milk union's credit schemes and the taluk panchayat's market-infrastructure promises. He took a ₹4 lakh loan from the milk union's self-help-group-linked credit programme three years ago at nine-percent interest, finding it faster and less document-heavy than a nationalised bank, and has repaid on schedule. He applied once for a Kisan Credit Card but was deterred by the paperwork and the bank officer's insistence on updated land records, which required a surveyor's visit he could not afford to wait for. His areca plantation is registered under the Horticulture Department's area-expansion scheme, which provided a small subsidy for drip-irrigation pipes he installed five years ago, though the pipes clogged within two seasons and he reverted to flood irrigation. The taluk panchayat promised a covered areca-market shed with weigh-bridge and grading facilities in 2021; construction began but stalled, leaving half-built walls that now shelter stray cattle. Suresh has attended two public meetings on the Kasturirangan ESA notification, organized by the Farmers' Association in 2026, and signed a petition opposing land-use restrictions, though he does not expect his four-acre holding to be directly affected. He distrusts the forest department, which he believes prioritises elephants over farmers' livelihoods, and he has heard of—but not personally received—compensation delays for elephant-damaged areca in neighbouring Alur taluk."
+      "profile": "Ramesha has a Soil Health Card he received three years ago but admits he followed its fertiliser recommendations for only one season before reverting to habit. He applied for and received a small subsidy on a drip-irrigation kit through the taluk horticulture office, though the paperwork took longer than the season he had intended it for. His wife is a member of a Stree Shakti self-help group that accessed a loan through the SKDRDP-linked credit channel, used partly for a calf purchase. Ramesha is aware that the Malnad Area Development Board funds some road and water works in the district's western taluks but feels that Channarayapattana, being in the drier plains end, sees little of that focus. He participates in grama sabhas when they are held, raising the perennial issue of the approach road to his hobli, which turns to slush in monsoon and delays the potato lorry. The Hemavathi canal system's water schedule is a matter of intense local negotiation, and Ramesha has attended two taluk-level water-users' meetings."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Suresh worries most about areca price volatility and the diseases—Koleroga and Yellow Leaf—spreading faster than the Horticulture Department's advisory can contain, a combination that could wipe out a season's income and trap him in debt. He is proud of his ability to judge areca quality by eye and of the respect his fair dealing has earned among smallholders who return to his shed year after year, but he fears that younger traders armed with apps and direct WhatsApp links to Mangaluru exporters will undercut his margins and render his experience obsolete. He feels a deep ambivalence about his sons' futures: relief that his elder boy has escaped the farm-trade grind and found salaried work, but also disappointment that neither son values the land or the business enough to continue it, leaving the question of succession unresolved. He blames state neglect—poor roads that damage areca loads in transit, delayed crop insurance payouts, the unfulfilled market-shed promise—for making farming and trading unattractive to the young, and he points to the steady trickle of neighbours' children leaving for Bengaluru and Hassan as proof. He holds the forest department responsible for the growing elephant menace in Alur and surrounding areas, arguing that compensation is too slow and too small to cover real losses. He respects the Hoysala heritage that draws tourists to Hassan but sees little economic benefit reaching his taluk, where infrastructure lags behind Hassan town. He demands better crop insurance that pays promptly, a functional market with weigh-bridge and covered storage, and an areca price-support mechanism that reflects input costs rather than leaving growers at the mercy of Mangaluru's export demand swings. He views the Kasturirangan ESA restrictions as a Bengaluru-imposed threat to small farmers' land rights, though he acknowledges in private that some regulation of pesticide runoff and forest-edge expansion might protect the water and soil his sons will not inherit."
+      "profile": "Ramesha's dominant worry is price volatility: potato prices can crash in a good-harvest year just when he has the most to sell, and input costs never fall. He is proud that Hassan's Hoysala temples — Belur and Halebidu — carry a UNESCO listing and bring visitors to the district, though he has never personally benefited from tourism income. He is troubled by the Kasturirangan Western Ghats ESA process: though Channarayapattana is not in the most affected ghat zone, news of land-use restrictions spreading eastward from the Sakleshpura side makes him nervous about whether his children could ever expand the farm. He is scornful of compensation delays for farmers who lose crops to wildlife, hearing from relatives in Alur taluk about elephant incursions and the months-long wait for Forest Department ex-gratia. What he demands, quietly but consistently, is reliable road access, stable market linkage for potato, and a government degree college close enough that his daughter need not rent a room in Hassan town — a cost he is not sure the farm can carry."
     }
   ],
   "card": {
-    "name": "Suresh",
-    "ageLabel": "Mid-40s",
-    "emoji": "🌴",
-    "role": "Areca trader and farmer",
-    "place": "Holenarasipura taluk, Hassan",
+    "name": "Ramesha",
+    "ageLabel": "Adult smallholder",
+    "emoji": "👨‍🌾",
+    "role": "Potato and ragi farmer, dairy supplier",
+    "place": "Channarayapattana taluk, Hassan district",
     "community": "Vokkaliga",
-    "tagline": "He grades areca by touch, trades on thin margins, and worries his sons won't inherit the land.",
+    "tagline": "He farms three acres carefully so his children can go further than he did.",
     "household": [
       {
-        "who": "Savitha, wife, keeps accounts",
-        "emoji": "📒"
+        "who": "Ambika, wife",
+        "emoji": "👩"
       },
       {
-        "who": "Elder son, 19, mobile shop sales",
-        "emoji": "📱"
+        "who": "Daughter, 17",
+        "emoji": "👧"
       },
       {
-        "who": "Younger son, 16, first-year PUC",
-        "emoji": "🎓"
+        "who": "Son, 13",
+        "emoji": "👦"
       },
       {
-        "who": "Mother, late 60s, widowed, diabetic",
+        "who": "Widowed mother",
         "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Plantation",
-        "value": "4 acres"
+        "label": "Farm size",
+        "value": "~3 acres"
       },
       {
-        "label": "Commission rate",
-        "value": "2-3%"
+        "label": "Dairy cows",
+        "value": "2 crossbred"
       },
       {
-        "label": "Loan taken",
-        "value": "₹4 lakh"
+        "label": "Daughter's annual school cost",
+        "value": "~₹8,000"
       },
       {
-        "label": "Areca price range",
-        "value": "₹25k-45k/quintal"
+        "label": "District SSLC pass rate",
+        "value": "~90%"
       }
     ],
     "dayInLife": [
       {
-        "when": "Dawn",
+        "when": "Before 6 am",
         "emoji": "🌅",
-        "text": "Walks his plantation checking for Koleroga fruit rot and Yellow Leaf Disease symptoms."
+        "text": "Walks the farm boundary, checking ragi seedlings and potato mounds."
       },
       {
-        "when": "8 AM",
-        "emoji": "🏪",
-        "text": "Opens the market shed where farmers unload sacks and haggle over moisture and grade."
+        "when": "Morning",
+        "emoji": "🐄",
+        "text": "Ambika handles cow-feeding; milk goes to the KMF-Nandini collection point."
       },
       {
-        "when": "Mid-morning",
-        "emoji": "🤝",
-        "text": "Judges areca quality by touch and sight, brokering deals and earning commission on each load."
-      },
-      {
-        "when": "Afternoon",
-        "emoji": "📦",
-        "text": "Buys small lots when prices dip, storing them in his rented godown for later resale."
+        "when": "Midday",
+        "emoji": "🔧",
+        "text": "Returns home to sharpen tools and tend to the cows after field work."
       },
       {
         "when": "Evening",
-        "emoji": "🧾",
-        "text": "Savitha reviews commission slips and stock records, keeping the business accounts transparent and accurate."
+        "emoji": "🍽️",
+        "text": "Family gathers; big spending decisions are talked through over several dinners."
+      },
+      {
+        "when": "Night",
+        "emoji": "📚",
+        "text": "Daughter studies; Ramesha checks she is not pulled away for farm tasks."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🌴",
-        "headline": "Trading areca on tight margins and plantation disease",
+        "emoji": "🌾",
+        "headline": "Potato is the cash engine; ragi and coconut fill the rest.",
         "points": [
-          "Owns four acres of areca near town, operates as commission agent in Holenarasipura market grading farmers' loads daily.",
-          "Earns two-to-three percent commission per transaction, buys small lots when prices dip to resell later from rented godown.",
-          "Areca prices swing between ₹25,000 and ₹45,000 per quintal; mobile apps broadcast real-time rates, tightening his margins.",
-          "Expenses include godown rent, lorry hire, pesticides, fertiliser, and repayment on ₹4 lakh loan from milk union credit arm."
-        ],
-        "stat": {
-          "value": "₹25k-45k",
-          "label": "Areca price range per quintal"
-        }
+          "He sells potato at the local market and through a commission agent routing loads toward Arsikere.",
+          "Milk money arrives fortnightly; crop money twice a year — budgeting is tight against seeds, urea and hired labour.",
+          "A good potato season covers fees and debt; a hailstorm or glut year wipes the margin entirely."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "🏠",
-        "headline": "Wife keeps accounts, sons resist areca trade future",
+        "emoji": "🏡",
+        "headline": "Work is divided clearly; big decisions are made together at dinner.",
         "points": [
-          "Lives with wife Savitha who tracks commission slips and godown stock, two sons aged nineteen and sixteen, and widowed mother.",
-          "Elder son works in Hassan mobile shop, sends ₹3,000 monthly home but resists talk of returning to areca trading.",
-          "Younger son in first-year PUC hopes for pharmacy diploma or BSc leading to government job, not interested in plantation.",
-          "Mother suffers diabetes and high blood pressure, requires monthly Hassan doctor visits; Ayushman Bharat covered one hospitalisation."
-        ],
-        "stat": {
-          "value": "₹3,000",
-          "label": "Elder son's monthly remittance"
-        }
+          "Ambika manages the dairy register and attends her monthly SHG meeting in the neighbouring ward.",
+          "His mother-in-law visits once a year from near Holenarasipura and helps during the potato harvest.",
+          "Ramesha insists his daughter's cow-feeding help must never cut into her study time."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "🎓",
-        "headline": "Discontinued after tenth, sons pursue non-farming paths",
+        "emoji": "🎒",
+        "headline": "He stopped at SSLC and does not want his children to do the same.",
         "points": [
-          "Studied to tenth standard in Holenarasipura, discontinued after father's death forced him to manage plantation and trading work.",
-          "Elder son finished second PUC with modest marks, chose immediate employment over BCom citing cost and uncertain job prospects.",
-          "Younger son in science stream at government PUC, hopes for pharmacy or BSc; father doubts feasibility given grades.",
-          "School fees low around ₹500 yearly but Hassan hostel and coaching would add ₹30,000 annually, too costly without better grades."
+          "His daughter travels by KSRTC bus to a private aided high school; costs the family close to eight thousand rupees a year.",
+          "She sits her PUC examination next year; both parents hope for a degree college seat in Hassan town.",
+          "His son attends the hobli government school; the family pays for notebooks and twice-weekly tuition classes."
         ],
         "stat": {
-          "value": "₹30,000",
-          "label": "Hassan coaching cost annually"
+          "value": "~90%",
+          "label": "Hassan district 2025 SSLC pass rate"
         }
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
         "emoji": "🏥",
-        "headline": "Chronic back pain, mother's diabetes, pesticide exposure risks",
+        "headline": "The Ayushman card worked when it mattered most during wife's surgery.",
         "points": [
-          "Experiences chronic lower-back pain from lifting sacks, occasional breathlessness attributed to pesticide exposure during spraying seasons.",
-          "Mother's diabetes and hypertension need monthly taluk hospital check-ups, tablets cost roughly ₹800 monthly not covered by Ayushman.",
-          "Main health anxieties centre on mother's age and stroke or kidney failure risk, scenarios that would exhaust savings quickly.",
-          "Snakebite and pesticide poisoning recognised plantation risks; keeps basic first-aid kit and casualty ward number ready always."
-        ],
-        "stat": {
-          "value": "₹800",
-          "label": "Mother's monthly medicine cost"
-        }
+          "Repeated pesticide spraying during potato season causes eye-watering and skin itch he has never formally treated.",
+          "A neighbour's son died from a krait bite during monsoon weeding — snakebite risk stays on his mind.",
+          "His mother manages diabetes through tablets from the taluk PHC's monthly camp."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🤝",
-        "headline": "Vokkaliga networks shape credit, trust, and market dealings",
+        "emoji": "🛕",
+        "headline": "The dairy federation and the temple committee are both social anchors.",
         "points": [
-          "Belongs to Vokkaliga community, family's social and economic networks embedded in caste ties shaping credit and market trust.",
-          "Not outwardly religious but observes major festivals, makes annual Shravanabelagola temple visit more for tradition than devotion.",
-          "Fellow Vokkaliga traders lent tarpaulins and labour when his godown roof collapsed, cousin helped elder son get job reference.",
-          "Deals daily with Dalit labourers loading sacks, Muslim traders handling Mangaluru export, Havyaka growers within unspoken caste boundaries."
+          "He serves on the informal committee organising the Karthika deepotsava at the local Veerabhadra temple.",
+          "Families gather annually at the Hemavathi reservoir-bank festival near Gorur across several villages.",
+          "He has known the dairy collection-point supervisor for twenty years — economics and community overlap completely."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🏛️",
-        "headline": "Loan from milk union, stalled market shed promises",
+        "emoji": "🗳️",
+        "headline": "Subsidies arrive slowly; the approach road remains unrepaired every monsoon.",
         "points": [
-          "Took ₹4 lakh milk union loan three years ago at nine percent, faster and less document-heavy than bank, repaying on schedule.",
-          "Applied once for Kisan Credit Card but deterred by paperwork and bank's insistence on updated land records requiring surveyor visit.",
-          "Horticulture subsidy provided drip-irrigation pipes five years ago but they clogged within two seasons, reverted to flood irrigation.",
-          "Taluk panchayat promised covered market shed with weigh-bridge in 2021, construction stalled leaving half-built walls sheltering stray cattle."
-        ],
-        "stat": {
-          "value": "₹4 lakh",
-          "label": "Milk union loan amount"
-        }
+          "He received a drip-irrigation kit subsidy but the paperwork outlasted the season he had planned it for.",
+          "His wife's SHG accessed a SKDRDP-linked loan used partly to buy a calf.",
+          "He attends grama sabhas and has been to two taluk-level water-users' meetings about the Hemavathi canal schedule."
+        ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "⚠️",
-        "headline": "Price swings and disease threaten livelihood, sons abandon trade",
+        "emoji": "💭",
+        "headline": "Prices crash when harvests are good — that contradiction defines his anxiety.",
         "points": [
-          "Worries areca price volatility and spreading Koleroga and Yellow Leaf diseases could wipe out season's income, trap in debt.",
-          "Fears younger traders with apps and WhatsApp links to Mangaluru exporters will undercut margins, render his experience obsolete.",
-          "Feels ambivalence about sons' futures: relief elder escaped farm-trade grind, disappointment neither values land enough to continue it.",
-          "Demands better crop insurance paying promptly, functional market with weigh-bridge, areca price-support reflecting input costs not export swings."
+          "He worries that land-use restrictions from the Western Ghats ESA process could spread eastward from the Sakleshpura side.",
+          "He hears from Alur relatives about elephant crop damage and months-long waits for Forest Department ex-gratia payments.",
+          "His quiet demands: a reliable road, stable potato market linkage, and a degree college close enough to avoid room rent in Hassan."
         ]
       }
     ],
     "worries": [
-      "Areca price crashes",
-      "Koleroga disease spread",
-      "Sons leaving land",
-      "Margin competition",
-      "Elephant crop damage",
-      "Debt trap risk"
-    ]
+      "Potato price crashes",
+      "Input cost rises",
+      "Daughter's college fees",
+      "Approach road flooding",
+      "Pesticide health effects",
+      "ESA land restrictions"
+    ],
+    "intro": {
+      "backdrop": "hills-forest",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Ramesha, a potato and ragi farmer and dairy supplier farming three acres in Channarayapattana taluk, Hassan district.",
+          "say": "I am Ramesha, a potato and ragi farmer and dairy supplier farming three acres in Channarayapattana taluk, Hassan district."
+        },
+        {
+          "scene": "household",
+          "text": "At home with me: my wife Ambika, our seventeen-year-old daughter, our thirteen-year-old son, and my widowed mother.",
+          "say": "At home with me: my wife Ambika, our seventeen-year-old daughter, our thirteen-year-old son, and my widowed mother.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before six I walk the farm checking ragi seedlings and potato mounds.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Ambika feeds the cows; milk goes to the collection point. Evenings, big decisions get talked through over dinner.",
+          "show": [
+            1,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "At night my daughter studies. I make sure farm tasks never pull her away from her books.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "Hassan district's SSLC pass rate is around ninety percent. I stopped at SSLC — I do not want my children to.",
+          "say": "Hassan district's SSLC pass rate is around ninety percent. I stopped at SSLC — I do not want my children to.",
+          "topic": "education_and_schooling"
+        },
+        {
+          "scene": "worries",
+          "text": "Potato price crashes and rising input costs keep me up at night.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My daughter's college fees, the approach road flooding every monsoon, and ESA land restrictions all weigh on me too.",
+          "show": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Ramesha — a composite persona built from public data. I represent real patterns, but I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
     "age": "44",
-    "occupation": "Areca trader and commission agent",
-    "community": ""
+    "occupation": "Potato and ragi smallholder farmer",
+    "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Hassan district",
+        "url": "https://en.wikipedia.org/wiki/Hassan_district",
+        "revid": 1390088172
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-574-male",
   "source": "generated",
-  "createdAt": "2026-11-24T23:47:56+00:00"
+  "createdAt": "2026-12-08T07:23:11+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Fee affordability",
+          "detail": "Daughter's annual school cost depends entirely on volatile potato harvests."
+        },
+        {
+          "emoji": "🐄",
+          "label": "Dairy labour pull",
+          "detail": "Daughter helps with cow-feeding; risk it encroaches on study or attendance time."
+        },
+        {
+          "emoji": "🎓",
+          "label": "College transition cost",
+          "detail": "PUC to degree college in Hassan town may add room rent beyond current capacity."
+        },
+        {
+          "emoji": "🌧️",
+          "label": "Road and access",
+          "detail": "Flooded approach road could disrupt daughter's KSRTC bus route to school."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-574",
+        "pressures": [
+          "A bad potato season or price crash could make the roughly eight thousand rupee annual school cost unmanageable, forcing a pause or withdrawal before PUC completion.",
+          "Even with Ramesha's vigilance, early school-end days that coincide with peak dairy work create recurring small interruptions that can compound over an academic year.",
+          "If a degree college seat requires living in Hassan town, room rent adds a new cost layer the family has not yet faced, potentially ending the daughter's education at PUC level.",
+          "If the approach road floods during monsoon weeks, the daughter may miss enough KSRTC bus days to fall behind in PUC examinations, which she sits next year."
+        ],
+        "sanitation": "If Ramesha's household lacked a proper toilet, the daughter travelling early by KSRTC bus and studying late at night would face the sharpest daily burden.",
+        "district": "Hassan's dominant factor flags the share of schools offering English-medium instruction. Ramesha's daughter attends a private aided school, suggesting the family has already sought an institution beyond the nearest government option."
+      },
+      "dataLens": {
+        "area": "Hassan",
+        "changes": [
+          {
+            "factor": "% Population Living in Households with Improved Sanitation",
+            "effect": "Hassan ranks eleventh in Karnataka on household sanitation coverage. If Ramesha's home has an improved toilet, the daughter's late-night study routine and early morning bus departure are made safer and more sustainable."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Hassan ranks thirty-third out of thirty-five districts on classrooms in good condition. The hobli government school the son attends is likely affected; deteriorating rooms can reduce concentration and signal low institutional investment to the family."
+          },
+          {
+            "factor": "% Women with 10+ Years Schooling",
+            "effect": "Hassan ranks twelfth on women with ten or more years of schooling. Ambika's own schooling level shapes how confidently she can support the daughter's PUC studies and advocate within the household for her college ambitions."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Functional Protected Well",
+          "effect": "With Hassan ranking thirty-fourth in Karnataka on schools having a functional protected well, the son's hobli government school likely lacks reliable clean water, affecting his daily comfort, health and willingness to remain enrolled through secondary grades."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-574",
+      "underFive": "No child under five lives in this household; the youngest child is thirteen years old.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here. If Ramesha's daughter has a child in future, early enrolment in pre-school would matter for that child's nutritional tracking and growth."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "No current pregnancy is noted. If a future pregnancy occurs in this household, sustained iron-folic acid adherence through all trimesters would be critical to reducing stunting risk."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The Ayushman card has already proved its value during Ambika's surgery, suggesting this household has some health financing cover that could protect future children from care gaps."
+        }
+      ]
+    }
+  }
 }

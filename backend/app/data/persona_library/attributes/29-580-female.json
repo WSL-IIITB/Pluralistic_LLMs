@@ -1,0 +1,106 @@
+{
+  "personaId": "29-580-female",
+  "version": "d04322359c",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "Renuka is a composite portrait of a Madiga woman in her late thirties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Renuka is a composite portrait of a Madiga woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Near Gurmitkal town, Yadgir district, Karnataka",
+      "quote": "a Madiga woman in her late thirties living near Gurmitkal town in Yadgir district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Casual contract worker at stone-processing unit; small-plot farmer",
+      "quote": "combine casual contract work at one of the district's cement-linked stone-processing units with a small plot of black-soil land",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Madiga (Scheduled Caste)",
+      "quote": "Renuka belongs to the Madiga community, one of the principal Scheduled Caste communities across this region",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (observes Yellamma jatra and Ugadi rituals)",
+      "quote": "The family observes the annual jatra at a local Yellamma shrine on the edge of the village, and she participates in the Bhima-river-bank rituals during Ugadi",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada (with Telugu words)",
+      "quote": "She speaks Kannada at home, with Telugu words woven in naturally near the Telangana border",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, three children, mother-in-law",
+      "quote": "Renuka lives with her husband Irappa … and their three children … Her mother-in-law, now in her sixties and hard of hearing, also lives with them",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Three children: daughter 14, son 11, daughter 7",
+      "quote": "three children — a daughter of fourteen, a son of eleven, and a younger daughter of seven",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Fluctuating; fortnightly contract wage plus small produce sales",
+      "quote": "Her contract wage is paid fortnightly and fluctuates with orders … Income from both streams combined rarely feels stable",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied only through Class 7",
+      "quote": "Renuka studied only through Class 7 at a government Kannada-medium school in a nearby village",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Rented house",
+      "quote": "The family rents its house; owning land of their own, even a site under a housing scheme, is a goal they discuss every year",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Jal Jeevan Mission tap (limited window); bore well",
+      "quote": "the Jal Jeevan Mission tap in the neighbourhood runs for only a short window … she tries to use the tap supply when it runs",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "On foot or KKRTC bus (Shakti scheme)",
+      "quote": "Transport to the yard is on foot or, since the Shakti scheme began, by KKRTC bus when the timing aligns",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC in Gurmitkal; district hospital in Yadgir town",
+      "quote": "The nearest government primary health centre is in Gurmitkal town … For anything more serious the family travels to Yadgir town's district hospital",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "land",
+      "value": "Half-acre black-cotton soil (behind house; ownership unclear)",
+      "quote": "a half-acre of black-cotton soil behind the house, where she tends a stand of red gram"
+    }
+  ],
+  "placeCheck": {
+    "place": "Gurmitkal, Yadgir district, Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Yadgir district",
+        "url": "https://en.wikipedia.org/wiki/Yadgir_district",
+        "revid": 1386876551
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:58+00:00",
+  "studyFraming": []
+}

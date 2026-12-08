@@ -1,0 +1,283 @@
+{
+  "personaId": "29-561-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1e1bbfb8cb",
+      "evidenceItems": 12,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The household owns the modest house outright, inherited through the Lingayat customary practice, and keeps two buffaloes whose milk supplements both nutrition and a small cash income."
+        },
+        "girl_at_marriage_risk": {
+          "value": "In their district, officials detected child marriages at mass weddings in 2016-17; broader prevalence is undocumented. No family-specific pressure stated.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2"
+          ],
+          "claims": [
+            "Child marriage at mass weddings: Officials detected two child marriages among mass weddings in Gadag in 2016-17 and said this may not be the full extent."
+          ],
+          "sources": [
+            {
+              "title": "Mass weddings, a gateway for child marriages",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/karnataka/mass-weddings-a-gateway-for-child-marriages/article19246309.ece",
+              "date": "2017-07-09"
+            }
+          ]
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Kavitha wakes before sunrise to light the stove and prepare jolada rotti and shenga chutney, then walks with her husband to their roughly three acres of black-soil land on the outskirts of Ron town."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "In their district, the SSLC pass rate was only 66.74% in 2015 (ranked 34th in Karnataka), meaning about one-third of 15,095 candidates did not pass.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E7",
+            "E8"
+          ],
+          "claims": [
+            "SSLC pass rate and state rank, 2015: 66.74% (34th)",
+            "Registered SSLC candidates, 2015: 15,095"
+          ],
+          "sources": [
+            {
+              "title": "Gadag slides down from 13th to 34th place",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/karnataka/gadag-slides-down-from-13th-to-34th-place/article7198563.ece",
+              "date": "2015-05-13"
+            },
+            {
+              "title": "15,095 students to appear for SSLC exams from Gadag",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/karnataka/15095-students-to-appear-for-sslc-exams-from-gadag/article7027981.ece",
+              "date": "2015-03-24"
+            }
+          ]
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Kavitha lives in a joint household with her husband Siddappa, her mother-in-law, and two children — a daughter of fourteen and a son of eleven."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Kavitha's family is Panchamasali Lingayat, the numerically dominant sub-group in this part of Gadag district."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Kavitha pays close attention to the girl's studies, partly because a Kittur Rani Chennamma residential school scholarship would relieve the household of hostel costs."
+        },
+        "non_kannada_speaking_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If Panchamasali Lingayat community norms in Ron taluk restrict adolescent girls' mobility or education after puberty, this household's daughter could face such pressure; no such norm is stated.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "non_kannada_speaking_household",
+          "value": "no",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "home_language: Kannada",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T08:03:19+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1e1bbfb8cb",
+      "evidenceItems": 5,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "Yes — Kavitha has mild anaemia and takes iron tablets inconsistently",
+          "basis": "persona",
+          "quote": "Kavitha has mild anaemia, common among women in this belt, and was given iron tablets at the PHC that she takes inconsistently."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Jolada rotti and shenga chutney as staples; milk from household buffaloes supplements nutrition",
+          "basis": "persona",
+          "quote": "keeps two buffaloes whose milk supplements both nutrition and a small cash income"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "PHC is in Ron town itself; Gadag hospital is roughly 30 km away",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is in Ron town and Kavitha uses it for routine matters, but any serious illness means a trip to the Government Institute of Medical Sciences in Gadag, roughly thirty kilometres away."
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "8",
+          "basis": "persona",
+          "quote": "Kavitha herself studied through Class eight at the government Kannada-medium school in Ron town before her parents pulled her into full-time farm work"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No — Panchamasali Lingayat, a numerically dominant community; not SC/ST",
+          "basis": "persona",
+          "quote": "Kavitha's family is Panchamasali Lingayat, the numerically dominant sub-group in this part of Gadag district"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:03:21+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "1e1bbfb8cb",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "farms a few acres of black-soil dryland near the Ron taluk town in Gadag district, managing onion and cotton cultivation with her husband"
+        },
+        "farm_irrigated": {
+          "value": "canal-irrigated (partial/tail-end): hopes Malaprabha canal tail-end reaches their plot, but supply is uneven and unreliable",
+          "basis": "persona",
+          "quote": "hoping Ron's access to the Malaprabha canal tail-end will give them enough water"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Kavitha's younger brother in Gadag city occasionally sends money during crop-loss years"
+        },
+        "highest_education_level": {
+          "value": "secondary (incomplete): Kavitha reached Class 8; daughter is in Class 9 but not yet completed",
+          "basis": "persona",
+          "quote": "Kavitha herself studied through Class eight at the government Kannada-medium school in Ron town before her parents pulled her into full-time farm work"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, no operational industrial estate exists; a planned POSCO steel plant was abandoned and KIADB support is being sought.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E9"
+          ],
+          "claims": [
+            "No local industry: A 2024 report says the absence of industries leaves villagers idle and drives youth to cities; a planned POSCO steel plant was abandoned and villagers now seek KIADB support.",
+            "Jobs from abandoned POSCO steel plant: over 10000 jobs"
+          ],
+          "sources": [
+            {
+              "title": "Gadag Villages Struggle with Migration and Employment Challenges",
+              "outlet": "newskarnataka.com",
+              "url": "https://newskarnataka.com/karnataka/gadag/gadag-villages-struggle-with-migration-and-employment-challenges/17092024/",
+              "date": "2024-09-17"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Major decisions — a loan from the primary agricultural cooperative, timing of the cotton sale — are made jointly but announced publicly by Siddappa"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Kavitha is registered under the Gruha Lakshmi scheme and receives the two-thousand-rupee monthly transfer to her Jan Dhan account"
+        },
+        "land_holding": {
+          "value": "roughly three acres, black-soil dryland with partial Malaprabha canal tail-end access",
+          "basis": "persona",
+          "quote": "their roughly three acres of black-soil land on the outskirts of Ron town"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — onion and cotton cultivation, including APMC market selling and input-cost management",
+          "basis": "persona",
+          "quote": "keeps meticulous mental accounts of input costs — seed, fertiliser, hired ploughing — and calculates whether the NWKRTC bus to Gadag for selling produce is worth the fare"
+        },
+        "non_farm_income": {
+          "value": "Occasional wage labour on neighbour's fields in poor years; brother in Gadag city sends money during crop-loss years; buffalo milk yields small cash income",
+          "basis": "persona",
+          "quote": "in poor years Kavitha takes on wage labour on a neighbour's field. She keeps meticulous mental accounts"
+        }
+      },
+      "dropped": [
+        {
+          "key": "crop_or_income_shock_last3yr",
+          "value": "multiple: onion price crashes and cotton price swings documented; in 2025 heavy rains destroyed much of Gadag's onion crop and prices crashed",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": null,
+          "evidence": [
+            "E5",
+            "E2",
+            "E8"
+          ]
+        },
+        {
+          "key": "access_to_paved_road_and_transport",
+          "value": "yes",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "she calculates whether the NWKRTC bus to Gadag for selling produce is worth the fare",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T08:03:28+00:00"
+    }
+  }
+}

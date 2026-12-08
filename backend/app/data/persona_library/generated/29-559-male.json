@@ -3,247 +3,374 @@
   "districtName": "Raichur",
   "regionId": "kalyana-karnataka",
   "gender": "male",
-  "name": "Sharif",
-  "place": "Manvi taluk, Raichur",
-  "definition": "Sharif is a composite portrait of a Muslim working-class man from Manvi taluk in Raichur district, employed in the stone-crushing industry along the Tungabhadra Left Bank Canal command. He represents the mix of irrigated-agriculture opportunity and quarry-labour risk that shapes livelihoods in this corner of Kalyana Karnataka.",
+  "name": "Yallappa",
+  "place": "Sindhanur taluk, Raichur district",
+  "definition": "Yallappa is a composite portrait of a Madiga Scheduled Caste man in his mid-forties living and working in Sindhanur taluk, at the heart of Raichur's Tungabhadra Left Bank Canal paddy belt. He is a composite portrait of the generation of Dalit men in the Raichur Doab who moved from agricultural labour into the lower rungs of the rice-milling industry, navigating the tension between a modest fixed wage and the seasonal rhythms of one of Karnataka's principal paddy-growing corridors.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Sharif loads crushed stone onto tractors at a small quarry near Manvi town, earning around eight thousand rupees a month when work is steady. During the irrigation season he also drives a tractor for a local farmer who grows paddy on ten acres under the Tungabhadra Left Bank Canal, adding another three to four thousand rupees across those months. The quarry work is dusty and hard on his chest; he coughs often and has heard older workers talk about silicosis, though he has never been screened for it. The tractor-driving brings him into the canal-command paddy belt where water flows predictably, unlike the dryland cotton and jowar patches further from the canal. His income is seasonal and unpredictable: the quarry shuts when orders drop and the tractor work lasts only as long as the canal runs. He leaves home before dawn, returns after dark, and spends Fridays at the mosque in Manvi town. Economic pressure is constant; every month he calculates what is left after rent, groceries and his children's school fees."
+      "profile": "Yallappa rises before five o'clock every morning and walks to a mid-sized rice mill on the outskirts of Sindhanur town, where he supervises a team of loading workers who shift paddy sacks from the drying yard onto trucks bound for wholesale markets in Raichur city and beyond. The mill runs at full stretch from October through January when the Tungabhadra Left Bank Canal command delivers its kharif paddy harvest, and Yallappa's team can move hundreds of bags in a single shift during those months. Work slackens in the lean summer months, and his daily wage equivalent drops sharply. His monthly income averages around twelve to fourteen thousand rupees across the year, though it bunches irregularly. He pays for a shared autorickshaw when he misses the first KKRTC bus. Dust from unhusked paddy settles in his lungs over long shifts, and he ties a cloth across his face as protection. He occasionally takes a day's cotton-weighing work at the APMC yard when the mill is idle, stretching household income a little further."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Sharif lives with his wife Naseema, their two sons aged ten and seven, and his widowed mother in a rented two-room house on the edge of Manvi town. Naseema stitches blouses and petticoats at home for a local tailor, earning around two thousand rupees a month, and manages all the household cooking, cleaning and caregiving. His mother, in her sixties, helps mind the younger boy when Naseema is busy with orders. Sharif's father died five years ago from a heart attack; there was no insurance and the family borrowed heavily for the funeral. Sharif himself married at twenty-two, shortly after his father arranged the match with Naseema's family from a village near Sindhanur. Gender roles are traditional: Naseema does not work outside the home, and Sharif makes all major financial decisions. He worries about finding enough money for his sons' future—both their schooling now and, later, their marriages. His mother receives a widow's pension of six hundred rupees a month, which helps with groceries but covers little else."
+      "profile": "Yallappa lives in a rented two-room house in a predominantly Madiga locality on the southern edge of Sindhanur town with his wife Sumitra, their two daughters aged fifteen and eleven, and his widowed mother who is in her late sixties and has difficulty walking long distances. Sumitra manages the household and supplements income by taking in clothes for hand-washing from two neighbouring households, a task she fits around cooking and her mother-in-law's care. Yallappa's mother receives an elderly-widow pension through the state scheme, which covers a small share of her medicines. The elder daughter has entered government pre-university college, the first in Yallappa's immediate family to reach that stage, a fact he mentions with quiet insistence in every neighbourhood conversation. Gender expectations in the household are conventional in most respects but Sumitra has a firm voice in decisions about the girls' schooling and health, something Yallappa attributes partly to the ASHA worker who visits the lane."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Sharif studied until Class 7 in a government Urdu-medium school in Manvi, then dropped out to help his father with farm labour. He can read Urdu script and simple Kannada, and speaks Dakhni Urdu at home and broken Kannada at work. His two sons attend the government Urdu-medium primary school in Manvi town, walking fifteen minutes each way. The school is free under the RTE Act, but Sharif pays for books, uniforms and the boys' mid-day snacks, totalling around fifteen hundred rupees a year. He dreams of keeping them in school through SSLC and perhaps into a diploma course, ideally something that leads to a government job under the Article 371(J) local quota that everyone talks about. His wife, who studied only until Class 5, insists the boys must study further than their parents did. The older boy is bright and enjoys school; the younger one is less interested and sometimes skips classes to play cricket."
+      "profile": "Yallappa studied up to the eighth standard in a Kannada-medium government school in a nearby village before his father's illness pulled him into daily labour; he can read Kannada and do basic arithmetic but feels the gap acutely when dealing with bank forms or government documents. His elder daughter Kaveri attends a government pre-university college in Sindhanur town and travels by KKRTC bus, using the Shakti free-travel scheme, which Yallappa regards as the single most important state intervention in his household's recent memory. The younger daughter studies in a government upper-primary school nearby. The family hopes Kaveri will clear the SSLC and second-year PUC examinations strongly enough to qualify for a nursing or paramedical course, and they are aware that Article 371(J) reservation opens professional-college seats for Kalyana Karnataka domicile students. A KKRDB-funded residential school about fifteen kilometres away was considered for the younger daughter but the family decided proximity to home mattered more for now."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Sharif's persistent cough worries him, but he has never visited a doctor for it because the nearest government hospital is in Raichur town, an hour away by bus, and he cannot afford to lose a day's wages. His wife once suggested he get a chest X-ray, but he dismissed it as too expensive. Naseema and the boys are generally healthy, though the younger son had a bad fever last year and they spent two thousand rupees at a private clinic in Manvi for tests and medicines. His mother has joint pain and mild diabetes, managed with tablets from a local pharmacy; she has never seen a specialist. The family drinks water from a borewell shared with neighbours; Sharif has heard talk of fluoride in the groundwater in some parts of Raichur district, but does not know if it affects Manvi. They are enrolled in Ayushman Bharat, but Sharif is unclear about what it covers and has never tried to use it. Dust from the quarry settles in his lungs and on his skin; he knows men who have collapsed at work, but no one has ever explained silicosis to him in detail. Healthcare feels distant and costly, something to avoid unless absolutely necessary."
+      "profile": "Yallappa has a persistent dry cough that the district hospital doctor has linked to dust exposure at the mill, and he has been prescribed a course of medication he completes inconsistently because of cost. Groundwater quality in the taluk's older colonies is a household worry after neighbours reported dental mottling linked to high fluoride in borewell water; Yallappa's family has begun using the Jal Jeevan Mission tap connection installed in their lane two years ago, though the supply is intermittent in summer. Sumitra had anaemia during her second pregnancy and still attends the PHC periodically for iron supplements. The family holds Ayushman Bharat and Arogya Karnataka cards and used one for Yallappa's mother's knee treatment at the government hospital in Raichur city; the 108-ambulance was called once when his mother fell. The family's greatest health anxiety is Yallappa's cough worsening into something more serious without affordable specialist access locally."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Sharif is Muslim, part of the substantial Muslim population in Raichur district with roots going back to the Hyderabad State period. He prays five times a day when work allows, always attends Friday prayers at the Jama Masjid in Manvi town, and observes Ramadan strictly. His family speaks Dakhni Urdu at home, the everyday language of Muslims in this part of Kalyana Karnataka, though he uses Kannada when dealing with quarry supervisors and tractor owners. The mosque is a social hub: after prayers he discusses work, water shortages and children's schooling with other men. He respects the Khwaja Bande Nawaz Dargah in Kalaburagi, though he has visited it only twice in his life. His neighbourhood in Manvi is mixed—Muslims, Lingayats and Scheduled Castes—but socialising mostly stays within community lines. He feels a strong sense of Muslim identity and is alert to any slight or exclusion, though he does not talk about it much. Naseema and his mother fast, cook for Eid and maintain strict halal practice. Sharif sees himself as a believer and a provider, trying to live a decent life in difficult circumstances."
+      "profile": "Yallappa belongs to the Madiga Scheduled Caste community, one of the numerically significant Dalit groups across Raichur district. The Madiga locality in Sindhanur has its own small community hall and an annual gathering around the Yellamma festival in which Yallappa's mother participates devoutly. Yallappa himself observes the festival but is less regular in formal worship, spending more energy in the local Ambedkar Jayanti committee, which organises a neighbourhood procession and reading event each April. He maintains cordial relations with Muslim families at the mill and with Lingayat and Kuruba neighbours in the broader colony, though he is matter-of-fact about the social distance that persists in some contexts, including seating at certain community functions. A Lingayat mutt in town distributes free meals during its annual jatra and Yallappa's family attends; he sees no contradiction between that participation and his Ambedkarite identity. The community respects elders who have worked within SC welfare committees to push government-housing allotments."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "He knows about Article 371(J) special status and the local-job reservation it promises, and he pins his hopes on it for his sons' future. He hears people talk about the Kalyana Karnataka Regional Development Board and funds that are supposed to come to the region, but he has not seen any direct benefit—no new roads, no better school buildings in Manvi. He receives Anna Bhagya rations every month, ten kilograms of rice that he collects from the ration shop without fail. His wife uses the Shakti free-bus scheme to visit her parents in Sindhanur, saving the family a few hundred rupees a month. Sharif has never dealt with the taluk office or applied for any scheme beyond his ration card and Ayushman card. He is wary of officials, whom he sees as indifferent or corrupt. He knows the local corporator by sight but has never approached him. Government feels distant, something that announces programs but delivers little to men like him."
+      "profile": "Yallappa has a ration card and accesses the PDS rice allocation at the fair-price shop each month, regarding Anna Bhagya rice as genuinely reducing household food expenditure. He registered for a Pradhan Mantri Awas Yojana house but the allotment has not materialised after two years of follow-up at the gram panchayat; a local KKRDB-funded site was announced but construction has stalled. He interacts with the ward member, an SC-reserved seat holder, over the pending house file. He is aware of the Aspirational District programme operating in Raichur and has seen a signboard at the taluk health centre citing it, though he is sceptical about whether the KPI dashboards translate into faster services at his level. He obtained his daughters' caste and income certificates for school purposes through the taluk office, an experience that required three visits over six weeks. He is aware that KKRDB scholarships exist for Scheduled Caste students in professional courses and is gathering information through the PU college about how to apply."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Sharif worries most about money—whether there will be quarry work next month, whether the tractor owner will call him, whether he can keep paying school fees. He is proud of working hard and staying honest, and he resents the stereotype that Muslims are backward or uneducated; he points to his sons' schooling as proof that his family is trying. He feels Kalyana Karnataka has been neglected by the state government for decades, left behind while Bengaluru and the south prosper, and he is glad the region finally has Article 371(J), even if he does not yet see much change. He blames quarry owners for not caring about workers' lungs, blames the irrigation department when the canal runs dry too early, and blames middlemen for cheating farmers. He is frustrated that people assume Dakhni Urdu speakers are not \"real\" Kannadigas, when his family has lived here for generations. He dreams of his sons getting government jobs under the local quota, marrying well, and living more securely than he does. He rarely complains out loud, but he carries a steady, low-level anger at how hard everything is."
+      "profile": "Yallappa's dominant worry is the widening distance between his mill wage and the cost of his elder daughter's education, including bus passes beyond the Shakti scheme's coverage, stationery and examination fees. He is proud that Sindhanur sits in the Tungabhadra canal command and that Raichur is called the Rice Bowl of Karnataka, but he notes with some bitterness that the men who actually load the rice onto trucks see little of that prosperity. He is quietly proud of Raichur's historical weight, the fort, Maski's Ashokan edict, the Hatti Gold Mines, and refers to them when outsiders dismiss the district as simply backward. The sense that Kalyana Karnataka has long been neglected by Bengaluru, a view documented as widespread in surveys of the region including CSDS-Lokniti Karnataka studies on regional identity, sits naturally with him, though he frames it less in ideological terms and more as a plain accounting of which roads, hospitals and colleges his taluk got versus what other parts of Karnataka got. He demands a permanent mill safety regulation and a government health camp for mill workers."
     }
   ],
   "card": {
-    "name": "Sharif",
-    "ageLabel": "30s",
-    "emoji": "👷🏽‍♂️",
-    "role": "Quarry worker and tractor driver",
-    "place": "Manvi town, Raichur district",
-    "community": "Muslim, Dakhni Urdu-speaking",
-    "tagline": "Loading stone and driving tractors to keep his sons in school and his family fed.",
+    "name": "Yallappa",
+    "ageLabel": "Mid-forties",
+    "emoji": "👨",
+    "role": "Rice mill supervisor, loading team",
+    "place": "Sindhanur taluk, Raichur district",
+    "community": "Madiga Scheduled Caste",
+    "tagline": "He loads the Rice Bowl's harvest and hopes his daughter carries the family further.",
     "household": [
       {
-        "who": "Naseema, wife, stitches blouses at home",
-        "emoji": "👩🏽"
+        "who": "Sumitra, wife",
+        "emoji": "👩"
       },
       {
-        "who": "Son, 10 years old, bright student",
-        "emoji": "👦🏽"
+        "who": "Kaveri, elder daughter, 15",
+        "emoji": "🎓"
       },
       {
-        "who": "Son, 7 years old, loves cricket",
-        "emoji": "👦🏽"
+        "who": "Younger daughter, 11",
+        "emoji": "📚"
       },
       {
-        "who": "Mother, widowed, helps with childcare",
-        "emoji": "👵🏽"
+        "who": "Widowed mother, late 60s",
+        "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly quarry wage",
-        "value": "₹8,000"
+        "label": "Monthly income",
+        "value": "₹12,000–14,000"
       },
       {
-        "label": "Tractor work (seasonal)",
-        "value": "₹3,000–4,000"
+        "label": "Elder daughter's standard",
+        "value": "Pre-university college"
       },
       {
-        "label": "Wife's stitching income",
-        "value": "₹2,000/month"
+        "label": "Jal Jeevan tap installed",
+        "value": "2 years ago"
       },
       {
-        "label": "Mother's widow pension",
-        "value": "₹600/month"
+        "label": "PMAY wait",
+        "value": "2+ years, stalled"
       }
     ],
     "dayInLife": [
       {
-        "when": "Before dawn",
-        "emoji": "🌅",
-        "text": "Leaves home in the dark for the quarry near Manvi town."
+        "when": "Before 5 am",
+        "emoji": "🌙",
+        "text": "Rises and walks to the rice mill on the outskirts of Sindhanur town."
       },
       {
-        "when": "Morning–afternoon",
-        "emoji": "🪨",
-        "text": "Loads crushed stone onto tractors, dust settling in his chest with every breath."
+        "when": "Morning shift",
+        "emoji": "🌾",
+        "text": "Supervises loading team shifting paddy sacks onto trucks for Raichur wholesale markets."
       },
       {
-        "when": "Irrigation season",
-        "emoji": "🚜",
-        "text": "Drives tractor for a farmer growing paddy under the Tungabhadra Left Bank Canal."
+        "when": "Long shift",
+        "emoji": "😷",
+        "text": "Ties a cloth across his face against paddy dust settling in his lungs."
       },
       {
-        "when": "Friday midday",
-        "emoji": "🕌",
-        "text": "Attends prayers at Jama Masjid, discusses work and water with other men."
+        "when": "Idle mill days",
+        "emoji": "⚖️",
+        "text": "Takes cotton-weighing work at the APMC yard to stretch household income further."
       },
       {
-        "when": "After dark",
+        "when": "Evening",
         "emoji": "🏠",
-        "text": "Returns home, counts what is left after rent, groceries and school fees."
+        "text": "Returns to the two-room rented house; tracks Kaveri's college bus arrival."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🪨",
-        "headline": "Loading stone and driving tractors for uncertain pay",
+        "emoji": "🌾",
+        "headline": "Full-stretch harvest months give way to lean summer wages",
         "points": [
-          "Loads crushed stone at a quarry near Manvi, earning eight thousand rupees a month when work is steady.",
-          "Drives tractor for a farmer during irrigation season, adding three to four thousand rupees across those months.",
-          "Quarry dust makes him cough often; older workers mention silicosis, but he has never been screened.",
-          "Income is seasonal and unpredictable: quarry shuts when orders drop, tractor work lasts only while canal runs.",
-          "Leaves before dawn, returns after dark; every month he calculates what remains after rent and school fees."
+          "Mill runs at full stretch October to January during Tungabhadra Left Bank Canal kharif paddy harvest.",
+          "Team moves hundreds of bags a shift in peak season; daily wage equivalent drops sharply in summer.",
+          "Takes cotton-weighing work at the APMC yard when the mill is idle to supplement income."
         ],
         "stat": {
-          "value": "₹8,000",
-          "label": "monthly quarry wage"
+          "value": "₹12,000–14,000",
+          "label": "average monthly income across the year"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👦‍👦",
-        "headline": "Five people in a rented two-room house",
+        "emoji": "🏠",
+        "headline": "Sumitra has a firm voice in decisions about the girls",
         "points": [
-          "Lives with wife Naseema, two sons aged ten and seven, and his widowed mother in Manvi town.",
-          "Naseema stitches blouses for a local tailor, earning two thousand rupees a month, and manages all household work.",
-          "His mother, in her sixties, helps mind the younger boy and receives six hundred rupees widow's pension monthly.",
-          "Father died five years ago from heart attack; family borrowed heavily for the funeral with no insurance.",
-          "Gender roles are traditional: Naseema does not work outside, Sharif makes all major financial decisions."
-        ],
-        "stat": {
-          "value": "₹2,000",
-          "label": "wife's monthly income"
-        }
+          "Sumitra takes in hand-washing from two neighbouring households around cooking and her mother-in-law's care.",
+          "Yallappa's widowed mother receives a state elderly-widow pension that covers a small share of her medicines.",
+          "Elder daughter Kaveri is the first in Yallappa's immediate family to reach pre-university college."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "📚",
-        "headline": "Studied until Class 7, dreams of diplomas for sons",
+        "emoji": "📖",
+        "headline": "Shakti free-travel scheme is the most important state intervention he knows",
         "points": [
-          "Studied until Class 7 in government Urdu-medium school, then dropped out to help his father with farm labour.",
-          "Can read Urdu script and simple Kannada; speaks Dakhni Urdu at home, broken Kannada at work.",
-          "Two sons attend government Urdu-medium primary school, walking fifteen minutes each way in Manvi town.",
-          "School is free under RTE, but he pays for books, uniforms and snacks, totalling fifteen hundred rupees yearly.",
-          "Dreams of keeping sons in school through SSLC and into diploma, ideally leading to government job under Article 371(J) quota."
-        ],
-        "stat": {
-          "value": "₹1,500",
-          "label": "yearly school expenses"
-        }
+          "Kaveri travels to Sindhanur PU college by KKRTC bus using the Shakti free-travel scheme every day.",
+          "Family hopes Kaveri qualifies for a nursing or paramedical course after clearing PUC examinations strongly.",
+          "Article 371(J) Kalyana Karnataka domicile reservation for professional-college seats is on the family's radar."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
         "emoji": "🫁",
-        "headline": "Persistent cough from quarry dust, no doctor visit",
+        "headline": "Dust cough and fluoride water keep the household on edge",
         "points": [
-          "Persistent cough worries him, but nearest government hospital is in Raichur town an hour away by bus.",
-          "Cannot afford to lose a day's wages for chest X-ray his wife suggested.",
-          "Wife and boys generally healthy; spent two thousand rupees at private clinic last year for younger son's fever.",
-          "Mother has joint pain and mild diabetes, managed with pharmacy tablets; has never seen a specialist.",
-          "Family enrolled in Ayushman Bharat, but Sharif is unclear what it covers and has never tried to use it."
-        ],
-        "stat": {
-          "value": "₹2,000",
-          "label": "spent on son's fever"
-        }
+          "Persistent dry cough linked to mill dust exposure; prescribed medication completed inconsistently due to cost.",
+          "Family switched to Jal Jeevan Mission tap after neighbours reported dental mottling from high-fluoride borewell water.",
+          "Ayushman Bharat and Arogya Karnataka cards used for mother's knee treatment at Raichur government hospital."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕌",
-        "headline": "Muslim, prays five times daily, Ramadan strict",
+        "emoji": "🤝",
+        "headline": "Ambedkarite identity sits alongside Yellamma festival and shared jatra meals",
         "points": [
-          "Part of substantial Muslim population in Raichur with roots going back to Hyderabad State period.",
-          "Prays five times daily when work allows, always attends Friday prayers at Jama Masjid in Manvi town.",
-          "Family speaks Dakhni Urdu at home; uses Kannada with quarry supervisors and tractor owners.",
-          "Mosque is social hub: discusses work, water shortages and children's schooling with other men after prayers.",
-          "Respects Khwaja Bande Nawaz Dargah in Kalaburagi, though visited only twice in his life."
+          "Yallappa puts more energy into the local Ambedkar Jayanti committee than into formal regular worship.",
+          "His mother participates devoutly in the annual Yellamma festival held in the Madiga locality.",
+          "Family attends free meals at a Lingayat mutt jatra; Yallappa sees no contradiction with his Ambedkarite identity."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "Article 371(J) brings hope, but little seen yet",
+        "headline": "PMAY allotment stalled two years; caste certificates took six weeks",
         "points": [
-          "Knows about Article 371(J) special status and local-job reservation it promises; pins hopes on it for sons' future.",
-          "Hears talk about Kalyana Karnataka Regional Development Board funds, but has not seen direct benefit—no new roads or school buildings.",
-          "Receives Anna Bhagya rations monthly: ten kilograms of rice collected from ration shop without fail.",
-          "Wife uses Shakti free-bus scheme to visit her parents in Sindhanur, saving a few hundred rupees monthly.",
-          "Has never dealt with taluk office or applied for schemes beyond ration card and Ayushman card."
-        ],
-        "stat": {
-          "value": "10 kg",
-          "label": "Anna Bhagya rice monthly"
-        }
+          "Registered for Pradhan Mantri Awas Yojana house two years ago; allotment has not materialised despite follow-up.",
+          "Obtaining daughters' caste and income certificates at the taluk office required three visits over six weeks.",
+          "Regards Anna Bhagya PDS rice as genuinely reducing household food expenditure each month."
+        ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
         "emoji": "💭",
-        "headline": "Proud of hard work, angry at how hard everything is",
+        "headline": "Men who load the Rice Bowl's trucks see little of that prosperity",
         "points": [
-          "Worries most about money: whether quarry work continues, whether tractor owner calls, whether he can pay school fees.",
-          "Proud of working hard and staying honest; resents stereotype that Muslims are backward or uneducated.",
-          "Feels Kalyana Karnataka has been neglected for decades, left behind while Bengaluru and south prosper.",
-          "Blames quarry owners for not caring about workers' lungs, irrigation department when canal runs dry early.",
-          "Frustrated that Dakhni Urdu speakers are not seen as real Kannadigas, though his family has lived here for generations."
+          "Proud of Sindhanur's place in the Tungabhadra canal command yet bitter about wages staying low for loaders.",
+          "Frames Kalyana Karnataka's neglect as a plain accounting of roads, hospitals and colleges his taluk did not get.",
+          "Demands permanent mill safety regulation and a government health camp specifically for rice-mill workers."
         ]
       }
     ],
     "worries": [
-      "Next month's wages",
-      "School fees",
-      "His cough worsening",
-      "Quarry shutdowns",
-      "Sons' future jobs",
-      "Medical costs"
-    ]
+      "Cough worsening undetected",
+      "Kaveri's education costs",
+      "PMAY house stalled",
+      "Intermittent water supply",
+      "Lean season wage drops",
+      "No local specialist care"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I'm Yallappa, mid-forties, a rice mill supervisor in Sindhanur taluk, Raichur district.",
+          "say": "I'm Yallappa, mid-forties, a rice mill supervisor in Sindhanur taluk, Raichur district."
+        },
+        {
+          "scene": "household",
+          "text": "Home is my wife Sumitra, my daughters Kaveri, 15, and my younger one, 11, and my widowed mother in her late sixties.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I'm up before five and walk to the mill, supervising the loading team shifting paddy sacks onto trucks.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I tie cloth across my face against the dust. On idle mill days I take cotton-weighing work at the APMC yard.",
+          "show": [
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Evenings I return to our two-room rented house and watch for Kaveri's college bus.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "My income runs between twelve thousand and fourteen thousand rupees a month, averaged across full harvest months and lean summer.",
+          "say": "My income runs between twelve thousand and fourteen thousand rupees a month, averaged across full harvest months and lean summer.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "My cough is getting worse. Kaveri's education costs keep rising, and our PMAY house has been stalled over two years.",
+          "show": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "Water still comes and goes, wages drop in the lean season, and there is no specialist care nearby.",
+          "show": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I'm a composite persona built from public data. Yallappa is not a real person, but his situation reflects many real lives."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "34",
-    "occupation": "Quarry loader and tractor driver",
-    "community": "Muslim"
+    "age": "44",
+    "occupation": "Rice mill loading supervisor",
+    "community": "Madiga (Scheduled Caste)"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Raichur district",
+        "url": "https://en.wikipedia.org/wiki/Raichur_district",
+        "revid": 1373642972
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-559-male",
   "source": "generated",
-  "createdAt": "2026-11-24T23:04:57+00:00"
+  "createdAt": "2026-12-08T07:30:10+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Cost of college",
+          "detail": "Kaveri's pre-university costs press a household earning twelve to fourteen thousand monthly."
+        },
+        {
+          "emoji": "📉",
+          "label": "Lean season income",
+          "detail": "Summer wage drops could force trade-offs between fees, books and household food needs."
+        },
+        {
+          "emoji": "🏠",
+          "label": "No owned home",
+          "detail": "Stalled PMAY allotment keeps the family in a rented two-room house with uncertain stability."
+        },
+        {
+          "emoji": "👩‍🏫",
+          "label": "Vacant teacher posts",
+          "detail": "Documented unfilled posts in district government schools could weaken the younger daughter's secondary schooling."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-559",
+        "pressures": [
+          "If Kaveri's college costs exceed what the household can sustain across lean months, family may weigh whether continuing is feasible despite valuing her education deeply.",
+          "When mill work slows in summer and cotton-weighing fills the gap, the household budget tightens and any school-related expenditure for either daughter competes directly with food and rent.",
+          "Without a settled owned home, the family remains financially exposed through rent; any sudden cost shock could redirect money away from the younger daughter's schooling needs.",
+          "If the younger daughter's government school suffers from the unfilled teacher posts documented across the district, her learning outcomes may weaken and reduce her motivation or readiness to continue through secondary level."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the younger daughter at eleven and Kaveri at fifteen would face the safety and privacy barriers most acute for adolescent girls in secondary school.",
+        "district": "The dominant district factor concerns the share of schools using English as the instruction medium. The card shows Kaveri's family navigating a Kannada-medium public system, tracking nursing and paramedical entry routes rather than English-stream professional pathways."
+      },
+      "dataLens": {
+        "area": "Raichur",
+        "changes": [
+          {
+            "factor": "% Schools with Library",
+            "effect": "Raichur district ranks near the bottom among Karnataka districts on school libraries. If the younger daughter's school lacks a library, she has no supplementary reading to deepen learning beyond what vacant-post-affected classrooms provide."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "With classroom condition ranked eleventh in the state, there is relative strength here. If Kaveri's former school or her sister's current school benefits, physical learning conditions are less likely to be a push factor for dropout."
+          },
+          {
+            "factor": "% of female teachers",
+            "effect": "Female teacher share ranks twenty-fifth in Karnataka. If the younger daughter's school has fewer women teachers, she loses role models and the safety cues that keep adolescent girls attending through secondary classes."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Furniture available for students",
+          "effect": "With student furniture available in roughly two in three Raichur district schools, ranking thirty-fourth in Karnataka, if the younger daughter's school is among those without adequate furniture, daily physical discomfort may quietly erode her will to remain enrolled."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-559",
+      "underFive": "No child under five lives in this household. Both daughters are aged fifteen and eleven.",
+      "changes": [
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Kaveri or Yallappa's younger daughter becomes pregnant, inconsistent medication access due to cost — already a household pattern — could limit sustained iron-folic acid uptake."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six is in this household. If neighbours or relatives have young children, weak local pre-school enrolment in Sindhanur taluk could affect those children's nutrition tracking and early development."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "Ayushman Bharat and Arogya Karnataka cards are used here for the widowed mother's care, showing partial coverage; gaps in scheme reach could leave a future newborn or young relative without nutritional health protection."
+        }
+      ]
+    }
+  }
 }

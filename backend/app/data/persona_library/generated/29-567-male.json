@@ -3,241 +3,364 @@
   "districtName": "Davanagere",
   "regionId": "bayaluseeme",
   "gender": "male",
-  "name": "Anand",
-  "place": "Honnali taluk, Davanagere",
-  "definition": "Anand is a composite portrait of a coconut trader and small farmer from Honnali taluk, Davanagere district, navigating the uncertainties of borewell-dependent dryland farming and the volatile copra market in central Karnataka's open plains. He represents families balancing multiple income streams to manage debt and educate their children, while coping with groundwater depletion and fluctuating agricultural prices.",
+  "name": "Thippesha",
+  "place": "Jagalur taluk, Davanagere district",
+  "definition": "Thippesha is a composite portrait of a middle-aged Vokkaliga man who divides his working life between seasonal loading work at a cotton ginning yard near Jagalur town and tending a small rainfed plot on which he grows ragi and some maize. He is a composite portrait of the tens of thousands of households in Davanagere's drier eastern taluks who straddle subsistence farming and daily-wage labour to stay afloat in a district the Ministry of Panchayati Raj once counted among India's most backward.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Anand owns four acres near Honnali town where he grows coconut, ragi and groundnut, supplemented by two borewells that have dropped from 80 to 240 feet in fifteen years. He wakes at five to irrigate before the power cut, then spends mornings at the Honnali weekly market buying coconut and copra from smaller farmers, which he resells to oil mills in Davangere city and Tiptur. The trading brings in roughly twelve to fifteen thousand rupees a month during good seasons, but competition is fierce and margins narrow. His own farm income is unpredictable: a good coconut harvest can earn sixty thousand rupees, but two successive dry years wiped out his groundnut crop and he borrowed one lakh at eighteen percent from a private financier to deepen one borewell. He hires labour only at harvest; his wife and unmarried daughter help with weeding and sorting. The household spends about eight thousand rupees monthly on groceries, school fees, electricity and loan interest, leaving little buffer. He worries the borewells will fail entirely and that his trading reputation depends on cash liquidity he barely maintains."
+      "profile": "Thippesha wakes before five to water the small kitchen garden his wife tends near their house on the edge of Jagalur town. By six he is at the cotton-weighing yard on the market road, where lorries arrive from surrounding villages during the ginning season, roughly October through February. He works as a loader and yard hand, lifting bales, tallying sacks and helping sort fibre grades under the yard owner's direction. The daily wage fluctuates with the volume of arrivals, and during the lean inter-season months he falls back on his two-acre dryland plot, which he sows with ragi as the main crop and intercropped maize wherever the borewell holds out. The borewell, drilled eight years ago, now produces only in the early morning hours; Thippesha irrigates by night when electricity is available. Groundnut was once part of the rotation but became too risky after two successive dry years. Total household cash income across both activities is uneven, strongest during the cotton season, thin by April. Transport to the yard is by his ageing Hero bicycle; the family has no motorised vehicle."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Anand lives in a tile-roofed house in Honnali town with his wife Pushpalatha, a homemaker who also manages the farm's daily labour and accounts, their married elder son who works as a salesman in Davangere city and visits monthly, their younger son in first-year degree college in Davangere, and their unmarried daughter who completed Class 12 last year and is waiting for nursing-course admission. His widowed mother, now seventy-two, lives with them and manages the kitchen. Pushpalatha keeps the household's ledger of market purchases, loan repayments and crop expenses; she insists the younger son stay in college despite the fees because she sees no future in farming for him. The elder son sends five thousand rupees home some months but his own household in Davangere is tight. Anand's daughter wanted to study nursing in Chitradurga but he preferred a local college to keep costs down; she is frustrated by the delay. Decisions about large expenses—college fees, a new pump, medical bills—are made jointly by Anand and his wife, though he controls the trading cash. Gender roles are traditional: women do not attend the market but Pushpalatha's bookkeeping gives her real influence."
+      "profile": "Thippesha lives with his wife Savamma, his elderly mother, and their two children in a two-room concrete house the family built incrementally over the past decade, adding a tin-roof extension for the mother's sleeping space. Savamma manages the household, the kitchen garden of brinjal and greens, and the family's one milch cow, whose daily milk output she sells partly to a neighbourhood tea stall. Thippesha's mother is in her mid-seventies, has reduced mobility and requires Savamma to be close to home most mornings, limiting Savamma's options for outside wage work. Thippesha is the primary earner. Decisions on major spending, land use and the children's schooling are taken together by Thippesha and Savamma, though the final word on finances rests with him. The family keeps a small savings account at the nearby Pragathi Krishna Grameena Bank branch. Extended family, including Thippesha's two younger brothers, live in a village about twelve kilometres away and help with farm work during the ragi harvest in exchange for a share of the grain."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Anand completed Class 10 in a Kannada-medium government high school in Honnali; his wife studied to Class 8. Their elder son finished a BCom from a private college in Davangere and wanted an MBA but could not afford it, so took the sales job. The younger son is in first-year BCom at Sri Taralabalu Jagadguru Institute of Technology in Davangere, paying sixteen thousand rupees annual fees plus eight thousand for hostel; Anand dipped into his coconut income and borrowed from a chit fund to cover the first year. Their daughter studied in the government PU college in Honnali and scored well enough for nursing but her CET rank was not high enough for a government seat; a private nursing college costs one lakh twenty thousand per year, which the family cannot manage, so she is waiting and helping at home. Anand is proud she finished PU but fears the delay will mean marriage instead of college."
+      "profile": "Thippesha studied up to the eighth standard at a Kannada-medium government school in a village near Jagalur, leaving when his father's health declined and the family needed hands on the farm. He can read Kannada fluently and follows Prajavani's district pages. His son Ravi, now fifteen, is in the ninth standard at the government high school in Jagalur town, commuting each morning on a shared autorickshaw. His daughter Meena, twelve, attends the taluk's government upper primary school and comes home midday for lunch before returning. School fees are nominal but the family spends noticeably on notebooks, uniforms and the autorickshaw fare for Ravi. Thippesha hopes Ravi will clear the SSLC examination and go on to a polytechnic; Savamma is keener that Meena continue at least through the PUC stage. Both parents are aware that the government hostel attached to the high school takes some students from outlying villages and regard this as a safeguard should commuting become difficult. The family views education as the surest route out of dependence on erratic ginning-season wages."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Anand's family goes to the government taluk hospital in Honnali for fevers and minor complaints, and to Bapuji Hospital or JJM Medical College in Davangere city for anything serious; a road accident last year cost the family eighteen thousand rupees in private scans and surgery for his elder son, nearly emptying their savings. His mother has diabetes and high blood pressure managed with tablets from the taluk hospital's pharmacy, which are mostly free under Arogya Karnataka but sometimes out of stock. Anand himself has chronic knee pain from years of squatting to load coconut sacks and takes painkillers bought from a private shop. His wife complains of back pain and fatigue but rarely seeks treatment. The family drinks borewell water boiled and filtered; Anand has heard of fluorosis affecting Kolar and Chikkaballapur but believes Honnali's water is safer, though he has not had it tested. Heat exhaustion during summer market days is common. The younger son had typhoid two years ago, treated at a private clinic for five thousand rupees. Healthcare costs are a constant anxiety; Anand enrolled in Ayushman Bharat but has not yet used the card and is unsure how much it will cover."
+      "profile": "The nearest primary health centre is about three kilometres from Thippesha's house and handles routine ailments; for anything beyond stitches or a fever, the family travels to the district hospital in Davanagere city, roughly sixty kilometres away. Thippesha has had persistent lower-back pain from years of bale-loading work and uses a government Ayush clinic at the taluk office periodically for oil massages, since specialist orthopaedic care in Davanagere city involves a full day away and lost wages. The family's borewell water has a slight brackish taste and occasional discolouration; Savamma boils drinking water and the children sometimes use a friend's filtered water connection. Thippesha has heard of fluoride-related joint problems affecting families in some hamlets and worries about long-term effects, though no member has been formally tested. His mother takes medication for hypertension procured through the taluk hospital's free-medicine counter. Health insurance under the Ayushman Bharat–Arogya Karnataka scheme is registered in Savamma's name and the family has used it once, for a minor surgical procedure at a Davanagere city hospital."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Anand's family belongs to the Vokkaliga community, historically a landholding caste in this region, and he is conscious of the social expectation to maintain respectability despite his debts. They are Hindu and observe Ugadi, Deepavali and Shivaratri; the family makes an annual pilgrimage to Devarayanadurga temple near Tumakuru, a day's journey that costs about three thousand rupees for the group. Anand is a nominal member of the Honnali Raitha Sangha farmers' association but attends only when there is talk of a price protest. His wife participates in a neighbourhood self-help group that rotates small savings; it lent her ten thousand rupees last year at lower interest than the private financier. His daughter's marriage will require a dowry and a large function; Anand dreads this expense but knows it is unavoidable, and he has started setting aside small sums in a chit fund. He respects the Murugha Mutt in Chitradurga for its schools and hospitals and has considered asking if they run a hostel for his daughter, though he has not followed through. Social ties in Honnali revolve around the market, the temple and family functions; reputation for fair dealing in the coconut trade matters greatly to him."
+      "profile": "Thippesha belongs to the Vokkaliga community, a prominent landholding community across Karnataka's central plains. In Jagalur taluk, Vokkaligas are well represented among small and medium farmers, though larger landholdings tend to cluster in a few families. Social life is organised around the village math, caste-based welfare associations and the Maramma temple festival held each spring, when Thippesha's extended family gathers and contributes to the community feast. The family observes Ugadi, Shivarathri and the local jatre with particular care. Thippesha is a moderate in religious matters; he respects the Murugha Mutt's work in running schools and the Siddaganga Mutt's tradition of feeding students, and his view of institutional religion is filtered through these practical welfare functions rather than doctrinal allegiance. Neighbourly relations in his part of Jagalur town are mixed by caste, and Thippesha participates in the ward's water-users committee, which is dominated by no single community."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Anand holds a Bhoomi print-out of his land records and has used the Seva Sindhu portal once, with help from a cyber café, to apply for a caste certificate his son needed for college fee concession. He receives MGNREGA job-card updates on his phone but has never worked under the scheme; he sees it as for the landless. His wife draws two thousand rupees monthly child nutrition from the anganwadi for their grandson, though the anganwadi is in his elder son's Davangere neighbourhood, not Honnali. Anand received one drought-relief payment of four thousand rupees three years ago after a taluk declaration, but the process required multiple trips to the taluk office and he felt it barely covered his crop loss. He has heard of the Raitha Vidya Nidhi scheme for farmers' children but does not know if his younger son qualifies. His main interaction with government is through the electricity board—frequent cuts and unpredictable bills—and the ration shop, where he collects subsidised rice and kerosene monthly. He distrusts officials, expecting delays and bribes, and believes that larger farmers with political connections receive benefits first. He has no contact with his MLA except at election time."
+      "profile": "Thippesha is registered on the Bhoomi portal and checks his land-record RTC before each cropping season. He has applied twice under the PM Kisan income-support scheme and receives the quarterly instalments, which he treats as a supplement toward input costs rather than a primary income. The family's ration card entitles them to subsidised rice and ragi through the fair-price shop, which Savamma collects monthly. Thippesha attended two gram sabha meetings in the past year; the second concerned a stalled Jal Jeevan Mission pipe laying in his ward, which a local panchayat member promised would be completed within months — it has not been. He uses the Seva Sindhu portal for certificate applications and finds it functional if slow. MGNREGA work is available in the taluk during the off-season, and while Savamma has worked on a road-levelling project once, Thippesha himself has not taken it up, preferring to look for private yard work. He follows local body proceedings through Vijaya Karnataka's Davanagere edition."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Anand is proud that he has kept his children in school longer than his parents managed for him, and that he has built a trading business from scratch alongside farming, but he is haunted by debt and the fear that one more bad monsoon or medical emergency will break the family. He worries most about his daughter's future: the nursing course seems out of reach, marriage will be expensive, and he does not want her stuck at home indefinitely. He resents that coconut and copra prices swing wildly while input costs—diesel, fertiliser, borewell electricity—only rise, and he blames middlemen and oil-mill owners for squeezing farmers and small traders like him. He is frustrated that Honnali, despite being close to Davangere, lacks a good government degree college, forcing families to pay city fees. He believes the government favours big farmers and urban areas; Yettinahole and canal promises mean nothing here, he says, because Honnali has always relied on borewells and they are failing. He is angry at the private financier's interest rate but had no other option when the bank refused him a loan without collateral. He blames himself for not diversifying sooner, though he is unsure what else he could have done. He demands stable crop prices, cheaper education, reliable power for irrigation and a government that listens to small farmers, but he expects none of this will happen."
+      "profile": "Thippesha's sharpest worry is the borewell: each summer the yield drops a little more, and hiring a drilling agency to go deeper would cost more than two months' gin-yard wages. He is proud that his family has stayed in Jagalur rather than following the migrant trail to Bengaluru that has emptied several neighbouring hamlets of young men, though he is not romantic about it — staying means accepting uncertainty. He is frustrated that the Bhadra Upper Bank Canal's extension, long promised for eastern Davanagere taluks, remains incomplete, leaving farmers like him wholly dependent on groundwater. He sees Davanagere city's reputation as an education hub — with its engineering and medical colleges drawing students from across Karnataka — as something the district's villages have not fully benefited from. He is proud of Davanagere's benne dose, mentions it half-jokingly when outsiders know the city only by its franchise restaurants, and says the real version is better from the small darshini on the Jagalur bus-stand road. He wants a reliable tap-water line, a strengthened PHC, and a cotton market where the daily rate is not set entirely by the yard owner."
     }
   ],
   "card": {
-    "name": "Anand",
-    "ageLabel": "Mid-40s",
-    "emoji": "🥥",
-    "role": "Coconut trader and small farmer",
-    "place": "Honnali town, Davanagere district",
+    "name": "Thippesha",
+    "ageLabel": "Middle-aged adult",
+    "emoji": "👨‍🌾",
+    "role": "Loader, dryland farmer, family man",
+    "place": "Jagalur taluk, Davanagere district",
     "community": "Vokkaliga",
-    "tagline": "Balances four acres and market trading while fighting debt, depleting borewells and his daughter's stalled dreams.",
+    "tagline": "He farms by night, loads bales by day, and keeps his family rooted.",
     "household": [
       {
-        "who": "Pushpalatha, wife and household manager",
-        "emoji": "📒"
+        "who": "Savamma, wife",
+        "emoji": "👩"
       },
       {
-        "who": "Elder son, salesman in Davangere",
-        "emoji": "💼"
-      },
-      {
-        "who": "Younger son, first-year BCom student",
-        "emoji": "🎓"
-      },
-      {
-        "who": "Daughter, Class 12 graduate waiting for nursing admission",
-        "emoji": "🩺"
-      },
-      {
-        "who": "Mother, 72, manages the kitchen",
+        "who": "Elderly mother, mid-seventies",
         "emoji": "👵"
+      },
+      {
+        "who": "Ravi, son, 15",
+        "emoji": "🧑"
+      },
+      {
+        "who": "Meena, daughter, 12",
+        "emoji": "👧"
       }
     ],
     "vitals": [
       {
         "label": "Farmland",
-        "value": "4 acres"
+        "value": "2 acres dryland"
       },
       {
-        "label": "Borewell depth now",
-        "value": "240 feet"
+        "label": "Main crops",
+        "value": "Ragi and maize"
       },
       {
-        "label": "Trading income (good months)",
-        "value": "₹12-15k"
+        "label": "Gin season",
+        "value": "Oct – Feb"
       },
       {
-        "label": "Monthly household spend",
-        "value": "₹8,000"
+        "label": "Distance to district hospital",
+        "value": "~60 km"
       }
     ],
     "dayInLife": [
       {
-        "when": "5:00 AM",
-        "emoji": "💧",
-        "text": "Wakes to irrigate before the power cut hits"
+        "when": "Before 5 am",
+        "emoji": "🌱",
+        "text": "Helps water the kitchen garden his wife Savamma tends near the house."
       },
       {
-        "when": "Morning",
-        "emoji": "🛒",
-        "text": "At Honnali market buying coconut and copra from smaller farmers"
+        "when": "By 6 am",
+        "emoji": "🏭",
+        "text": "At the cotton-weighing yard, lifting bales and sorting fibre grades."
       },
       {
         "when": "Midday",
-        "emoji": "🚚",
-        "text": "Arranges resale to oil mills in Davangere and Tiptur"
+        "emoji": "🚲",
+        "text": "Cycles home on his ageing Hero bicycle; family lunch together."
       },
       {
-        "when": "Afternoon",
+        "when": "Off-season afternoon",
         "emoji": "🌾",
-        "text": "Checks ragi and groundnut fields, worries about the next borewell failure"
+        "text": "Works the two-acre dryland plot, sowing ragi and intercropped maize."
       },
       {
-        "when": "Evening",
-        "emoji": "📖",
-        "text": "Reviews accounts with Pushpalatha, calculates loan interest and college fees"
+        "when": "Night",
+        "emoji": "💧",
+        "text": "Irrigates by night when electricity arrives; borewell yields only early hours."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🌾",
-        "headline": "Trading coconuts while borewells drop and debts climb",
+        "emoji": "⚖️",
+        "headline": "Cotton yard wages and a drying borewell define his year",
         "points": [
-          "Four acres of coconut, ragi and groundnut; borewells dropped from 80 to 240 feet in fifteen years.",
-          "Buys coconut and copra at Honnali market, resells to oil mills; earns twelve to fifteen thousand monthly in good seasons.",
-          "Borrowed one lakh at eighteen percent to deepen borewell after two dry years wiped out groundnut crop."
+          "He loads bales and tallies sacks at the ginning yard from October through February.",
+          "Income is strongest during cotton season and thin by April when yards go quiet.",
+          "The borewell, drilled eight years ago, now produces only in the early morning hours."
         ],
         "stat": {
-          "value": "₹60k",
-          "label": "good coconut harvest"
+          "value": "2 acres",
+          "label": "dryland plot size"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
         "emoji": "🏠",
-        "headline": "Pushpalatha keeps the books, daughter waits at home",
+        "headline": "Five people, one earner, one cow, one savings account",
         "points": [
-          "Wife Pushpalatha manages daily labour, keeps ledger of market purchases, loan repayments and crop expenses; insists younger son stay in college.",
-          "Elder son in Davangere sends five thousand rupees some months; younger son in first-year BCom; daughter waiting for nursing-course admission.",
-          "Decisions on large expenses made jointly but Anand controls trading cash; women do not attend market."
-        ],
-        "stat": {
-          "value": "₹5,000",
-          "label": "son sends some months"
-        }
+          "Savamma manages the kitchen garden, the household, and sells milk to a neighbourhood tea stall.",
+          "His mother, mid-seventies with reduced mobility, keeps Savamma close to home most mornings.",
+          "Extended family twelve kilometres away helps at ragi harvest in exchange for a share of grain."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "🎓",
-        "headline": "Son in Davangere college, daughter's nursing dream stalled",
+        "emoji": "📚",
+        "headline": "Parents see schooling as the way past gin-season uncertainty",
         "points": [
-          "Younger son in first-year BCom at Davangere; pays sixteen thousand annual fees plus eight thousand hostel, borrowed from chit fund.",
-          "Daughter scored well in PU but CET rank not high enough for government nursing seat; private costs one lakh twenty thousand per year.",
-          "Elder son finished BCom, wanted MBA but took sales job instead; Anand fears delay will mean marriage for daughter, not college."
-        ],
-        "stat": {
-          "value": "₹1.2L/year",
-          "label": "private nursing fee"
-        }
+          "Ravi, 15, commutes daily to the government high school in Jagalur town by shared autorickshaw.",
+          "Thippesha hopes Ravi reaches a polytechnic; Savamma wants Meena through at least PUC stage.",
+          "Thippesha left school after the eighth standard when his father's health declined."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
         "emoji": "🏥",
-        "headline": "Taluk hospital for fevers, Davangere for emergencies",
+        "headline": "Back pain, brackish water, and a long road to district hospital",
         "points": [
-          "Road accident last year cost eighteen thousand in private scans and surgery for elder son, nearly emptied savings.",
-          "Mother has diabetes and high blood pressure; tablets mostly free under Arogya Karnataka but sometimes out of stock.",
-          "Anand has chronic knee pain from loading coconut sacks; wife has back pain but rarely seeks treatment; enrolled in Ayushman Bharat but unsure of coverage."
+          "Years of bale-loading have left him with persistent lower-back pain he treats at the Ayush clinic.",
+          "The family's borewell water tastes brackish; Savamma boils drinking water for the household.",
+          "Ayushman Bharat–Arogya Karnataka is registered in Savamma's name and has been used once."
         ],
         "stat": {
-          "value": "₹18k",
-          "label": "accident treatment cost"
+          "value": "3 km",
+          "label": "to nearest primary health centre"
         }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🙏",
-        "headline": "Vokkaliga respectability, temple pilgrimages and dowry dread",
+        "emoji": "🛕",
+        "headline": "Caste ties, temple festivals, and a cross-community water committee",
         "points": [
-          "Hindu family observes Ugadi, Deepavali, Shivaratri; annual pilgrimage to Devarayanadurga temple costs about three thousand rupees.",
-          "Wife in neighbourhood self-help group that lent ten thousand at lower interest than private financier; Anand nominal member of Raitha Sangha.",
-          "Daughter's marriage will require dowry and large function; Anand dreads expense, started chit fund; reputation for fair coconut dealing matters greatly."
-        ],
-        "stat": {
-          "value": "₹3k",
-          "label": "annual temple trip"
-        }
+          "The family marks Ugadi, Shivarathri and the local Maramma temple jatre with particular care.",
+          "He values the Murugha and Siddaganga Mutts for their schools and student-feeding traditions.",
+          "He sits on his ward's water-users committee, which is dominated by no single community."
+        ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🏛️",
-        "headline": "Bhoomi print-outs, ration shop, and drought relief delays",
+        "emoji": "🗳️",
+        "headline": "PM Kisan helps with inputs; a promised pipe has not arrived",
         "points": [
-          "Holds Bhoomi land records; used Seva Sindhu once with cyber café help for son's caste certificate for fee concession.",
-          "Received four thousand drought relief three years ago after multiple taluk office trips, felt it barely covered crop loss.",
-          "Main government contact through electricity board and ration shop; distrusts officials, expects delays and bribes, believes larger farmers get benefits first."
-        ],
-        "stat": {
-          "value": "₹4k",
-          "label": "drought relief received"
-        }
+          "He receives PM Kisan quarterly instalments and treats them as a supplement toward input costs.",
+          "Savamma collects subsidised rice and ragi monthly from the fair-price shop on the family ration card.",
+          "A Jal Jeevan Mission pipe laying promised at a gram sabha remains incomplete in his ward."
+        ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "⚖️",
-        "headline": "One more bad monsoon will break the family",
+        "emoji": "🌦️",
+        "headline": "Proud to stay rooted, frustrated the canal extension never came",
         "points": [
-          "Proud of children's education and trading business built from scratch; haunted by debt and fear of borewell failure.",
-          "Worries most about daughter stuck at home indefinitely; nursing course out of reach, marriage will be expensive.",
-          "Resents volatile coconut prices while input costs rise; blames middlemen and oil mills; frustrated Honnali lacks good government college."
+          "His sharpest worry is the borewell — going deeper would cost more than two months of gin-yard wages.",
+          "He is frustrated the Bhadra Upper Bank Canal extension for eastern Davanagere taluks stays unfinished.",
+          "He wants a reliable tap-water line, a stronger PHC, and cotton rates not set solely by yard owners."
         ]
       }
     ],
     "worries": [
-      "Borewells failing",
-      "Daughter's stalled future",
-      "Rising debt trap",
-      "Volatile copra prices",
-      "College fees burden",
-      "Medical emergencies"
-    ]
+      "Borewell drying up",
+      "Canal promise unfulfilled",
+      "Back pain worsening",
+      "Brackish water quality",
+      "Ravi's exam future",
+      "Cotton rate fairness"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Thippesha — a loader, dryland farmer, and family man in Jagalur taluk, Davanagere district.",
+          "say": "I am Thippesha — a loader, dryland farmer, and family man in Jagalur taluk, Davanagere district."
+        },
+        {
+          "scene": "household",
+          "text": "At home are my wife Savamma, my mother in her mid-seventies, my son Ravi at 15, and daughter Meena at 12.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before five I help water the kitchen garden. By six I am at the cotton-weighing yard lifting bales.",
+          "say": "Before five in the morning I help water the kitchen garden. By six I am at the cotton-weighing yard lifting bales.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "At midday I cycle home for family lunch. By night I irrigate when electricity arrives — the borewell yields only early hours.",
+          "show": [
+            2,
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "My 2-acre dryland plot is everything. Cotton gin wages are strong October through February, then income goes thin.",
+          "say": "My two-acre dryland plot is everything. Cotton gin wages are strong October through February, then income goes thin.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "The borewell may dry up. My back pain is worsening. I worry about Ravi's exams and whether cotton rates are ever fair.",
+          "show": [
+            0,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am a composite persona built from public data. Thippesha is not a real person — but his circumstances are real for many."
+        }
+      ]
+    }
   },
   "traits": {
     "age": "44",
-    "occupation": "Coconut trader and small farmer",
+    "occupation": "Cotton gin yard loader and small farmer",
     "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Davanagere district",
+        "url": "https://en.wikipedia.org/wiki/Davanagere_district",
+        "revid": 1389602711
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-567-male",
   "source": "generated",
-  "createdAt": "2026-11-24T23:30:04+00:00"
+  "createdAt": "2026-12-08T07:19:07+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Seasonal income gap",
+          "detail": "Gin-yard work ends by February, leaving household income very thin through April and beyond."
+        },
+        {
+          "emoji": "🚌",
+          "label": "Daily commute cost",
+          "detail": "Ravi already pays for a shared autorickshaw daily; Meena's secondary transition adds another fare."
+        },
+        {
+          "emoji": "👧",
+          "label": "Girl's mobility risk",
+          "detail": "Davanagere district records show child marriage pressure linked to poverty and tradition affecting girls."
+        },
+        {
+          "emoji": "🏠",
+          "label": "Home care burden",
+          "detail": "An elderly mother with reduced mobility keeps Savamma home, potentially pulling older children in too."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-567",
+        "pressures": [
+          "When the gin yard closes and ragi income is uncertain, fees, autorickshaw fares and stationery costs can quietly force a child out before the year ends.",
+          "If the household cannot sustain two daily autorickshaw fares at once, Meena's transition to the high school Ravi attends becomes financially fragile before it begins.",
+          "Meena is twelve and approaching the age at which district records show girls facing marriage pressure tied to poverty and tradition; continued enrolment depends on both income and active family resolve.",
+          "If Savamma's caregiving load for the elderly mother increases, an older child, most likely Meena, could be expected to stay home and assist, interrupting secondary attendance."
+        ],
+        "sanitation": "If this household lacked a proper toilet, Meena at twelve would face the greatest exposure to safety and privacy risk each day, reinforcing reasons to keep her from school.",
+        "district": "The district-level factor concerns the share of schools offering English as the medium of instruction. The card shows Thippesha's children attend a government school in Jagalur; no mention of English-medium access appears on the card."
+      },
+      "dataLens": {
+        "area": "Davanagere",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "If classroom conditions in Jagalur's government high school are sound, Ravi's daily commute leads to a physically functional space, reducing one practical reason a family might pull a child back to work."
+          },
+          {
+            "factor": "% Schools with Playground",
+            "effect": "If the high school Ravi attends has a playground, it signals an environment that treats secondary schooling as worthwhile beyond bare academics, which can quietly reinforce Thippesha's hope that Ravi reaches a polytechnic."
+          },
+          {
+            "factor": "% Population Living in Households with Improved Sanitation",
+            "effect": "If improved sanitation reaches this household, Savamma's daily task of managing water safety and hygiene for five people, including an elderly mother, is lightened, freeing attention and small income toward keeping both children enrolled."
+          }
+        ],
+        "lag": {
+          "factor": "% Women with 10+ Years Schooling",
+          "effect": "Savamma completed schooling to an unspecified level; the card does not confirm ten or more years. If she did not, the district pattern of fewer than half of women reaching that threshold may shape how firmly her ambition for Meena to reach PUC translates into sustained action when costs rise."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-567",
+      "underFive": "No child under five lives in this household; Ravi is 15 and Meena is 12.",
+      "changes": [
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Savamma or Meena were ever pregnant, consistent iron-folic acid adherence during those pregnancies would reduce anaemia risk and support healthy foetal growth, lowering stunting risk for any future child."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged 3–6 lives here, but if neighbours or close relatives have young children, strong anganwadi attendance in this ward would support early nutrition and cognitive development that guards against stunting."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The household holds Ayushman Bharat–Arogya Karnataka in Savamma's name, already offering a coverage pathway; extending active use across all members strengthens the safety net against health shocks that drive poor nutrition."
+        }
+      ]
+    }
+  }
 }

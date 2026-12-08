@@ -1,0 +1,100 @@
+{
+  "personaId": "29-556-male",
+  "version": "0567e04511",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "Devendra is a composite portrait of a middle-aged dryland farmer",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Devendra is a composite portrait of a middle-aged dryland farmer in the black-soil uplands of Hunagunda taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Hunagunda taluk, Bagalkote district",
+      "quote": "a middle-aged dryland farmer in the black-soil uplands of Hunagunda taluk, Bagalkote district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Dryland farmer growing groundnut and cotton",
+      "quote": "cultivates groundnut and cotton on a few acres of rain-fed land",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "a composite portrait of the Vokkaliga farming families who settled in this part of northern Karnataka generations ago",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Devendra studied only to Class Eight at the government Kannada-medium school in his village",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, elderly mother, son aged 16, daughter aged 12",
+      "quote": "Devendra lives with his wife Savitri, his elderly mother, and their two children—a son of sixteen studying at the taluk-level government high school and a daughter of twelve",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: son aged 16, daughter aged 12",
+      "quote": "a son of sixteen studying at the taluk-level government high school and a daughter of twelve in the government upper-primary school",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly four acres of black-soil rain-fed land",
+      "quote": "his roughly four acres of black-soil field on the edge of Hunagunda taluk",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Seasonal farm income, supplemented by day labour",
+      "quote": "a reasonable groundnut harvest brings enough to clear the input loan and leave a small surplus",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied to Class Eight only",
+      "quote": "Devendra studied only to Class Eight at the government Kannada-medium school in his village before his own father needed him on the land",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Two-room stone-and-mud house with tin-sheet roof",
+      "quote": "The family inhabits a two-room stone-and-mud house with a tin-sheet roof, improved under a housing scheme some years ago",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Jal Jeevan Mission pipe connection, irregular",
+      "quote": "the village has received a Jal Jeevan Mission pipe connection, though pressure and continuity remain irregular",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "NWKRTC bus",
+      "quote": "the household makes by NWKRTC bus during the jatra season",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre six km away; government hospital in Hunagunda town",
+      "quote": "The nearest primary health centre is about six kilometres away on a road that turns muddy and difficult after heavy rain",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Hunagunda taluk, Bagalkote district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bagalkot district",
+        "url": "https://en.wikipedia.org/wiki/Bagalkot_district",
+        "revid": 1387047421
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:42:50+00:00",
+  "studyFraming": []
+}

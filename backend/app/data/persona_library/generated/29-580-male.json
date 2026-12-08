@@ -3,221 +3,362 @@
   "districtName": "Yadgir",
   "regionId": "kalyana-karnataka",
   "gender": "male",
-  "name": "Basavaraj",
-  "place": "Shahapur town, Yadgir district",
-  "definition": "Basavaraj is a composite portrait of a wholesale chilli merchant in Shahapur town, Yadgir district, grounded in the region's real APMC cotton and chilli trade, its Lingayat community presence, and the everyday economic pressures of price volatility and competition. He stands for the small and medium traders who keep the district's agricultural economy moving, balancing family aspiration with the uncertainties of dryland farming markets.",
+  "name": "Mallikarjun",
+  "place": "Gurmitkal taluk, Yadgir district",
+  "definition": "Mallikarjun is a composite portrait of a Madiga contract labourer attached to one of the limestone-belt cement plants near Gurmitkal, Yadgir district, who also cultivates a small plot of red gram on black-soil land outside town. He is a composite portrait of the men of this region who move between daily-wage industrial work and rainfed farming, navigating debt, drought and the district's thin public infrastructure.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Basavaraj runs a wholesale chilli business from a small godown near the Shahapur APMC yard, where farmers bring their dryland chilli crop during the November-to-March harvest. He buys directly from smallholders in surrounding villages, grades the produce by colour and spice level, and sells in bulk to agents who truck it to Hubli and Belagavi markets. On a good season he clears around fifteen to twenty thousand rupees per month after expenses, but years of poor monsoon or price crashes wipe out his margin. He starts work at dawn when the first farmers arrive, spending the morning inspecting sacks, bargaining, loading trucks, and managing credit given to repeat sellers. The afternoons are quieter—paperwork, phone calls to buyers, chai at the APMC canteen—but the mental arithmetic never stops. Commission agents and transport costs eat into profit, and cash flow is always tight. During the off-season he stocks onion and cotton seed on a smaller scale to keep the godown running. The work is physically easier than farming but the financial stress is constant, and competition from larger traders with better bank connections is growing."
+      "profile": "Mallikarjun rises before five and walks to the contractor's yard near the cement plant on the edge of Gurmitkal, where he joins a gang loading clinker and limestone bags onto trucks. The work is piece-rate on most days and daily-wage on others; his monthly take-home fluctuates but rarely crosses what a salaried worker would call modest. When the plant slows for maintenance or when the rains come heavy enough, he falls back on his roughly two acres of black-soil land where he grows red gram, the district's signature crop. Yadgir is the dal bowl of Karnataka, and red gram is what most smallholders here understand. He hires a tractor for sowing but does the weeding and harvest with his wife and an occasional hired hand. After the tur-dal price crash of 2016-17, which wiped out returns across the Kalaburagi-Yadgir belt, Mallikarjun kept his plant job as the steadier anchor, treating the farm as a supplement and a source of food grain for the household. Dust from limestone handling has begun to worry him; he owns no mask worth the name."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Basavaraj lives with his wife, three children, and his widowed mother in a two-room house on the edge of Shahapur town. His wife manages the household and helps with sorting chilli during peak season, though she is not formally part of the business. Their eldest daughter is in second-year PU at the government composite college in Shahapur; she travels daily by bus and dreams of a government teaching job. Their son is in ninth standard at the Kannada-medium high school nearby, a quieter boy who prefers to stay in the shop rather than study. The youngest daughter is in fifth standard at the same school. Basavaraj's mother, now in her seventies, lives with them and helps with cooking and childcare. His two brothers both left Shahapur years ago—one runs a mobile-repair shop in Kalaburagi city, the other works as a driver in Bengaluru—and they return only for festivals. Decisions about the children's education, dowry savings, and business loans rest mainly with Basavaraj and his wife, and the expectation is that the son will eventually take over the chilli trade."
+      "profile": "Mallikarjun lives in a four-room house on the edge of Gurmitkal town with his wife Savitrabai, his elderly mother, and three children: two sons aged sixteen and twelve, and a daughter aged nine. Savitrabai manages the household, tends the kitchen garden, and occasionally takes daily-wage work on neighbouring farms during the jowar harvest. His mother, now widowed and arthritic, stays home and watches the younger children after school. Mallikarjun is the principal earner; Savitrabai's wages supplement in a good season. Decisions about large purchases, school fees or medical treatment are made jointly though Mallikarjun's word carries more weight on spending. The couple married in their early twenties in a community arrangement; Savitrabai came from a Madiga family in a nearby village in Shahapur taluk. The household holds a ration card, a Gruha Jyothi electricity connection and a Pradhan Mantri Awas Yojana-assisted toilet built a few years ago."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Basavaraj himself studied up to seventh standard in the Kannada-medium school in his native village before family circumstances forced him to stop and help his father in the fields. He regrets not finishing school and is determined that his children will go further. His daughter attends the government PU college in Shahapur, where the fees are nominal but the costs of private tuition, textbooks, and bus fare add up to several thousand rupees each term. She is a good student and talks about applying for a BEd degree, which Basavaraj supports, though the family worries about the expense of a college in Kalaburagi or Raichur and the difficulty of securing a government teaching post under the 371(J) quota competition. His son is less academically inclined; he passed eighth standard but struggles in English and maths, and Basavaraj suspects he will leave after SSLC to help in the business. The youngest daughter is still in primary school at the nearby government Kannada school, where the midday meal and free textbooks help, but Basavaraj knows that keeping her in school through high school will depend on the family's finances and her own interest. The gap between aspiration and outcome is something he thinks about often."
+      "profile": "Mallikarjun himself studied up to class seven at the government Kannada-medium primary school in his village before his father's illness pulled him into daily labour. He can read Kannada slowly and sign his name. His eldest son attends the government high school in Gurmitkal town, travelling by KKRTC bus; the family uses the Shakti scheme's male-sibling concession where possible but the boy's bus pass still costs them something each month. The twelve-year-old is at the same school's middle section. The daughter was enrolled at the local anganwadi and has just moved to class one at the primary school. Mallikarjun and Savitrabai want the eldest to clear his SSLC and try for a government job under the Article 371(J) local-recruitment quota, which coaching-centre owners in Yadgir town advertise on boards they have seen. The family pays modest fees for extra tuition for the eldest, stretching the budget in months when plant work is slow. They hope the daughter will study further than Savitrabai managed."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Basavaraj's own health is generally good, though he has intermittent joint pain from years of lifting heavy sacks and standing on concrete floors. He has not had a full medical check-up in years; when something hurts he takes a painkiller from the medical shop near the APMC. His mother has diabetes and high blood pressure, managed with tablets from the government hospital in Shahapur, where the doctors change frequently and the queues are long. His wife has not been seriously ill recently, but she delivered their youngest daughter at home with a local dai because the government hospital was far and the family could not afford a private facility at the time. The children have had their vaccinations and are generally healthy, though the son had a bout of jaundice two years ago that required a week's rest and some expensive medicines. Basavaraj worries about the cost of any major illness—there is no health insurance, and an emergency would mean borrowing from relatives or a moneylender. The 108 ambulance service is known in town, but it does not always arrive quickly. Drinking water from the municipal tap sometimes smells of chemicals, and people say Yadgir's groundwater has fluoride problems, though Basavaraj does not know the details."
+      "profile": "Mallikarjun has a dry cough that worsens in winter, which he attributes to years of limestone dust at the loading yard; he has never had a formal lung screening. The government primary health centre in Gurmitkal handles routine illness for the family, but serious cases mean the district hospital in Yadgir town or, in a real emergency, a referral that can reach Kalaburagi. The family holds an Ayushman Bharat and Arogya Karnataka card and used it once when Savitrabai needed a procedure after a complicated delivery. His mother's arthritis is managed with tablets from the PHC. Groundwater in parts of Yadgir is associated with fluoride concerns documented in limited local studies, and Mallikarjun has heard that some villages on the district's eastern edge have discoloured teeth; his household now uses a government-supplied piped tap installed under Jal Jeevan Mission, though supply is intermittent. The 108 ambulance number is saved in a neighbour's phone. Yadgir's persistently low health indicators are a background anxiety in everyday conversation here."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Basavaraj belongs to the Lingayat community, which is large and influential in Shahapur and across Yadgir district. His family visits the local Basaveshwara temple for festivals, and he wears the linga around his neck as a mark of faith. Community ties matter in business—many of his regular chilli suppliers and buyers are Lingayat farmers and traders, and trust and word-of-mouth carry more weight than written contracts. During Basava Jayanti and Shivaratri, the whole town shuts down and processions fill the streets. Basavaraj participates in community functions and contributes to the temple fund when he can, though he is not deeply involved in caste-association politics. He respects the mutts and their leaders but does not have time to follow their public statements closely. His everyday social life revolves around the APMC yard, the tea stall, and occasional visits to relatives in nearby villages. The sense of shared identity and mutual obligation within the Lingayat community provides a safety net of sorts—when cash is short, it is often a community contact who extends a small loan or introduces a new buyer. At the same time, Basavaraj is aware that Yadgir is a poor district with large Muslim and Scheduled Caste populations, and that government schemes and 371(J) benefits are contested across community lines in ways that sometimes surface in local elections."
+      "profile": "Mallikarjun belongs to the Madiga community, one of the larger Scheduled Caste communities across all seven Kalyana Karnataka districts. The Madiga quarter of Gurmitkal has its own small temple dedicated to Yellamma, and the annual jatre draws relatives from surrounding villages. He observes the festival with his family, contributing what he can to the community feast. The local Lingayat community dominates landownership and trade in the taluk, and relations are civil if unequal; Mallikarjun's contractor is from that community. He has a working familiarity with the Sharana-Basavanna tradition that pervades public culture in this belt, and considers Basavanna's message of dignity across caste a personal touchstone even if daily reality does not always match it. The district's Kannada carries Urdu and Telugu loanwords he uses without thinking. A small dargah on the road toward Yadgir town is visited by families of several communities for wishes; Mallikarjun's wife has lit incense there."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Basavaraj's main interaction with government is through the APMC, which regulates the market and collects fees, and the Revenue Department for his trade license and tax filings. He has never tried to access a bank loan under any government scheme—interest rates and paperwork feel like barriers—and instead borrows informally when he needs working capital. He has heard of Article 371(J) and KKRDB, mostly in the context of job quotas for local youth, but he has no direct experience of its benefits and doubts that much of the money reaches small traders like him. When the taluk panchayat repaired the road to the APMC two years ago, it was credited to KKRDB funding, but the work was delayed and poorly finished. Basavaraj has no personal contact with any MLA or elected representative; politicians appear during elections and disappear afterward. He is cynical about corruption and believes that government help flows to those with connections. The 108 ambulance, the government hospital, and the PU college are the public services his family actually uses, and all of them are under-resourced. If he had a voice, he would ask for better market infrastructure, transparent price floors for chilli, and reliable electricity for cold storage, but he does not expect anyone to listen."
+      "profile": "Mallikarjun has a MGNREGA job card but work under the scheme comes sporadically; in drought years the panchayat activates it for road-levelling and he joins if the plant is idle. He has attended two gram sabha meetings and once raised the matter of the broken road leading to the SC colony, which was partially repaired the following season. The household receives PDS rice and wheat through the ration shop. He was a beneficiary of the state's crop-loan waiver that followed the 2016-17 tur-dal crash, which cleared a kisan credit card debt. He is aware of the KKRDB and that it funds hostels and roads in the district under Article 371(J) provisions, though he is sceptical that the money reaches where it should based on what he sees around him. Yadgir's status as a NITI Aayog Aspirational District is something officials mention; Mallikarjun has seen new school buildings and an improved PHC, which he credits to that programme, though he notes water supply and road connectivity still lag."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Basavaraj's greatest worry is the volatility of agricultural prices: a glut of chilli or a sudden drop in demand can destroy his margin and leave him with unsold stock. He is proud that his daughter is doing well in college and hopes she will secure a government job, which would mean financial security the trade cannot guarantee. He resents that Yadgir remains Karnataka's poorest district despite being part of Kalyana Karnataka with supposed special funding—he sees little evidence of that funding in Shahapur's roads, schools, or water supply. He blames a mix of government neglect, corruption, and the district's dependence on erratic rainfall for the persistent backwardness. At the same time, he is proud of the Basavanna legacy and the Lingayat community's historical role in the region, and he dislikes being stereotyped as uneducated or less Kannada by people from southern Karnataka. He worries about his son's lack of interest in schooling and fears the boy will be stuck in the same precarious trade with no safety net. He wants reliable electricity, better roads, fair crop prices, and decent schools close to home—basic things he believes the government should provide but consistently fails to deliver. When talk turns to politics, he is sceptical that any party will truly change Yadgir's fortunes, but he holds on to the hope that his children's generation will have more opportunities than his own."
+      "profile": "Mallikarjun worries most about his eldest son's SSLC result and whether the 371(J) local quota will actually open a government job before the coaching fees exhaust the family. He is proud that Yadgir produces the red gram that feeds the country's dal pots, yet resents that the district remains last or near-last on Karnataka's human development tables despite that agricultural identity and despite decades of special-status promises. He is quietly angry that the cement plant uses contract workers rather than permanent rolls, ensuring no provident fund or sick leave. He shares the widespread local feeling, noted in Kalyana Karnataka regional reporting, that the region is lumped together as generic 'north Karnataka' by people in Bengaluru who do not distinguish between the former Hyderabad-Karnataka belt and Dharwad's Kitturu Karnataka. He blames both historical neglect rooted in the Nizam-era's thin investment in education and what he sees as ongoing state indifference. He wants a proper lung-check camp at the plant and a metalled road to the SC colony that holds through the monsoon."
     }
   ],
   "card": {
-    "name": "Basavaraj",
-    "ageLabel": "Mid-40s",
-    "emoji": "🌶️",
-    "role": "Wholesale chilli trader",
-    "place": "Shahapur town, Yadgir district",
-    "community": "Lingayat",
-    "tagline": "He buys chilli from farmers at dawn and watches prices erase his margins by afternoon.",
+    "name": "Mallikarjun",
+    "ageLabel": "Early 30s",
+    "emoji": "👷",
+    "role": "Cement plant contract labourer, smallholder farmer",
+    "place": "Gurmitkal, Yadgir district, Karnataka",
+    "community": "Madiga community, Kalyana Karnataka",
+    "tagline": "He carries limestone dust and red-gram hope in equal measure.",
     "household": [
       {
-        "who": "Wife",
+        "who": "Savitrabai, wife",
         "emoji": "👩"
       },
       {
-        "who": "Daughter (PU second-year)",
-        "emoji": "👧"
+        "who": "Mother, widowed and arthritic",
+        "emoji": "👵"
       },
       {
-        "who": "Son (ninth standard)",
+        "who": "Son, age 16",
+        "emoji": "🧑"
+      },
+      {
+        "who": "Son, age 12",
         "emoji": "👦"
       },
       {
-        "who": "Youngest daughter (fifth standard)",
+        "who": "Daughter, age 9",
         "emoji": "👧"
-      },
-      {
-        "who": "Mother (seventies)",
-        "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly earnings (good season)",
-        "value": "₹15,000–20,000"
+        "label": "Land",
+        "value": "~2 acres black soil"
       },
       {
-        "label": "Children in school",
+        "label": "Children",
         "value": "3"
       },
       {
-        "label": "Formal education",
-        "value": "7th standard"
+        "label": "Schooling reached",
+        "value": "Class 7"
+      },
+      {
+        "label": "Household members",
+        "value": "6"
       }
     ],
     "dayInLife": [
       {
-        "when": "Dawn",
-        "emoji": "🌅",
-        "text": "First farmers arrive at the APMC yard with their chilli sacks for inspection and bargaining."
+        "when": "Before 5 am",
+        "emoji": "🌑",
+        "text": "Rises and walks to the contractor's yard at the edge of Gurmitkal town."
       },
       {
         "when": "Morning",
-        "emoji": "⚖️",
-        "text": "Grades produce by colour and spice, negotiates prices, loads trucks bound for Hubli and Belagavi."
+        "emoji": "🏭",
+        "text": "Loads clinker and limestone bags onto trucks, paid piece-rate or daily wage."
       },
       {
-        "when": "Afternoon",
-        "emoji": "☕",
-        "text": "Paperwork and phone calls to buyers, chai at the APMC canteen, mental arithmetic never stops."
-      },
-      {
-        "when": "Off-season",
-        "emoji": "🧅",
-        "text": "Stocks onion and cotton seed on smaller scale to keep the godown running year-round."
+        "when": "Afternoon (farm days)",
+        "emoji": "🌾",
+        "text": "Tends two acres of red gram with Savitrabai when plant work slows or rains come."
       },
       {
         "when": "Evening",
-        "emoji": "🏠",
-        "text": "Home to family, discusses daughter's college costs and son's reluctance to study with his wife."
+        "emoji": "📚",
+        "text": "Checks on eldest son's tuition work; worries quietly about SSLC fees."
+      },
+      {
+        "when": "Night",
+        "emoji": "😮",
+        "text": "Dry cough worsens; no mask worth the name, no lung screening ever done."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🌶️",
-        "headline": "Dawn bargaining and vanishing margins at the APMC",
+        "emoji": "⛏️",
+        "headline": "Piece-rate plant work and red-gram fields keep the household afloat.",
         "points": [
-          "Buys dryland chilli from smallholders November to March, grades and sells in bulk to Hubli and Belagavi agents.",
-          "Commission agents and transport costs eat into profit; cash flow always tight, competition from larger traders growing.",
-          "Off-season stocks onion and cotton seed to keep godown running, but financial stress is constant."
-        ],
-        "stat": {
-          "value": "₹15,000–20,000",
-          "label": "monthly profit (good season)"
-        }
+          "He loads clinker and limestone bags; monthly take-home rarely reaches a modest salaried level.",
+          "Two acres of red gram supplement income, but the 2016-17 tur-dal price crash wiped out returns badly.",
+          "He kept the plant job as the steadier anchor after the crash, treating the farm as a supplement."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👧‍👦",
-        "headline": "Five people in two rooms, one income, many dreams",
+        "emoji": "🏠",
+        "headline": "Six people, one principal earner, decisions made jointly at home.",
         "points": [
-          "Wife manages household and helps sort chilli during peak season; mother helps with cooking and childcare.",
-          "Eldest daughter in second-year PU dreams of government teaching job; son in ninth standard prefers shop to study.",
-          "Decisions about education, dowry savings, and business loans rest with Basavaraj and his wife alone."
+          "Savitrabai takes daily-wage farm work in good seasons to supplement Mallikarjun's earnings.",
+          "The household holds a ration card, Gruha Jyothi connection, and a PMAY-assisted toilet.",
+          "His widowed, arthritic mother minds the younger children after school each day."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "📚",
-        "headline": "Seventh standard father pushes children toward degrees he never had",
+        "emoji": "🎒",
+        "headline": "Family bets on eldest son clearing SSLC and landing a government job.",
         "points": [
-          "Stopped school in seventh standard to help his father; determined his children will go further.",
-          "Daughter attends government PU college, wants BEd; tuition, textbooks, and bus fare add thousands per term.",
-          "Son struggles in English and maths, likely to leave after SSLC and join the business; youngest still in primary."
-        ],
-        "stat": {
-          "value": "7th",
-          "label": "standard completed"
-        }
+          "Mallikarjun reached class seven before his father's illness pulled him into daily labour.",
+          "Eldest son travels by KKRTC bus to the government high school in Gurmitkal town.",
+          "They pay modest extra-tuition fees, stretching the budget when plant work runs slow."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "🏥",
-        "headline": "Joint pain, diabetes queues, and no insurance safety net",
+        "emoji": "🫁",
+        "headline": "Limestone dust, fluoride fears and intermittent water supply are daily anxieties.",
         "points": [
-          "Intermittent joint pain from lifting sacks; no full check-up in years, relies on painkillers from medical shop.",
-          "Mother has diabetes and high blood pressure, managed at government hospital with long queues and rotating doctors.",
-          "No health insurance; any major illness means borrowing from relatives or moneylenders. 108 ambulance does not always arrive quickly."
+          "A dry cough worsens each winter; he has never had a formal lung screening done.",
+          "The family used their Ayushman Bharat card once, for a procedure after Savitrabai's complicated delivery.",
+          "Jal Jeevan Mission piped tap was installed at the house, but water supply remains intermittent."
         ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕉️",
-        "headline": "Lingayat ties bind business deals and social safety nets",
+        "emoji": "🪔",
+        "headline": "Yellamma jatre, Basavanna's dignity message and a shared neighbourhood dargah.",
         "points": [
-          "Visits Basaveshwara temple for festivals, wears linga; community trust matters more than written contracts in trade.",
-          "During Basava Jayanti and Shivaratri, whole town shuts down; contributes to temple fund when possible.",
-          "Community contacts extend loans and introduce buyers when cash is short, providing informal safety net."
+          "The Madiga quarter has its own Yellamma temple; the annual jatre draws relatives from surrounding villages.",
+          "He holds Basavanna's message of dignity across caste as a personal touchstone in daily life.",
+          "Savitrabai has lit incense at a dargah on the road toward Yadgir town, as neighbours also do."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🏛️",
-        "headline": "APMC fees paid, Article 371(J) benefits never seen",
+        "emoji": "🗳️",
+        "headline": "MGNREGA card, crop-loan waiver and scepticism that funds reach the ground.",
         "points": [
-          "Main government interaction through APMC market regulation and Revenue Department trade license; never accessed bank loan schemes.",
-          "Heard of Article 371(J) mostly for job quotas; doubts KKRDB money reaches small traders like him.",
-          "Uses 108 ambulance, government hospital, and PU college—all under-resourced. Politicians appear at elections, then disappear."
+          "He raised the broken road to the SC colony at a gram sabha; it was partially repaired after.",
+          "The 2016-17 crop-loan waiver cleared a kisan credit card debt that had been hanging over the family.",
+          "He credits new school buildings and an improved PHC to the Aspirational District programme."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "⚖️",
-        "headline": "Price crashes, government neglect, and hope pinned on daughter's teaching job",
+        "emoji": "💭",
+        "headline": "Proud of Yadgir's dal identity, quietly angry about contract work and neglect.",
         "points": [
-          "Greatest worry is agricultural price volatility—glut or demand drop destroys margin and leaves unsold stock.",
-          "Proud daughter doing well in college, hopes she secures government job for security trade cannot guarantee.",
-          "Resents Yadgir remains Karnataka's poorest district despite Kalyana Karnataka funding—sees little evidence in Shahapur's roads or schools."
+          "He resents the plant's contract-only rolls, which mean no provident fund and no paid sick leave.",
+          "He feels Bengaluru conflates all of north Karnataka, erasing the distinct Hyderabad-Karnataka history here.",
+          "He wants a lung-check camp at the plant and a metalled road through the monsoon to the SC colony."
         ]
       }
     ],
     "worries": [
-      "Price crashes",
-      "Daughter's college costs",
-      "Son's disinterest in school",
-      "Medical emergencies",
-      "Larger traders",
-      "Government neglect"
-    ]
+      "Eldest son's SSLC",
+      "371(J) quota access",
+      "Limestone dust, lungs",
+      "Coaching fees burden",
+      "Road to SC colony",
+      "Drought and dal prices"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Mallikarjun, a cement plant contract labourer and smallholder farmer in Yadgir district, Karnataka.",
+          "say": "I am Mallikarjun, a cement plant contract labourer and smallholder farmer in Yadgir district, Karnataka."
+        },
+        {
+          "scene": "household",
+          "text": "Six of us share one home — my wife Savitrabai, my widowed mother, two sons, and our daughter.",
+          "show": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before five in the morning I walk to the contractor's yard to load clinker and limestone bags onto trucks.",
+          "say": "Before five in the morning I walk to the contractor's yard to load clinker and limestone bags onto trucks.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "On farm days, Savitrabai and I tend our two acres of red gram together when plant work slows or rains come.",
+          "show": [
+            2
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Each evening I check my eldest son's tuition work, and each night my dry cough reminds me of the dust.",
+          "show": [
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My biggest worries: my eldest son's SSLC, coaching fees, limestone dust in my lungs, and drought hitting dal prices.",
+          "show": [
+            0,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am a composite persona built from public data. I am not a real person, but these struggles are very real."
+        }
+      ]
+    }
   },
   "traits": {
     "age": "44",
-    "occupation": "Wholesale chilli merchant",
-    "community": "Lingayat"
+    "occupation": "Cement plant contract loader",
+    "community": "Madiga (Scheduled Caste)"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Yadgir district",
+        "url": "https://en.wikipedia.org/wiki/Yadgir_district",
+        "revid": 1386876551
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-580-male",
   "source": "generated",
-  "createdAt": "2026-11-25T00:46:11+00:00"
+  "createdAt": "2026-12-08T07:31:08+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "Fees and cost",
+          "detail": "Extra tuition fees strain the budget when piece-rate plant work slows down."
+        },
+        {
+          "emoji": "🏭",
+          "label": "Child labour pull",
+          "detail": "A cement plant and farm nearby could draw older sons into early wage work."
+        },
+        {
+          "emoji": "👧",
+          "label": "Girl marriage risk",
+          "detail": "District norms documented withdrawing girls for marriage as they enter secondary age."
+        },
+        {
+          "emoji": "📖",
+          "label": "Teacher shortage",
+          "detail": "Documented absent teachers in Yadgir could undercut confidence in schooling's worth."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-580",
+        "pressures": [
+          "When plant work slows, tuition fees for the eldest son become hard to meet, raising the chance he is pulled out before SSLC.",
+          "If the eldest son or the twelve-year-old began earning at the plant or farm, the household's immediate income need could override schooling plans.",
+          "The nine-year-old daughter is below current risk age, but if district norms of early withdrawal persist, she may face marriage pressure before completing secondary school.",
+          "If teachers are absent and unpenalised at the government high school the eldest son attends by KKRTC bus, his SSLC preparation is weakened and dropout risk rises."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the nine-year-old daughter's secondary school attendance would be most at risk; the card shows a PMAY-assisted toilet is present.",
+        "district": "The dominant district factor concerns English-medium instruction. The card shows the children attend a Kannada-medium government school and the household speaks Kannada as its primary language, so English-medium availability is not what shapes their schooling choices."
+      },
+      "dataLens": {
+        "area": "Yadagiri",
+        "changes": [
+          {
+            "factor": "% Schools with Functional Total Toilets",
+            "effect": "The government high school the eldest son attends ranks low on functional toilets statewide. If toilets are non-functional there, it quietly discourages the daughter from continuing when she reaches secondary age."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "With classrooms ranked in the middle third statewide, deteriorating rooms at the eldest son's school could signal low state commitment to families like Mallikarjun's who are already weighing fees against returns."
+          },
+          {
+            "factor": "% Schools with CCE Implemented",
+            "effect": "Yadgir ranks near the bottom in CCE implementation. Without continuous assessment, the eldest son's SSLC result rests entirely on a single high-stakes exam, raising the cost of any stumble for this household."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Library",
+          "effect": "Yadgir ranks last in Karnataka on school library access. Without a library, the eldest son preparing for SSLC and the twelve-year-old behind him must rely solely on what the household can pay for in private tuition, deepening the fee burden Mallikarjun already worries about."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-580",
+      "underFive": "No child under five lives in this household; the youngest child is age nine.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here now. If Savitrabai has a future pregnancy, any child born would eventually need reliable anganwadi enrolment, which remains critically low in Yadagiri."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The family has used their Ayushman Bharat card once, showing real but fragile coverage. If young relatives or future children in this household face illness, gaps in scheme coverage could delay treatment and worsen nutrition outcomes."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "The household has no current pregnancy. If a future pregnancy occurs, Savitrabai's intermittent access to health services and water supply could make sustained iron-folic acid adherence for the full required period difficult."
+        }
+      ]
+    }
+  }
 }

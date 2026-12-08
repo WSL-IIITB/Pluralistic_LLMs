@@ -1,0 +1,105 @@
+{
+  "personaId": "29-573-female",
+  "version": "ce02e6e877",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "a Vokkaliga woman in her late thirties living in a sugarcane-growing village in Malavalli taluk",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "a Vokkaliga woman in her late thirties living in a sugarcane-growing village in Malavalli taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village in Malavalli taluk, Mandya district",
+      "quote": "living in a sugarcane-growing village in Malavalli taluk, Mandya district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Daily wage worker at jaggery-making unit",
+      "quote": "Three days a week she walks to a small jaggery-making unit on the outskirts of the village",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Hemavathi belongs to the Vokkaliga community, the numerically dominant agricultural community of Mandya district",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (observes Mariamma temple and Melukote festivals)",
+      "quote": "the family observes the festivals of their village Mariamma temple and joins the broader pilgrimage crowd at Melukote",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Her daughter Sindhu, thirteen, attends the government Kannada-medium school in town",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, two children, mother-in-law, unmarried brother-in-law",
+      "quote": "Hemavathi lives in a joint household with her husband Ravi, their two children, her mother-in-law, and Ravi's younger brother who is unmarried",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter aged 13, son aged 10",
+      "quote": "Her daughter Sindhu, thirteen, attends the government Kannada-medium school in town; her son Chetan, ten, is at the same school's lower section",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Small irrigated plot (husband and brother-in-law farm it)",
+      "quote": "their small irrigated plot, where her husband and his brother grow paddy in one season and sugarcane in the other",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Daily wage plus household farm income",
+      "quote": "She earns a daily wage that supplements the household's main income from their small irrigated plot",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed SSLC from government high school",
+      "quote": "Hemavathi completed her SSLC from the government high school in Malavalli town, the first woman in her immediate family to do so",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Pucca house with small yard",
+      "quote": "The house is pucca, built on land that has been in the family for two generations, with a small yard",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Household filter for drinking water",
+      "quote": "the family uses a household filter for drinking water",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walks; children travel by KSRTC bus",
+      "quote": "The children travel by KSRTC bus, and since the Shakti scheme Sindhu's pass is free",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "PHC in Malavalli town; government hospital in Mandya city",
+      "quote": "The nearest primary health centre is in Malavalli town, adequate for fevers and minor injuries but limited for anything more serious",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Malavalli taluk, Mandya district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Mandya district",
+        "url": "https://en.wikipedia.org/wiki/Mandya_district",
+        "revid": 1374537344
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:11+00:00",
+  "studyFraming": []
+}

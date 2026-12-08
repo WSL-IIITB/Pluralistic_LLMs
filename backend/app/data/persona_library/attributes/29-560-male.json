@@ -1,0 +1,100 @@
+{
+  "personaId": "29-560-male",
+  "version": "5487a733ee",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "Thipperudrappa is a composite portrait of a middle-aged Lingayat artisan from Koppal town",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "He is a composite portrait of the craftsmen, small traders and household heads of Koppal's taluk headquarters",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Koppal town",
+      "quote": "a middle-aged Lingayat artisan from Koppal town who inherits the GI-tagged Kinhal wooden toy tradition",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Kinhal wooden toy craftsman",
+      "quote": "Thipperudrappa works from a modest workshop attached to his house on the edge of Koppal town, shaping and painting the distinctive Kinhal wooden toys",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Lingayat",
+      "quote": "Thipperudrappa's family identifies as Lingayat, following the Veerashaiva tradition rooted in Basavanna's twelfth-century Sharana movement",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Veerashaiva / Lingayat",
+      "quote": "Thipperudrappa's family identifies as Lingayat, following the Veerashaiva tradition rooted in Basavanna's twelfth-century Sharana movement",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Thipperudrappa studied up to the tenth standard at a Kannada-medium government high school in Koppal town",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, elderly mother, son and daughter",
+      "quote": "Thipperudrappa lives in a joint household with his wife Savitrabai, his elderly mother, and their two children",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: son aged 16, daughter aged 12",
+      "quote": "their two children — a son of sixteen and a daughter of twelve",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Small vegetable patch behind house",
+      "quote": "the small vegetable patch behind the house where she grows brinjal and chillies",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Uneven; festival season busy, summer lean",
+      "quote": "Income is uneven: festival season from Dasara through Sankranti is busy; summer is lean",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to tenth standard (SSLC)",
+      "quote": "Thipperudrappa studied up to the tenth standard at a Kannada-medium government high school in Koppal town. He passed his SSLC",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Modest house with attached workshop",
+      "quote": "Thipperudrappa works from a modest workshop attached to his house on the edge of Koppal town",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "KKRTC buses to Hospet and Gangavathi",
+      "quote": "KKRTC buses connect him to Hospet and Gangavathi markets, where he occasionally sets up at melas",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government hospital in Koppal town",
+      "quote": "He manages it with occasional visits to the government hospital in Koppal town",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Koppal town, Koppal district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Koppal district",
+        "url": "https://en.wikipedia.org/wiki/Koppal_district",
+        "revid": 1387071078
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:16+00:00",
+  "studyFraming": []
+}

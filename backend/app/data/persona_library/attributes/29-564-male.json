@@ -1,0 +1,95 @@
+{
+  "personaId": "29-564-male",
+  "version": "50ee00eacd",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "a middle-aged Lingayat smallholder farmer from Hirekerur taluk",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "a composite portrait of the men who anchor their households to the land",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Hirekerur taluk, Haveri district",
+      "quote": "a middle-aged Lingayat smallholder farmer from Hirekerur taluk in Haveri district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer growing cotton and chilli",
+      "quote": "Keshava cultivates roughly four acres of black-soil land near Hirekerur town, dividing the plot between BT cotton and a strip of chilli",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Sadar Lingayat",
+      "quote": "Keshava belongs to the Sadar Lingayat community, one of the occupational sub-groups within the broader Lingayat fold",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Lingayat",
+      "quote": "The family observes Basava Jayanti seriously, and the children know the vachanas of Basavanna and Allama Prabhu",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "cooking jolada rotti and ennegai for most meals",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, daughter, son, widowed mother",
+      "quote": "Keshava's household consists of himself, his wife Savvakka, their two children — a daughter of sixteen and a son of twelve — and his widowed mother",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter sixteen, son twelve",
+      "quote": "their two children — a daughter of sixteen and a son of twelve",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly four acres of black-soil land",
+      "quote": "Keshava cultivates roughly four acres of black-soil land near Hirekerur town",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Volatile; crops plus buffalo milk sales",
+      "quote": "In a good year his combined income from both crops covers household expenses with a small surplus, but prices are volatile",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed Class ten, went no further",
+      "quote": "Keshava completed Class ten at the government high school in Hirekerur and went no further",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Shared tempo for produce; NWKRTC bus for daughter",
+      "quote": "he hauls produce by shared tempo rather than going himself",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC nearby; referrals to Haveri district hospital",
+      "quote": "The nearest government primary health centre is a few kilometres from their village and handles basic ailments adequately, but referrals for anything serious go to the district hospital in Haveri town",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Hirekerur taluk, Haveri district, Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Haveri district",
+        "url": "https://en.wikipedia.org/wiki/Haveri_district",
+        "revid": 1388503294
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:34+00:00",
+  "studyFraming": []
+}

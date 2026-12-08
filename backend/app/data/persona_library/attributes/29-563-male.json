@@ -1,0 +1,103 @@
+{
+  "personaId": "29-563-male",
+  "version": "cdabcf1be5",
+  "attributes": {
+    "age": {
+      "value": "Late forties",
+      "quote": "a male smallholder arecanut farmer in his late forties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "a male smallholder arecanut farmer in his late forties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village a few kilometres outside Sirsi town, Uttara Kannada",
+      "quote": "living in a village a few kilometres outside Sirsi town, the commercial headquarters of Uttara Kannada district's ghat-top interior",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder arecanut farmer",
+      "quote": "He and his wife cultivate about two and a half acres of arecanut intercropped with pepper and cocoa",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Havyaka Brahmin",
+      "quote": "He belongs to the Havyaka Brahmin community, a Kannada-dialect-speaking, traditionally landowning caste",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Havigannada (Kannada dialect)",
+      "quote": "Havyaka households in Uttara Kannada's ghat taluks speak their own Kannada dialect, Havigannada",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, wife, and fifteen-year-old daughter; elder son in Bengaluru",
+      "quote": "His household is a nuclear family of four sharing a tiled house on the plantation land his father and grandfather worked before him",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: elder son (adult, in Bengaluru), daughter aged fifteen",
+      "quote": "They have two children: an elder son who has moved to Bengaluru for factory work, and a fifteen-year-old daughter in a government high school",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "About two and a half acres of arecanut, pepper, and cocoa",
+      "quote": "He and his wife cultivate about two and a half acres of arecanut intercropped with pepper and cocoa",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Roughly Rs 1.5–3 lakh per year after loan repayments",
+      "quote": "depend on a monsoon- and disease-sensitive income of roughly Rs 1.5-3 lakh a year after loan repayments",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to SSLC (Class 10)",
+      "quote": "He studied up to SSLC (Class 10) at a government high school and did not continue further",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Tiled house on plantation land",
+      "quote": "a nuclear family of four sharing a tiled house on the plantation land his father and grandfather worked before him",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Small check-dam via drip lines during dry months",
+      "quote": "drip lines that carry water up from a small check-dam during the dry months",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Travels to Sirsi town; daughter uses shared auto and state buses",
+      "quote": "Market days take him into Sirsi town... His daughter currently travels to a nearby government high school by a shared auto",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre nearby; private clinics and district hospital in Sirsi",
+      "quote": "the family relies on a primary health centre a few kilometres away for common illnesses, vaccination and antenatal care, and on private clinics in Sirsi town when they can afford them",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Village a few kilometres outside Sirsi town, Uttara Kannada",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Uttara Kannada",
+        "url": "https://en.wikipedia.org/wiki/Uttara_Kannada",
+        "revid": 1388515973
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:10:05+00:00",
+  "studyFraming": [
+    "tagline: Havyaka arecanut grower whose daughter's schooling hangs on bad roads, disease and harvest income.",
+    "worry: Daughter's schooling"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "personaId": "29-578-female",
+  "version": "e80256d4d5",
+  "attributes": {
+    "gender": {
+      "value": "Woman",
+      "quote": "Savitha is a composite portrait of a Vokkaliga woman smallholder farmer",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Gundlupete taluk, Chamarajanagara district",
+      "quote": "a Vokkaliga woman smallholder farmer in the drought-prone plains of Gundlupete taluk, Chamarajanagara district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer growing rainfed ragi and cotton",
+      "quote": "grows rainfed ragi and a small patch of cotton on inherited land at the edge of the Bandipur forest corridor",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Savitha belongs to the Vokkaliga community, which has a visible presence in Gundlupete",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Savitha studied through class eight at the government Kannada-medium school in her village",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband Ramesha, mother-in-law, daughter 14, son 10",
+      "quote": "Savitha lives in a plastered two-room house with her husband Ramesha, her mother-in-law, and two children",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 14, son aged 10",
+      "quote": "two children, a daughter of fourteen and a son of ten",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Two acres inherited, rainfed",
+      "quote": "She has a Bhoomi-registered land record for her two acres",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Few thousand rupees a month in good season",
+      "quote": "Household cash rarely exceeds a few thousand rupees a month in a good season and can fall below subsistence after drought",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied through class eight",
+      "quote": "Savitha studied through class eight at the government Kannada-medium school in her village before the family needed her labour at home",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Plastered two-room house",
+      "quote": "Savitha lives in a plastered two-room house",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "KSRTC bus; hired auto for health needs",
+      "quote": "travelling by KSRTC bus using the Shakti scheme",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre Gundlupete; taluk hospital; Mysuru for serious cases",
+      "quote": "The nearest primary health centre is in Gundlupete town, but it frequently lacks a resident doctor, and Savitha has learned to judge which ailments can wait",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "age",
+      "value": "Age not stated",
+      "quote": ""
+    },
+    {
+      "key": "water_source",
+      "value": "Household tap (intermittent) and open well on field boundary",
+      "quote": "She received the household tap connection promised under Jal Jeevan Mission but water supply is intermittent, and she still relies on the open well"
+    }
+  ],
+  "placeCheck": {
+    "place": "Gundlupete taluk, Chamarajanagara",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Chamarajanagar district",
+        "url": "https://en.wikipedia.org/wiki/Chamarajanagar_district",
+        "revid": 1389585952
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:41+00:00",
+  "studyFraming": []
+}

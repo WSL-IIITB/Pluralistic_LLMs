@@ -1,0 +1,100 @@
+{
+  "personaId": "29-559-male",
+  "version": "726066e5b1",
+  "attributes": {
+    "age": {
+      "value": "Mid-forties",
+      "quote": "Yallappa is a composite portrait of a Madiga Scheduled Caste man in his mid-forties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "a Madiga Scheduled Caste man in his mid-forties living and working in Sindhanur taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Sindhanur taluk, Raichur",
+      "quote": "living and working in Sindhanur taluk, at the heart of Raichur's Tungabhadra Left Bank Canal paddy belt",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Supervises loading workers at a rice mill",
+      "quote": "he supervises a team of loading workers who shift paddy sacks from the drying yard onto trucks bound for wholesale markets",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Madiga Scheduled Caste",
+      "quote": "Yallappa belongs to the Madiga Scheduled Caste community, one of the numerically significant Dalit groups across Raichur district",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Observes Yellamma festival; Ambedkarite identity",
+      "quote": "Yallappa himself observes the festival but is less regular in formal worship, spending more energy in the local Ambedkar Jayanti committee",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Yallappa studied up to the eighth standard in a Kannada-medium government school in a nearby village",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, two daughters, widowed mother",
+      "quote": "his wife Sumitra, their two daughters aged fifteen and eleven, and his widowed mother who is in her late sixties",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two daughters, aged fifteen and eleven",
+      "quote": "their two daughters aged fifteen and eleven",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Twelve to fourteen thousand rupees per month average",
+      "quote": "His monthly income averages around twelve to fourteen thousand rupees across the year, though it bunches irregularly",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to eighth standard",
+      "quote": "Yallappa studied up to the eighth standard in a Kannada-medium government school in a nearby village before his father's illness pulled him into daily labour",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Rented two-room house",
+      "quote": "Yallappa lives in a rented two-room house in a predominantly Madiga locality on the southern edge of Sindhanur town",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Jal Jeevan Mission tap connection in their lane",
+      "quote": "Yallappa's family has begun using the Jal Jeevan Mission tap connection installed in their lane two years ago, though the supply is intermittent in summer",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "KKRTC bus; shared autorickshaw when bus is missed",
+      "quote": "He pays for a shared autorickshaw when he misses the first KKRTC bus",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "District hospital, PHC, government hospital in Raichur city",
+      "quote": "The family holds Ayushman Bharat and Arogya Karnataka cards and used one for Yallappa's mother's knee treatment at the government hospital in Raichur city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Sindhanur taluk, Raichur district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Raichur district",
+        "url": "https://en.wikipedia.org/wiki/Raichur_district",
+        "revid": 1373642972
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:10+00:00",
+  "studyFraming": []
+}

@@ -1,0 +1,100 @@
+{
+  "personaId": "29-561-female",
+  "version": "1e1bbfb8cb",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "Kavitha is a composite portrait of a Lingayat Panchamasali woman in her late thirties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Kavitha is a composite portrait of a Lingayat Panchamasali woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Ron taluk town, Gadag district",
+      "quote": "farms a few acres of black-soil dryland near the Ron taluk town in Gadag district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Farmer, onion and cotton cultivation",
+      "quote": "managing onion and cotton cultivation with her husband while keeping the household together",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Panchamasali Lingayat",
+      "quote": "Kavitha's family is Panchamasali Lingayat, the numerically dominant sub-group in this part of Gadag district",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Kavitha herself studied through Class eight at the government Kannada-medium school in Ron town",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband Siddappa, mother-in-law, two children",
+      "quote": "Kavitha lives in a joint household with her husband Siddappa, her mother-in-law, and two children",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter aged 14, son aged 11",
+      "quote": "two children — a daughter of fourteen and a son of eleven",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly three acres of black-soil dryland",
+      "quote": "their roughly three acres of black-soil land on the outskirts of Ron town",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Uneven farm income; supplemented by wage labour in poor years",
+      "quote": "During good seasons the household clears enough to cover school fees and household needs; in poor years Kavitha takes on wage labour",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied through Class eight",
+      "quote": "Kavitha herself studied through Class eight at the government Kannada-medium school in Ron town",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Modest house owned outright",
+      "quote": "The household owns the modest house outright, inherited through the Lingayat customary practice",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Jal Jeevan Mission tap connection",
+      "quote": "makes sure the children drink from the Jal Jeevan Mission tap connection installed two years ago",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "NWKRTC bus; Shakti free-bus pass",
+      "quote": "She uses the Shakti free-bus pass on NWKRTC routes when she travels to Gadag market or the district hospital",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "PHC in Ron town; GIMS Gadag for serious illness",
+      "quote": "The nearest primary health centre is in Ron town and Kavitha uses it for routine matters, but any serious illness means a trip to the Government Institute of Medical Sciences in Gadag",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Ron taluk, Gadag district, Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Gadag district",
+        "url": "https://en.wikipedia.org/wiki/Gadag_district",
+        "revid": 1387441883
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:22+00:00",
+  "studyFraming": []
+}

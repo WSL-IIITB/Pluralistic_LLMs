@@ -3,224 +3,377 @@
   "districtName": "Chitradurga",
   "regionId": "bayaluseeme",
   "gender": "female",
-  "name": "Bhavani",
-  "place": "Hiriyur town, Chitradurga",
-  "definition": "Bhavani is a composite portrait of a Bhovi woman in her late thirties living in Hiriyur town, Chitradurga district, whose household relies on handloom weaving, dairy income and borewell-dependent agriculture in the semi-arid Bayaluseeme plains. She bridges the region's traditional weaving economy, its chronic water scarcity and the daily pressures of raising children on irregular cash flows.",
+  "name": "Triveni",
+  "place": "Holalkere taluk, Chitradurga",
+  "definition": "Triveni is a composite portrait of a Bhovi-community woman in her late thirties farming a small rainfed holding in Holalkere taluk, Chitradurga district. She embodies the particular pressures of a semi-arid dryland household dependent on erratic monsoon, deepening borewells, and the quiet resilience of a community long associated with the rocky terrain around Chitradurga.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Bhavani wakes at five to milk the two Amrita Mahal cross cows her husband bought three years ago with a district loan. She walks the milk to the Hiriyur town cooperative dairy collection point by six-thirty, earning roughly four thousand rupees a month when the cows are in milk, though this year the fodder cost climbed because groundwater dropped and green-feed became scarce. After breakfast she sits at the pit-loom in the rear room, weaving cotton dhoties and sarees on order from a Chitradurga town trader who supplies the yarn and pays per piece—twelve to fifteen rupees per metre, so a full saree takes two days and brings in around two hundred and fifty rupees. Her husband and his younger brother share the second loom and also do borewell-pump repairs in nearby villages for cash. The working day runs until eight in the evening with a break for lunch and the afternoon milk collection; the household earns roughly twelve to fifteen thousand rupees a month when both looms run and the cows give milk, but income drops sharply in summer when demand for cotton cloth falls and the cows go dry."
+      "profile": "Triveni wakes before sunrise to begin the day's work on the roughly two-acre rainfed plot her household cultivates on the outskirts of a small halli near Holalkere town. The main crops are ragi and sunflower, with a strip of groundnuts sown in years when the first monsoon showers arrive on time. Ragi is both food and income: a portion is stored in a mud granary for the family's own consumption of ragi mudde, the remainder sold at the weekly santhe in Holalkere. Income is thin and irregular. In a good-rainfall year the household clears enough to pay for seeds, fertiliser and a share of the diesel bill for the borewell; in a poor year expenses outrun earnings and they borrow from a self-help group. Between harvests Triveni takes casual agricultural labour on neighbouring plots — weeding, threshing — for daily wages that help bridge the lean months. Her husband also does occasional digging and earthwork labour, drawing on the Bhovi community's traditional stoneworking skills, supplementing farm income when MGNREGA work-orders come through the gram panchayat."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Bhavani lives with her husband, their three children, her mother-in-law and her husband's younger brother in a two-room stone house with a tiled weaving shed at the back. Her eldest daughter, aged sixteen, finished tenth standard last year at the Government High School in Hiriyur and now helps at the loom and with housework; Bhavani had hoped she would continue to PU College but the girl wanted to stay home, saying the college was too far and the fees too high. Her son, thirteen, is in eighth standard at the same school and says he wants to study engineering in Davanagere, though Bhavani worries about the cost. The youngest, a daughter aged nine, attends the Kannada-medium primary school near the weekly market. Her mother-in-law, now in her seventies, manages the kitchen and the small vegetable patch behind the house; her husband and brother-in-law share the farm work and weaving. Bhavani does all the cooking, cleaning, childcare and milk selling; her husband decides when to take loans or sell produce, though she controls the daily milk money."
+      "profile": "The household consists of Triveni, her husband Chandrappa, their two children, and Chandrappa's widowed mother, who is in her mid-sixties. The elder child, a daughter of fourteen, attends the government high school in Holalkere town, travelling by foot and occasionally by bus when she has the fare. The younger child, a boy of ten, is enrolled in the government primary school closer to the halli. Triveni manages the kitchen, the ragi granary, and the daily coordination of farm tasks while her mother-in-law helps with cooking and minding the younger child. Chandrappa makes most formal decisions at the panchayat level, but Triveni runs the SHG account and negotiates the vegetable purchases and seed credit at the local input shop. Caregiving for the elder woman falls primarily on Triveni; a government health card and the nearest PHC in Holalkere are what the family depends on for her recurring joint pain."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Bhavani herself studied only until fifth standard—her parents pulled her out to help at home when her mother fell ill. She is determined that her children finish at least SSLC. Her son attends the Government High School, paying nothing for tuition under the state scheme but needing money for notebooks, the school bag, shoes and the annual sports-day fee, together around two thousand rupees a year; he also wants a smartphone for online classes, which the household cannot afford. Her younger daughter's primary school is free and closer, but Bhavani must still buy the uniform and pay for the mid-day meal contribution during festivals. The eldest daughter passed SSLC with a second class and was eligible for the government PU College seat, but the college is six kilometres away in the next town, the bus fare would cost fifteen hundred a month under the Shakti scheme's inter-district cap, and the girl said she felt uncomfortable travelling alone. Bhavani regrets the decision but believes it was the daughter's choice; she hopes the younger girl will be braver. The family dreams of the son becoming an engineer—Davanagere's Bapuji colleges are often mentioned—but they have no savings for fees or hostel costs."
+      "profile": "Triveni herself studied up to class seven in a government Kannada-medium school before family circumstances led her to stay home and help on the farm. She regards this as a gap she does not want repeated for her children. Her daughter attends the government high school in Holalkere, where fees are nominal but costs accumulate in notebooks, bus fare on rainy days, and the occasional private tuition for mathematics. Triveni hopes the girl will complete SSLC and sit the entrance for a government ITI or nursing course — a path she has heard of through the SHG network. The younger son is at the local primary school, where the midday meal keeps attendance regular. The family has heard of Morarji Desai residential schools and has spoken to the taluk social-welfare office about whether her daughter might qualify for a free hostel seat for class nine onwards, which would reduce the daily travel burden and the family's anxiety about a teenage girl on the road alone after dark."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Bhavani draws drinking water from the town's piped supply, which arrives every third day and tastes faintly bitter; the anganwadi worker once told her the underground water in Hiriyur has fluoride, though the tap scheme is supposed to treat it. Her mother-in-law has brown-stained teeth and joint pain, which the government hospital doctor said might be skeletal fluorosis, common in Chitradurga's borewell belt. Bhavani herself has chronic lower-back pain from sitting at the loom and carrying the milk cans, and occasional breathlessness, but she has never had time for a full check-up; the nearest government hospital is in Hiriyur town and the queue for the orthopaedic outpatient clinic can take half a day. Her youngest daughter was anaemic two years ago—the anganwadi gave iron syrup—but is better now. The household spends around five hundred rupees a month on outside medicines from the town pharmacy when anyone falls sick, because the government hospital often runs out of stock. Bhavani worries most about her mother-in-law's frailty and the cost of any serious illness; they have no health insurance, though they registered for Ayushman Bharat and are waiting for the card."
+      "profile": "The household drinks water from the village overhead tank, supplied under the Jal Jeevan Mission connection installed two years ago; before that the family drew from an open well whose water had a slight metallic taste that Triveni now suspects may have caused the slight mottling on her daughter's teeth — a concern she has raised with the PHC nurse, who mentioned fluoride. The Primary Health Centre at Holalkere handles routine illness, but any serious case — a complicated delivery, a fracture, a fever that does not break — means hiring an auto to Chitradurga town, where the district hospital sits. Triveni herself suffered from anaemia during her second pregnancy and was given iron supplements through the anganwadi; she still takes them irregularly. The summer heat on the open field is punishing; she covers herself with a cotton dupatta and drinks from a clay pot, but heat exhaustion is a real seasonal risk. Pesticide handling during the groundnut season worries her because the family cannot always afford gloves."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Bhavani's family belongs to the Bhovi community, traditionally stone-masons and lime-burners, though her husband's family shifted to handloom weaving two generations ago when the quarry work became irregular. The Bhovis in Hiriyur have their own neighbourhood near the old fort area, and the community association organises the annual jatre at the Bhovi Devasthana in the town, dedicated to a local guardian deity. Bhavani attends temple on Tuesdays and during Shivaratri, when the family makes a day trip to the Murugha Mutt in Chitradurga town; the mutt runs a free meal hall and a school that some Bhovi families send their children to, though Bhavani's children attend the government school. She speaks Kannada at home with a local accent distinct from the Telugu-border towns, and her mother-in-law still knows some old Bhovi work songs, though the younger generation does not sing them. Social ties within the Bhovi neighbourhood are strong—families lend each other money during weddings or medical emergencies—but there is little day-to-day interaction with the Vokkaliga or Lingayat families who dominate the town's trade and farm ownership."
+      "profile": "The Bhovi community, traditionally associated with stonecutting, well-digging and earthwork, has a dense presence in the rocky landscapes around Chitradurga, and Triveni's extended family network spreads across two or three hamlets in Holalkere taluk. Social life is organised around the extended kin group, the SHG that meets monthly, and the annual jatre at the local devaru shrine. The women's SHG, formed under a government scheme and linked to a district cooperative bank, is a rare space where Triveni holds formal standing and a passbook in her own name. She observes the major Veerashaiva festivals, including Shivaratri, and the household visits the Murugha Mutt in Chitradurga town once or twice a year, where the mutt's dasoha provides a free meal. The Jain basadi at Heggere is part of the landscape of piety she knows, though it belongs to a different community. Caste identity still shapes access to water sources, common land and panchayat office in ways she navigates daily without naming them directly."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Bhavani's household has a yellow ration card and collects five kilograms of rice and two of wheat each month from the fair-price shop, though the shop often opens late and the queue is long. They applied for an Ayushman Bharat card two years ago after a government camp in Hiriyur, but the card has not arrived; when her mother-in-law needed an X-ray last year they paid out of pocket. Her husband's younger brother got thirty days of MGNREGA stone-pitching work on the taluk road last summer, which brought in sixty-two hundred rupees, but the payment came four months late. The local gram panchayat is Vokkaliga-dominated and Bhavani feels the Bhovi colony's roads and drainage get less attention; she once went with a neighbourhood delegation to the taluk office over a blocked drain, and the officials listened politely but did nothing. She does not follow politics closely but knows the Murugha Mutt's backing matters in Chitradurga and that her community is classified as OBC, not SC, which her husband says costs them hostel seats."
+      "profile": "Triveni's household holds a ration card under NPHH and draws rice and ragi through the fair-price shop. She registered for MGNREGA through the panchayat and the household has received work in past drought years, primarily bund construction and tank desilting, though the number of days sanctioned has varied. The PM Fasal Bima Yojana crop-insurance form was filled out by Chandrappa with help from the raithamitra at the input cooperative, but a previous claim after a hailstorm yield loss took two seasons to process and paid less than expected. Under the state government's Gruha Lakshmi scheme Triveni receives a monthly transfer to her Aadhaar-linked bank account, which she uses primarily for the children's school costs and household provisions. She has ridden the KSRTC bus at no cost under the Shakti scheme to reach Chitradurga town for ration-card corrections and PHC follow-ups. The gram panchayat ward member is someone she knows, and she attends gram sabhas when they fall on a day without pressing farm work."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Bhavani is proud of keeping the household and the loom running despite the water crisis, the fodder price rise and the irregular weaving income, but she worries constantly about money—whether the cows will stay in milk, whether the trader will cut the cloth price again, whether her son can afford college. She blames the borewell contractors for sinking pumps too deep and the government for delaying the Yettinahole scheme, though she is not sure the promised water will ever reach Hiriyur. She is frustrated that her eldest daughter did not continue schooling and fears the same will happen to the younger girl unless the PU College opens a hostel or the bus fare drops to nothing. What she wants most is a reliable town water supply without fluoride, stable weaving orders so the loom is not idle for months, and enough savings to send her son to Davanagere for a diploma course. She resents that Hiriyur supplies labour and stone to Bengaluru's construction sites but gets no piped Cauvery water or factory jobs in return, and she is tired of being told that handloom is a dying trade when every household she knows still weaves because there is no other work."
+      "profile": "Triveni's foremost worry is the borewell: the existing one was drilled to nearly two hundred feet and the yield has been dropping each summer, so the family faces a possible re-boring bill they cannot absorb without debt. After water, the ragi price at the santhe is her constant anxiety — a poor farmgate price in a year of average harvest cancels out the labour entirely. She is proud that her daughter is continuing in school past the age when she herself had to stop, and she speaks with restrained confidence about the girl's prospects if the family can hold things together for four more years. She resents that the Bhadra Upper Bank Canal's extension, long promised for Chitradurga's drier taluks, has not reached her fields; assured canal water would, she believes, transform what her land can produce. She reads nothing herself but listens to the Kannada news on a small phone speaker each evening and absorbs district news through the SHG network. Her understanding of the Chitradurga Fort and the Onake Obavva story is a point of local pride — she tells it to her children as a story about what women from this land are capable of."
     }
   ],
   "card": {
-    "name": "Bhavani",
+    "name": "Triveni",
     "ageLabel": "Late thirties",
-    "emoji": "🧵",
-    "role": "Weaver and dairy worker",
-    "place": "Hiriyur town, Chitradurga",
-    "community": "Bhovi",
-    "tagline": "She keeps the loom running and the cows milked despite water scarcity and irregular income.",
+    "emoji": "👩‍🌾",
+    "role": "Dryland farmer and agricultural labourer",
+    "place": "Holalkere taluk, Chitradurga district",
+    "community": "Bhovi community",
+    "tagline": "She farms rocky dryland and holds her household together with quiet determination.",
     "household": [
       {
-        "who": "Husband, weaver and pump repairer",
+        "who": "Chandrappa, husband",
         "emoji": "👨"
       },
       {
-        "who": "Daughter, 16, helps at loom",
+        "who": "Daughter, 14, high school",
         "emoji": "👧"
       },
       {
-        "who": "Son, 13, eighth standard",
+        "who": "Son, 10, primary school",
         "emoji": "👦"
       },
       {
-        "who": "Daughter, 9, primary school",
-        "emoji": "👧"
-      },
-      {
-        "who": "Mother-in-law, manages kitchen",
+        "who": "Mother-in-law, mid-sixties",
         "emoji": "👵"
-      },
-      {
-        "who": "Brother-in-law, weaver",
-        "emoji": "👨"
       }
     ],
     "vitals": [
       {
-        "label": "Monthly household income",
-        "value": "₹12,000–15,000"
+        "label": "Farm size",
+        "value": "~2 acres rainfed"
       },
       {
-        "label": "Milk earnings per month",
-        "value": "₹4,000"
+        "label": "Borewell depth",
+        "value": "~200 feet"
       },
       {
-        "label": "Weaving rate",
-        "value": "₹12–15 per metre"
+        "label": "Daughter's school",
+        "value": "Class 9 target"
+      },
+      {
+        "label": "SHG account",
+        "value": "In Triveni's name"
       }
     ],
     "dayInLife": [
       {
-        "when": "5:00 AM",
-        "emoji": "🐄",
-        "text": "Wakes to milk two cross cows before walking milk to cooperative dairy by six-thirty."
+        "when": "Before sunrise",
+        "emoji": "🌅",
+        "text": "Triveni rises and heads to the two-acre ragi and sunflower plot outside the halli."
       },
       {
         "when": "Morning",
-        "emoji": "🧵",
-        "text": "Sits at pit-loom weaving cotton dhoties and sarees, earning roughly two fifty per piece."
+        "emoji": "🌾",
+        "text": "She works the field, then coordinates seed, water and fertiliser tasks for the day."
+      },
+      {
+        "when": "Midday",
+        "emoji": "🏘️",
+        "text": "Mother-in-law minds the younger child while Triveni manages kitchen and ragi granary."
       },
       {
         "when": "Afternoon",
-        "emoji": "🍚",
-        "text": "Breaks for lunch and second milk collection while managing all cooking and housework."
+        "emoji": "🪣",
+        "text": "On lean months she takes casual weeding or threshing labour on a neighbouring plot."
       },
       {
         "when": "Evening",
-        "emoji": "🏠",
-        "text": "Weaves until eight, worrying about fodder costs, school fees and the next cloth order."
+        "emoji": "📱",
+        "text": "She listens to Kannada news on a phone speaker and catches up through the SHG network."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🧵",
-        "headline": "Loom and dairy work from dawn to evening",
+        "emoji": "🌾",
+        "headline": "Ragi feeds the family and funds the season's expenses.",
         "points": [
-          "Milks two cows at dawn, walks milk to town cooperative earning four thousand a month when in milk.",
-          "Weaves cotton cloth at pit-loom all day, twelve to fifteen rupees per metre from Chitradurga trader.",
-          "Household earns twelve to fifteen thousand monthly, drops sharply when demand falls or cows dry."
+          "Grows ragi, sunflower and groundnut on a small rainfed plot near Holalkere town.",
+          "Sells surplus ragi at the weekly santhe; stores the rest as ragi mudde for the family.",
+          "Takes casual agricultural labour between harvests to cover lean-month expenses."
         ],
         "stat": {
-          "value": "₹250",
-          "label": "per saree, two days work"
+          "value": "2 acres",
+          "label": "rainfed holding cultivated"
         }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
         "emoji": "🏠",
-        "headline": "Six people in two rooms, weaving shed behind",
+        "headline": "Triveni runs the SHG account and farm while managing full household care.",
         "points": [
-          "Eldest daughter, sixteen, finished tenth standard but stayed home—college too far and fees too high.",
-          "Son in eighth standard dreams of engineering in Davanagere; Bhavani worries about the cost.",
-          "She does all cooking, cleaning, childcare and milk selling; husband decides loans and sales."
+          "Household of five includes husband Chandrappa, two children and his widowed mother.",
+          "Triveni holds the SHG passbook and negotiates seed credit at the local input shop.",
+          "Caregiving for the elder woman, who has recurring joint pain, falls primarily on Triveni."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Determined children finish SSLC despite costs",
+        "headline": "She stopped at class seven and will not let that happen to her children.",
         "points": [
-          "Son's government school free but notebooks, bag, shoes cost two thousand yearly; wants unaffordable smartphone.",
-          "Eldest passed SSLC, eligible for PU College but six kilometres away, bus fare fifteen hundred monthly.",
-          "Family dreams of son becoming engineer at Davanagere's Bapuji colleges but has no savings for fees."
+          "Daughter travels to Holalkere government high school; family is exploring a hostel seat for class nine.",
+          "Son attends the local primary school where the midday meal keeps his attendance regular.",
+          "Triveni hopes her daughter will complete SSLC and enter a government ITI or nursing course."
         ],
         "stat": {
-          "value": "₹2,000",
-          "label": "school costs yearly per child"
+          "value": "Class 7",
+          "label": "highest class Triveni completed"
         }
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Fluoride in water, back pain, long queues",
+        "emoji": "🏥",
+        "headline": "PHC in Holalkere is the safety net; serious cases mean an auto to Chitradurga.",
         "points": [
-          "Piped water arrives every third day, tastes bitter; anganwadi worker said Hiriyur water has fluoride.",
-          "Mother-in-law has brown-stained teeth and joint pain, doctor said likely skeletal fluorosis from borewells.",
-          "Chronic lower-back pain from loom and milk cans but no time for check-up; hospital queue takes half day."
-        ],
-        "stat": {
-          "value": "₹500",
-          "label": "monthly on outside medicines"
-        }
+          "Jal Jeevan Mission connection arrived two years ago; earlier water may have caused dental fluorosis in her daughter.",
+          "Triveni had anaemia in her second pregnancy and still takes iron supplements irregularly.",
+          "Pesticide handling during groundnut season worries her as the family cannot always afford gloves."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕉️",
-        "headline": "Bhovi weaving family in old fort neighbourhood",
+        "emoji": "🪨",
+        "headline": "Bhovi roots, Veerashaiva faith and the SHG shape her social world.",
         "points": [
-          "Bhovi community shifted from stone-masonry to handloom two generations ago when quarry work became irregular.",
-          "Attends Bhovi Devasthana jatre and Tuesday temple; visits Murugha Mutt in Chitradurga during Shivaratri.",
-          "Strong ties within Bhovi colony—families lend money for emergencies—but little interaction with Vokkaliga or Lingayat traders."
+          "The Bhovi community has a strong presence across rocky Holalkere taluks linked by extended kin networks.",
+          "The monthly women's SHG, linked to a district cooperative bank, is where Triveni holds formal standing.",
+          "The household visits Murugha Mutt in Chitradurga town for Shivaratri and the mutt's free dasoha meal."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🏛️",
-        "headline": "Yellow ration card, waiting Ayushman card, delayed MGNREGA",
+        "emoji": "🗳️",
+        "headline": "She holds a ration card, MGNREGA days and a Gruha Lakshmi bank transfer.",
         "points": [
-          "Collects five kilos rice, two wheat monthly from fair-price shop; shop often opens late, long queue.",
-          "Applied for Ayushman Bharat card two years ago, still not arrived; paid out of pocket for X-ray.",
-          "Brother-in-law got thirty days MGNREGA work, sixty-two hundred rupees, payment came four months late."
+          "NPHH ration card provides rice and ragi through the fair-price shop.",
+          "A crop-insurance claim after hailstorm loss took two seasons and paid less than expected.",
+          "She rides KSRTC free under Shakti to reach Chitradurga for ration-card and PHC visits."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
         "emoji": "💭",
-        "headline": "Proud but worried about water, income, children's future",
+        "headline": "Water, ragi prices and her daughter's future sit at the centre of her mind.",
         "points": [
-          "Worries constantly whether cows stay in milk, trader cuts cloth price, son can afford college.",
-          "Blames borewell contractors for sinking too deep and government for delaying Yettinahole water scheme.",
-          "Wants reliable fluoride-free water, stable weaving orders, savings to send son to Davanagere for diploma."
+          "The borewell yield drops every summer; re-boring would mean debt the household cannot absorb.",
+          "She believes canal water from the promised Bhadra Upper Bank extension would transform her land.",
+          "She tells her children the Onake Obavva story as proof of what women from this land can do."
         ]
       }
     ],
     "worries": [
-      "Water scarcity",
-      "Irregular income",
-      "School fees",
-      "Fluoride illness",
-      "Dying handloom trade",
-      "No college savings"
-    ]
+      "Borewell yield dropping",
+      "Ragi farmgate price",
+      "Daughter's safe travel",
+      "Canal water still absent",
+      "Crop insurance delays",
+      "Pesticide without gloves"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Triveni — a dryland farmer and agricultural labourer in Holalkere taluk, Chitradurga district.",
+          "say": "I am Triveni — a dryland farmer and agricultural labourer in Holalkere taluk, Chitradurga district."
+        },
+        {
+          "scene": "household",
+          "text": "My household has five people: my husband Chandrappa, a daughter of fourteen, a son of ten, and my mother-in-law.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I rise before sunrise and head to the ragi and sunflower plot.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Morning means field work — seed, water, fertiliser. Midday I manage the kitchen and granary.",
+          "show": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "In lean months I take weeding or threshing labour nearby. Evenings I catch up through the SHG network.",
+          "show": [
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "I cultivate 2 acres of rainfed land — ragi feeds my family and funds each season.",
+          "say": "I cultivate two acres of rainfed land — ragi feeds my family and funds each season.",
+          "topic": "daily_life_and_work"
+        },
+        {
+          "scene": "worries",
+          "text": "My borewell yield is dropping. Ragi farmgate prices stay low. Crop insurance delays stretch on.",
+          "show": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My daughter's safe travel to school worries me too, and we still handle pesticides without gloves.",
+          "show": [
+            2,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Triveni — a composite persona built from public data. I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "39",
-    "occupation": "Cotton weaver and milk seller",
+    "age": "38",
+    "occupation": "Ragi and sunflower smallholder farmer",
     "community": "Bhovi"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Chitradurga district",
+        "url": "https://en.wikipedia.org/wiki/Chitradurga_district",
+        "revid": 1389709429
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-566-female",
   "source": "generated",
-  "createdAt": "2026-11-25T00:15:56+00:00"
+  "createdAt": "2026-12-08T07:18:49+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "🚌",
+          "label": "Daughter's travel",
+          "detail": "Daily travel to Holalkere high school is a named worry; hostel seat not yet secured."
+        },
+        {
+          "emoji": "💧",
+          "label": "Water and income",
+          "detail": "Dropping borewell yield and lean-month labour shape how much cash the household holds."
+        },
+        {
+          "emoji": "👵",
+          "label": "Elder care load",
+          "detail": "Mother-in-law's recurring joint pain could pull older children into domestic and care roles."
+        },
+        {
+          "emoji": "📉",
+          "label": "Farm income risk",
+          "detail": "Ragi price uncertainty and delayed crop insurance make school costs harder to sustain."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-566",
+        "pressures": [
+          "If no hostel seat is found for Class 9, the daughter must travel daily; safety concern is already on record and could tip the family toward withdrawing her.",
+          "In a lean month when borewell yield falls and casual labour is the only income, school-related costs — transport, materials, fees — compete directly with food and inputs.",
+          "If the mother-in-law's joint pain worsens, the daughter at fourteen is the next available caregiver, compressing the time and energy she can give to Class 9 studies.",
+          "A delayed or under-paid crop-insurance settlement, as already experienced after hailstorm loss, removes the buffer that might otherwise cover a semester's schooling expenses."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the fourteen-year-old girl travelling daily to Holalkere government high school would face an additional reason to feel unsafe or to stay home.",
+        "district": "The district-level factor flags English-medium instruction share. The card shows Triveni's daughter attends a government high school in Holalkere, where the household language is Kannada and Triveni herself reads Kannada news; English-medium availability is not what this family is navigating."
+      },
+      "dataLens": {
+        "area": "Chitradurga",
+        "changes": [
+          {
+            "factor": "% Schools with Furniture available for students",
+            "effect": "Furniture availability in Chitradurga district schools already ranks mid-table. For the daughter entering Class 9, a seated and equipped classroom is a basic condition for staying through a full school day."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "With classroom condition ranked near the bottom third across Karnataka, the daughter's high school building may itself discourage regular attendance; physical discomfort compounds the daily travel she already endures."
+          },
+          {
+            "factor": "% Women with 10+ Years Schooling",
+            "effect": "Women's schooling beyond ten years is at the district midpoint. Triveni stopped at Class 7 and explicitly names SSLC as the floor for her daughter; that aspiration sits in a district where roughly half of women reached that level."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Computer/ICT Labs",
+          "effect": "With computer and ICT labs present in fewer than one in five Chitradurga schools and the district ranked thirtieth, the daughter heading into Class 9 is unlikely to gain the digital familiarity that Triveni hopes will open an ITI or nursing pathway."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-566",
+      "underFive": "No child under five lives in this household; both children are aged ten and fourteen.",
+      "changes": [
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Triveni had anaemia in her second pregnancy and took iron supplements irregularly, suggesting full IFA course compliance was unlikely; this same risk would apply to any future pregnancy."
+        },
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six is in this household, but if neighbours or kin in Holalkere taluk have young children, low Anganwadi attendance in the area would affect those children's nutrition and development."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "The card shows no explicit health insurance membership; serious illness still means an auto ride to Chitradurga, leaving the household financially exposed, a vulnerability that would affect any future child."
+        }
+      ]
+    }
+  }
 }

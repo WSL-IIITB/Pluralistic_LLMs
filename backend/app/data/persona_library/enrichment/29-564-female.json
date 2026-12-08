@@ -1,0 +1,285 @@
+{
+  "personaId": "29-564-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "4a2b38248b",
+      "evidenceItems": 10,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The combined income from wage labour and SHG activity covers basic needs but leaves no savings cushion against a crop failure or a medical emergency."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "she and other women from the village weed, tend and later pick red chillies, earning daily wages that fluctuate with the season and the landowner's willingness to pay piece rates."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "If Basanna's frequent travel to Haveri town and Ranebennur for construction work counts as partial absence, Yellamma functions as the primary present parent on weekdays.",
+          "basis": "conditional"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Yellamma belongs to the Madiga community, one of the Scheduled Caste groups with a significant presence across Haveri district."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She deeply values formal education and has pushed hard for her daughter Kavitha to stay enrolled at the government high school in Hirekerur."
+        },
+        "non_kannada_speaking_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "",
+          "basis": "unknown"
+        }
+      },
+      "dropped": [
+        {
+          "key": "girl_at_marriage_risk",
+          "value": "In their district, 32.2% of girls aged 15–21 are not in education (E4), and the women's commission flagged Haveri for child marriage ending girls' schooling (E3); Kavitha is 14 and in Class 9.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['4', '14', '9']",
+          "quote": "",
+          "evidence": [
+            "E3",
+            "E4"
+          ]
+        },
+        {
+          "key": "school_lacks_toilets_or_teachers",
+          "value": "In their district, 96.4% of schools have functional girls' toilets (E10); however, Yellamma's son's village school has a single teacher handling multiple classes, suggesting teacher shortage.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['10']",
+          "quote": "",
+          "evidence": [
+            "E10"
+          ]
+        },
+        {
+          "key": "sslc_failure_or_hall_ticket_blocked",
+          "value": "In their district, 30 students at one Haveri high school were denied SSLC hall tickets despite paying fees and had to sit the supplementary exam (E1, E7).",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['7']",
+          "quote": "",
+          "evidence": [
+            "E1",
+            "E7"
+          ]
+        },
+        {
+          "key": "non_kannada_speaking_household",
+          "value": "no",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "home_language: Kannada",
+          "evidence": []
+        },
+        {
+          "key": "community_norm_restricts_girls_mobility",
+          "value": "In their district, 32.2% of girls aged 15–21 are out of education (E4, E8) and child marriage has been flagged (E3), suggesting community norms limiting girls' continued schooling and mobility.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['4', '8']",
+          "quote": "",
+          "evidence": [
+            "E3",
+            "E4",
+            "E8"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:04:07+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "4a2b38248b",
+      "evidenceItems": 9,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "Likely anaemic; takes iron tablets irregularly due to stomach trouble, as mentioned by anganwadi worker.",
+          "basis": "persona",
+          "quote": "Anaemia is a quiet concern the anganwadi worker has mentioned; Yellamma takes iron tablets irregularly because they cause stomach trouble."
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "Jolada rotti staple at home; mid-day meal at school; goat milk occasionally; pulses and variety not explicitly stated.",
+          "basis": "persona",
+          "quote": "Yellamma rises before sunrise to cook jolada rotti and prepare her household before walking to the fields."
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "A few kilometres to nearest PHC, which is reliably open only some mornings.",
+          "basis": "persona",
+          "quote": "The nearest primary health centre is a few kilometres away and is reliably open only some mornings."
+        },
+        "household_below_poverty_line": {
+          "value": "Likely below poverty line; holds SC ration card, receives Anna Bhagya subsidised rice, Gruha Lakshmi transfer, MGNREGA.",
+          "basis": "persona",
+          "quote": "She holds a Scheduled Caste ration card and receives subsidised rice under the Anna Bhagya scheme."
+        },
+        "safe_water_and_sanitation": {
+          "value": "water only",
+          "basis": "persona",
+          "quote": "Access to safe drinking water improved after Jal Jeevan Mission pipes reached the village, though pressure is low."
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "7",
+          "basis": "persona",
+          "quote": "Yellamma completed schooling up to Class seven in the village school before her family could not afford to continue."
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Yellamma belongs to the Madiga community, one of the Scheduled Caste groups with a significant presence across Haveri district."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:04:09+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "4a2b38248b",
+      "evidenceItems": 11,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "farm-wage",
+          "basis": "persona",
+          "quote": "she and other women from the village weed, tend and later pick red chillies, earning daily wages that fluctuate with the season and the landowner's willingness to pay piece rates"
+        },
+        "farm_irrigated": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "her husband Basanna, a casual mason who travels to Haveri town and sometimes to Ranebennur for construction work, returning home on weekends"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "a daughter of fourteen who studies at the government high school in the taluk headquarters"
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, few large or medium industries exist; the nearest significant employment centre would be Hubballi, tens of kilometres away.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2"
+          ],
+          "claims": [
+            "Few large and medium industries: A 2024 ground report says scant industry jobs push many people to seek work in Hubballi, Pune and Bengaluru."
+          ],
+          "sources": [
+            {
+              "title": "Ground Report: Ex-CM Basavaraj Bommai’s popularity is up against Congress’ guarantees in Haveri",
+              "outlet": "The South First",
+              "url": "https://thesouthfirst.com/karnataka/ground-report-corruption-marketing-woes-irrigation-neglect-grip-haveri-gadag-ahead-of-lok-sabha-elections",
+              "date": "2024-05-05"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-price-crash",
+          "basis": "persona",
+          "quote": "When the chilli price crashed to around eight thousand rupees per quintal in early 2024, the effect rippled even to labourers like her: the landowner cut harvesting days and delayed payment for weeks"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "her daughter Kavitha to stay enrolled at the government high school in Hirekerur, a commute of several kilometres by NWKRTC bus"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She holds a Scheduled Caste ration card and receives subsidised rice under the Anna Bhagya scheme"
+        },
+        "land_holding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — basket weaving (artisanal home craft) and SHG-linked grinding machine rental micro-enterprise",
+          "basis": "persona",
+          "quote": "Through the lean summer she weaves basket-work at home and attends her SHG meeting once a fortnight in the taluk centre, where the group has taken a small loan to buy a grinding machine they rent out to neighbours"
+        },
+        "non_farm_income": {
+          "value": "Husband's casual mason wages from Haveri town and Ranebennur; SHG grinding-machine rental share; goat milk and occasional goat sales",
+          "basis": "persona",
+          "quote": "Basanna contributes his mason's earnings but decisions about children's schooling and SHG borrowing are discussed jointly"
+        }
+      },
+      "dropped": [
+        {
+          "key": "farm_irrigated",
+          "value": "no-farm-land",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "No land owned; works on others' fields",
+          "evidence": null
+        },
+        {
+          "key": "land_holding",
+          "value": "landless",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "No land owned; works on others' fields",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T08:04:17+00:00"
+    }
+  }
+}

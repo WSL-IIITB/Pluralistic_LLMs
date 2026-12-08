@@ -1,0 +1,101 @@
+{
+  "personaId": "29-584-male",
+  "version": "a447f59f12",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "a composite portrait of a middle-aged Vokkaliga man who divides his working life between a small mulberry plot",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "a middle-aged Vokkaliga man who divides his working life between a small mulberry plot on the edge of Ramanagara town",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Ramanagara town",
+      "quote": "a small mulberry plot on the edge of Ramanagara town and daily wage labour at the district's renowned cocoon market yard",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Mulberry farmer and cocoon market weighment assistant",
+      "quote": "he works as a weighment assistant, calling out bids and helping traders sack and load lots. His daily wage from the yard supplements what his own harvest earns",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Thimmaiah belongs to the Vokkaliga community, which has deep social roots across Ramanagara, Channapatna and Kanakapura taluks",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Thimmaiah studied through SSLC at the government Kannada-medium high school in Ramanagara town",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, teenage son, younger daughter, widowed mother",
+      "quote": "Thimmaiah lives in a four-room house on a lane near the taluk's main road with his wife Hemavathi, their teenage son Chethan, their younger daughter Pavithra, and his widowed mother",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: teenage son and younger daughter",
+      "quote": "their teenage son Chethan, their younger daughter Pavithra",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Two acres of mulberry",
+      "quote": "his two-acre plot of mulberry, checking leaf growth and the humidity inside the low-thatched rearing shed",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Modest but enough in a decent year",
+      "quote": "He reckons his combined household income across farm and yard work is modest but enough in a decent year",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to SSLC",
+      "quote": "Thimmaiah studied through SSLC at the government Kannada-medium high school in Ramanagara town and did not go further",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Four-room house",
+      "quote": "Thimmaiah lives in a four-room house on a lane near the taluk's main road",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Tank irrigation and borewells for mulberry; drinking water not specified",
+      "quote": "the district depends on tank irrigation and borewells, and in a poor monsoon year the mulberry suffers visibly",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Taluk government hospital in Ramanagara",
+      "quote": "The family uses the taluk government hospital in Ramanagara for routine care — fever, the children's vaccinations, Hemavathi's check-ups",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "transport",
+      "value": "Cycles to market yard; owns second-hand two-wheeler",
+      "quote": "he cycles the short distance to the cocoon market yard in Ramanagara. The family owns a second-hand two-wheeler used for errands and medical trips"
+    }
+  ],
+  "placeCheck": {
+    "place": "Ramanagara taluk, Bengaluru South",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bengaluru South district",
+        "url": "https://en.wikipedia.org/wiki/Bengaluru_South_district",
+        "revid": 1387982838
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:45:22+00:00",
+  "studyFraming": []
+}

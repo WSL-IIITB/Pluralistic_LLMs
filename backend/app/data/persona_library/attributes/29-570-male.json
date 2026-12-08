@@ -1,0 +1,95 @@
+{
+  "personaId": "29-570-male",
+  "version": "8476a3c920",
+  "attributes": {
+    "age": {
+      "value": "46",
+      "quote": "He is a Havyaka Brahmin smallholder farmer, age 46",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "He is a Havyaka Brahmin smallholder farmer, age 46",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Hamlet off Mudigere-Kalasa road, Mudigere taluk, Chikkamagaluru",
+      "quote": "in a hamlet off the Mudigere-Kalasa road within the Baba Budangiri coffee highlands of Chikkamagaluru district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer: Arabica coffee, arecanut, black pepper",
+      "quote": "cultivating roughly five acres of intercropped Arabica coffee, arecanut and black pepper",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Havyaka Brahmin",
+      "quote": "He is a Havyaka Brahmin smallholder farmer",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "He attends the local temple regularly, and like many Chikkamagaluru families of his background treats the Sringeri Sharada Peetham",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Havigannada (Kannada dialect)",
+      "quote": "Havyaka Brahmin households in the areca-and-coffee tracts of Chikkamagaluru and Shivamogga are documented as speaking Havigannada, a Kannada dialect distinct from the plains speech",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, two children, elderly parents in adjoining portion",
+      "quote": "His household is a nuclear family living on the family estate, though his elderly parents occupy an adjoining portion of the same homestead",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: son aged 17, daughter aged 14",
+      "quote": "together they have two children -- a seventeen-year-old son who boards in Chikkamagaluru town for pre-university science coaching, and a fourteen-year-old daughter in Class 9",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly five acres, family inherited estate",
+      "quote": "cultivating roughly five acres of intercropped Arabica coffee, arecanut and black pepper on land his father and grandfather worked",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Lower-middle to middle income by rural Malnad standards",
+      "quote": "His household's income, drawn almost entirely from coffee and areca sales, places him in a lower-middle to middle income bracket by rural Malnad standards",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied up to PUC at government college, Chikkamagaluru town",
+      "quote": "He himself studied only up to PUC at a government college in Chikkamagaluru town before returning to work the family estate",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Family estate homestead",
+      "quote": "His household is a nuclear family living on the family estate",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre and private clinic in Mudigere town; hospitals in Chikkamagaluru for serious cases",
+      "quote": "For routine care his family relies on a primary health centre and a private clinic in Mudigere town, reserving the government or mission hospitals in Chikkamagaluru town for anything more serious",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Hamlet off Mudigere-Kalasa road, Mudigere taluk, Chikkamagaluru",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Chikmagalur district",
+        "url": "https://en.wikipedia.org/wiki/Chikmagalur_district",
+        "revid": 1389572811
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:10:08+00:00",
+  "studyFraming": []
+}

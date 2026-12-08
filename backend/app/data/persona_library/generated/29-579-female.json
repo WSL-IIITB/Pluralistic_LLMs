@@ -3,221 +3,374 @@
   "districtName": "Kalaburagi",
   "regionId": "kalyana-karnataka",
   "gender": "female",
-  "name": "Farida",
-  "place": "Kalaburagi city, Kalaburagi district",
-  "definition": "Farida is a composite portrait of a dal mill floor worker in Kalaburagi city, the heart of India's largest pigeon-pea milling district. She represents the experiences of Muslim women in the urban working class of this former Hyderabad State territory, navigating precarious daily-wage industrial work, multilingual schooling choices, and the promise and gaps of Article 371(J) special-status provisions.",
+  "name": "Tabassum",
+  "place": "Shahabad, Kalaburagi district",
+  "definition": "Tabassum is a composite portrait of a Dakhni Urdu-speaking Muslim woman in her late thirties living in Shahabad, a taluk town in Kalaburagi district known for its limestone-based cement industry and its position on the Kalaburagi-Bidar corridor. She is a composite portrait of the women in this belt who piece together income from dal-mill sorting work and home tailoring while anchoring a household shaped by the district's tur-dal economy, Sufi devotional culture, and the slow pressures of regional underdevelopment.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Farida works on the sorting line at a medium-sized tur dal mill near the APMC yard on the city's southern edge, one of dozens that process pigeon pea brought in from across north Karnataka and Maharashtra. Her shift runs from seven in the morning until four or five in the afternoon, depending on the day's truck arrivals. She earns around three hundred rupees for a full day, paid weekly in cash, with no written contract or provident fund. The work is loud, dusty, and monotonous—standing for hours picking stones and split grains from the conveyor—but it is closer to home than the garment factories some women travel to in Kalaburagi's industrial area. During the June-to-October lean season when fewer trucks arrive, her days drop to three or four a week, and the household stretches its budget thin. Her husband drives an auto-rickshaw on a daily-hire basis, bringing in another two to three hundred rupees on a decent day, more during wedding season, less during the summer heat when passengers are few."
+      "profile": "Tabassum rises before dawn to prepare breakfast and pack her husband's lunch before walking fifteen minutes to a dal-processing shed near Shahabad's small APMC yard, where she sits with a group of women at sorting tables, picking clean pigeon-pea from chaff and broken grain by hand. The shed runs on piece-rate wages, so her earnings on any given day depend on how many bags move through and whether the season's tur crop from surrounding farms has arrived in volume. After her midday break she returns home and spends the afternoon and early evening at her sewing machine, stitching blouses, salwar suits and school uniforms on order for neighbours and acquaintances; this tailoring income is steadier than the mill work and covers small daily expenses. The two streams together bring in a modest combined household income. Prices for cooking oil, pulses and kerosene fluctuate enough that she tracks the PDS ration schedule carefully each month. The 2016-17 collapse in tur-dal prices, which devastated many Kalaburagi-belt growers, reduced business at the shed for a season and reminded her how tightly her piece-rate income is tied to what farmers earn."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Farida lives with her husband, her mother-in-law, and her three children—two daughters aged thirteen and nine, and a son aged six—in a rented two-room house in one of the old mohallas within walking distance of the Khwaja Bande Nawaz Dargah. Her husband's younger brother, unmarried, shares the household and contributes irregularly from his work as a painter. Her mother-in-law, now in her sixties, manages the cooking and watches the youngest child when both parents are out; her arthritis has worsened in the last two years, and clinic visits add to the month's expenses. Farida was married at seventeen, shortly after failing her second-year PUC exams; her own schooling, all in Urdu medium, ended there. The older daughter studies in Class 8 at a government Urdu-medium school nearby, but the family is weighing whether to shift her to Kannada medium for high school, hoping it will improve her job prospects under the 371(J) local recruitment quota. The younger daughter and son attend the same school. Farida handles the daily purchases, the children's homework follow-up in the evenings, and the endless juggling of rent, school fees, clinic costs, and the ration-card shopping that keeps the household running."
+      "profile": "Tabassum lives in a rented two-room house in Shahabad with her husband Imran, who drives a goods autorickshaw hauling cement-plant inputs and dal bags along the Shahabad-Kalaburagi road. They have three children: a daughter aged fifteen studying in Class Nine at the government girls' high school in Shahabad, a son aged twelve in the government Urdu-medium upper primary school nearby, and a younger daughter aged seven who attends the local Anganwadi and joins the primary school attached to it. Tabassum's widowed mother-in-law lives with them and helps manage the younger children on the days Tabassum is at the mill for a full shift. Gender roles in the household are conventional in shape but porous in practice: Tabassum manages the budget, negotiates with neighbours for tailoring orders, and is the person who deals with school teachers and health-centre staff. Imran's autorickshaw income is seasonal and irregular; when freight work is slow he takes day-labour at the cement plant periphery."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Farida completed her schooling up to second-year PUC in Urdu medium at a government college in Kalaburagi, but she did not pass the exams and did not return for a second attempt; marriage came soon after. Her older daughter, thirteen, is in Class 8 at a nearby government Urdu-medium school and is a steady student, but the family worries that Urdu medium will limit her later—government jobs under Article 371(J) require Kannada proficiency, and many entrance exams are in Kannada or English. They are considering moving her to a Kannada-medium government high school next year, though she will struggle at first. The nine-year-old daughter and six-year-old son study at the same Urdu school; the boy is just settling in, and his grandmother walks him there each morning. School fees are minimal, but books, uniforms, and the small payments for exam sheets and school functions add up to fifteen hundred or two thousand rupees a term. Farida dreams that at least one of her daughters will finish degree college and sit for a government job exam, taking advantage of the 371(J) reservation that people talk about constantly but which remains a distant abstraction—no one in her immediate circle has yet landed such a job. Tuition classes cost extra, and for now the children study at home with her husband's help in the evenings."
+      "profile": "Tabassum completed her schooling through Class Eight at an Urdu-medium madrasa-linked school in her natal village in Afzalpur taluk before her marriage brought her to Shahabad at age nineteen. She reads Urdu comfortably and can follow written Kannada with effort, which she considers adequate for navigating government offices. Her eldest daughter attends the government girls' high school and has been encouraged to sit the SSLC examination seriously; Tabassum pays for private tuition classes in mathematics twice a week at a neighbourhood teacher's home, an expense that strains the budget but which both parents regard as necessary. The son's Urdu-medium school runs through Class Eight; Tabassum is already thinking about which Kannada- or English-medium high school he will transfer to after that, since she understands that the job market, including the 371(J) quota in state recruitment, requires Kannada literacy. The seven-year-old's Anganwadi attendance is routine; Tabassum hopes to enrol her in a Kasturba Gandhi Balika Vidyalaya residential school if the family situation requires it later."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Farida's own health has held up, though the mill dust sometimes triggers a persistent cough and her knees ache from the long standing shifts. She delivered all three children at the government Kalaburagi Institute of Medical Sciences hospital, and the youngest was born under the state's Vajpayee Arogyashree insurance, which covered the costs. Her mother-in-law's arthritis is managed with tablets from a nearby private clinic—government hospital queues are too long for an older woman to endure—and those consultations cost three or four hundred rupees each visit. The household is enrolled under Ayushman Bharat, but Farida is not entirely sure which services it covers and has not needed to use it for a major illness yet. Her children have received their childhood vaccinations at the urban health centre, though the last round for the youngest was delayed by several months because the ANM was transferred and the new one took time to restart the records. Farida worries about her older daughter's health as she approaches adolescence—about ensuring she is well-nourished and not overburdened with housework, a concern her mother-in-law dismisses as modern fussiness. The family buys subsidised ration rice and some staples, but vegetables and milk stretch the budget, especially in lean work months."
+      "profile": "Tabassum's main health concern for herself is chronic back pain from years of sitting on low benches at sorting tables, a complaint she shares with most of the women at the mill. She visits the government primary health centre in Shahabad for routine matters, but serious consultations require a KKRTC bus journey to Kalaburagi city and the district hospital or the Kalaburagi Institute of Medical Sciences, a half-day affair that she can only manage on days when her mother-in-law can take charge at home. The family is covered under Ayushman Bharat and Arogya Karnataka, cards they obtained after a neighbourhood self-help group helped them with the documentation. Her mother-in-law has mild hypertension managed with tablets from the PHC. Tabassum is attentive to her daughters' nutritional needs, partly because she was underweight herself during her first pregnancy and lost that baby; the mid-day meal at the primary school reassures her about the younger children's protein intake. The town's water supply is from a borewell network; she does not entirely trust it and boils drinking water, having heard worrying talk about fluoride in groundwater in nearby taluks."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Farida's family has lived in Kalaburagi for generations; her husband's grandfather migrated from a village in Bidar district decades ago, and the family is rooted in one of the city's older Muslim mohallas near the Dargah. The Khwaja Bande Nawaz Dargah is the heart of the community's spiritual and social life: Farida and her mother-in-law visit for Friday prayers and during the annual urs, when the neighbourhood fills with pilgrims and the streets are hung with lights. Her children know the Dargah as a place of blessing and also as a landmark—everyone directs visitors by it. The mohalla is densely Muslim, Urdu and Dakhni widely spoken, and Kannada mixed in; her children move fluidly between all three. The family's social network is tightly local—cousins, former schoolmates of Farida's, her husband's auto-driver friends—and disputes are often sorted by a respected elder or the neighbourhood mosque's imam rather than the police. Caste is less openly discussed here than in rural settings, but Farida is aware of the fine gradations within the Muslim community, the older weaving families versus the newer arrivals, though it rarely affects daily dealings. Eid, Muharram, and Milad-un-Nabi shape the household calendar. Farida feels the pull of Hyderabad—relatives live there, Dakhni Urdu is familiar, Telugu is understood—but Kalaburagi is unambiguously home."
+      "profile": "Tabassum belongs to Shahabad's established Dakhni Urdu-speaking Muslim community, whose presence in this limestone-belt town long predates independence and whose everyday Kannada is thick with Urdu and Dakhni loanwords that mark it as distinctly local. She prays at home and attends the neighbourhood mosque for the Eid congregations with her mother-in-law. The annual urs at the Khwaja Bande Nawaz Dargah in Kalaburagi city is the year's largest communal event for her family; they travel by KKRTC bus and spend the day in the qawwali atmosphere of the dargah grounds, meeting relatives she rarely sees otherwise. Social life in the mohalla is tightly woven: women in her lane belong to a Stree Shakti group affiliated with the district's self-help network, through which they access small interest-subsidised loans and share information about government schemes. Her husband's workplace contacts include Hindu Lingayat truck owners and Scheduled Caste loaders, and the men socialise across community lines at the autorickshaw stand without ceremony. She has little contact with the district's small Lambani community but sees their embroidered textiles sold at the Kalaburagi market."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Farida's household receives subsidised ration under the state's Anna Bhagya scheme—rice, some wheat, and occasionally dal and oil from the fair-price shop two streets away; the BPL card is essential and jealously guarded. Her mother-in-law has a small state widow's pension that arrives irregularly into a post-office account, and collecting it means a half-day's wait every other month. Farida has heard much talk about Article 371(J) and the jobs and college seats it reserves for locals, and she is determined that her older daughter should benefit, but she does not yet understand the domicile-certificate process or what exactly the quota percentages mean—information circulates mostly by rumour and from the occasional awareness poster at the school. The household has an Ayushman card, though Farida has not tested its utility. Farida does not follow state politics closely, but she knows Mallikarjun Kharge's name and that he held Kalaburagi for decades before losing, a loss people still discuss with surprise."
+      "profile": "Tabassum's most consequential interaction with government in recent years was enrolling the family in the Gruha Lakshmi cash transfer scheme, which now deposits a monthly sum directly into her account and covers about half a month's grocery bill. She uses the Shakti free-bus pass consistently: it transformed her ability to visit the KIMS outpatient department in Kalaburagi without worrying about bus fares, and her eldest daughter takes the KKRTC bus to a weekend coaching class in the city with the same pass. The household receives Anna Bhagya rice through the PDS ration shop a street away. Tabassum attended one gram sabha when it was held in her ward and raised the matter of the broken streetlight on the lane used by women walking to the dal mill before dawn; the light was eventually repaired months later after a second complaint to the ward member. She is aware that Shahabad falls within the Kalaburagi district's 371(J) zone, and she urges her husband to get a current domicile certificate so their children can eventually claim local-recruitment benefits, having heard that certificate disputes delay many applicants."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Farida worries most about money—whether the dal mill will have enough work next month, whether her husband's auto will need a costly repair, whether they can keep all three children in school without pulling the older girl out to help at home or marry her early as her mother-in-law sometimes hints. She is proud that her daughter is studying and determined that she will not repeat Farida's own truncated education; the idea of a government job for her daughter, stable and pensioned, is a cherished but fragile hope. She resents that Urdu-medium schooling, which felt natural and right, now seems like a disadvantage, a barrier her daughter must overcome by switching languages mid-stream. Farida feels the weight of being from Kalyana Karnataka, a label that in her view comes with the sting of being called \"backward\" by the rest of the state, even as the government's 371(J) promises have not visibly improved her neighbourhood—roads are potholed, the anganwadi is cramped, the secondary school her daughter may attend is overcrowded. She blames no single person but rather a vague, long-accumulated neglect that everyone around her takes for granted. She is wary of the September 17th \"Liberation Day\" rhetoric; older relatives remember it differently, and the term \"liberation\" sits uneasily when her own community's history here is deep and unbroken. What she wants is straightforward: steady work, her children educated and secure, and a household that does not lurch from one expense to the next."
+      "profile": "Tabassum's sharpest worry is the volatility of tur-dal prices and what a bad season means for the shed's piece-rate volume, since that income, however small, is what she has built her tailoring savings around. She is quietly proud of Shahabad's cement industry, which keeps the town more economically active than many surrounding rural taluk headquarters, though she notes that the plant's dust settles on everything in dry months. She holds a matter-of-fact multilingual identity: she speaks Dakhni Urdu at home, switches to the local Kannada dialect at the market and mill, and considers both entirely natural, resenting any suggestion from visitors that the region is culturally peripheral to Karnataka. She is aware of, but sceptical about, claims that KKRDB funds have transformed local schools and roads — she can name three infrastructure works in Shahabad that were sanctioned years ago and remain incomplete. She wants her eldest daughter to complete a degree and enter a government job under the 371(J) quota; she frames this aspiration not as social climbing but as a correction long overdue for a region the state neglected for decades."
     }
   ],
   "card": {
-    "name": "Farida",
-    "ageLabel": "30s",
-    "emoji": "👩🏽",
-    "role": "Dal mill sorting worker",
-    "place": "Kalaburagi city, Kalaburagi district",
-    "community": "Muslim working-class mohalla near Khwaja Bande Nawaz Dargah",
-    "tagline": "She sorts pigeon peas on the factory line and juggles three children's futures in Urdu and Kannada.",
+    "name": "Tabassum",
+    "ageLabel": "Late thirties",
+    "emoji": "🧕",
+    "role": "Dal sorter and home tailor",
+    "place": "Shahabad, Kalaburagi district",
+    "community": "Dakhni Urdu-speaking Muslim community, Shahabad",
+    "tagline": "She pieces together two incomes to keep her family moving forward.",
     "household": [
       {
-        "who": "Husband, auto-rickshaw driver",
-        "emoji": "👨🏽"
+        "who": "Imran, husband, goods autorickshaw driver",
+        "emoji": "🚐"
       },
       {
-        "who": "Mother-in-law, 60s, arthritis",
-        "emoji": "👵🏽"
+        "who": "Daughter, 15, Class Nine student",
+        "emoji": "📚"
       },
       {
-        "who": "Daughter, 13, Class 8",
-        "emoji": "👧🏽"
+        "who": "Son, 12, Urdu-medium school",
+        "emoji": "🎒"
       },
       {
-        "who": "Daughter, 9",
-        "emoji": "👧🏽"
+        "who": "Younger daughter, 7, Anganwadi",
+        "emoji": "🌸"
       },
       {
-        "who": "Son, 6",
-        "emoji": "👦🏽"
-      },
-      {
-        "who": "Brother-in-law, painter",
-        "emoji": "👨🏽"
+        "who": "Mother-in-law, widowed, helps at home",
+        "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Daily wage",
-        "value": "₹300"
+        "label": "Walk to dal shed",
+        "value": "15 minutes"
       },
       {
-        "label": "Husband's daily earnings",
-        "value": "₹200–300"
+        "label": "Eldest daughter's tuition",
+        "value": "Twice a week"
       },
       {
-        "label": "Lean season work days",
-        "value": "3–4 per week"
+        "label": "Bus to district hospital",
+        "value": "Half-day journey"
+      },
+      {
+        "label": "Gruha Lakshmi deposit",
+        "value": "About half a month's groceries"
       }
     ],
     "dayInLife": [
       {
-        "when": "7:00 AM",
-        "emoji": "🏭",
-        "text": "Shift starts at the dal mill sorting line near APMC yard, standing hours picking stones from conveyor."
+        "when": "Before dawn",
+        "emoji": "🌙",
+        "text": "Rises early, makes breakfast, packs husband's lunch before he heads out."
       },
       {
-        "when": "Afternoon",
-        "emoji": "🍚",
-        "text": "Mother-in-law cooks and watches the youngest; Farida's husband drives auto-rickshaw through the city."
+        "when": "Morning",
+        "emoji": "🌾",
+        "text": "Walks to the dal-processing shed near the APMC yard to sort pigeon-pea by hand."
       },
       {
-        "when": "4:00 PM",
-        "emoji": "🚶🏽‍♀️",
-        "text": "Shift ends; she walks home through the mohalla, stopping for vegetables if money allows."
+        "when": "Midday",
+        "emoji": "🏠",
+        "text": "Returns home for a break; mother-in-law holds the fort with the younger children."
+      },
+      {
+        "when": "Afternoon to evening",
+        "emoji": "🧵",
+        "text": "Sits at her sewing machine stitching blouses, salwar suits and school uniforms on order."
       },
       {
         "when": "Evening",
-        "emoji": "📚",
-        "text": "Follows up children's homework, husband helps with Urdu lessons, considers Kannada switch for eldest daughter."
-      },
-      {
-        "when": "Night",
-        "emoji": "💰",
-        "text": "Counts the week's cash wages, juggles rent, clinic visits, school fees, ration-card shopping."
+        "emoji": "📋",
+        "text": "Checks the PDS ration schedule and tracks what the household needs for the week ahead."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🏭",
-        "headline": "Sorting pigeon peas, wage by wage, season by season",
+        "emoji": "⚖️",
+        "headline": "Two income streams, both tied to the tur-dal season",
         "points": [
-          "Works seven AM to four or five PM at a tur dal mill, earning three hundred rupees daily, paid weekly in cash with no contract.",
-          "June to October lean season cuts her to three or four days a week; household budget stretches thin without steady shifts.",
-          "Husband drives auto-rickshaw on daily hire, bringing in two to three hundred rupees, more during weddings, less in summer heat."
+          "Piece-rate mill wages rise and fall with how many dal bags arrive from surrounding farms.",
+          "Tailoring orders from neighbours are steadier and cover daily household expenses.",
+          "The 2016-17 tur-price collapse cut shed business for a full season and hit her earnings."
         ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "🏠",
-        "headline": "Six people, two rooms, endless adjustments",
+        "emoji": "🏡",
+        "headline": "She manages the budget and handles every official interaction",
         "points": [
-          "Lives with husband, mother-in-law, three children, and brother-in-law in a rented two-room house near the Dargah.",
-          "Mother-in-law, now in her sixties, cooks and watches youngest child; arthritis has worsened, clinic visits add monthly costs.",
-          "Married at seventeen after failing PUC exams; now juggles daily purchases, children's homework, rent, school fees, and ration shopping."
-        ],
-        "stat": {
-          "value": "3",
-          "label": "children"
-        }
+          "Imran's autorickshaw freight work is seasonal; slow spells mean day-labour at the cement plant.",
+          "Tabassum deals with school teachers, health-centre staff and neighbours for tailoring orders.",
+          "Mother-in-law minds the younger children on full-shift days at the mill."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
-        "emoji": "📚",
-        "headline": "Urdu roots, Kannada future, uncertain bridge",
+        "emoji": "🏫",
+        "headline": "Eldest daughter's SSLC result feels like a family turning point",
         "points": [
-          "Completed schooling to second-year PUC in Urdu medium but did not pass; marriage followed soon after.",
-          "Older daughter in Class 8 Urdu medium; family weighing Kannada-medium high school switch to access 371(J) government job quota.",
-          "School fees minimal, but books, uniforms, exam sheets add fifteen hundred to two thousand rupees per term; dreams daughter will finish degree."
+          "Tabassum pays for private maths tuition twice a week, an expense that stretches the budget.",
+          "Son's Urdu-medium school ends at Class Eight; she is already planning his move to Kannada-medium.",
+          "She is considering Kasturba Gandhi Balika Vidyalaya for the youngest if circumstances require it."
         ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
         "emoji": "🏥",
-        "headline": "Mill dust coughs, clinic queues, Ayushman unused",
+        "headline": "Back pain, a long bus ride, and boiled water every day",
         "points": [
-          "Mill dust triggers persistent cough, knees ache from long standing shifts; delivered all three children at government Kalaburagi hospital.",
-          "Mother-in-law's arthritis managed at private clinic, three to four hundred rupees per visit; government hospital queues too long.",
-          "Household enrolled under Ayushman Bharat but Farida unsure what it covers; children vaccinated at urban health centre, sometimes delayed."
+          "Years on low sorting benches have given her chronic back pain shared by most mill women.",
+          "Family holds Ayushman Bharat and Arogya Karnataka cards obtained with self-help group support.",
+          "She boils drinking water after hearing about fluoride problems in groundwater in nearby taluks."
         ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
         "emoji": "🕌",
-        "headline": "The Dargah anchors faith, language, neighbourhood life",
+        "headline": "Sufi devotion, Stree Shakti loans, and a mohalla that talks",
         "points": [
-          "Family rooted in old Muslim mohalla near Khwaja Bande Nawaz Dargah; husband's grandfather migrated from Bidar village decades ago.",
-          "Visits Dargah for Friday prayers and annual urs when neighbourhood fills with pilgrims; children know it as blessing place and landmark.",
-          "Social network tightly local—cousins, schoolmates, auto-driver friends; disputes sorted by elders or mosque imam, not police."
+          "The annual urs at Khwaja Bande Nawaz Dargah in Kalaburagi is the year's biggest family outing.",
+          "Her Stree Shakti self-help group provides interest-subsidised loans and scheme information.",
+          "Imran socialises with Lingayat truck owners and Scheduled Caste loaders across community lines."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🗳️",
-        "headline": "Ration cards essential, 371(J) promise still abstract",
+        "headline": "She raised one complaint at a gram sabha and the light got fixed",
         "points": [
-          "Receives subsidised ration under Anna Bhagya scheme—rice, wheat, dal, oil—from fair-price shop; BPL card jealously guarded.",
-          "Mother-in-law has small widow's pension, arrives irregularly at post office; collection means half-day wait every other month.",
-          "Heard much talk of Article 371(J) job reservations for locals; determined daughter should benefit but doesn't yet understand domicile process."
+          "Gruha Lakshmi cash transfer goes straight into her account and covers roughly half a month's groceries.",
+          "The Shakti free-bus pass lets her daughter reach Kalaburagi coaching classes without fare worry.",
+          "She is pushing Imran to get a current domicile certificate so children can claim 371(J) benefits."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "💭",
-        "headline": "Steady work, daughters educated, household not lurching month to month",
+        "emoji": "🌐",
+        "headline": "Proud of her region, sceptical of promises, clear about her goals",
         "points": [
-          "Worries whether dal mill will have work next month, husband's auto needs repair, keeping three children in school without pulling eldest out.",
-          "Resents Urdu-medium schooling now seems a disadvantage; daughter must overcome barrier by switching languages mid-stream for government job hope.",
-          "Feels weight of being from Kalyana Karnataka, labeled backward; 371(J) promises haven't visibly improved neighbourhood roads, schools, anganwadi."
+          "Cement industry keeps Shahabad more active than other taluk towns, but plant dust coats everything dry months.",
+          "She speaks Dakhni Urdu at home and local Kannada at the market and considers both entirely natural.",
+          "She wants her eldest in a government job under 371(J), framing it as a correction long overdue."
         ]
       }
     ],
     "worries": [
-      "Mill work drying up",
-      "Auto repair costs",
-      "Daughter's language switch",
-      "Early marriage pressure",
-      "Ration card renewal",
-      "Mother-in-law's clinic bills"
-    ]
+      "Tur-dal price crash",
+      "Piece-rate income drying up",
+      "Son's school transition",
+      "371(J) certificate delays",
+      "Groundwater safety",
+      "Incomplete local infrastructure"
+    ],
+    "intro": {
+      "backdrop": "dry-plains",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Tabassum — a dal sorter and home tailor in Shahabad, Kalaburagi district.",
+          "show": []
+        },
+        {
+          "scene": "household",
+          "text": "My husband Imran drives a goods autorickshaw. We have three children and his mother lives with us.",
+          "show": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before dawn I make breakfast and pack Imran's lunch.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Mornings I walk fifteen minutes to the dal shed and sort pigeon-pea by hand.",
+          "show": [
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Afternoons I sit at my sewing machine stitching blouses, salwar suits, and school uniforms on order.",
+          "show": [
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Evenings I check the ration schedule and plan what the household needs for the week.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "I worry about tur-dal prices crashing, piece-rate work drying up, and my son's school transition.",
+          "show": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "Certificate delays, groundwater safety, and unfinished local roads weigh on me too.",
+          "show": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I piece together two incomes to keep my family moving forward. I am a composite persona built from public data — not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "34",
-    "occupation": "Dal mill floor worker",
-    "community": "Muslim"
+    "age": "38",
+    "occupation": "Dal mill piece-rate sorter and home tailor",
+    "community": "Dakhni Urdu-speaking Muslim"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Kalaburagi district",
+        "url": "https://en.wikipedia.org/wiki/Kalaburagi_district",
+        "revid": 1388132391
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-579-female",
   "source": "generated",
-  "createdAt": "2026-11-24T23:04:44+00:00"
+  "createdAt": "2026-12-08T07:41:05+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💍",
+          "label": "Early marriage risk",
+          "detail": "District norms push girls toward marriage at 16–17, right as her daughter nears SSLC."
+        },
+        {
+          "emoji": "📖",
+          "label": "Language transition",
+          "detail": "Son's Urdu-medium school ends at Class Eight; Kannada-medium switch may cause him to disengage."
+        },
+        {
+          "emoji": "💸",
+          "label": "Stretched tuition cost",
+          "detail": "Twice-weekly private maths tuition for the eldest already strains a piece-rate and tailoring budget."
+        },
+        {
+          "emoji": "🚽",
+          "label": "Unusable school toilets",
+          "detail": "Scarce water leaves district school toilets unusable, documented to make girls leave at lunch and not return."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-579",
+        "pressures": [
+          "If community pressure mounts around her eldest's age and SSLC result, relatives or neighbours may frame marriage as the logical next step before further study.",
+          "If the Kannada-medium school proves too linguistically demanding after Class Eight, the son may lose confidence and disengage before completing secondary school.",
+          "A bad dal season or a tailoring dry spell could force Tabassum to cancel the maths tuition, removing the support her eldest depends on for SSLC preparation.",
+          "If the daughter's school lacks a functioning toilet, she may follow the documented district pattern of leaving at lunch and not returning, quietly dropping attendance without a formal withdrawal."
+        ],
+        "sanitation": "If Tabassum's household lacked a proper toilet, her two school-going children, especially the eldest daughter, would face the same midday departure risk documented for girls in district schools.",
+        "district": "The dominant district factor concerns English-medium instruction. Tabassum's household speaks Dakhni Urdu at home; her son attends an Urdu-medium school and her daughter uses a Shakti bus pass to reach Kalaburagi classes, suggesting language of instruction shapes the family's school choices directly."
+      },
+      "dataLens": {
+        "area": "Kalburgi",
+        "changes": [
+          {
+            "factor": "% Schools with Library",
+            "effect": "If her children's schools gained functional libraries, the eldest preparing for SSLC and the son facing a medium transition would have reference materials that Tabassum, who pays for private tuition, currently cannot easily provide at home."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Better classroom condition rankings sit near the state middle; if physical conditions at her children's specific schools are among the weaker ones, discomfort could quietly add to the pressure on a household already managing back pain, tight schedules, and tuition costs."
+          },
+          {
+            "factor": "% Schools with CCE Implemented",
+            "effect": "Kalaburagi ranks last in Karnataka on CCE implementation; if continuous assessment were applied consistently at her daughter's school, the SSLC result that Tabassum frames as a family turning point would rest on a more supported, less single-exam foundation."
+          }
+        ],
+        "lag": {
+          "factor": "% Population Living in Households with Improved Sanitation",
+          "effect": "With Kalaburagi ranked last in Karnataka on improved sanitation coverage, Tabassum's already-documented habit of boiling water against fluoride risk suggests the household navigates an environment where basic infrastructure gaps are a daily managed reality, not a resolved one."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-579",
+      "underFive": "No child under five is listed in this household. The youngest child is seven years old.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "Tabassum's youngest daughter, now seven and attending Anganwadi, has recently passed this age window; if a future pregnancy produces a child, timely Anganwadi enrolment would matter directly."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Tabassum or a close relative faces a future pregnancy, the household's awareness of groundwater safety and health-card access could support but not guarantee adequate iron-folic acid adherence."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "Tabassum holds both Ayushman Bharat and Arogya Karnataka cards, placing this household among those covered, which could protect any future infant from care gaps linked to cost."
+        }
+      ]
+    }
+  }
 }

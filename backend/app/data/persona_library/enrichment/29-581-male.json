@@ -1,0 +1,254 @@
+{
+  "personaId": "29-581-male",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5bdff8036c",
+      "evidenceItems": 12,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nagesh lives in a pucca house in a village on the edge of Srinivasapura town with his wife Savithramma, their two children, and his widowed mother."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nagesh lives in a pucca house in a village on the edge of Srinivasapura town with his wife Savithramma, their two children, and his widowed mother."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, a government high school had only 4 teachers for 86 students with no Science or Hindi teachers, causing all 38 SSLC candidates to fail in 2024.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E6",
+            "E7"
+          ],
+          "claims": [
+            "Teacher shortage and mass failure: A KGF government school had four teachers for 86 high-school students and no Science or Hindi teachers; all 38 candidates failed SSLC in 2024.",
+            "SSLC candidates who failed at the KGF school, 2024: 38",
+            "Teachers for 86 high-school students at the KGF school: 4"
+          ],
+          "sources": [
+            {
+              "title": "126 years old & forgotten: All 38 SSLC students of pioneer Karnataka school fail",
+              "outlet": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/bengaluru/126-years-old-forgotten-all-38-sslc-students-of-pioneer-karnataka-school-fail/articleshow/121006325.cms",
+              "date": "2025-05-08"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The household decisions about credit, land and children's schooling are made jointly by Nagesh and Savithramma, though it is Nagesh who travels to Kolar town for bank visits."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nagesh belongs to the Vokkaliga community, which has a strong landowning presence across Kolar district's agricultural belt."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The family regards education as the clearest path out of the volatility that farming brings, and both children are expected to study seriously."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "He reads Kannada fluently and uses a smartphone for mango-market price alerts and weather apps."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nagesh and Savithramma hope she will complete her degree and perhaps sit for a competitive examination; they are willing to send her to Bengaluru for a good college if she qualifies."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:08:17+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5bdff8036c",
+      "evidenceItems": 6,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "In their district, pre-school Poshan attendance for ages 3–6 stands at only 17.62% (NFHS-6), indicating low enrolment or attendance.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E6"
+          ],
+          "claims": [
+            "Under-5 stunting in Kolar: 20.9% (NFHS-6). NITI model's largest prescribed changes: Iron-folic acid 180+ days now 62.9%; Pre-school, age 3-6 (Poshan) now 17.62%; Health insurance cover now 76.2%."
+          ],
+          "sources": [
+            {
+              "title": "NITI Aayog stunting model workbook (NFHS-6)",
+              "outlet": "NITI Aayog",
+              "url": "",
+              "date": ""
+            }
+          ]
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to the Vokkaliga community, a landowning agricultural caste, not an SC/ST or officially marginalised group.",
+          "basis": "persona",
+          "quote": "Nagesh belongs to the Vokkaliga community, which has a strong landowning presence across Kolar district's agricultural belt."
+        }
+      },
+      "dropped": [
+        {
+          "key": "safe_water_and_sanitation",
+          "value": "both",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "He now buys drinking water from a private RO-unit vendor in the village rather than using the borewell tap. The gram panchayat in his village has applied for a Jal Jeevan Mission household tap connection.",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:08:18+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "5bdff8036c",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Nagesh is a composite portrait of a middle-aged Vokkaliga mango orchard owner and trader in Srinivasapura taluk"
+        },
+        "farm_irrigated": {
+          "value": "borewell-irrigated",
+          "basis": "persona",
+          "quote": "He is also a portrait of the anxiety that grips a borewell-dependent farmer when the water table drops another foot each dry season"
+        },
+        "has_migrant_member": {
+          "value": "yes-opportunity",
+          "basis": "persona",
+          "quote": "Nagesh's younger brother migrated to Bengaluru a decade ago and works in a logistics firm; he sends money home occasionally but the two families now live separately."
+        },
+        "highest_education_level": {
+          "value": "diploma-vocational",
+          "basis": "persona",
+          "quote": "Nagesh studied up to pre-university college in Srinivasapura town, the first in his family to go that far"
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "A good year nets him perhaps enough to repay the loan he took for a deepened borewell; a bad year does not."
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "He is aware of crop-insurance schemes but has had mixed experience with claim settlements after hail damage two years ago."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "His elder child, a daughter of sixteen, studies in a Kannada-medium government higher-secondary school in Srinivasapura town and commutes by town bus each morning."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "He received a partial subsidy on drip-irrigation installation through the state horticulture department several years ago"
+        },
+        "land_holding": {
+          "value": "2.5 acres owned orchard (borewell-irrigated); additional leased tomato plot nearby",
+          "basis": "persona",
+          "quote": "Nagesh wakes before five and walks his two-and-a-half-acre mango orchard on the outskirts of Srinivasapura town"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — mango orchard management, trading and commission-agent negotiation in Srinivasapura mango corridor",
+          "basis": "persona",
+          "quote": "By seven he is at the taluk's small but busy mango assembly point, haggling with commission agents and pulp-unit buyers from the Krishnagiri side of the Tamil Nadu border."
+        },
+        "non_farm_income": {
+          "value": "Occasional remittances from younger brother in Bengaluru; tomato sales from leased plot; pickup truck used for transport during peak season",
+          "basis": "persona",
+          "quote": "he sends money home occasionally but the two families now live separately"
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "In their district, Narasapura industrial zone (Wistron plant, ~Rs 3000 crore investment) is operational in Kolar district, likely 20–40 km from Srinivasapura town.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['40']",
+          "quote": null,
+          "evidence": [
+            "E4",
+            "E11"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:08:27+00:00"
+    }
+  }
+}

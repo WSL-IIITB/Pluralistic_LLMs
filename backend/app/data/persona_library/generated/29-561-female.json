@@ -3,239 +3,375 @@
   "districtName": "Gadag",
   "regionId": "kitturu-karnataka",
   "gender": "female",
-  "name": "Nirmala",
-  "place": "Mundargi taluk, Gadag",
-  "definition": "Nirmala is a composite portrait of a woman who sorts red chillies at the Byadgi APMC yard during the harvest and milling season, lives in a Kuruba hamlet near Mundargi town, and balances piece-rate work with household farming and care responsibilities. She embodies the economic pressures facing dryland farming families in Gadag district, where cotton, onion and chilli price crashes push women into seasonal wage labour while children's schooling becomes a fragile hope stretched across drought years and harvest debts.",
+  "name": "Kavitha",
+  "place": "Ron taluk, Gadag district",
+  "definition": "Kavitha is a composite portrait of a Lingayat Panchamasali woman in her late thirties who farms a few acres of black-soil dryland near the Ron taluk town in Gadag district, managing onion and cotton cultivation with her husband while keeping the household together. She is a composite portrait of the rural women in this taluk who straddle seasonal farm work, Tontadarya mutt community ties, the district's Hindustani music heritage, and the uneven reach of government welfare in one of Karnataka's smaller but historically rich districts.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Nirmala sorts chillies at the Byadgi APMC yard from November through March, the peak milling season when lorries arrive from across Karnataka and beyond to buy the prized deep-red Byadgi variety. She earns between one hundred and one hundred fifty rupees for an eight-hour shift, seated on a tarpaulin under a tin shed, fingers stained crimson, eyes stinging from the capsaicin dust that hangs in the air. The work is piece-rate and irregular; some weeks she gets four days, some weeks none, depending on the merchant's stock and the weather. At home she tends a three-acre rainfed plot her husband inherited, where they grow cotton, jowar and onion. The 2023 drought withered the cotton, and the March 2024 chilli price crash—from twenty thousand to eight thousand rupees per quintal overnight—left the family with debts to the commission agent and the cooperative bank. Her husband drives a tractor on hire during the sowing and harvest seasons, but diesel costs and repairs eat into his earnings. The household runs on her chilli wages, his tractor days, a small sale of jowar, and the occasional MGNREGA work card, which she has not been able to use this year because the panchayat says no work is sanctioned."
+      "profile": "Kavitha wakes before sunrise to light the stove and prepare jolada rotti and shenga chutney, then walks with her husband to their roughly three acres of black-soil land on the outskirts of Ron town. Through the kharif season they grow cotton, and in the rabi they attempt a plot of onion, hoping Ron's access to the Malaprabha canal tail-end will give them enough water. Income is deeply uneven: when onion prices crash at the Gadag APMC, a cartload can fetch less than the cost of transport, and cotton prices have swung badly in recent years. During good seasons the household clears enough to cover school fees and household needs; in poor years Kavitha takes on wage labour on a neighbour's field. She keeps meticulous mental accounts of input costs — seed, fertiliser, hired ploughing — and calculates whether the NWKRTC bus to Gadag for selling produce is worth the fare. The working day ends late, and there is rarely a free afternoon."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Nirmala lives with her husband, her mother-in-law, two daughters aged fifteen and twelve, and a son aged nine. Her husband is the eldest of three brothers; the younger two have migrated to Hubballi and Pune for construction work, sending money home irregularly. Her mother-in-law, now in her seventies, looks after the goats and cooks the midday meal—jolada rotti, ennegai, shenga chutney—while Nirmala is at the APMC or in the field. Nirmala was married at seventeen, soon after failing her SSLC, and her first daughter was born the following year. She worries that her elder daughter, now in Class 10 at the government high school in Mundargi, will face the same pressure to marry if she does not pass the exam or if the family cannot afford the fees for pre-university college. Her younger daughter is in Class 7 at the same school, and her son studies in Class 4 at the Kannada-medium primary school in the hamlet. Nirmala's own mother, widowed, lives in a neighbouring village and depends on a small pension and help from Nirmala's brother. Gender roles are clear: Nirmala manages the house, the children's schooling and the goats, while her husband controls the land and tractor income, though both discuss major expenses together."
+      "profile": "Kavitha lives in a joint household with her husband Siddappa, her mother-in-law, and two children — a daughter of fourteen and a son of eleven. The mother-in-law manages the indoor cooking and helps with the younger child while Kavitha is in the fields, a division of labour both women treat as natural though it leaves little room for the elder woman's rest. Siddappa handles the APMC negotiations and tractor hiring; Kavitha controls the kitchen budget and the savings kept in a steel trunk. Major decisions — a loan from the primary agricultural cooperative, timing of the cotton sale — are made jointly but announced publicly by Siddappa. Kavitha's younger brother in Gadag city occasionally sends money during crop-loss years. The household owns the modest house outright, inherited through the Lingayat customary practice, and keeps two buffaloes whose milk supplements both nutrition and a small cash income."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Nirmala studied up to Class 10 in the government Kannada-medium school in her natal village near Gadag town, but failed the SSLC in 1999 and did not attempt again because her family needed her labour and her marriage was arranged shortly after. She regrets not finishing, and is determined that her daughters will not repeat her fate. Her elder daughter walks four kilometres each way to the high school in Mundargi town; there is no school bus for the hamlet. The girl is bright and wants to study further, perhaps become a teacher or join a nursing course in Gadag. The school charges no tuition under the government scheme, but Nirmala spends about five hundred rupees a term on books, uniforms, pens and the occasional private tuition class in Mundargi for mathematics and science, taught by a retired teacher. Her younger daughter and son study without much difficulty so far, though the boy sometimes misses school during the cotton-picking season when Nirmala needs him to help carry water to the field. The midday meal of rice, sambar and an egg twice a week keeps them in school, but Nirmala has heard that high-school children will soon get a free bus pass, and she hopes it will reach them in time for her elder daughter's PU admission."
+      "profile": "Kavitha herself studied through Class eight at the government Kannada-medium school in Ron town before her parents pulled her into full-time farm work, a path she does not want repeated. Her daughter attends the government high school in Ron and is now in Class nine; Kavitha pays close attention to the girl's studies, partly because a Kittur Rani Chennamma residential school scholarship would relieve the household of hostel costs. The son studies at the government primary school nearby. The family's hope is that the daughter reaches PU college in Gadag, possibly aided by the state's free bus pass announced in 2026, which Kavitha heard about through the anganwadi worker. Textbooks and uniforms come through the school, but private tuition for mathematics costs around five hundred rupees a month, which feels significant on a farm income. The Gruha Lakshmi transfer, when it arrives, is quietly earmarked for school-related expenses."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Nirmala suffers from chronic back pain and joint stiffness from years of bending over chilli heaps and farm work, and her fingers are scarred and hypersensitive from capsaicin exposure. She has not seen a doctor for herself in years; when the pain is severe she buys a strip of painkillers from the medical shop in Mundargi for twenty or thirty rupees. Her mother-in-law has diabetes and high blood pressure, and receives subsidised tablets from the primary health centre in the hamlet, though the ANM visits irregularly and the centre often runs out of stock. When serious illness strikes—a fever that will not break, a child's infection, her mother-in-law's blood-sugar crisis—the family goes to the government hospital in Gadag town, ten kilometres away, or to a private clinic in Mundargi that charges consultation fees and expensive tests. The family is enrolled in Ayushman Bharat-Arogya Karnataka, but Nirmala does not fully understand the coverage and has never needed hospitalisation. Her children are immunised, but her younger daughter is visibly thin and was told by the anganwadi worker two years ago that she is anaemic; Nirmala tries to give her jaggery and greens when she can afford them. Fluoride in the borewells is a known problem in parts of Gadag; Nirmala has heard of dental fluorosis in neighbouring villages, and she worries about the water they drink. Heat, dust and drought take a toll: in summer the hamlet's hand-pump runs dry, and women walk a kilometre to a borewell that the panchayat sunk with MGNREGA funds."
+      "profile": "The nearest primary health centre is in Ron town and Kavitha uses it for routine matters, but any serious illness means a trip to the Government Institute of Medical Sciences in Gadag, roughly thirty kilometres away. She worries about fluoride in the groundwater — a concern she has heard discussed at the taluk panchayat — and makes sure the children drink from the Jal Jeevan Mission tap connection installed two years ago, though supply is intermittent in summer months. Kavitha has mild anaemia, common among women in this belt, and was given iron tablets at the PHC that she takes inconsistently. Her mother-in-law has joint pain and occasionally needs an auto to Gadag for orthopaedic visits, an expense that falls without warning. Heat stress during the cotton-picking months in October is a physical strain Kavitha manages with rest in the shade and buttermilk carried from home. The Ayushman Bharat–Arogya Karnataka card hangs on the wall but she has not yet used it."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Nirmala's family belongs to the Kuruba community, a shepherding and farming caste classified as OBC in Karnataka and long associated with the Kaginele Kanaka Guru Peetha, which advocates for Kuruba rights and ST status. The hamlet is mixed—Kuruba, Lingayat, SC Holeya families—but most social life is organised by caste and kinship. Nirmala's mother-in-law is devout, visiting the Tontadarya Math in Gadag town once a year for the annual jatra, and the household keeps a small shrine with pictures of Kanaka Dasa, Yellamma and a Hanuman idol. Nirmala herself prays daily, lighting incense and asking for good rains, her children's success and her husband's safety on the road. The hamlet celebrates Ugadi, Ganesh Chaturthi and Deepavali together, and the Devaragudda Mailara jatra, about twenty kilometres away in Haveri district, draws families from across the region; Nirmala went three years ago with her mother-in-law and daughters. Caste shapes opportunity: Kuruba families here own some land but lack the capital and political connections of the larger Lingayat farmers, and Nirmala sees how SC families in the hamlet get the least MGNREGA work and the worst plots. She respects the Kanaka Guru Peetha's demand for ST status, which she believes would bring her children reservation in education and jobs, though she does not follow politics closely. The community comes together for weddings, funerals and cooperative labour during harvest, and Nirmala's reputation as a hard worker and a responsible mother matters more to her than any formal social capital."
+      "profile": "Kavitha's family is Panchamasali Lingayat, the numerically dominant sub-group in this part of Gadag district, and their social world revolves around the Tontadarya mutt in Gadag town, which runs a free dasoha meal and a residential school that several children from Ron have attended. Festivals are anchored to the Veerabhadra temple in Ron and the annual jatra there, where women from the neighbourhood cook collectively and kin from outlying villages visit. Kavitha is a member of a mahila SHG affiliated to a taluk federation; the group meets fortnightly, rotates small loans and discusses government schemes. She respects the mutt's swamiji, whose word on community disputes carries weight her local gram panchayat rarely matches. Bhimsen Joshi's birth in Ron is a source of quiet local pride she mentions to anyone from outside the district; Puttaraj Gawai's Veereshwara Punyashrama in Gadag city is a place she visits on Ugadi. Jain families in the town's trader lane are neighbours she knows by name and trades onions with."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Nirmala's direct encounters with government are few and frustrating. She has a ration card—BPL, revised two years ago—that entitles the family to rice, wheat, sugar and kerosene at the fair-price shop in Mundargi; under the Anna Bhagya scheme she now receives ten kilograms of rice per person per month, which is a significant help. She has heard of the Gruha Lakshmi scheme—two thousand rupees a month to women heads of household—but does not receive it; she applied through the anganwadi worker but was told she did not meet some criterion she does not understand, and the panchayat office gave her no clear answer. Her MGNREGA card has not been activated this year. She has never met the taluk or district officials, and the gram panchayat is dominated by a Lingayat member whom she does not trust to listen to Kuruba or SC complaints. She does not attend gram sabha meetings—too much work, and women are not encouraged to speak—but she hears from neighbours about disputes over panchayat funds, road repair and drinking-water borewells. The aanganwadi in the hamlet provides eggs and nutrition for her youngest child, and the helper is a distant relative, which creates some trust. Nirmala has no experience of police, courts or the tahsildar's office, and regards all government offices as places where you need money, connections or both to get anything done."
+      "profile": "Kavitha is registered under the Gruha Lakshmi scheme and receives the two-thousand-rupee monthly transfer to her Jan Dhan account, though delays of one or two months are common and she checks the balance by handing her passbook to the bank correspondent in Ron. She uses the Shakti free-bus pass on NWKRTC routes when she travels to Gadag market or the district hospital, and considers it genuinely useful. The household holds a ration card and draws rice under the Anna Bhagya scheme; whether cash or rice arrives has varied by month. Kavitha attended a gram sabha last year where she asked the panchayat president about the Jal Jeevan water line to the back lane of their hamlet, and the work was eventually done. She is aware of the Panchamasali community's long-running demand to be moved into a higher reservation category, a topic debated at mutt gatherings, though she is cautious about predicting what the courts will decide. The Kanaginahal cooperative in Gadag is where the household's input credit comes from; she views it as more reliable than any government bank."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Nirmala worries most about money: the debt to the commission agent, the coming expense of her elder daughter's PU fees and hostel, the cost of a wedding dowry if the girl does not finish her studies, and the daily struggle to feed the household when chilli work dries up and the rains fail. She is proud that her daughters study, that her elder girl is clever and wants to become something, and that the family has held on to its three acres despite the droughts. She blames no one in particular for the chilli price crash or the water scarcity—these are seen as bad luck, market forces beyond anyone's control—but she resents that government schemes are announced with fanfare and then do not reach families like hers. She is sceptical of the Kittur Karnataka board demand she has heard about on the radio; she does not see how a new board will change the price of chilli or bring rain to Mundargi. She hopes her son will study well and get a government job, and that her daughters will marry educated men who will not stop them from working. She fears drought, illness, her husband's temper when money is short, and the prospect of her elder daughter's schooling ending before it has really begun. She sees herself as a small person in a large, indifferent system, doing her best with what she has, and she draws strength from her mother-in-law's prayers, her daughters' bright faces and the quiet solidarity of the women she works with at the chilli yard."
+      "profile": "Kavitha's most immediate worry is the gap between input costs and what she gets at the APMC gate: she has seen onion prices collapse and cotton fetch barely breakeven rates in the same year. She is proud that Ron taluk is the birthplace of Bhimsen Joshi and says outsiders who come to Gadag for Chalukya temples leave without knowing the district's musical inheritance. She feels a persistent frustration that Kittur Karnataka's farmers talk about Mahadayi water for the Malaprabha as an unfinished promise — canals reach some fields and not others — while Kalyana Karnataka has an entire board with guaranteed funds under a constitutional provision. She says, in the blunt North Karnataka idiom, that Bengaluru's government remembers this region at election time and at the ten-day winter session in Belagavi. What she demands is steadier canal water, a better road to the Gadag APMC, and her daughter's access to a PU college without having to board a private bus that the family cannot afford every day."
     }
   ],
   "card": {
-    "name": "Nirmala",
+    "name": "Kavitha",
     "ageLabel": "Late 30s",
-    "emoji": "👩🏾",
-    "role": "Chilli sorter and small farmer",
-    "place": "Kuruba hamlet, near Mundargi town",
-    "community": "Kuruba (OBC)",
-    "tagline": "She sorts chillies at the APMC yard and tends three rainfed acres, stretching every rupee for her daughters' schooling.",
+    "emoji": "👩‍🌾",
+    "role": "Dryland farmer, household manager",
+    "place": "Ron taluk, Gadag district, Karnataka",
+    "community": "Panchamasali Lingayat, Tontadarya mutt",
+    "tagline": "She holds three acres, two children, and one household together.",
     "household": [
       {
-        "who": "Husband, tractor driver",
-        "emoji": "👨🏾"
+        "who": "Siddappa, husband",
+        "emoji": "👨‍🌾"
       },
       {
-        "who": "Mother-in-law, 70s",
-        "emoji": "👵🏾"
+        "who": "Mother-in-law",
+        "emoji": "👵"
       },
       {
-        "who": "Elder daughter, 15, Class 10",
-        "emoji": "👧🏾"
+        "who": "Daughter, 14",
+        "emoji": "👧"
       },
       {
-        "who": "Younger daughter, 12, Class 7",
-        "emoji": "👧🏾"
-      },
-      {
-        "who": "Son, 9, Class 4",
-        "emoji": "👦🏾"
+        "who": "Son, 11",
+        "emoji": "👦"
       }
     ],
     "vitals": [
       {
-        "label": "Daily chilli wage",
-        "value": "₹100–150"
+        "label": "Land",
+        "value": "~3 acres black-soil dryland"
       },
       {
-        "label": "Land owned",
-        "value": "3 acres"
+        "label": "Gruha Lakshmi",
+        "value": "₹2,000/month (Jan Dhan)"
       },
       {
-        "label": "Rice ration per person",
-        "value": "10 kg/month"
+        "label": "Maths tuition",
+        "value": "~₹500/month"
+      },
+      {
+        "label": "Hospital distance",
+        "value": "~30 km to Gadag GIMS"
       }
     ],
     "dayInLife": [
       {
-        "when": "Early morning",
-        "emoji": "🌅",
-        "text": "Lights incense at the shrine, prepares tea, checks if chilli yard has work today."
+        "when": "Before sunrise",
+        "emoji": "🔥",
+        "text": "Lights the stove, makes jolada rotti and shenga chutney for the household."
       },
       {
-        "when": "Mid-morning",
-        "emoji": "🌶️",
-        "text": "Sorts chillies under tin shed at APMC, fingers staining red, eyes burning from dust."
+        "when": "Morning",
+        "emoji": "🌾",
+        "text": "Walks with Siddappa to their three acres on the outskirts of Ron town."
+      },
+      {
+        "when": "Midday",
+        "emoji": "☀️",
+        "text": "Rests briefly in the shade; drinks buttermilk carried from home to manage heat."
       },
       {
         "when": "Afternoon",
-        "emoji": "🏡",
-        "text": "Returns home, tends goats, checks field, cooks roti while daughters return from school."
+        "emoji": "🚌",
+        "text": "Calculates whether the NWKRTC bus fare to Gadag APMC is worth the trip."
       },
       {
         "when": "Evening",
-        "emoji": "📚",
-        "text": "Helps daughters with homework, discusses tractor hire earnings and debts with husband."
-      },
-      {
-        "when": "Night",
-        "emoji": "🌙",
-        "text": "Massages aching back, worries about elder daughter's exam fees, prays for rain and work."
+        "emoji": "📒",
+        "text": "Runs mental accounts of seed, fertiliser and ploughing costs before the day ends late."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🌶️",
-        "headline": "Chilli sorting and rainfed farming through drought and debt",
+        "emoji": "🌱",
+        "headline": "Cotton and onion income swings wildly year to year",
         "points": [
-          "Works November to March at Byadgi APMC yard, earning ₹100–150 per eight-hour shift sorting deep-red chillies under tin sheds.",
-          "Piece-rate work is irregular; some weeks four days, some none, depending on merchant stock and weather conditions.",
-          "Family farms three rainfed acres growing cotton, jowar and onion; 2023 drought and March 2024 chilli price crash left heavy debts.",
-          "Husband drives tractor on hire during sowing and harvest; diesel costs and repairs consume much of his earnings.",
-          "Household survives on her chilli wages, his tractor days, jowar sales and occasional MGNREGA card, unused this year."
-        ],
-        "stat": {
-          "value": "₹8,000",
-          "label": "Chilli price/quintal (crashed from ₹20,000)"
-        }
+          "Grows cotton in kharif, onion in rabi, relying on Malaprabha canal tail-end water.",
+          "When onion prices crash at Gadag APMC, a cartload can earn less than transport costs.",
+          "In poor years Kavitha takes wage labour on a neighbour's field to cover the gap."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👧‍👦",
-        "headline": "Five-member household balancing farm, wage work and schooling",
+        "emoji": "🏠",
+        "headline": "Joint home, divided roles, shared decisions",
         "points": [
-          "Lives with husband, mother-in-law (70s), two daughters (15 and 12) and son (9) in Kuruba hamlet near Mundargi.",
-          "Husband's two younger brothers migrated to Hubballi and Pune for construction work, sending money home irregularly.",
-          "Mother-in-law manages goats and cooks midday meals of jolada rotti, ennegai and chutney while Nirmala works.",
-          "Married at 17 after failing SSLC; worries elder daughter will face same marriage pressure if she doesn't pass or afford PU college.",
-          "Gender roles divide labor: Nirmala handles house, children's schooling and goats; husband controls land and tractor income."
+          "Mother-in-law manages indoor cooking; Kavitha controls the kitchen budget and steel-trunk savings.",
+          "Siddappa handles APMC negotiations; major decisions are made jointly but announced by him.",
+          "Two buffaloes provide milk that supplements both nutrition and a small cash income."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Determined her daughters will not repeat her fate",
+        "headline": "Daughter in Class nine; family eyes PU college in Gadag",
         "points": [
-          "Studied to Class 10 in government Kannada school but failed SSLC in 1999; marriage arranged shortly after, no second attempt.",
-          "Elder daughter walks four kilometres each way to high school in Mundargi; no school bus for the hamlet.",
-          "Daughter is bright, wants to become teacher or join nursing course; Nirmala spends ₹500 per term on books, uniforms and tuition.",
-          "Son sometimes misses school during cotton-picking season when Nirmala needs him to carry water to the field.",
-          "Hopes announced free bus pass for high-school children will reach in time for elder daughter's PU college admission."
+          "Kavitha left school after Class eight for farm work — a path she refuses to repeat for her children.",
+          "A Kittur Rani Chennamma residential scholarship would relieve the household of hostel costs.",
+          "Gruha Lakshmi transfers, when they arrive, are quietly earmarked for school expenses."
         ],
         "stat": {
-          "value": "₹500",
-          "label": "Spent per term on schooling"
+          "value": "₹500/month",
+          "label": "Private maths tuition cost"
         }
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "💊",
-        "headline": "Chronic pain, rationed care and water worries",
+        "emoji": "🏥",
+        "headline": "Anaemia, fluoride fears, and a card not yet used",
         "points": [
-          "Suffers chronic back pain and joint stiffness from chilli sorting and farm work; fingers scarred and hypersensitive from capsaicin exposure.",
-          "Has not seen doctor for herself in years; buys painkillers from Mundargi medical shop for ₹20–30 when pain is severe.",
-          "Mother-in-law has diabetes and high blood pressure, receives subsidised tablets from primary health centre, often out of stock.",
-          "Family enrolled in Ayushman Bharat scheme but Nirmala doesn't understand coverage; serious illness means trip to Gadag government hospital.",
-          "Younger daughter is thin and anaemic; Nirmala tries to give jaggery and greens when affordable; fluoride in borewells causes worry."
-        ]
+          "Mild anaemia treated with PHC iron tablets she takes inconsistently; heat stress peaks during October cotton-picking.",
+          "Jal Jeevan Mission tap installed two years ago, but supply is intermittent in summer months.",
+          "Ayushman Bharat–Arogya Karnataka card hangs on the wall; she has not yet used it."
+        ],
+        "stat": {
+          "value": "~30 km",
+          "label": "Distance to Gadag GIMS for serious illness"
+        }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🙏🏾",
-        "headline": "Kuruba identity, faith and caste-shaped opportunity",
+        "emoji": "🛕",
+        "headline": "Mutt, SHG, temple jatra anchor her social world",
         "points": [
-          "Family belongs to Kuruba community (OBC), shepherding and farming caste associated with Kaginele Kanaka Guru Peetha demanding ST status.",
-          "Hamlet is mixed—Kuruba, Lingayat, SC Holeya families—but social life organised by caste and kinship, with clear hierarchies.",
-          "Mother-in-law is devout, visits Tontadarya Math annually; household shrine has Kanaka Dasa, Yellamma and Hanuman idol.",
-          "Nirmala prays daily for good rains, children's success and husband's safety; attended Devaragudda Mailara jatra three years ago.",
-          "Respects Kanaka Peetha's ST demand, believes reservation would help children in education and jobs, though doesn't follow politics closely."
+          "The Tontadarya mutt in Gadag runs a free dasoha meal and residential school used by Ron families.",
+          "Her mahila SHG meets fortnightly, rotates small loans, and discusses government schemes.",
+          "She visits Puttaraj Gawai's Veereshwara Punyashrama in Gadag city on Ugadi each year."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
-        "emoji": "🏛️",
-        "headline": "Schemes announced with fanfare, rarely reach her household",
+        "emoji": "🗳️",
+        "headline": "She asked about the water line and the work got done",
         "points": [
-          "Holds BPL ration card, receives ten kilograms rice per person monthly under Anna Bhagya scheme—a significant household help.",
-          "Applied for Gruha Lakshmi scheme (₹2,000 monthly to women) through anganwadi worker but was rejected for unclear reasons.",
-          "MGNREGA card not activated this year; panchayat says no work sanctioned, leaving family without guaranteed wage employment.",
-          "Never attended gram sabha meetings—too much work, women not encouraged to speak; panchayat dominated by Lingayat member.",
-          "Regards government offices as places needing money or connections to get anything done; no experience of police, courts or tahsildar."
+          "Uses Shakti free-bus pass on NWKRTC routes to Gadag market and the district hospital.",
+          "Raised the Jal Jeevan back-lane connection at a gram sabha; the work was eventually completed.",
+          "Views the Kanaginahal cooperative in Gadag as more reliable for input credit than any government bank."
         ],
         "stat": {
           "value": "₹2,000",
-          "label": "Gruha Lakshmi monthly (not received)"
+          "label": "Monthly Gruha Lakshmi transfer, often delayed 1–2 months"
         }
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "💭",
-        "headline": "A small person doing her best in an indifferent system",
+        "emoji": "💬",
+        "headline": "She wants steady water, a better road, and recognition",
         "points": [
-          "Worries most about debt to commission agent, elder daughter's PU fees and hostel, potential dowry if girl doesn't finish studies.",
-          "Proud daughters study, elder girl is clever and wants to become something, family has held on to three acres despite droughts.",
-          "Blames no one for chilli price crash or water scarcity—seen as bad luck—but resents schemes announced with fanfare that don't reach families.",
-          "Skeptical of Kittur Karnataka board demand heard on radio; doesn't see how new board will change chilli prices or bring rain.",
-          "Draws strength from mother-in-law's prayers, daughters' bright faces and quiet solidarity of women at the chilli yard."
+          "Sees Kittur Karnataka as remembered only at elections and the ten-day Belagavi winter session.",
+          "Proud that Ron is Bhimsen Joshi's birthplace; frustrated outsiders leave without knowing this.",
+          "Demands steadier canal water, a better road to Gadag APMC, and affordable PU college access for her daughter."
         ]
       }
     ],
     "worries": [
-      "Debt repayment",
-      "Daughter's college fees",
-      "Drought and failed crops",
-      "MGNREGA card inactive",
-      "Dowry if studies end",
-      "Water scarcity"
-    ]
+      "Onion price collapse",
+      "Cotton breakeven rates",
+      "Canal water reaching fields",
+      "Daughter's college costs",
+      "Mother-in-law's medical bills",
+      "Gruha Lakshmi delays"
+    ],
+    "intro": {
+      "backdrop": "fields",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Kavitha — a dryland farmer and household manager in Ron taluk, Gadag district, Karnataka.",
+          "say": "I am Kavitha — a dryland farmer and household manager in Ron taluk, Gadag district, Karnataka."
+        },
+        {
+          "scene": "household",
+          "text": "Our home holds five of us: my husband Siddappa, my mother-in-law, my daughter of 14, and my son of 11.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before sunrise I light the stove. By morning Siddappa and I are out on our three acres.",
+          "show": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Midday I rest in the shade with buttermilk. By evening I am running mental accounts of seed and fertiliser costs.",
+          "show": [
+            2,
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "My daughter is in Class nine. I pay around ₹500 a month for private maths tuition — a path I protect fiercely.",
+          "say": "My daughter is in Class nine. I pay around 500 rupees a month for private maths tuition — a path I protect fiercely.",
+          "topic": "education_and_schooling"
+        },
+        {
+          "scene": "worries",
+          "text": "Onion prices can crash below transport cost. Cotton breakeven is never certain. Canal water rarely reaches our tail-end fields.",
+          "show": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "My daughter's college costs loom. Mother-in-law's medical bills grow. And Gruha Lakshmi transfers are often delayed.",
+          "show": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am a composite persona built from public data. Kavitha is not a real person, but her struggles are real."
+        }
+      ]
+    }
   },
   "traits": {
     "age": "38",
-    "occupation": "Chilli sorting worker",
-    "community": "Kuruba"
+    "occupation": "Onion and cotton smallholder farmer",
+    "community": "Lingayat (Panchamasali)"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Gadag district",
+        "url": "https://en.wikipedia.org/wiki/Gadag_district",
+        "revid": 1387441883
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-561-female",
   "source": "generated",
-  "createdAt": "2026-11-24T23:13:57+00:00"
+  "createdAt": "2026-12-08T07:27:07+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "PU college costs",
+          "detail": "Daughter aims for PU college in Gadag; fees and hostel costs worry Kavitha directly."
+        },
+        {
+          "emoji": "📉",
+          "label": "Crop income swings",
+          "detail": "Onion price collapses and cotton breakeven failures can drain the funds earmarked for school."
+        },
+        {
+          "emoji": "💍",
+          "label": "Early marriage risk",
+          "detail": "District-level child marriage detections at mass weddings create a background risk for a 14-year-old girl."
+        },
+        {
+          "emoji": "⏳",
+          "label": "Transfer delays",
+          "detail": "Gruha Lakshmi delays of one to two months disrupt the quiet budget Kavitha holds for school expenses."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-561",
+        "pressures": [
+          "If hostel costs for Gadag PU college cannot be covered, the daughter's transition out of secondary school becomes uncertain regardless of Kavitha's stated determination.",
+          "In a poor crop year Kavitha takes wage labour to cover household gaps; that same shortfall could redirect the ₹500 monthly maths tuition money away from the son or daughter.",
+          "If a district pattern of early marriage at mass events reached this community, a 14-year-old girl in Class nine would be at the precise age and school stage most vulnerable to being withdrawn.",
+          "When Gruha Lakshmi transfers arrive one to two months late, the steel-trunk savings Kavitha quietly earmarks for school expenses are drawn down instead, leaving less buffer for fees or tuition."
+        ],
+        "sanitation": "If this household lacked a proper toilet, the 14-year-old daughter's continuation through secondary school and into PU college would face an additional daily barrier.",
+        "district": "The dominant district factor flagged is English-medium instruction availability. Kavitha's card shows her daughter attends school in Ron taluk and the family eyes a PU college in Gadag, but the card does not specify the medium of instruction at either institution."
+      },
+      "dataLens": {
+        "area": "Gadag",
+        "changes": [
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "If classrooms at the daughter's Ron-area school or a target Gadag PU college were in poor condition, improvement would make the physical environment of secondary schooling more viable for a family already stretching toward that transition."
+          },
+          {
+            "factor": "% Schools with Furniture available for students",
+            "effect": "Furniture availability in schools matters for a household where the daughter sits Class nine and the son is eleven; usable seating and desks affect daily learning comfort and the perceived quality of the school Kavitha is investing ₹500 monthly to support."
+          },
+          {
+            "factor": "% Schools with Playground",
+            "effect": "A playground at the son's and daughter's schools signals a fuller school environment; for a family where Kavitha explicitly refuses to repeat her own Class-eight exit, a school that retains students through adequate facilities supports that resolve."
+          }
+        ],
+        "lag": {
+          "factor": "% Population Living in Households with Improved Sanitation",
+          "effect": "With district sanitation coverage leaving a large share of households without improved facilities, the daughter's daily school attendance and the son's as they age could be quietly affected, particularly for the girl approaching the transition to PU college."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-561",
+      "underFive": "No child under five lives in this household; the younger child is a son aged eleven.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six is in Kavitha's household. If a neighbour's or relative's young child attends anganwadi, Kavitha's SHG connections could reinforce that habit."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Kavitha herself has mild anaemia and takes iron tablets inconsistently. If she or a close relative were pregnant, this existing gap in iron adherence could directly reduce fetal growth and raise stunting risk."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "Kavitha's Ayushman Bharat–Arogya Karnataka card hangs unused on the wall. If a future pregnancy occurred, activating this cover could reduce the cost barrier of reaching Gadag GIMS thirty kilometres away."
+        }
+      ]
+    }
+  }
 }

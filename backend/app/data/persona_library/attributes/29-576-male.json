@@ -1,0 +1,101 @@
+{
+  "personaId": "29-576-male",
+  "version": "40b4c373c5",
+  "attributes": {
+    "age": {
+      "value": "Mid-forties",
+      "quote": "a composite portrait of an Arebhashe Gowda man in his mid-forties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "a composite portrait of an Arebhashe Gowda man",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Rural hamlet, Virajpet taluk, Kodagu",
+      "quote": "living in a rural hamlet of Virajpet taluk, Kodagu",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Wage labourer on pepper and cardamom estate",
+      "quote": "works as a wage labourer on a mid-sized pepper and cardamom estate while maintaining a small plot of his own",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Arebhashe Gowda",
+      "quote": "Rathan belongs to the Arebhashe Gowda community",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Are Bhashe",
+      "quote": "speak Are Bhashe at home",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, two children, widowed mother",
+      "quote": "Rathan lives with his wife Susheela, their two children, and his widowed mother",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter 16, son 11",
+      "quote": "Their elder child is a daughter of sixteen and the younger a son of eleven",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Quarter-acre own plot (paddy and pepper nursery)",
+      "quote": "working a quarter-acre plot of his own where he grows paddy in the low-lying gadde land behind his house and keeps a small pepper vine nursery",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Daily wage paid fortnightly in cash",
+      "quote": "His daily wage is paid fortnightly in cash, and in lean months between harvests he supplements income by working a quarter-acre plot",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed SSLC, Kannada-medium government high school",
+      "quote": "Rathan completed his SSLC from a Kannada-medium government high school in Virajpet town, then stopped formal education when his father fell ill",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Modest tiled house",
+      "quote": "a modest tiled house",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Jal Jeevan Mission tap-water connection",
+      "quote": "the Jal Jeevan Mission tap-water connection, which reached his hamlet two years ago after a long wait",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walks to estate; family uses KSRTC bus",
+      "quote": "walks roughly two kilometres along a red-mud track to reach the estate",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "health_access",
+      "value": "PHC 4km away; district hospital Madikeri; private Kushalnagar",
+      "quote": "The family's nearest primary health centre is about four kilometres away. For anything serious they travel to the government district hospital in Madikeri or, if funds allow, to a private facility in Kushalnagar"
+    }
+  ],
+  "placeCheck": {
+    "place": "Rural hamlet, Virajpet taluk, Kodagu",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Kodagu district",
+        "url": "https://en.wikipedia.org/wiki/Kodagu_district",
+        "revid": 1385643826
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:29+00:00",
+  "studyFraming": []
+}

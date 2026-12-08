@@ -1,0 +1,92 @@
+{
+  "personaId": "29-569-female",
+  "version": "962d29b575",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "a woman in her late thirties from the Mogaveera community",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "a woman in her late thirties from the Mogaveera community",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Malpe, a fishing town near Udupi, coastal Karnataka",
+      "quote": "living in Malpe, a fishing town about six kilometres west of Udupi town",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Fish auction worker and fisherwomen's cooperative drying yard worker",
+      "quote": "she works several months of the year at the harbour's fish auction and in the Malpe fisherwomen's cooperative drying yard, sorting, salting and curing fish",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Mogaveera (traditional fisherfolk of coastal Karnataka)",
+      "quote": "from the Mogaveera community, the traditional fisherfolk of coastal Karnataka",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "As a Mogaveera Hindu household",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Nuclear family of four; husband's mother lives nearby",
+      "quote": "Her household is a nuclear family of four in a small harbour-side house within walking distance of the Malpe fish-landing centre, though her husband's mother lives close by",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: son aged 16, daughter aged 12",
+      "quote": "two children: a sixteen-year-old son in Class 10 at a government high school … and a twelve-year-old daughter in Class 7",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Modest, highly seasonal; typical of Mogaveera fishing households at Malpe",
+      "quote": "Their household income is modest and highly seasonal, rising and falling with the catch, the state's annual monsoon fishing ban, and diesel and ice costs",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed up to approximately Class 8",
+      "quote": "She completed schooling up to about Class 8 before family circumstances and, later, marriage ended her formal education",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Small harbour-side house near Malpe fish-landing centre",
+      "quote": "a small harbour-side house within walking distance of the Malpe fish-landing centre",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "State-run buses (free under Shakti scheme)",
+      "quote": "The Shakti scheme, giving Karnataka women free travel on state-run buses since June 2023, is a welfare measure she uses regularly",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Government PHC and district hospital in Udupi; private referral via Mangaluru-Manipal corridor",
+      "quote": "day-to-day healthcare runs through a government primary health centre and the district hospital in Udupi town; anything more serious is typically referred toward the private medical colleges of the Mangaluru-Manipal corridor",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Malpe, a fishing town near Udupi, coastal Karnataka",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Udupi district",
+        "url": "https://en.wikipedia.org/wiki/Udupi_district",
+        "revid": 1389708083
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:10:04+00:00",
+  "studyFraming": [
+    "worry: Kids finishing Class 10"
+  ]
+}

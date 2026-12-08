@@ -1,0 +1,105 @@
+{
+  "personaId": "29-577-male",
+  "version": "516a3e7ac3",
+  "attributes": {
+    "age": {
+      "value": "Mid-forties",
+      "quote": "a composite portrait of a Lingayat man in his mid-forties who oversees a weaving floor",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "a composite portrait of a Lingayat man in his mid-forties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Mysuru city",
+      "quote": "one of the Karnataka Silk Industries Corporation units near Mysuru city",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Floor supervisor at KSIC weaving shed",
+      "quote": "As a floor supervisor he is responsible for a section of Jacquard looms producing the crepe and brocade sarees",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Lingayat",
+      "quote": "Manju's family belongs to the Lingayat community and observes its rituals without ostentation",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Veerashaiva / Lingayat",
+      "quote": "They maintain a small linga in a wall niche and mark the Shivaratri fast together",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "He reads Kannada fluently and follows English notices at work with some effort",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Manju, wife Pushpa, widowed mother, two children",
+      "quote": "Manju and Pushpa share a two-room house with a small front yard in a colony that grew up around a Veerashaiva math",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter Sindhu, 17; son Kiran, 13",
+      "quote": "a daughter, Sindhu, seventeen and studying at a government pre-university college near Saraswathipuram, and a son, Kiran, thirteen",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Quarter-acre inherited plot on taluk's southern fringe",
+      "quote": "his wife's small vegetable patch on inherited land at the city's edge",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Modest fixed salary plus performance allowance; wife's irregular vegetable sales",
+      "quote": "His monthly salary, supplemented by a small performance allowance, keeps the household running but leaves little room",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "SSLC then two-year diploma in textile technology",
+      "quote": "Manju studied through SSLC at a government Kannada-medium school in Mysuru taluk, then completed a two-year diploma in textile technology",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Two-room house with small front yard",
+      "quote": "Manju and Pushpa share a two-room house with a small front yard in a colony",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Ward water connection via Mysuru City Corporation",
+      "quote": "the ward water connection that was regularised under a Mysuru City Corporation infrastructure drive some years ago",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Children use KSRTC and BMTC feeder routes; Shakti pass for daughter",
+      "quote": "Both children use the KSRTC and BMTC feeder routes to reach their institutions; Sindhu now takes the free-travel Shakti pass on the city bus",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Mysore Medical College and Research Institute",
+      "quote": "Mysore Medical College is reachable by bus in under thirty minutes, which the family considers a genuine advantage",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Mysuru taluk, near Mysuru city",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Mysore district",
+        "url": "https://en.wikipedia.org/wiki/Mysore_district",
+        "revid": 1388036763
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:38+00:00",
+  "studyFraming": []
+}

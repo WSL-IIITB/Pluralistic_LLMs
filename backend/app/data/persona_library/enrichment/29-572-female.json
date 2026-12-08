@@ -1,0 +1,236 @@
+{
+  "personaId": "29-572-female",
+  "useCases": {
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "770b64dfd4",
+      "evidenceItems": 14,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "yes — 15-year-old Keerthana regularly does domestic labour (cooking, childcare) that competes with study time; garment-sector work openly discussed.",
+          "basis": "persona",
+          "quote": "Keerthana has taken on a share of this domestic labour on days when Manjula's shift runs late, watching her younger brother, cooking the evening meal and managing chores that would otherwise fall entirely to her mother"
+        },
+        "household_below_poverty": {
+          "value": "yes — no land, rents single room, combined income below Bengaluru cost of living, husband's work seasonal, holds BPL ration card.",
+          "basis": "persona",
+          "quote": "the household's combined monthly income puts them well below Bengaluru's cost of living even as her labour underpins the export orders the city's garment sector fulfils for global apparel brands"
+        },
+        "girl_at_marriage_risk": {
+          "value": "yes — Keerthana is 15; native-village network controls marriage decisions; economic pressure and Bengaluru context raise risk.",
+          "basis": "persona",
+          "quote": "this network remains the source of most major life-decision support, including who her daughter might eventually marry"
+        },
+        "household_migrates_seasonally": {
+          "value": "no — family is settled in Bengaluru Urban; husband's irregular work is local construction and auto-driving, not seasonal migration away.",
+          "basis": "persona",
+          "quote": "they now rent a single room in an unauthorised residential layout near the Peenya industrial estate in Bengaluru Urban district"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "within walking distance — school described as reachable on foot from their rented room.",
+          "basis": "persona",
+          "quote": "Both her children are enrolled in a government Kannada-medium school within walking distance of their rented room"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no — both parents present in the household; husband does daily-wage construction and auto-driving work in Bengaluru.",
+          "basis": "persona",
+          "quote": "Manjula, her husband, and their two children live in a single rented room in an unauthorised layout near the Peenya industrial estate"
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no — family belongs to a Scheduled Caste community and lives in an urban unauthorised layout near Peenya, not a forest hamlet.",
+          "basis": "persona",
+          "quote": "She belongs to a Scheduled Caste community that Census-derived lists of Karnataka's Scheduled Castes place among those present across all six Old Mysuru districts, generally in wage-labour rather than landowning households"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — Manjula studied to Class 8, actively wants Keerthana to finish school and avoid factory work; decisions made jointly with husband.",
+          "basis": "persona",
+          "quote": "She wants her daughter to finish school and, ideally, find work that does not require standing or sitting at a machine for ten hours a day"
+        },
+        "non_kannada_speaking_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If the native-village network in Mandya, which controls marriage decisions, also applies conservative norms on adolescent girls' mobility, restrictions would apply to Keerthana.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "school_lacks_toilets_or_teachers",
+          "value": "In their district, a 2023 High Court report found government schools in Bengaluru North and South without toilets — 1 and 4 schools respectively.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['1', '4']",
+          "quote": "",
+          "evidence": [
+            "E2"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T07:19:53+00:00"
+    },
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "770b64dfd4",
+      "evidenceItems": 8,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "Likely anaemic; 71.3% anaemia prevalence among Bengaluru garment women; she reports fatigue and breathlessness but is undiagnosed.",
+          "basis": "persona",
+          "quote": "a 2025 cross-sectional study of women aged 15 to 49 employed in the city's garment factories found an overall anaemia prevalence of 71.3%, with over half of affected women moderately anaemic"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "Married at 19",
+          "basis": "persona",
+          "quote": "she was married at nineteen and never returned to formal education"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "Managed through government hospital system; no private facility used; no detail on number of check-ups.",
+          "basis": "persona",
+          "quote": "Reproductive and maternal healthcare, including her two childbirths, were managed through the government hospital system rather than any private facility, a choice driven entirely by cost rather than preference."
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "Yes; holds a Below Poverty Line ration card.",
+          "basis": "persona",
+          "quote": "The family holds a Below Poverty Line ration card entitling them to subsidised and, under the state's Anna Bhagya scheme, additional free foodgrain each month"
+        },
+        "safe_water_and_sanitation": {
+          "value": "water only",
+          "basis": "persona",
+          "quote": "sharing a common toilet and water connection with several neighbouring households"
+        },
+        "child_marriage_in_household": {
+          "value": "No; mother married at 19, above age 18.",
+          "basis": "persona",
+          "quote": "she was married at nineteen and never returned to formal education"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "8",
+          "basis": "persona",
+          "quote": "Manjula herself studied only up to the eighth standard in her native Mandya village before her family's move to Bengaluru interrupted her schooling entirely"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "Yes; belongs to a Scheduled Caste community present across Old Mysuru districts in wage-labour households.",
+          "basis": "persona",
+          "quote": "She belongs to a Scheduled Caste community that Census-derived lists of Karnataka's Scheduled Castes place among those present across all six Old Mysuru districts, generally in wage-labour rather than landowning households."
+        }
+      },
+      "dropped": [
+        {
+          "key": "child_diet",
+          "value": "Basic staples; green vegetables unaffordable at times; no specific mention of pulses, eggs or milk for children.",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "she has been advised informally by a co-worker to eat more green vegetables, advice she says she cannot always afford to follow on the household's budget",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T07:19:57+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "770b64dfd4",
+      "evidenceItems": 13,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "industry-salary",
+          "basis": "persona",
+          "quote": "She works as a sewing-machine operator in a garment export unit, earning close to the sector's statutory minimum wage"
+        },
+        "farm_irrigated": {
+          "value": "no-farm-land",
+          "basis": "persona",
+          "quote": "The family holds no formal tenancy document for the room"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "moved to Bengaluru with her husband about fifteen years ago when construction work drew him to the city; they now rent a single room in an unauthorised residential layout near the Peenya industrial estate"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "fifteen-year-old daughter Keerthana has taken on a share of this domestic labour on days when Manjula's shift runs late"
+        },
+        "distance_to_industrial_zone": {
+          "value": "less than 2 km — household is located near the Peenya industrial estate",
+          "basis": "persona",
+          "quote": "they now rent a single room in an unauthorised residential layout near the Peenya industrial estate in Bengaluru Urban district"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "leaving for a garment export unit on Bengaluru's northwestern industrial fringe by around 7:30 a.m., either walking or taking a short bus ride made free under the state's Shakti scheme"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "The family holds a Below Poverty Line ration card entitling them to subsidised and, under the state's Anna Bhagya scheme, additional free foodgrain each month"
+        },
+        "land_holding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — garment manufacturing (sewing-machine operation for export apparel)",
+          "basis": "persona",
+          "quote": "She works as a sewing-machine operator in a garment export unit, earning close to the sector's statutory minimum wage"
+        },
+        "non_farm_income": {
+          "value": "Husband's daily-wage construction and auto-driving work; irregular and seasonal, drying up during monsoon",
+          "basis": "persona",
+          "quote": "her husband does daily-wage construction and auto-driving work"
+        }
+      },
+      "dropped": [
+        {
+          "key": "land_holding",
+          "value": "landless",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "No land; rents single room",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T07:19:59+00:00"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "personaId": "29-572-female",
+  "version": "770b64dfd4",
+  "attributes": {
+    "age": {
+      "value": "33 years old",
+      "quote": "She is 33 years old, born in a village in rural Mandya district",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "a composite portrait of a woman working in Bengaluru's garment export industry",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Near Peenya industrial estate, Bengaluru Urban district",
+      "quote": "they now rent a single room in an unauthorised residential layout near the Peenya industrial estate in Bengaluru Urban district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Sewing-machine operator in garment export unit",
+      "quote": "She works as a sewing-machine operator in a garment export unit",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Scheduled Caste community",
+      "quote": "She belongs to a Scheduled Caste community that Census-derived lists of Karnataka's Scheduled Castes place among those present across all six Old Mysuru districts",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "Religiously, she is Hindu and observes festivals tied to her native village's deity as well as the wider civic calendar of her Bengaluru neighbourhood",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband and two children",
+      "quote": "Manjula, her husband, and their two children live in a single rented room in an unauthorised layout near the Peenya industrial estate",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter aged 15, son aged 9",
+      "quote": "a fifteen-year-old daughter in the ninth standard and a nine-year-old son",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "No land; rents single room",
+      "quote": "they now rent a single room in an unauthorised residential layout near the Peenya industrial estate",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied up to eighth standard only",
+      "quote": "Manjula herself studied only up to the eighth standard in her native Mandya village before her family's move to Bengaluru interrupted her schooling entirely",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Single rented room in unauthorised layout, shared toilet and water",
+      "quote": "single rented room in an unauthorised layout near the Peenya industrial estate, sharing a common toilet and water connection with several neighbouring households",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Shared borewell and occasional tanker supply",
+      "quote": "the family depends on a shared borewell and occasional tanker supply arranged informally among neighbours",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walking or free bus under Shakti scheme",
+      "quote": "either walking or taking a short bus ride made free under the state's Shakti scheme",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Public primary health centre and government general hospital",
+      "quote": "she and her family depend on a public primary health centre and, for anything more serious, the government general hospital",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "income",
+      "value": "Close to sector statutory minimum wage of 10,330 rupees/month",
+      "quote": "Karnataka's statutory minimum wage for the garment sector stood at 10,330 rupees a month, basic plus dearness allowance, and while Manjula's own wage sits close to this floor"
+    }
+  ],
+  "placeCheck": {
+    "place": "Near Peenya industrial estate, Bengaluru Urban district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bengaluru Urban district",
+        "url": "https://en.wikipedia.org/wiki/Bengaluru_Urban_district",
+        "revid": 1387982862
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:09:50+00:00",
+  "studyFraming": [
+    "worry: Daughter leaving school"
+  ]
+}

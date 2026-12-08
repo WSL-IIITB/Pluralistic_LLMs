@@ -3,247 +3,374 @@
   "districtName": "Kodagu",
   "regionId": "malnad",
   "gender": "male",
-  "name": "Jayanth",
-  "place": "Somwarpet taluk, Kodagu",
-  "definition": "Jayanth is a composite portrait of a Kodava pepper-nursery and homestay owner in his early forties, navigating the coffee and spice economy of Somwarpet taluk with pride in his heritage and anxiety over succession and market swings. He stands at the intersection of Kodagu's traditional plantation life and its newer tourism economy, balancing family land, hired migrant labour, government neglect of compensation and roads, and the question of whether his children will return.",
+  "name": "Rathan",
+  "place": "Virajpet taluk, Kodagu",
+  "definition": "Rathan is a composite portrait of an Arebhashe Gowda man in his mid-forties living in a rural hamlet of Virajpet taluk, Kodagu, who works as a wage labourer on a mid-sized pepper and cardamom estate while maintaining a small plot of his own. He is a composite portrait of the many estate-dependent households in southern Kodagu who speak Are Bhashe at home, navigate Kodava-dominant village society, and weigh the daily pressures of plantation work against the costs of educating their children and managing an increasingly unpredictable monsoon.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Jayanth owns a fifteen-acre family estate inherited through the patrilineal okka system, planted with coffee, pepper, cardamom and a few areca palms, supplemented by a three-room homestay he and his wife opened in 2017. The coffee harvest runs November through February, when he employs six seasonal workers from Assam and Odisha, paying them around ₹450 per day plus meals and shed housing. Pepper vines climb the silver-oak shade trees, and he maintains a small nursery selling rooted pepper cuttings to neighbouring estates, earning ₹25,000–₹30,000 in a good monsoon year. The homestay brings in another ₹60,000–₹80,000 annually from trekking tourists and Bengaluru families, though bookings dropped sharply during the 2018 floods and again during the pandemic. His wife manages the cooking and laundry; he drives guests to Igguthappa temple or the Abbey Falls viewpoint in his aging Bolero. Income swings with the Coffee Board's post-blossom estimate and the pepper price, which crashed below ₹300/kg in 2023 before recovering slightly. He worries the Kasturirangan notification will freeze any expansion or building, a fear sharpened by the September 2026 all-party resolution he read about in Udayavani but whose legal force he does not trust."
+      "profile": "Rathan rises before six most mornings and walks roughly two kilometres along a red-mud track to reach the estate where he has worked for nearly fifteen years. His work shifts with the season: during the pepper harvest, roughly November through February, he and a crew of seasonal workers from north Karnataka pick berry clusters from vines trained up silver-oak shade trees, then sort and spread them on tarpaulins to dry. The rest of the year he tends cardamom clumps in the lower shaded gulley, weeds, prunes, and applies fertiliser under the estate supervisor's direction. His daily wage is paid fortnightly in cash, and in lean months between harvests he supplements income by working a quarter-acre plot of his own where he grows paddy in the low-lying gadde land behind his house and keeps a small pepper vine nursery. Cash flow is tight from March to June, when estate work slackens and paddy stocks from the last harvest are running down. The Coorg Planters' Association's pepper price announcements are a weekly topic at the small tea stall near the estate gate, and a poor price year ripples immediately into delayed wage payments."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Jayanth lives in the family ainmane, a tile-roofed ancestral home his grandfather built, with his wife Kaveri, his mother, his son Aditya (twenty, studying hotel management in Mysuru), and his daughter Nandini (seventeen, in second PUC at a private college in Madikeri). His father passed away in 2015. Kaveri, also Kodava, married into the okka twenty-two years ago in a traditional wedding without a Brahmin priest, the couple circling the sacred lamp while clan elders blessed them. She keeps the household accounts, manages the homestay bookings via a travel aggregator app, and cooks pandi curry and kadambuttu for guests. Jayanth's mother, now seventy, helps with the kitchen garden and the annual Puthari harvest festival, when the family offers the first rice to the clan deity. Gender roles in the household follow a practical division: Kaveri's labour is recognised but unpaid, while Jayanth holds title to the land and deals with banks and labour contractors. He hopes Aditya will return and take over the estate and homestay, but his son speaks of hotel jobs in Bengaluru or Dubai, and Nandini wants to study nursing in Manipal, mirroring the outmigration trend he sees among cousins and neighbours."
+      "profile": "Rathan lives with his wife Susheela, their two children, and his widowed mother in a modest tiled house. Susheela manages the household and tends the paddy plot during transplanting season, joining Rathan on the estate during the peak cardamom-thinning period when extra hands are welcome and the small extra income matters. His mother, in her early seventies, keeps the kitchen and minds the younger child when both parents are out. Their elder child is a daughter of sixteen and the younger a son of eleven. Decisions about the children's schooling, medical expenses, and any major purchase are made jointly, though Rathan handles dealings with the estate owner and with government offices. Gender roles in the household are conventional in the main, but Susheela chairs a local self-help group linked through SKDRDP, which gives her a degree of financial independence and social standing that Rathan openly respects."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Jayanth studied up to second PUC at the government college in Somwarpet, then dropped out to help his father on the estate when coffee prices were good and labour was cheaper. He regrets not finishing, though he reads Kannada newspapers daily and has taught himself basic bookkeeping and homestay marketing. Aditya attended the Kodava Vidyalaya boarding school in Gonikoppa through Class 10, then moved to a private PU college in Mysuru; fees, hostel and food cost the family around ₹1.2 lakh per year, financed partly by a Canara Bank education loan. Nandini commutes daily to Madikeri, a forty-minute drive on a road that turns treacherous in the monsoon; the family pays ₹35,000 per year in college fees. Both children studied in Kannada medium through Class 10, then switched to English for PU science, a transition Nandini found difficult. Jayanth is proud that both are on track to join professions his father never imagined—hotel management, nursing—but he worries they see the estate as a fallback, not a future. The 2018 floods closed schools for three weeks and damaged the Somwarpet college building; classes resumed in a repaired block, but the memory of that disruption lingers. He wants his children to have choices, yet he knows that if neither returns, the estate may be leased or sold, breaking a lineage his okka has held for four generations."
+      "profile": "Rathan completed his SSLC from a Kannada-medium government high school in Virajpet town, then stopped formal education when his father fell ill and the family needed his income. He is quietly proud that Kodagu's 2025 SSLC pass rate of 87.5 per cent is above the state average, even if the district still trails Hassan. His daughter attends a government pre-university college in Virajpet, travelling by the KSRTC bus whose fares for her are covered under the Shakti scheme, which Rathan describes as the single most useful government measure for the family in recent memory. His son studies at the taluk-level government high school. The family spends on private tuition for the daughter in mathematics and English, which costs them around five hundred rupees a month. Rathan hopes she will clear the PUC examination well enough to pursue a nursing or paramedical course in Mysuru; he worries that the district's shortage of degree colleges means she will eventually have to leave Kodagu for further study."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Jayanth's family relies on the government Primary Health Centre in Somwarpet for fevers and minor injuries, but serious cases mean a two-hour drive to Madikeri's district hospital or, increasingly, to Mysuru's larger hospitals. His mother has diabetes and high blood pressure, managed with monthly doctor visits and daily tablets that cost around ₹800 per month. The estate's location near the Pushpagiri Wildlife Sanctuary means constant vigilance for leptospirosis during the rains—Jayanth ensures workers wear boots in the fields and boils all drinking water. One of his Assamese workers fell sick with high fever and body ache in 2022; the PHC diagnosed leptospirosis and referred him to Madikeri, where he recovered after a week of intravenous antibiotics. Jayanth paid for the hospital stay, knowing that without it the man would have left mid-harvest and word would spread, making future hiring harder. Snakebite is a real risk; a neighbour's daughter was bitten by a pit viper two years ago and reached Madikeri just in time for antivenom. Pesticide exposure from spraying coffee and pepper is a low-level worry—Jayanth has started using organic fungicides after a Coorg Planters' Association workshop, but many neighbours still use cheaper chemical options. The family has health insurance under a private scheme that costs ₹18,000 annually, covering hospitalisation but not outpatient medicines, which add up."
+      "profile": "The family's nearest primary health centre is about four kilometres away and is usually staffed, though a specialist is not always present. For anything serious they travel to the government district hospital in Madikeri or, if funds allow, to a private facility in Kushalnagar. Rathan has a residual concern about snakebite — he has seen two colleagues bitten in the cardamom gulley over the years — and both he and Susheela are careful about rubber boots during monsoon work. Leptospirosis is a real seasonal worry after the kind of flooding the district saw in 2018 and 2019; Susheela insists on boiling drinking water through July and August. Rathan has mild hypertension for which he takes a government-supplied tablet, collected monthly at the PHC. His mother has arthritis and finds the walk to the bus stop difficult, so Rathan or Susheela accompany her on health visits. The family has an Ayushman Bharat card but has not yet needed to invoke it for a hospitalisation."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Jayanth's identity is rooted in his Kodava okka, the patrilineal clan that traces its ainmane to this land and links him to cousins across Somwarpet and Virajpet. The okka meets for Puthari, the harvest festival in December, when the family offers new rice and celebrates with pandi curry, and for Kail Podh in September, when the men clean and worship the family's licensed firearms—a tradition Jayanth upholds with pride, though he rarely hunts. He speaks Kodava Takk at home and with clan elders, switching to Kannada for business and with his children, who understand Takk but reply in Kannada or English. The family visits the Igguthappa temple in Kakkabe for major festivals and has taken part in the Kodava Family Hockey Tournament, though Jayanth himself no longer plays. He is aware of the Kodava National Council's language-recognition and autonomy demands and broadly supports them, feeling that Kodagu's distinct culture is misunderstood or dismissed by Bengaluru bureaucrats. Relations with the Tibetan settlement families near Bylakuppe are cordial but distant—some buy coffee from him, and he has hired Tibetan workers in the past. The local Gowda and migrant-labour families live separately; Jayanth employs them but socialises mainly within Kodava circles. He attends Kaveri Sankramana at Bhagamandala when he can, joining the throng that gathers where the river is said to rise."
+      "profile": "Rathan belongs to the Arebhashe Gowda community, whose members speak Are Bhashe — a language distinct from both standard Kannada and Kodava Takk — and are concentrated along the Chikkamagaluru-Kodagu-Dakshina Kannada border zone. In Virajpet taluk's social landscape, the Kodava community holds customary land and cultural prominence, and Rathan is comfortable navigating that world while maintaining his own community's identity. He attends the local festival at the Igguthappa temple in Kakkabe with his family for Puthari, the Kodava harvest celebration, though his own household's main observances centre on the Gowda community's deity shrine a few villages away. The area has a visible Muslim population in Virajpet town, and Rathan's relations with Muslim neighbours and traders are routine and cordial. Susheela's self-help group includes women from several communities, which Rathan sees as one of the more genuinely integrated spaces in village life."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Jayanth's encounters with government are marked by frustration and mistrust. After an elephant destroyed part of his pepper crop and damaged a shed in 2020, he filed for Forest Department compensation; the claim took eighteen months to process, and he received ₹35,000 against an estimated loss of ₹80,000. The delay and partial payout feed his belief that the state neglects Kodagu's farmer-wildlife conflict while prioritising conservation. The Taluk Panchayat has funded a culvert repair near his estate and a water pipeline extension, but the main Somwarpet-Madikeri road remains pocked with potholes that worsen every monsoon, a standing grievance. Jayanth has heard of Jal Jeevan Mission tap-water schemes but his household has a borewell and does not depend on piped supply. He availed a small NABARD loan in 2015 for drip irrigation, which he repaid on time. The Kasturirangan Western Ghats ESA notification terrifies him; he attended a Coorg Planters' Association meeting in 2024 where the consensus was that the notification would freeze land use and kill livelihoods. The September 2026 all-party resolution gave him brief hope, but he doubts Bengaluru or Delhi will listen. His view of government is transactional: he pays property tax, files GST returns for the homestay, and expects roads, hospitals and fair compensation in return. When those fail, he falls back on the okka and neighbours."
+      "profile": "Rathan has interacted with the gram panchayat mainly over the Jal Jeevan Mission tap-water connection, which reached his hamlet two years ago after a long wait and which he regards as a genuine improvement. He has filed a complaint with the Forest Department about elephant incursions into the paddy gadde — a bull elephant destroyed most of his paddy crop one October — and he is still waiting for the ex-gratia compensation to be fully disbursed; the revised rates announced in the 2025-26 budget are an improvement on paper, but the paperwork moves slowly. He is aware of the Kasturirangan Western Ghats Eco-Sensitive Area notification and the September 2026 all-party legislative resolution against it, and shares the widespread anxiety that ESA restrictions would freeze his ability to build an additional room or extend his nursery. He receives PM-KISAN payments for his small plot and has a ration card under the NPHH category."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Jayanth is proud to be Kodava and to own land his forebears cleared and planted, yet he is haunted by the possibility that neither of his children will carry it forward. He blames the lack of a railway line in Kodagu, the crumbling roads and the government's indifference to plantation farmers' struggles. The 2018 floods shook him; his family was safe, but friends in Makkandur lost homes, and the relief effort felt slow and chaotic. He worries that another such disaster will come, and that this time the state will be even less prepared. The Kasturirangan notification looms as an existential threat: he imagines officials arriving to tell him he cannot expand his homestay or replant a hillside patch, land his family has held for generations suddenly declared off-limits. He is angry that conservationists in Bengaluru or Delhi, who have never faced an elephant in the dark or lost a season's pepper to disease, can dictate his livelihood. At the same time, he takes quiet pride in Kodagu's forests, wildlife and the coffee heritage that draws tourists from across India. He hopes for a government that will defend farmers' rights, compensate losses promptly and build the roads and railway Kodagu has long deserved, but he has learned not to expect it. His deepest fear is that in twenty years the estate will be silent, sold to an outsider or leased to a corporate operator, the ainmane empty, and the Kodava Takk his mother speaks fading into memory."
+      "profile": "Rathan is proud of Kodagu's reputation as India's foremost coffee and pepper district, and he takes quiet satisfaction in knowing that the black pepper harvested on the estate where he works ends up graded and exported. He is frustrated, however, that there is no railway line anywhere in Kodagu, a grievance he hears repeated every time a road to Madikeri closes during a landslide. The 2018 floods left a mark on him — a neighbour's house in a nearby hamlet was buried, and the memory of it sharpens his anxiety every time the August rainfall exceeds normal. He worries most about the future for his daughter: the lack of a medical or engineering college within the district means that any higher ambition requires leaving, and he is not certain he can sustain the costs of a child studying in Mysuru or Mangaluru. What he demands from government, stated plainly at panchayat meetings, is faster compensation for wildlife damage, better bus frequency on the estate road, and a degree college in or near Virajpet."
     }
   ],
   "card": {
-    "name": "Jayanth",
-    "ageLabel": "Early forties",
+    "name": "Rathan",
+    "ageLabel": "Mid-forties",
     "emoji": "🌿",
-    "role": "Coffee planter and homestay owner",
-    "place": "Somwarpet taluk, Kodagu",
-    "community": "Kodava okka",
-    "tagline": "Balancing fifteen acres of heritage land with tourist rooms while his children dream of leaving.",
+    "role": "Estate labourer and smallholder farmer",
+    "place": "Rural hamlet, Virajpet taluk, Kodagu",
+    "community": "Arebhashe Gowda",
+    "tagline": "He harvests pepper for the world and hopes education opens new doors.",
     "household": [
       {
-        "who": "Kaveri, wife",
+        "who": "Susheela, wife",
         "emoji": "👩"
       },
       {
-        "who": "Mother, seventy",
+        "who": "Daughter, 16",
+        "emoji": "👧"
+      },
+      {
+        "who": "Son, 11",
+        "emoji": "👦"
+      },
+      {
+        "who": "Mother, early 70s",
         "emoji": "👵"
-      },
-      {
-        "who": "Aditya, son, twenty",
-        "emoji": "🎓"
-      },
-      {
-        "who": "Nandini, daughter, seventeen",
-        "emoji": "📚"
       }
     ],
     "vitals": [
       {
-        "label": "Estate size",
-        "value": "15 acres"
+        "label": "Years on estate",
+        "value": "~15 years"
       },
       {
-        "label": "Seasonal workers",
-        "value": "6 workers"
+        "label": "Own plot",
+        "value": "Quarter-acre"
       },
       {
-        "label": "Worker daily wage",
-        "value": "₹450"
+        "label": "Daughter's tuition cost",
+        "value": "₹500/month"
       },
       {
-        "label": "Homestay annual income",
-        "value": "₹60k–80k"
+        "label": "Nearest PHC",
+        "value": "~4 km away"
       }
     ],
     "dayInLife": [
       {
-        "when": "Early morning",
-        "emoji": "☕",
-        "text": "Checks pepper vines and coffee plants, then drives daughter to Madikeri college, forty minutes away."
+        "when": "Before 6 am",
+        "emoji": "🌄",
+        "text": "Rises early and walks two kilometres along a red-mud track to the estate."
       },
       {
-        "when": "Mid-morning",
-        "emoji": "🌱",
-        "text": "Sells rooted pepper cuttings at the nursery, earning up to thirty thousand rupees in monsoon."
+        "when": "Morning",
+        "emoji": "🌶️",
+        "text": "Picks pepper clusters or tends cardamom clumps depending on the season."
+      },
+      {
+        "when": "Midday",
+        "emoji": "☕",
+        "text": "Pepper prices and wage news shared at the small tea stall near the estate gate."
       },
       {
         "when": "Afternoon",
-        "emoji": "🏡",
-        "text": "Kaveri manages homestay bookings while he discusses harvest plans with seasonal workers from Assam."
+        "emoji": "🌾",
+        "text": "Returns home; tends his own paddy plot or pepper vine nursery behind the house."
       },
       {
         "when": "Evening",
-        "emoji": "🚙",
-        "text": "Drives tourists to Abbey Falls or Igguthappa temple in his aging Bolero, fielding questions about Kodava culture."
-      },
-      {
-        "when": "Night",
-        "emoji": "📰",
-        "text": "Reads Udayavani over dinner, worrying about Kasturirangan notification and whether Aditya will ever return home."
+        "emoji": "🏠",
+        "text": "Family decisions made jointly; Susheela updates him on the self-help group."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "☕",
-        "headline": "Fifteen acres of coffee, pepper, and tourist hopes",
+        "emoji": "⛏️",
+        "headline": "Fifteen years on the estate, seasons shape every rupee earned.",
         "points": [
-          "Inherited estate through okka system; grows coffee, pepper, cardamom plus runs three-room homestay opened in 2017.",
-          "Employs six seasonal workers from Assam and Odisha at four-fifty per day during November to February harvest.",
-          "Pepper nursery brings twenty-five to thirty thousand in good monsoons; homestay adds sixty to eighty thousand annually.",
-          "Income swings with Coffee Board estimates and pepper price, which crashed below three hundred per kilo in 2023.",
-          "Fears Kasturirangan notification will freeze expansion despite September 2026 all-party resolution he read in Udayavani."
-        ],
-        "stat": {
-          "value": "₹450/day",
-          "label": "worker wage"
-        }
+          "Pepper harvest runs November to February; cardamom tending fills the rest of the year.",
+          "Daily wages paid fortnightly in cash; cash flow tightest from March to June.",
+          "Poor pepper price years ripple directly into delayed wage payments for workers."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "🏠",
-        "headline": "Ancestral ainmane with children looking beyond the estate",
+        "emoji": "🏡",
+        "headline": "A tiled house, five people, and shared decisions under one roof.",
         "points": [
-          "Lives in tile-roofed family home with wife Kaveri, mother, son Aditya studying hotel management, daughter Nandini in PUC.",
-          "Kaveri manages homestay bookings, cooks pandi curry for guests; Jayanth holds land title and deals with banks.",
-          "Aditya speaks of hotel jobs in Bengaluru or Dubai; Nandini wants to study nursing in Manipal, mirroring outmigration trend.",
-          "Family celebrates Puthari harvest festival offering first rice to clan deity; mother helps with kitchen garden.",
-          "Worries neither child will return to take over estate, risking four-generation lineage held by his okka."
-        ],
-        "stat": {
-          "value": "22 years",
-          "label": "married"
-        }
+          "Susheela joins estate work during peak cardamom-thinning when extra income matters.",
+          "Mother minds the younger child and keeps the kitchen while parents are out.",
+          "Susheela chairs a local SKDRDP self-help group, earning her financial independence and standing."
+        ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Children pursuing professions he never imagined",
+        "headline": "Above-average pass rates, but college ambitions mean leaving Kodagu.",
         "points": [
-          "Studied to second PUC in Somwarpet, dropped out to help father; regrets not finishing but reads newspapers daily.",
-          "Aditya at hotel management course in Mysuru costs one lakh twenty thousand yearly, partly financed by education loan.",
-          "Nandini commutes forty minutes to Madikeri private college, thirty-five thousand per year; road treacherous in monsoon.",
-          "Both switched from Kannada to English medium for PU science; Nandini found the transition difficult.",
-          "Proud they have choices, yet knows if neither returns the estate may be leased or sold."
+          "Daughter travels to Virajpet pre-university college free under the Shakti bus scheme.",
+          "Family spends around five hundred rupees a month on private tuition in maths and English.",
+          "Rathan hopes daughter pursues nursing or paramedical studies but fears costs in Mysuru."
         ],
         "stat": {
-          "value": "₹1.2 lakh/year",
-          "label": "Aditya's fees"
+          "value": "87.5%",
+          "label": "Kodagu 2025 SSLC pass rate"
         }
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "🏥",
-        "headline": "PHC nearby, but serious cases mean Mysuru",
+        "emoji": "🩺",
+        "headline": "Snakebite, leptospirosis, and slow roads to the district hospital.",
         "points": [
-          "Uses Somwarpet PHC for minor ailments; serious cases require two-hour drive to Madikeri or Mysuru hospitals.",
-          "Mother's diabetes and blood pressure medication costs eight hundred rupees monthly; she visits doctor each month.",
-          "Estate near Pushpagiri sanctuary means leptospirosis vigilance during rains; ensures workers wear boots, boils water.",
-          "Paid hospital stay for Assamese worker with leptospirosis in 2022 to avoid mid-harvest departure and hiring problems.",
-          "Family health insurance costs eighteen thousand annually, covers hospitalisation but not outpatient medicines."
-        ],
-        "stat": {
-          "value": "₹800/month",
-          "label": "mother's medicines"
-        }
+          "Rathan has seen two colleagues bitten by snakes in the cardamom gulley over the years.",
+          "Susheela insists on boiling drinking water through July and August after past floods.",
+          "Rathan manages mild hypertension with a government-supplied tablet collected monthly at the PHC."
+        ]
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🙏",
-        "headline": "Rooted in Kodava okka and harvest rituals",
+        "emoji": "🛕",
+        "headline": "Are Bhashe at home, comfortable in Kodagu's wider social world.",
         "points": [
-          "Identity rooted in patrilineal okka linking him to cousins across Somwarpet; meets for Puthari harvest festival each December.",
-          "Upholds Kail Podh tradition in September, cleaning and worshipping family firearms; visits Igguthappa temple for major festivals.",
-          "Speaks Kodava Takk at home with elders, Kannada for business; children understand Takk but reply in Kannada or English.",
-          "Broadly supports Kodava National Council language and autonomy demands, feels culture misunderstood by Bengaluru bureaucrats.",
-          "Cordial but distant relations with Tibetan settlement families; employs them occasionally but socialises mainly within Kodava circles."
+          "Attends Puthari at Igguthappa temple in Kakkabe alongside Kodava neighbours.",
+          "Own household observances centre on a Gowda community deity shrine nearby.",
+          "Susheela's self-help group crosses community lines, one of the most integrated local spaces."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "Mistrust born of delayed compensation and broken roads",
+        "headline": "A tap arrived after a long wait; elephant compensation still crawls.",
         "points": [
-          "Filed elephant-damage claim in 2020; took eighteen months, received thirty-five thousand against eighty thousand loss.",
-          "Taluk Panchayat funded culvert repair and pipeline, but Somwarpet-Madikeri road still pocked with worsening monsoon potholes.",
-          "Kasturirangan ESA notification terrifies him; fears it will freeze land use despite September 2026 all-party resolution.",
-          "Attended Coorg Planters' Association meeting in 2024; consensus was notification would kill livelihoods.",
-          "View of government is transactional: pays tax, files GST, expects roads and fair compensation; falls back on okka when they fail."
-        ],
-        "stat": {
-          "value": "₹35,000",
-          "label": "compensation received"
-        }
+          "Jal Jeevan Mission tap-water connection reached the hamlet two years ago after long delays.",
+          "A bull elephant destroyed most of his paddy crop one October; ex-gratia is still pending.",
+          "ESA restrictions worry him — he fears he cannot build an extra room or expand his nursery."
+        ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "🌄",
-        "headline": "Proud heritage shadowed by succession and state neglect",
+        "emoji": "🌏",
+        "headline": "Proud of Kodagu's pepper, anxious about floods, roads, and his daughter's future.",
         "points": [
-          "Proud to own land forebears cleared but haunted by possibility neither child will carry it forward.",
-          "Blames lack of railway, crumbling roads and government indifference to plantation struggles for Kodagu's decline.",
-          "2018 floods shook him; friends lost homes, relief felt slow; worries another disaster will find state even less prepared.",
-          "Angry that distant conservationists who never faced elephants or crop disease can dictate his livelihood through Kasturirangan.",
-          "Deepest fear: in twenty years estate sold or leased, ainmane empty, Kodava Takk fading into memory."
+          "No railway anywhere in Kodagu is a repeated grievance, sharpened every time a road closes.",
+          "The 2018 floods buried a neighbour's house; every heavy August rain revives that fear.",
+          "He asks panchayat meetings for faster wildlife compensation, better buses, and a local degree college."
         ]
       }
     ],
     "worries": [
-      "Children leaving estate",
-      "Kasturirangan notification freeze",
-      "Pepper price crashes",
+      "Daughter's college costs",
       "Elephant crop damage",
-      "Delayed compensation",
-      "Crumbling roads"
-    ]
+      "ESA land restrictions",
+      "Monsoon flooding risk",
+      "No local degree college",
+      "Delayed wage payments"
+    ],
+    "intro": {
+      "backdrop": "hills-forest",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Rathan, a mid-forties estate labourer and smallholder farmer in a rural hamlet in Virajpet taluk, Kodagu.",
+          "say": "I am Rathan, a mid-forties estate labourer and smallholder farmer in a rural hamlet in Virajpet taluk, Kodagu."
+        },
+        {
+          "scene": "household",
+          "text": "Under our roof live my wife Susheela, our sixteen-year-old daughter, our eleven-year-old son, and my mother in her early seventies.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Before six I walk two kilometres along a red-mud track to the estate.",
+          "say": "Before six I walk two kilometres along a red-mud track to the estate.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I pick pepper clusters or tend cardamom clumps depending on the season, then share price news at the tea stall.",
+          "show": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "Back home in the afternoon, I tend my own quarter-acre paddy plot or the pepper vine nursery behind the house.",
+          "show": [
+            3
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "Kodagu's 2025 SSLC pass rate is 87.5 percent, yet college ambitions mean leaving the district entirely.",
+          "say": "Kodagu's two thousand and twenty-five SSLC pass rate is eighty-seven point five percent, yet college ambitions mean leaving the district entirely.",
+          "topic": "education_and_schooling"
+        },
+        {
+          "scene": "worries",
+          "text": "My biggest worries are my daughter's college costs, elephant crop damage, and the risk of monsoon flooding.",
+          "show": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "ESA land restrictions, no local degree college, and delayed wage payments keep me up at night too.",
+          "show": [
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Rathan — a composite persona built from public data to represent voices like mine. I am not a real person."
+        }
+      ]
+    }
   },
   "traits": {
-    "age": "42",
-    "occupation": "Pepper-nursery and homestay owner",
-    "community": "Kodava"
+    "age": "44",
+    "occupation": "Pepper and cardamom estate worker",
+    "community": "Arebhashe Gowda"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Kodagu district",
+        "url": "https://en.wikipedia.org/wiki/Kodagu_district",
+        "revid": 1385643826
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-576-male",
   "source": "generated",
-  "createdAt": "2026-11-25T00:41:04+00:00"
+  "createdAt": "2026-12-08T07:23:13+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💸",
+          "label": "College cost burden",
+          "detail": "Tuition fees and distant college costs may force a choice between studying and earning."
+        },
+        {
+          "emoji": "💍",
+          "label": "Early marriage risk",
+          "detail": "District records show girls at the daughter's stage have faced early-marriage pressure."
+        },
+        {
+          "emoji": "🗣️",
+          "label": "Language barrier",
+          "detail": "An Arebhashe-speaking household faces added strain in Kannada or English instruction."
+        },
+        {
+          "emoji": "🌊",
+          "label": "Flood disruption",
+          "detail": "Monsoon flooding can close roads and cut off the daughter's bus route to college."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-576",
+        "pressures": [
+          "Rathan already spends five hundred rupees monthly on private tuition; if nursing or paramedical college in Mysuru becomes the goal, the cumulative cost could exceed what estate wages support, stalling the daughter mid-course.",
+          "If this household's sixteen-year-old daughter encounters early-marriage pressure of the kind recorded in the district in 2024, her pre-university studies in Virajpet could be interrupted before she completes the two-year course.",
+          "Because the household's first language is Arebhashe and instruction shifts increasingly to Kannada or English at the pre-university stage, the daughter's private tuition spend on English signals a real gap that could widen as coursework advances.",
+          "A road closure during heavy August rains would halt the Shakti-scheme bus the daughter depends on; if closures stretch across multiple days or weeks, attendance gaps could accumulate enough to affect her results or continuity."
+        ],
+        "sanitation": "If Rathan's household lacked a proper toilet, the daughter's safety walking a red-mud track before dawn to reach the estate road would become an additional concern.",
+        "district": "The dominant district-level factor concerns the share of schools where English is the medium of instruction. The card shows the daughter is already spending five hundred rupees a month on private English tuition, suggesting the language of instruction places a direct financial and academic demand on this household."
+      },
+      "dataLens": {
+        "area": "Kodagu",
+        "changes": [
+          {
+            "factor": "% of female teachers",
+            "effect": "Kodagu ranks fourth in Karnataka for female teachers. For Rathan's daughter, a school environment with a high share of women teachers may offer mentors who make staying through the pre-university stage feel safer and more supported."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "With classrooms in good condition at a relatively high rate, the daughter's physical learning environment in Virajpet is less likely to be a source of discouragement; if infrastructure deteriorated, the daily commute's cost would be harder to justify."
+          },
+          {
+            "factor": "% Women with 10+ Years Schooling",
+            "effect": "Kodagu ranks fourth in Karnataka for women with ten or more years of schooling. Susheela's own standing through her self-help group chairship reflects this climate, and that climate shapes how firmly Rathan and Susheela push the daughter toward nursing or paramedical completion."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Functional Total Toilets",
+          "effect": "Nearly all schools in Kodagu have functional toilets, yet this household's daughter commutes to Virajpet; if the pre-university college she attends were among the small fraction without working facilities, the daily journey would carry an added safety cost she bears alone."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-576",
+      "underFive": "No child under five lives in this household; the youngest child listed is eleven years old.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six lives here. If Rathan or Susheela's relatives or neighbours have young children, low pre-school attendance in Kodagu could delay early nutrition support those children receive through Poshan-linked anganwadis."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "If Susheela were to have a future pregnancy, or if the daughter eventually becomes pregnant, iron-folic acid adherence during those pregnancies would directly shape the nutritional status and stunting risk of any infant born."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "Rathan manages hypertension and the family faces snake-bite and leptospirosis risks; insurance gaps affect care-seeking, indirectly reducing resources available for child nutrition in neighbours' or relatives' households with young children."
+        }
+      ]
+    }
+  }
 }

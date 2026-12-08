@@ -3,229 +3,373 @@
   "districtName": "Hassan",
   "regionId": "malnad",
   "gender": "female",
-  "name": "Kavitha",
-  "place": "Belur taluk, Hassan",
-  "definition": "Kavitha is a composite portrait of a woman from Hassan's heritage-town economy, balancing government care work with tourism-linked livelihoods in the shadow of the Hoysala temples. She represents the Vokkaliga-majority plains-Malnad household navigating children's education costs, agricultural pressures and the gaps between local work and urban opportunity.",
+  "name": "Pushpa",
+  "place": "Channarayapattana taluk, Hassan district",
+  "definition": "Pushpa is a composite portrait of a Vokkaliga woman in her late thirties who farms a modest plot of potato and ragi land in the semi-malnad plains of Channarayapattana taluk, Hassan district, and supplies milk daily to the KMF-Nandini district milk union. She is a composite portrait drawn from the lives of smallholder farming women in Hassan's plains belt, where coconut groves, potato fields, and dairy sheds define the domestic economy as much as the Hemavathi River defines the landscape.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Kavitha works mornings at the anganwadi centre near Belur town, preparing midday meals and running health checks for thirty-odd children, earning around ₹8,000 a month after deductions. Three afternoons a week she helps her cousin's homestay near the Chennakeshava Temple, cleaning rooms and serving breakfast to weekend visitors from Bengaluru and foreign tourists during the cooler months, adding another ₹3,000-4,000. Her husband Manjunath owns four acres of coconut and arecanut on the Yagachi reservoir's edge, and hires labour for the two annual harvests; coconut prices have been poor the past two years, hovering near ₹25-28 per nut, and he supplements income by driving their tractor for hire during the potato season around Arsikere. Kavitha's day begins at five-thirty with rangoli, coffee and breakfast; by seven she is at the anganwadi, returning after two to cook lunch, help with homework and then leave for the homestay if the booking list demands it. Dinner is late; she is chronically tired. The dual income just about meets school fees, loan instalments and household expenses, leaving almost nothing for savings or emergencies."
+      "profile": "Pushpa rises before five each morning to milk her two Hallikar cross-bred cows, then walks the steel cans to the village dairy cooperative collection point before the KMF-Nandini tanker arrives from Channarayapattana town. The cooperative pays her twice a month, and those payments are the most predictable income the household sees; potato prices at the Arsikere wholesale market swing without warning, and ragi fetches little unless she holds it past the harvest glut, which requires storage she barely has. She farms roughly two acres, most of it rain-fed, borrowing a neighbour's tractor for land preparation and hiring two women laborers for weeding and harvest. After field work she prepares the midday meal, then walks to the anganwadi compound where she attends an SKDRDP self-help group meeting once a week. She estimates her annual income from dairy plus crop sales at a level that covers school fees and groceries without much cushion. Sudden input-price rises — fertiliser, drip-tape for the potato beds — eat directly into that margin."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Kavitha lives in a tiled house in a Belur ward with her husband, two children—Rakshitha, fourteen, in ninth standard at the government high school, and Akash, eleven, in sixth standard at a Kannada-medium aided school—and her mother-in-law, who is seventy and manages the kitchen when Kavitha is out. Manjunath's elder brother migrated to Mysuru for a printing-press job fifteen years ago and rarely visits; the land was divided then, leaving Manjunath the smaller parcel. Kavitha married at twenty-two after completing her PUC; her parents, small farmers near Channarayapatna, could not afford a college hostel fee. She had hoped to study for a BA, but the marriage came first. Her mother-in-law, though loving, holds firm ideas about ritual and propriety, and Kavitha carefully negotiates her work hours to avoid open conflict. Rakshitha is reaching an age where marriage talk surfaces among relatives, but Kavitha and Manjunath want her to finish her PUC and ideally pursue a degree; Manjunath's mother is less convinced. Akash is an eager student but struggles with English. Kavitha does most of the caregiving—her husband helps with the children's school transport but leaves cooking, cleaning and elder care to her."
+      "profile": "Pushpa lives with her husband Giriraja, a part-time agricultural labourer who also does minor masonry work during the dry months, their two children — a daughter of fourteen and a son of ten — and her widowed mother-in-law, who tends the kitchen garden and manages the cows when Pushpa is in the field. Marriage was arranged within the Vokkaliga community when Pushpa was twenty, and she moved from a neighbouring hobli. Domestic decisions about crop choice and loan-taking are nominally joint but in practice Pushpa manages the dairy ledger and the SHG passbook herself, which gives her a quiet authority in money matters. Her mother-in-law's mobility has declined; getting her to the taluk-level government hospital in Channarayapattana town for follow-up after a fall last year required hiring an auto, an expense that still rankles. Gender expectations mean Pushpa handles nearly all cooking and care alongside field labour, though her husband collects the children from the bus stop."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Kavitha completed her SSLC at a government school in Channarayapatna taluk and her PUC in Hassan town, travelling daily by bus; she was a middling student, more interested in the arts than science, but her family lacked the means to send her further. Akash attends an aided Kannada-medium school nearby; the fees are modest—₹1,200 a year—but books, uniform and the compulsory computer class add another ₹3,000. Kavitha dreams of sending both children to a private English-medium school, but the fees—₹25,000-30,000 per child per year—are out of reach. Rakshitha wants to study commerce and become a bank officer; Kavitha and Manjunath support this, though they worry about the cost of a BCom and the need for Mysuru or Bengaluru coaching for competitive exams. Akash is less clear about his future; he enjoys drawing and talks vaguely of becoming an engineer."
+      "profile": "Pushpa completed her SSLC from a government high school in her home hobli; she speaks of that certificate with straightforward pride and regrets not continuing to PU college, though there was none within walking distance then. Her daughter Ananya attends the government pre-university college in Channarayapattana town, travelling by the state-run bus whose fare is free under the Shakti scheme, which Pushpa considers one of the genuinely useful government interventions in her life. Her son studies at the nearby government higher primary school. The family's hope is for Ananya to clear the KCET examination and get a seat in a science or nursing programme; they have heard that Hassan town has private coaching classes and are weighing whether the cost — easily several thousand rupees a term — is manageable if Ananya stays with a relative. The son's schooling is less discussed for now; Pushpa expects he will eventually take over farming, though she privately wants more options open for him."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "Kavitha suffers from chronic lower-back pain and anaemia, diagnosed three years ago at the government taluk hospital in Belur; the doctor advised rest and iron supplements, but rest is impossible given her double work schedule, and she takes the tablets only sporadically. She delivered both children at the same hospital; Rakshitha's birth was straightforward, but Akash's involved a retained placenta and required a referral to Hassan town. Her mother-in-law has diabetes and high blood pressure, controlled with daily medication from the government dispensary and a monthly check-up at a private clinic in Belur that charges ₹200 per visit. The family is enrolled in Ayushman Bharat, though Kavitha has never used the card; she distrusts the bureaucracy and prefers the known private doctors for anything beyond basic treatment. Manjunath had a tractor accident two years ago, fracturing his wrist; the surgery at a private hospital in Hassan cost ₹45,000, mostly borrowed, and the loan still hangs over them. Kavitha worries about Rakshitha's irregular periods and took her to a gynaecologist last year, spending ₹1,500 on scans and tablets. The anganwadi work exposes her to childhood illnesses—last monsoon she caught a flu from a child that left her bedridden for a week, and there was no paid leave. Snakebite and road accidents are constant background fears; a neighbour's son died from a viper bite in the coconut grove four years ago."
+      "profile": "The nearest primary health centre is about four kilometres away and usually has a doctor on duty two or three mornings a week; for anything serious the family goes to the government district hospital in Hassan town, roughly forty kilometres distant, or to a private clinic in Channarayapattana. Pushpa had an anaemia diagnosis two years ago and was given iron tablets through the PHC, which she took inconsistently because they upset her stomach. She worries about pesticide exposure from the potato crop — she mixes and sprays herself when her husband is away on masonry work, without gloves — and has heard from neighbours about skin problems linked to chemical use. The mother-in-law needs periodic monitoring for blood pressure. Snakebite is an annual risk during the ragi harvest season; two people in adjacent fields have been bitten in recent years, reinforcing a constant low-level anxiety in the household during June through August. Clean piped water reached their home through the Jal Jeevan Mission connection laid two years ago, which Pushpa credits with reducing the childhood stomach illnesses her son used to get every monsoon."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Kavitha's family are Vokkaligas, the dominant farming community in Hassan, and she participates in the cycle of Vokkaliga weddings, housewarming ceremonies and death rites that knit the neighbourhood together. She visits the Chennakeshava Temple in Belur every Thursday, circumambulating the sanctum and placing flowers, finding in the ritual a rare moment of calm; the Hoysala sculptures fill her with pride—tourists from Japan and America photograph them, and she tells Rakshitha this is their heritage. Her mother-in-law insists on strict adherence to pollution rules during menstruation and death in the family, and Kavitha complies, though she quietly finds some of it excessive. Diwali, Ugadi and Sankranti are the big festivals; the family visits the Yagachi dam for a picnic on Sankranti and the Shravanabelagola Gomateshwara during the Mahamastakabhisheka years, though the last one was 2018 and the next is not until 2030. Kavitha's social life centres on the anganwadi—her colleagues are her close friends, and they share meals, gossip and the small humiliations of government service. She is a member of a Stree Shakti self-help group organised under the SKDRDP model common in Hassan and Chikkamagaluru; the group saved ₹500 per member per month and accessed a bank-linkage loan two years ago, which Kavitha used to buy a refrigerator. The group meets fortnightly, and the collective strength—fifteen women, mostly Vokkaligas—gives her a voice she does not have alone."
+      "profile": "Channarayapattana taluk is part of the Vokkaliga heartland of Hassan district, and Pushpa's daily social world is shaped by that dominance — the cooperative's committee leadership, the gram panchayat ward members, and the neighbourhood's informal credit networks all rotate largely within the community. The family observes the main Vokkaliga agricultural festivals tied to the sowing and harvest cycle, and Pushpa keeps a small tulasi plant and a brass Ganesha in the kitchen corner. The local Basaveshwara temple in the hobli centre is a gathering point for women's religious events; Pushpa attends without deep ritualism but values the social time. The Hemavathi reservoir at Gorur, a short distance away, is a known local landmark, and the Hemavathi's water levels are a constant reference point in conversations about irrigation prospects. Shravanabelagola in neighbouring Channarayapatna-area territory is a pilgrimage the family makes roughly every five years; Pushpa's mother-in-law considers attending the next Mahamastakabhisheka cycle a life goal."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Kavitha interacts with government most directly through her anganwadi job—her salary is paid by the Women and Child Development Department, often late, and she navigates a thicket of mobile apps, attendance registers and nutrition-stock reconciliations that consume hours each month. Her husband is a JD(S) supporter, loyal to the Gowda family legacy in Hassan and Holenarasipura, and they argue mildly about it; she cares less about party labels than about bus passes, school fees and hospital access. The Shakti scheme's free bus travel has been transformative—Kavitha now takes the bus to Hassan town for errands without calculating the fare, and Rakshitha uses it for tuition classes. She has never met her MLA but knows his name and his family's local clout. The gram panchayat repaired the anganwadi roof last year after her supervisor escalated a complaint, but a request for a compound wall has stalled. Kavitha's view of government is instrumental and unillusioned—it provides her salary, her mother-in-law's medicines and her children's subsidised schooling, but every entitlement requires paperwork, waiting and often a helpful intermediary."
+      "profile": "Pushpa's most consequential government relationship is with the district milk union; the twice-monthly payment is more reliable than any crop-support scheme. She is a member of an SKDRDP-linked self-help group and has taken one cycle of credit to buy a second cow, repaid on time, and counts the group's small emergency-loan facility as a genuine safety net. The gram panchayat issued her household a Jal Jeevan Mission tap connection, and the PMAY-G housing list is something neighbours discuss constantly; Pushpa's family did not qualify in the last round and she suspects the beneficiary selection involved connections she lacks. She has dealt with the local agricultural department office once, seeking soil-health card guidance, and found the visit unhelpful in practice though the card itself eventually arrived. The Prajwal Revanna case — the August 2025 conviction and life sentence by the special court, with a High Court appeal pending — is discussed in the village with a mixture of shame, anger, and exhaustion; Pushpa speaks of it only obliquely, saying Hassan's name has been dragged through difficulty."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Kavitha is proud of Belur—the Chennakeshava Temple is a UNESCO World Heritage Site as of 2023, part of the Sacred Ensembles of the Hoysalas, and she tells visitors and her children that this is proof of Kannada civilisation's greatness. She worries constantly about money—the tractor loan, Rakshitha's future fees, Akash's weaker English, the cost of her mother-in-law's medicines, the possibility of a failed coconut harvest. She blames the government for low procurement prices and the middlemen who dominate the Arsikere coconut market, and she blames Manjunath mildly for not diversifying into something more profitable, though she knows he has little capital or risk appetite. She wants Rakshitha to have the education and independence she did not, to avoid early marriage and financial dependence, and she is fierce on this point, overruling her mother-in-law when necessary. She resents the double burden—full-time anganwadi work, part-time homestay work and all the household labour—and wishes Manjunath did more, though she rarely says so aloud. She fears illness, accident and the gap between her children's aspirations and their means; every private-school advertisement is a reminder of what she cannot afford. She takes satisfaction in her anganwadi work—she knows every child's name and history, and mothers thank her—but the pay is insultingly low for the responsibility. She sees Bengaluru as both opportunity and threat: the city could give Rakshitha a job, but it might also mean losing her to marriage outside the community or to a life Kavitha cannot imagine. She demands better schools, healthcare and fair prices, and she has stopped expecting politicians to deliver them without pressure."
+      "profile": "Pushpa measures her life against her parents' generation and concludes she has more cash income but more expenses and more uncertainty. She is proud that her daughter travels independently to college and proud of the Hoysala temples at Belur — a short bus ride away — which she thinks outsiders underestimate; when she hears that the Sacred Ensembles of the Hoysalas received UNESCO recognition in 2023, she repeats it with satisfaction. She worries that potato prices are set by traders in Arsikere and Bengaluru and that farmers like her have no leverage. The Kasturirangan Western Ghats ESA process is a background anxiety; the hobli's lands sit in the semi-malnad transitional zone, and she has heard at panchayat meetings that ESA notification could restrict land-use change and construction, which she understands as a threat to any expansion of their cowshed or a future house upgrade. Human-wildlife conflict is real but slightly distant for her taluk compared to Sakleshpur; she hears about elephant crop-raiding from relatives near the ghat fringe and thinks the government's compensation delivery is too slow and too low. What she demands most plainly is better roads, a doctor who comes to the PHC reliably, and a fair price for milk."
     }
   ],
   "card": {
-    "name": "Kavitha",
-    "ageLabel": "30s",
-    "emoji": "👩🏽",
-    "role": "Anganwadi worker & homestay helper",
-    "place": "Belur taluk, Hassan",
-    "community": "Vokkaliga farming household",
-    "tagline": "Balancing government care work and tourism income while navigating children's futures and agricultural pressures.",
+    "name": "Pushpa",
+    "ageLabel": "Late thirties",
+    "emoji": "👩‍🌾",
+    "role": "Smallholder farmer and dairy supplier",
+    "place": "Channarayapattana taluk, Hassan district",
+    "community": "Vokkaliga",
+    "tagline": "She keeps the dairy ledger, the SHG passbook, and the household running.",
     "household": [
       {
-        "who": "Manjunath, husband, farmer & tractor driver",
-        "emoji": "👨🏽"
+        "who": "Giriraja, husband",
+        "emoji": "👨"
       },
       {
-        "who": "Rakshitha, 14, ninth standard student",
-        "emoji": "👧🏽"
+        "who": "Ananya, daughter, 14",
+        "emoji": "👧"
       },
       {
-        "who": "Akash, 11, sixth standard student",
-        "emoji": "👦🏽"
+        "who": "Son, 10",
+        "emoji": "👦"
       },
       {
-        "who": "Mother-in-law, 70, manages kitchen",
-        "emoji": "👵🏽"
+        "who": "Mother-in-law, widowed",
+        "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Anganwadi salary",
-        "value": "₹8,000/month"
+        "label": "Farm size",
+        "value": "~2 acres, mostly rain-fed"
       },
       {
-        "label": "Homestay income",
-        "value": "₹3,000-4,000/month"
+        "label": "Cows",
+        "value": "2 Hallikar cross-breds"
       },
       {
-        "label": "Coconut price",
-        "value": "₹25-28/nut"
+        "label": "Milk payment",
+        "value": "Twice a month via KMF-Nandini"
       },
       {
-        "label": "Land holding",
-        "value": "4 acres"
+        "label": "PHC distance",
+        "value": "~4 km"
       }
     ],
     "dayInLife": [
       {
-        "when": "5:30 AM",
-        "emoji": "🌅",
-        "text": "Rangoli, coffee and breakfast before starting the day's work"
+        "when": "Before 5 am",
+        "emoji": "🐄",
+        "text": "Rises to milk both cows before the KMF-Nandini tanker arrives in town."
       },
       {
-        "when": "7:00 AM",
-        "emoji": "🏫",
-        "text": "At anganwadi preparing midday meals and running health checks for thirty children"
+        "when": "Morning",
+        "emoji": "🥛",
+        "text": "Walks steel cans to the village dairy cooperative collection point."
       },
       {
-        "when": "2:00 PM",
+        "when": "Midday",
         "emoji": "🍳",
-        "text": "Home to cook lunch and help with homework"
+        "text": "Returns from the field to prepare the midday meal for the household."
       },
       {
         "when": "Afternoon",
-        "emoji": "🏨",
-        "text": "Three days a week, leaves for cousin's homestay to clean and serve tourists"
+        "emoji": "👭",
+        "text": "Walks to the anganwadi compound for her weekly SKDRDP self-help group meeting."
       },
       {
         "when": "Evening",
-        "emoji": "🌙",
-        "text": "Late dinner after long day, chronically tired from double work schedule"
+        "emoji": "🌾",
+        "text": "Manages dairy ledger and SHG passbook; husband collects children from the bus stop."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "💼",
-        "headline": "Double shift at anganwadi and tourism homestay",
+        "emoji": "🌱",
+        "headline": "Dairy pay is steady; potato prices swing without warning.",
         "points": [
-          "Works mornings at anganwadi centre running health checks for children, earning ₹8,000 monthly after deductions",
-          "Three afternoons weekly helps cousin's homestay near Chennakeshava Temple, adding ₹3,000-4,000 to household income",
-          "Husband owns four acres coconut and arecanut, prices poor at ₹25-28 per nut, drives tractor for hire"
-        ],
-        "stat": {
-          "value": "₹8,000",
-          "label": "monthly anganwadi salary"
-        }
+          "She borrows a neighbour's tractor for land prep and hires two women labourers for weeding and harvest.",
+          "Cooperative pays twice a month — the most predictable income the household sees.",
+          "Sudden fertiliser and drip-tape price rises eat directly into her slim margin."
+        ]
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "👨‍👩‍👧‍👦",
-        "headline": "Navigating generational expectations and children's futures together",
+        "emoji": "🏡",
+        "headline": "Pushpa quietly holds authority over money matters at home.",
         "points": [
-          "Lives with husband, two children and mother-in-law in tiled house in Belur ward",
-          "Married at twenty-two after PUC, could not afford college hostel fee despite wanting BA degree",
-          "Mother-in-law has traditional views on marriage, but Kavitha wants Rakshitha to finish PUC and pursue degree"
+          "Married within the Vokkaliga community at twenty; moved from a neighbouring hobli.",
+          "She manages the dairy ledger and SHG passbook herself, giving her quiet financial authority.",
+          "A hired auto for her mother-in-law's hospital visit last year was an expense that still rankles."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Dreams of private English school beyond current reach",
+        "headline": "Daughter travels free on Shakti bus; family eyes KCET nursing seat.",
         "points": [
-          "Completed SSLC and PUC, travelling daily by bus to Hassan town, but family lacked means for further study",
-          "Akash attends aided Kannada-medium school at ₹1,200 yearly, but books and extras add ₹3,000 more",
-          "Private English-medium school costs ₹25,000-30,000 per child yearly, completely out of reach for family"
-        ],
-        "stat": {
-          "value": "₹25,000-30,000",
-          "label": "private school fees per child"
-        }
+          "Pushpa completed SSLC and speaks of that certificate with straightforward pride.",
+          "Daughter Ananya rides the state bus to PU college in Channarayapattana town free under Shakti scheme.",
+          "Family weighs private coaching costs in Hassan town, possibly several thousand rupees a term."
+        ]
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "🏥",
-        "headline": "Chronic pain and medical debts weighing household down",
+        "emoji": "💊",
+        "headline": "Anaemia, pesticide exposure, and snakebite season are constant concerns.",
         "points": [
-          "Suffers chronic lower-back pain and anaemia, doctor advised rest but impossible with double work schedule",
-          "Husband's tractor accident surgery at Hassan private hospital cost ₹45,000, mostly borrowed, loan still pending",
-          "Family enrolled in Ayushman Bharat but Kavitha distrusts bureaucracy, prefers known private doctors for treatment"
+          "Diagnosed with anaemia two years ago; took iron tablets inconsistently due to stomach upset.",
+          "Mixes and sprays potato pesticides herself without gloves when her husband is away.",
+          "Snakebite anxiety peaks every June through August; two neighbours bitten in recent years."
         ],
         "stat": {
-          "value": "₹45,000",
-          "label": "borrowed for accident surgery"
+          "value": "~40 km",
+          "label": "to Hassan district hospital"
         }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
-        "emoji": "🕉️",
-        "headline": "Vokkaliga rituals and Hoysala heritage anchor daily life",
+        "emoji": "🪔",
+        "headline": "Temple, tulasi plant, and cooperative ties anchor her daily social world.",
         "points": [
-          "Visits Chennakeshava Temple every Thursday for circumambulation, finding rare calm in ritual and pride in heritage",
-          "Member of Stree Shakti self-help group saving ₹500 monthly, used bank-linkage loan to buy refrigerator",
-          "Social life centres on anganwadi colleagues who share meals, gossip and small humiliations of government service"
-        ],
-        "stat": {
-          "value": "15",
-          "label": "women in SHG collective"
-        }
+          "Keeps a brass Ganesha and tulasi plant in the kitchen corner; attends Basaveshwara temple for women's events.",
+          "Hemavathi reservoir water levels are a constant reference in village conversations about irrigation.",
+          "Mother-in-law's life goal is to attend the next Mahamastakabhisheka cycle at Shravanabelagola."
+        ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "Government provides but every entitlement requires waiting and paperwork",
+        "headline": "Milk union payment and SHG credit are her most reliable government links.",
         "points": [
-          "Salary paid by Women and Child Development Department, often late, navigates apps and registers consuming hours monthly",
-          "Shakti scheme's free bus travel transformative, now takes bus to Hassan town without calculating fare",
-          "View of government instrumental and unillusioned, provides salary and schooling but requires paperwork and helpful intermediaries"
+          "Took one SHG credit cycle to buy a second cow and repaid on time.",
+          "Jal Jeevan Mission tap connection arrived two years ago; she credits it with reducing her son's monsoon illnesses.",
+          "Family did not qualify for PMAY-G housing in the last round; she suspects beneficiary selection favoured the connected."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "💭",
-        "headline": "Proud of Belur heritage, worried about children's future costs",
+        "emoji": "🌍",
+        "headline": "Proud of Hoysala UNESCO recognition; wary of ESA land-use restrictions.",
         "points": [
-          "Proud Chennakeshava Temple is UNESCO World Heritage Site as of 2023, proof of Kannada civilisation's greatness",
-          "Worries constantly about tractor loan, Rakshitha's future fees, Akash's weaker English, and mother-in-law's medicine costs",
-          "Wants Rakshitha to have education and independence she did not, avoid early marriage and financial dependence"
+          "She notes potato prices are set by traders in Arsikere and Bengaluru; farmers have no leverage.",
+          "Kasturirangan ESA notification could restrict cowshed expansion or a future house upgrade, she has heard.",
+          "She repeated with satisfaction that the Sacred Ensembles of the Hoysalas received UNESCO recognition in 2023."
         ]
       }
     ],
     "worries": [
-      "School fees",
-      "Medical loans",
-      "Low coconut prices",
-      "Daughter's marriage pressure",
-      "No savings buffer",
-      "Chronic exhaustion"
-    ]
+      "Potato price swings",
+      "PHC doctor unreliable",
+      "ESA land restrictions",
+      "PMAY-G list excluded",
+      "Pesticide exposure",
+      "Snakebite season"
+    ],
+    "intro": {
+      "backdrop": "hills-forest",
+      "lines": [
+        {
+          "scene": "hello",
+          "text": "I am Pushpa — a smallholder farmer and dairy supplier in Channarayapattana taluk, Hassan district.",
+          "say": "I am Pushpa — a smallholder farmer and dairy supplier in Channarayapattana taluk, Hassan district."
+        },
+        {
+          "scene": "household",
+          "text": "At home with me: my husband Giriraja, daughter Ananya who is fourteen, my ten-year-old son, and my widowed mother-in-law.",
+          "show": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "My day starts before five in the morning — I milk both cows before the tanker arrives.",
+          "say": "My day starts before five in the morning — I milk both cows before the tanker arrives.",
+          "show": [
+            0
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "I walk the steel cans to the collection point, cook the midday meal, and attend my weekly self-help group meeting.",
+          "show": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "day",
+          "text": "By evening I am at the dairy ledger and the SHG passbook while my husband collects the children from the bus stop.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "world",
+          "text": "The nearest district hospital is around forty kilometres away — a long way when someone is truly unwell.",
+          "say": "The nearest district hospital is around forty kilometres away — a long way when someone is truly unwell.",
+          "topic": "health_and_wellbeing"
+        },
+        {
+          "scene": "worries",
+          "text": "Potato prices swing without warning, the PHC doctor is unreliable, and snakebite season keeps me anxious every year.",
+          "show": [
+            0,
+            1,
+            5
+          ]
+        },
+        {
+          "scene": "worries",
+          "text": "Pesticide exposure worries me too — I spray without gloves when I have no choice.",
+          "show": [
+            4
+          ]
+        },
+        {
+          "scene": "outro",
+          "text": "I am Pushpa — a composite persona built from public data. I am not a real person, but my story reflects many real lives."
+        }
+      ]
+    }
   },
   "traits": {
     "age": "38",
-    "occupation": "Anganwadi worker and homestay helper",
+    "occupation": "Dairy cooperative member and potato farmer",
     "community": "Vokkaliga"
   },
   "basedOn": null,
   "provider": "azure_anthropic",
+  "groundedIn": {
+    "encyclopedia": [
+      {
+        "title": "Hassan district",
+        "url": "https://en.wikipedia.org/wiki/Hassan_district",
+        "revid": 1390088172
+      }
+    ],
+    "regionBrief": true
+  },
   "id": "29-574-female",
   "source": "generated",
-  "createdAt": "2026-11-25T00:39:12+00:00"
+  "createdAt": "2026-12-08T07:23:11+00:00",
+  "lenses": {
+    "dropout": {
+      "schoolPressures": [
+        {
+          "emoji": "💰",
+          "label": "Coaching cost burden",
+          "detail": "Private coaching fees in Hassan town could strain Pushpa's slim dairy-and-potato margin."
+        },
+        {
+          "emoji": "🌾",
+          "label": "Farm labour demand",
+          "detail": "Harvest and weeding seasons may pull Ananya or her son away from study time."
+        },
+        {
+          "emoji": "🥔",
+          "label": "Income unpredictability",
+          "detail": "Sudden potato price swings or fertiliser cost rises could force fee or transport trade-offs."
+        },
+        {
+          "emoji": "🏥",
+          "label": "Health-linked absence",
+          "detail": "Pushpa's anaemia and an unreliable PHC could place caregiving pressure on Ananya at home."
+        }
+      ],
+      "factorEffects": {
+        "districtId": "29-574",
+        "pressures": [
+          "If coaching fees for a KCET nursing seat reach several thousand rupees a term, Pushpa must weigh that against unpredictable potato income and thin dairy margins, possibly deferring or dropping the plan.",
+          "During peak weeding and harvest periods, with two women labourers hired but workload still high, Ananya's study hours in the evening could shrink, and her son's attendance could slip.",
+          "A bad potato season or a sudden fertiliser price rise with no buffer could make even free Shakti bus travel insufficient if exam fees, books or uniforms become unaffordable at the same moment.",
+          "With the PHC doctor described as unreliable and the district hospital forty kilometres away, a health episode requiring Pushpa's rest could shift household management and younger-sibling care onto Ananya, interrupting her PU college attendance."
+        ],
+        "sanitation": "If this household lacked a proper toilet, Ananya's safety and willingness to attend PU college in town, already dependent on a bus commute, could be further undermined.",
+        "district": "Hassan's dominant factor concerns the share of schools offering English-medium instruction. Pushpa's card shows Ananya travelling to PU college in Channarayapattana town and the family weighing a KCET nursing seat, where English-medium preparation and private coaching costs in Hassan town are already a named concern."
+      },
+      "dataLens": {
+        "area": "Hassan",
+        "changes": [
+          {
+            "factor": "% Population Living in Households with Improved Sanitation",
+            "effect": "Pushpa's household already has a Jal Jeevan Mission tap connection. Broader sanitation improvement in the district could reduce illness-linked absences for her son, whose monsoon illnesses she credits the tap with already reducing."
+          },
+          {
+            "factor": "% Classrooms in Good Condition",
+            "effect": "Hassan ranks thirty-third of thirty-five districts on classroom condition. If Ananya's PU college or her son's school has deteriorating rooms, comfort, safety and study quality could be directly affected during their daily attendance."
+          },
+          {
+            "factor": "% Women with 10+ Years Schooling",
+            "effect": "With Pushpa herself holding an SSLC certificate and managing the dairy ledger and SHG passbook, a district rise in women completing ten or more years of schooling could normalise and socially support Ananya completing PU and pursuing nursing."
+          }
+        ],
+        "lag": {
+          "factor": "% Schools with Functional Protected Well",
+          "effect": "With Hassan ranking thirty-fourth of thirty-five on schools having a functional protected well, Ananya's PU college and her son's school likely depend on other water sources; unreliable or unsafe water during the school day could affect attendance and health."
+        }
+      }
+    },
+    "stunting": {
+      "districtId": "29-574",
+      "underFive": "No child under five lives in this household; Pushpa's children are aged fourteen and ten.",
+      "changes": [
+        {
+          "factor": "Children age 3–6 recorded as school-going",
+          "effect": "No child aged three to six is in Pushpa's home. If a neighbour or relative has a young child, her anganwadi visits via the SHG compound could support their attendance."
+        },
+        {
+          "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
+          "effect": "Pushpa has diagnosed anaemia and took iron tablets inconsistently due to stomach upset. A future pregnancy would carry real risk of incomplete supplementation, directly affecting foetal growth."
+        },
+        {
+          "factor": "Household members covered by health insurance",
+          "effect": "An unplanned auto hire for her mother-in-law's hospital visit still strains memory. Without confirmed coverage, any pregnancy or infant illness could force a costly, care-delaying choice."
+        }
+      ]
+    }
+  }
 }

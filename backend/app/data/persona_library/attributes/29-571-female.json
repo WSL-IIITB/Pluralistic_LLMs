@@ -1,0 +1,106 @@
+{
+  "personaId": "29-571-female",
+  "version": "680b1e15b0",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "Sharadha is a composite portrait of a Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Sharadha is a composite portrait of a Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Turuvekere, Tumakuru district",
+      "quote": "tends a small coconut and areca seedling nursery on the outskirts of Turuvekere, one of Tumakuru district's coconut-and-copra heartland taluks",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Runs coconut and areca sapling nursery",
+      "quote": "she raises in polythene bags on a half-acre nursery plot attached to the family's land",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Sharadha belongs to the Vokkaliga community, the dominant landholding group in this part of Tumakuru",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu",
+      "quote": "She participates in the annual Shivaratri celebrations at a local Shiva temple, and the family has made a pilgrimage to Devarayanadurga",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Sharadha completed her SSLC from a Kannada-medium government high school in Turuvekere town",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, mother-in-law, two children",
+      "quote": "Sharadha and Nagesh share a modest four-room house with Nagesh's elderly mother",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter 13, son 10",
+      "quote": "They have two children: a thirteen-year-old daughter, Ankitha, and a ten-year-old son, Suresh",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Seasonal, irregular; from nursery, farming, wage labour",
+      "quote": "The household runs on a combined income from the nursery, the ragi-groundnut plot, and occasional wage labour Nagesh takes",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed SSLC",
+      "quote": "Sharadha completed her SSLC from a Kannada-medium government high school in Turuvekere town and went no further",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Modest four-room house",
+      "quote": "Sharadha and Nagesh share a modest four-room house with Nagesh's elderly mother",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Government overhead tank; borewell in summer",
+      "quote": "The family drinks water from a government-supplied overhead tank that receives groundwater through the local pipeline",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Hired auto-tempos for sapling delivery; bicycle for children",
+      "quote": "loading them onto hired auto-tempos at the roadside",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Local PHC in Turuvekere; district hospital in Tumakuru",
+      "quote": "the local PHC in Turuvekere treated with antibiotics... For serious illness the family goes to the government district hospital in Tumakuru town",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "land",
+      "value": "Half-acre nursery plot; two-acre dryland plot",
+      "quote": "half-acre nursery plot attached to the family's land. Her husband Nagesh also works their two-acre dryland plot"
+    }
+  ],
+  "placeCheck": {
+    "place": "Turuvekere, Tumakuru district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Tumakuru district",
+        "url": "https://en.wikipedia.org/wiki/Tumakuru_district",
+        "revid": 1388082856
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:02+00:00",
+  "studyFraming": []
+}

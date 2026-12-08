@@ -1,0 +1,230 @@
+{
+  "personaId": "29-583-female",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "d339e97da2",
+      "evidenceItems": 2,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "10",
+          "basis": "persona",
+          "quote": "Ambika completed her SSLC from a government Kannada-medium school in Nelamangala taluk and did not pursue PU college"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to the Vokkaliga community, a dominant OBC community, not SC or ST",
+          "basis": "persona",
+          "quote": "Ambika belongs to the Vokkaliga community, which has a strong numerical and social presence across Nelamangala taluk and much of Bengaluru North district."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:08:35+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "d339e97da2",
+      "evidenceItems": 11,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no — household earns enough for monthly expenses; both parents work; not landless or dependent solely on daily wages",
+          "basis": "persona",
+          "quote": "The household earns roughly enough to manage monthly expenses but has little saved."
+        },
+        "girl_at_marriage_risk": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_migrates_seasonally": {
+          "value": "no — household is rooted on its half-acre plot near Nelamangala; Ravi does local construction work, not seasonal migration",
+          "basis": "persona",
+          "quote": "Ravi also does occasional daily-wage labour at construction sites when farm income dips, particularly in the dry months before the monsoon."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, a 2023 High Court report documented 5 government schools in Bengaluru Rural without toilets; specific school not confirmed",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2",
+            "E8"
+          ],
+          "claims": [
+            "Schools without toilets: A 2023 High Court report found five government schools in Bengaluru Rural without toilets.",
+            "Government schools without toilets (High Court data, 2023): 5"
+          ],
+          "sources": [
+            {
+              "title": "No drinking water in 87 govt schools, no toilets in 464 schools in Karnataka",
+              "outlet": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/karnataka/sorry-state-of-affairs-says-high-court-on-absence-of-toilets-in-464-govt-schools/article66908404.ece",
+              "date": "2023-05-29"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no — both parents Ambika and Ravi are present in the household",
+          "basis": "persona",
+          "quote": "Ambika lives with her husband Ravi, their two children — a daughter of fourteen and a son of ten — and her mother-in-law."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no — Ambika is Vokkaliga, not Scheduled Tribe; household is near Nelamangala town with bus access",
+          "basis": "persona",
+          "quote": "Ambika belongs to the Vokkaliga community, which has a strong numerical and social presence across Nelamangala taluk and much of Bengaluru North district."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — Ambika completed SSLC, actively hopes daughter clears SSLC and joins PU college, and discusses schooling choices with husband",
+          "basis": "persona",
+          "quote": "Ambika completed her SSLC from a government Kannada-medium school in Nelamangala taluk and did not pursue PU college, as her family needed her labour at home."
+        },
+        "non_kannada_speaking_household": {
+          "value": "no — household's home language is Kannada; children attend Kannada-medium government schools",
+          "basis": "persona",
+          "quote": "Ambika and Ravi discuss whether to shift the children to a private Kannada-medium school that also teaches English as a subject."
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "no — Ambika is proud daughter travels independently to school; no stated community restriction on girls' mobility",
+          "basis": "persona",
+          "quote": "She is proud that she has kept the floriculture going through difficult price years and that her daughter travels independently to school."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:08:36+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "d339e97da2",
+      "evidenceItems": 14,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "own-farm",
+          "basis": "persona",
+          "quote": "Ambika wakes before five each morning to tend her half-acre plot where she grows marigolds, chrysanthemums, and seasonal vegetables — tomatoes, beans, and leafy greens — to supply the Nelamangala town market"
+        },
+        "farm_irrigated": {
+          "value": "borewell-irrigated",
+          "basis": "persona",
+          "quote": "Her husband Ravi manages the borewell irrigation while she handles harvesting and bundling."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Ambika lives with her husband Ravi, their two children — a daughter of fourteen and a son of ten — and her mother-in-law, who is in her mid-sixties and manages most of the cooking."
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "Ambika completed her SSLC from a government Kannada-medium school in Nelamangala taluk and did not pursue PU college, as her family needed her labour at home."
+        },
+        "distance_to_industrial_zone": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "yes-price-crash",
+          "basis": "persona",
+          "quote": "gluts from other farms in the district can crash prices. Rising input costs — fertiliser, pesticide, electricity for the borewell pump — eat into margins."
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Her daughter attends a government high school in Nelamangala town, travelling by KSRTC bus using the Shakti scheme's free pass, which the family considers a genuine relief."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "She is enrolled under PM Fasal Bima Yojana crop insurance but found the claim process confusing when a crop failed two years ago; a neighbour helped her file the forms."
+        },
+        "land_holding": {
+          "value": "Half-acre plot, borewell-irrigated",
+          "basis": "persona",
+          "quote": "Ambika wakes before five each morning to tend her half-acre plot"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — floriculture (marigold, chrysanthemum cultivation and market selling for wholesale and festival supply)",
+          "basis": "persona",
+          "quote": "she grows marigolds, chrysanthemums, and seasonal vegetables — tomatoes, beans, and leafy greens — to supply the Nelamangala town market and occasional flower contractors who source for Bengaluru's wholesale market at KR Market."
+        },
+        "non_farm_income": {
+          "value": "Husband's occasional construction daily-wage labour during dry months when farm income dips",
+          "basis": "persona",
+          "quote": "Ravi also does occasional daily-wage labour at construction sites when farm income dips, particularly in the dry months before the monsoon."
+        }
+      },
+      "dropped": [
+        {
+          "key": "distance_to_industrial_zone",
+          "value": "Very close; Nelamangala itself is one of the district's key industrial concentrations, with Devanahalli also nearby.",
+          "basis": "district-evidence",
+          "reason": "district-evidence value is not worded at district level",
+          "quote": "",
+          "evidence": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-08T08:08:46+00:00"
+    }
+  }
+}

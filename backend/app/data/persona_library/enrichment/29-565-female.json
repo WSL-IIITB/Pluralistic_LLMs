@@ -1,0 +1,240 @@
+{
+  "personaId": "29-565-female",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "3e55a0baec",
+      "evidenceItems": 11,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "Yes — self-reported anaemia during later pregnancies, linked to poor nutrition and delayed antenatal care.",
+          "basis": "persona",
+          "quote": "She herself experienced anaemia during her later pregnancies, a widely documented health burden among women in Karnataka's northern districts linked to poor nutrition and delayed antenatal care"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "Married in her late teens.",
+          "basis": "persona",
+          "quote": "She was married in her late teens, a pattern documented as more common in this belt of Karnataka than in the state's southern districts"
+        },
+        "child_diet": {
+          "value": "Subsidised rice and staples via Anna Bhagya; supplementary nutrition via Anganwadi ICDS for youngest; overall diet constrained by irregular, low income.",
+          "basis": "persona",
+          "quote": "depends on the public distribution system for subsidised rice and other staples under Anna Bhagya, both of which she names as tangible, regularly delivered support"
+        },
+        "anganwadi_access_quality": {
+          "value": "Youngest child received supplementary nutrition through local Anganwadi ICDS; described as one of the more consistently delivered services, though district evidence shows service gaps.",
+          "basis": "persona",
+          "quote": "The youngest child received supplementary nutrition through the local Anganwadi centre's Integrated Child Development Services programme during his early years, which she considers one of the more consistently delivered government services reaching her household"
+        },
+        "antenatal_care": {
+          "value": "Delivered at government hospital with ASHA worker support; ASHA tracked pregnancies and immunisation schedule; some delay in antenatal care documented.",
+          "basis": "persona",
+          "quote": "She delivered her children at the government hospital with the help of an ASHA worker, whom she credits with tracking her pregnancies and her children's immunisation schedule"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty_line": {
+          "value": "In their district, Ballari is flagged as one of 10 districts with major poverty challenges, with the Karnataka Human Development Report 2022 recommending interventions to lift populations from poverty.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E2"
+          ],
+          "claims": [
+            "Economic poverty: Ballari flagged as one of 10 districts with major poverty challenges. The Karnataka Human Development Report 2022 recommends agricultural interventions to increase farm productivity and lift populations from poverty."
+          ],
+          "sources": [
+            {
+              "title": "Poverty, malnutrition Karnataka’s shame",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/opinion/editorial/poverty-malnutrition-karnataka-s-shame-1203841.html",
+              "date": "2023-03-26"
+            }
+          ]
+        },
+        "safe_water_and_sanitation": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_marriage_in_household": {
+          "value": "Yes — she was married in her late teens; late teens may fall below 18.",
+          "basis": "persona",
+          "quote": "She was married in her late teens, a pattern documented as more common in this belt of Karnataka than in the state's southern districts"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "Fewer than 5 years — did not complete primary school; functionally literate only.",
+          "basis": "persona",
+          "quote": "formal schooling in her own generation was minimal; she is functionally literate but did not complete primary school herself"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "Yes — Lambani (Banjara), a Scheduled Tribe community.",
+          "basis": "persona",
+          "quote": "She identifies as Lambani (Banjara), a Scheduled Tribe community documented as concentrated in the tanda settlements of Ballari, Koppal, Raichur and Yadgir districts"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:22:49+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "3e55a0baec",
+      "evidenceItems": 13,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "yes — son left after Class 8; persona cites pull of small daily wages as a documented reason children leave school early",
+          "basis": "persona",
+          "quote": "the pull of even small daily wages when the household is short of cash"
+        },
+        "household_below_poverty": {
+          "value": "yes — irregular, low income managed week to week; husband on daily wages; no fixed monthly income",
+          "basis": "persona",
+          "quote": "There is no fixed monthly income in the household; expenses are managed week to week, and a bad stretch -- an injury to her husband, a lull in mining work, or a poor agricultural season -- quickly strains the family's ability to cover food, school costs and any medical need"
+        },
+        "girl_at_marriage_risk": {
+          "value": "yes — two daughters; community norm of teen marriage documented; persona wants daughters to finish secondary school first but expects marriage will shape their futures",
+          "basis": "persona",
+          "quote": "she wants her daughters to finish secondary school first, a view she attributes to seeing women with more schooling manage household money and dealings with officials more confidently than she can"
+        },
+        "household_migrates_seasonally": {
+          "value": "no — household is based in the tanda year-round; seasonal farm wage labour is local; MGNREGA used as fallback rather than migration",
+          "basis": "persona",
+          "quote": "she and other women in her tanda register for MGNREGA work through the gram panchayat, which studies describe as a partial, imperfect counterweight to distress migration in similar dryland and mining-adjacent parts of the region"
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, Sandur taluk had 92 of 181 sanctioned high school posts vacant in 2025, with guest teachers covering gaps and maths and science most affected.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3",
+            "E11"
+          ],
+          "claims": [
+            "Teacher vacancies in high schools: Ballari had 395 vacancies among 1,014 sanctioned government high school posts in 2025, worst in Siruguppa (157 of 269) and Sandur (92 of 181); guest teachers covered 434 posts, with maths and science gaps.",
+            "Govt high school teacher posts filled, Ballari, 2025: 619 of 1,014 sanctioned"
+          ],
+          "sources": [
+            {
+              "title": "Ballari Govt Schools Face Scrutiny Over Poor SSLC Results Amid Teacher Shortage",
+              "outlet": "News Karnataka",
+              "url": "https://newskarnataka.com/ballary/ballari-govt-schools-face-scrutiny-over-poor-sslc-results-amid-teacher-shortage/08052025/",
+              "date": "2025-05-08"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no — husband present, works nearby daily; both parents live in the tanda household together",
+          "basis": "persona",
+          "quote": "She lives with her husband and three children -- two daughters and a son -- in a small house within the tanda, close to her husband's parents, who help with childcare and share meals with the family."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "yes — Scheduled Tribe Lambani family in a tanda hamlet near Sandur with limited road connectivity and poor monsoon access",
+          "basis": "persona",
+          "quote": "She also notes that poor road connectivity to some tandas, a gap Pradhan Mantri Gram Sadak Yojana rural-road targets have only partly closed, makes attendance harder in the monsoon months"
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes — functionally literate; explicitly wants daughters to finish secondary school; attributes value to observing schooled women's greater confidence",
+          "basis": "persona",
+          "quote": "she wants her daughters to finish secondary school first, a view she attributes to seeing women with more schooling manage household money and dealings with officials more confidently than she can"
+        },
+        "non_kannada_speaking_household": {
+          "value": "yes — household speaks Gor Boli (Lambani language) at home; government school instruction is in Kannada, documented as a learning barrier for tanda children",
+          "basis": "persona",
+          "quote": "the household speaks Gor Boli, the Lambani community's own language, at home, while instruction at the government school is in Kannada, a mismatch documented in the wider region as a factor affecting tanda children's early learning"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "yes — community norms involve early arranged marriage; parents hesitate over girls travelling distances to school; Shakti bus cited as needed to make girls' commute feasible",
+          "basis": "persona",
+          "quote": "she has heard the scheme described as helping more girls in remote areas reach schools and colleges they otherwise could not"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:22:56+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "3e55a0baec",
+      "evidenceItems": 11,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "farm-wage",
+          "basis": "persona",
+          "quote": "she supplements the household income through agricultural wage labour in season and through embroidery piecework linked to a local artisan collective"
+        },
+        "farm_irrigated": {
+          "value": "no-farm-land",
+          "basis": "persona",
+          "quote": "she supplements the household income through agricultural wage labour in season and through embroidery piecework linked to a local artisan collective"
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Her husband works as a daily-wage labourer at a stone-crushing and ore-loading unit near Sandur"
+        },
+        "highest_education_level": {
+          "value": "secondary",
+          "basis": "persona",
+          "quote": "two currently in government school and one who left after class 8"
+        },
+        "distance_to_industrial_zone": {
+          "value": "Under 10 km; husband walks or takes shared auto to stone-crushing and ore-loading unit near Sandur.",
+          "basis": "persona",
+          "quote": "walking or taking a shared auto to a stone-crushing and ore-handling unit near Sandur"
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "multiple",
+          "basis": "persona",
+          "quote": "a bad stretch -- an injury to her husband, a lull in mining work, or a poor agricultural season -- quickly strains the family's ability to cover food, school costs and any medical need"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
+          "basis": "persona",
+          "quote": "poor road connectivity to some tandas, a gap Pradhan Mantri Gram Sadak Yojana rural-road targets have only partly closed, makes attendance harder in the monsoon months"
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "she and other women in her household benefit from the Gruha Lakshmi cash-transfer guarantee for women heads or co-heads of households and from subsidised food grain under Anna Bhagya"
+        },
+        "land_holding": {
+          "value": "landless",
+          "basis": "persona",
+          "quote": "she supplements the household income through agricultural wage labour in season and through embroidery piecework linked to a local artisan collective"
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — Sandur Lambani embroidery (mirror work, cross-stitch, appliqué, beadwork); GI-tagged craft practised almost exclusively by Lambani women.",
+          "basis": "persona",
+          "quote": "handwork on Lambani embroidery pieces for a buyer connected to the Sandur Kushala Kala Kendra, the craft cooperative associated with the region's Geographical Indication-tagged embroidery tradition"
+        },
+        "non_farm_income": {
+          "value": "Husband's daily wages from stone-crushing/ore-loading unit near Sandur; wife's embroidery piecework payments via artisan collective intermediaries; MGNREGA wages intermittently.",
+          "basis": "persona",
+          "quote": "Her husband works as a daily-wage labourer at a stone-crushing and ore-loading unit near Sandur; she supplements the household income through agricultural wage labour in season and through embroidery piecework"
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T07:23:05+00:00"
+    }
+  }
+}

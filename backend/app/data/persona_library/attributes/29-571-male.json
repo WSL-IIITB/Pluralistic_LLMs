@@ -1,0 +1,95 @@
+{
+  "personaId": "29-571-male",
+  "version": "7dd8120785",
+  "attributes": {
+    "age": {
+      "value": "Mid-aged",
+      "quote": "a composite portrait of a mid-aged Vokkaliga dryland farmer working rain-fed fields",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Basavaraj is a composite portrait of a mid-aged Vokkaliga dryland farmer",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village in Madhugiri taluk, Tumakuru district",
+      "quote": "rain-fed fields in the semi-arid Madhugiri taluk of Tumakuru district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Dryland farmer; seasonal wage labourer",
+      "quote": "After field work he sometimes takes daily wage labour on a larger landowner's farm nearby.",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Basavaraj belongs to the Vokkaliga community, historically one of the dominant landowning groups in this belt of Tumakuru.",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, elderly mother, teenage son, and daughter",
+      "quote": "Basavaraj lives with his wife Savithri, his elderly mother, and their two children, a fifteen-year-old son and a twelve-year-old daughter",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: son aged 15, daughter aged 12",
+      "quote": "their two children, a fifteen-year-old son and a twelve-year-old daughter",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly three acres, rain-fed",
+      "quote": "walks to his roughly three-acre plot on the red-laterite outskirts of a village below Madhugiri's massive granite hill",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Modest, uneven gross annual income",
+      "quote": "His gross annual income is modest and uneven, rarely steady, with the lean months between April and June the hardest.",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Studied up to SSLC, passed on second attempt",
+      "quote": "Basavaraj studied through SSLC at the government high school in his hobli headquarters, passing on a second attempt",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Two-room house with tiled roof",
+      "quote": "a two-room house with a tiled roof that his father built",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Hand-pump drawing from shared borewell",
+      "quote": "The family drinks water from a hand-pump that draws from a shared bore; there is no Jal Jeevan Mission tap connection to their house yet",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Son travels by KSRTC bus; walking to fields implied",
+      "quote": "travelling by Karnataka State Road Transport Corporation bus each morning under the Shakti scheme, which saves the family the daily fare",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "Primary health centre; government district hospital in Tumakuru",
+      "quote": "Savithri attends the primary health centre for her mother-in-law's blood-pressure medication and for the children's routine vaccines. For anything serious, the family goes to the government district hospital in Tumakuru city",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Madhugiri taluk, Tumakuru district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Tumakuru district",
+        "url": "https://en.wikipedia.org/wiki/Tumakuru_district",
+        "revid": 1388082856
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:11+00:00",
+  "studyFraming": []
+}

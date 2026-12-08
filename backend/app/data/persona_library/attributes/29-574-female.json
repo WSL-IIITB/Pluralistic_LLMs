@@ -1,0 +1,96 @@
+{
+  "personaId": "29-574-female",
+  "version": "1695beede4",
+  "attributes": {
+    "age": {
+      "value": "Late thirties",
+      "quote": "Pushpa is a composite portrait of a Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Woman",
+      "quote": "Pushpa is a composite portrait of a Vokkaliga woman in her late thirties",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Channarayapattana taluk, Hassan district",
+      "quote": "farms a modest plot of potato and ragi land in the semi-malnad plains of Channarayapattana taluk, Hassan district",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Pushpa is a composite portrait of a Vokkaliga woman",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Hindu (observes Vokkaliga agricultural festivals, Ganesha)",
+      "quote": "Pushpa keeps a small tulasi plant and a brass Ganesha in the kitchen corner",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, two children, widowed mother-in-law",
+      "quote": "Pushpa lives with her husband Giriraja... their two children — a daughter of fourteen and a son of ten — and her widowed mother-in-law",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter 14, son 10",
+      "quote": "their two children — a daughter of fourteen and a son of ten",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly two acres, mostly rain-fed",
+      "quote": "She farms roughly two acres, most of it rain-fed",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Annual dairy plus crop sales, covers fees and groceries",
+      "quote": "She estimates her annual income from dairy plus crop sales at a level that covers school fees and groceries without much cushion",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed SSLC from government high school",
+      "quote": "Pushpa completed her SSLC from a government high school in her home hobli",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Piped water via Jal Jeevan Mission tap connection",
+      "quote": "Clean piped water reached their home through the Jal Jeevan Mission connection laid two years ago",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Walks; hires auto for medical trips",
+      "quote": "getting her to the taluk-level government hospital in Channarayapattana town for follow-up after a fall last year required hiring an auto",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "PHC 4 km away; government district hospital Hassan; private clinic Channarayapattana",
+      "quote": "The nearest primary health centre is about four kilometres away... for anything serious the family goes to the government district hospital in Hassan town, roughly forty kilometres distant, or to a private clinic in Channarayapattana",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "occupation",
+      "value": "Smallholder farmer and dairy supplier",
+      "quote": "farms roughly two acres, most of it rain-fed... supplies milk daily to the KMF-Nandini district milk union"
+    }
+  ],
+  "placeCheck": {
+    "place": "Channarayapattana taluk, Hassan district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Hassan district",
+        "url": "https://en.wikipedia.org/wiki/Hassan_district",
+        "revid": 1390088172
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:44:15+00:00",
+  "studyFraming": []
+}

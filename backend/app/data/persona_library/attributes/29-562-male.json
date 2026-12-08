@@ -1,0 +1,100 @@
+{
+  "personaId": "29-562-male",
+  "version": "04d22de9dc",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "Virupaksha is a composite portrait of a middle-aged Panchamasali Lingayat smallholder",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Virupaksha is a composite portrait of a middle-aged Panchamasali Lingayat smallholder in Annigeri taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Annigeri taluk, about thirty kilometres from Hubballi",
+      "quote": "Annigeri, a taluk town about thirty kilometres from Hubballi on the Hubballi-Gadag road",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer and seed/input shop operator",
+      "quote": "works rain-fed black-soil fields growing cotton and jowar while running a modest seed and input shop at the weekly market",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Panchamasali Lingayat",
+      "quote": "Virupaksha belongs to the Panchamasali sub-sect of the Lingayat community, the numerically dominant group in his part of Annigeri taluk",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Lingayat / Veerashaiva",
+      "quote": "The family observes Basava Jayanti and the local Amriteshwara temple festival with seriousness",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "The son is in Class 8 at the Kannada-medium government school nearby",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, elderly mother, daughter aged 16, son aged 13",
+      "quote": "Virupaksha lives in a four-room house with his wife Savvabai, his elderly mother, and two children — a daughter of sixteen and a son of thirteen",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two children: daughter 16, son 13",
+      "quote": "two children — a daughter of sixteen and a son of thirteen",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Three acres of black-soil land",
+      "quote": "three acres of black-soil land on the edge of Annigeri",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Thirty to thirty-five thousand rupees per acre in good season",
+      "quote": "a good cotton season at the Hubballi APMC might fetch him thirty to thirty-five thousand rupees per acre, but price swings and input costs frequently halve that",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to PUC, twelve years of schooling, no degree",
+      "quote": "Virupaksha studied up to PUC at the government junior college in Annigeri, dropping commerce after his father's illness left him the sole earner, so he has twelve years of schooling but no degree",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Four-room house",
+      "quote": "Virupaksha lives in a four-room house with his wife Savvabai",
+      "basis": "persona"
+    },
+    "transport": {
+      "value": "Hired tempo for produce; auto-hire for hospital trips",
+      "quote": "loading a hired tempo with neighbours' produce and hauling it to the Hubballi wholesale yard",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "PHC in Annigeri town; KIMS Hubballi or SDM Dharwad for serious cases",
+      "quote": "The nearest primary health centre is in Annigeri town, adequate for routine illness, but any serious matter — a complicated delivery, a surgery, a CT scan — means travelling to KIMS in Hubballi or the SDM hospital in Dharwad",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Annigeri taluk, Dharwad district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Dharwad district",
+        "url": "https://en.wikipedia.org/wiki/Dharwad_district",
+        "revid": 1387995003
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:32+00:00",
+  "studyFraming": []
+}

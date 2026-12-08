@@ -1,0 +1,100 @@
+{
+  "personaId": "29-558-male",
+  "version": "2e3dc50656",
+  "attributes": {
+    "age": {
+      "value": "Middle-aged",
+      "quote": "the many middle-aged cultivators in Bidar's dryland farming belt",
+      "basis": "persona"
+    },
+    "gender": {
+      "value": "Man",
+      "quote": "Prakash is a composite portrait of a Lingayat smallholder farmer in Humnabad taluk",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Village in Humnabad taluk, Bidar district",
+      "quote": "farms roughly four acres of rain-fed black-cotton soil in a village off the Humnabad-Bidar road",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Smallholder farmer growing tur dal and Bengal gram",
+      "quote": "grows tur dal and Bengal gram on rain-fed black-cotton soil",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Lingayat",
+      "quote": "Prakash belongs to a Lingayat farming family that has worked the same land for three generations",
+      "basis": "persona"
+    },
+    "religion": {
+      "value": "Veerashaiva / Lingayat",
+      "quote": "the local veerashaiva mutt in Humnabad is a reference point for community events",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada with Dakhni Urdu and Marathi borrowings",
+      "quote": "speak a Kannada laced with Dakhni Urdu and Marathi borrowings",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Wife, two children, widowed mother, brother's family in separate rooms",
+      "quote": "Prakash lives in a joint household with his wife Savitribai, their two children, and his widowed mother",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 16, son aged 12",
+      "quote": "Their elder child is a daughter of sixteen and the younger a son of twelve",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly four acres of rain-fed black-cotton soil",
+      "quote": "farms roughly four acres of rain-fed black-cotton soil",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Deeply irregular; supplemented by milk sales and remittances",
+      "quote": "His income is deeply irregular: a decent tur harvest sells at the Humnabad APMC",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Up to Class 10, passed SSLC",
+      "quote": "Prakash studied up to Class 10 at the government high school in Humnabad town, passing his SSLC",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Ancestral house shared with brother's family",
+      "quote": "the two families share the ancestral house but live in separate rooms",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "Open well on the farm",
+      "quote": "Groundwater from the open well on the farm is what the family mostly drinks",
+      "basis": "persona"
+    },
+    "health_access": {
+      "value": "PHC six km away in Humnabad; district hospital in Bidar city",
+      "quote": "The nearest primary health centre is about six kilometres away in Humnabad",
+      "basis": "persona"
+    }
+  },
+  "dropped": [],
+  "placeCheck": {
+    "place": "Humnabad taluk, Bidar district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Bidar district",
+        "url": "https://en.wikipedia.org/wiki/Bidar_district",
+        "revid": 1389838526
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:03+00:00",
+  "studyFraming": []
+}

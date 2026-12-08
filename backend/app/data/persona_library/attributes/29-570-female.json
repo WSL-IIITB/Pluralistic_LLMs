@@ -1,0 +1,81 @@
+{
+  "personaId": "29-570-female",
+  "version": "5478a9519a",
+  "attributes": {
+    "gender": {
+      "value": "Woman",
+      "quote": "Leelavathi is a composite portrait of a Vokkaliga woman who tends a small coffee and pepper holding",
+      "basis": "persona"
+    },
+    "place": {
+      "value": "Tarikere taluk, Chikkamagaluru district",
+      "quote": "transitional slopes of Tarikere taluk, where the wetter ghat country grades into the drier eastern plains of Chikkamagaluru district",
+      "basis": "persona"
+    },
+    "community": {
+      "value": "Vokkaliga",
+      "quote": "Leelavathi and her family are Vokkaliga, the dominant landowning community across much of the Chikkamagaluru plains",
+      "basis": "persona"
+    },
+    "home_language": {
+      "value": "Kannada",
+      "quote": "Leelavathi completed Class Eight at the government Kannada-medium school in her village",
+      "basis": "persona"
+    },
+    "household": {
+      "value": "Husband, mother-in-law, daughter, son",
+      "quote": "Leelavathi lives in a tiled-roof house at the edge of a small village with her husband Prakasha, her mother-in-law, and their two children",
+      "basis": "persona"
+    },
+    "children": {
+      "value": "Two: daughter aged 17, son aged 13",
+      "quote": "their two children, a daughter of seventeen and a son of thirteen",
+      "basis": "persona"
+    },
+    "land": {
+      "value": "Roughly two-hectare holding",
+      "quote": "walking down to her roughly two-hectare holding, which carries a mix of Arabica coffee plants under silver-oak shade and a few rows of pepper vines",
+      "basis": "persona"
+    },
+    "own_schooling": {
+      "value": "Completed Class Eight",
+      "quote": "Leelavathi completed Class Eight at the government Kannada-medium school in her village before her parents pulled her into full-time farm work",
+      "basis": "persona"
+    },
+    "housing": {
+      "value": "Tiled-roof house",
+      "quote": "Leelavathi lives in a tiled-roof house at the edge of a small village",
+      "basis": "persona"
+    }
+  },
+  "dropped": [
+    {
+      "key": "occupation",
+      "value": "Smallholder coffee and pepper farmer",
+      "quote": "she tends a small coffee and pepper holding on the transitional slopes of Tarikere taluk"
+    },
+    {
+      "key": "health_access",
+      "value": "Primary health centre 6 km away; district hospital in Chikkamagaluru town",
+      "quote": "The nearest primary health centre is about six kilometres away and Leelavathi uses it for routine matters. For anything serious the family goes to the government district hospital in Chikkamagaluru town"
+    }
+  ],
+  "placeCheck": {
+    "place": "Tarikere taluk, Chikkamagaluru district",
+    "inDistrict": true,
+    "basis": "encyclopedia",
+    "sources": [
+      {
+        "title": "Chikmagalur district",
+        "url": "https://en.wikipedia.org/wiki/Chikmagalur_district",
+        "revid": 1389572811
+      },
+      {
+        "title": "List of taluks of Karnataka",
+        "url": "https://en.wikipedia.org/wiki/List_of_taluks_of_Karnataka"
+      }
+    ]
+  },
+  "extractedAt": "2026-12-08T07:43:58+00:00",
+  "studyFraming": []
+}

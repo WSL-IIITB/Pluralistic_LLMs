@@ -1,0 +1,256 @@
+{
+  "personaId": "29-565-male",
+  "useCases": {
+    "stunting": {
+      "useCase": "stunting",
+      "schemaProposedAt": "2026-12-08T07:16:13+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "7bbe041d63",
+      "evidenceItems": 11,
+      "values": {
+        "maternal_anaemia_or_undernutrition": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "age_at_marriage_or_first_birth": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "child_diet": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "anganwadi_access_quality": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "antenatal_care": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "distance_to_primary_health_facility": {
+          "value": "A few kilometres",
+          "basis": "persona",
+          "quote": "The family's nearest primary health centre is a few kilometres away and is usually stocked with basic medicines."
+        },
+        "household_below_poverty_line": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "safe_water_and_sanitation": {
+          "value": "water only",
+          "basis": "persona",
+          "quote": "Sumitra worries about safe drinking water; a hand-pump near their house sometimes yields water that smells faintly mineral and they buy packaged water during the summer months."
+        },
+        "child_marriage_in_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "male_food_preference_norm": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "mothers_education_years": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "scheduled_tribe_or_marginalised_group": {
+          "value": "No; household belongs to Vokkaliga community, not SC/ST.",
+          "basis": "persona",
+          "quote": "Nagesha belongs to the Vokkaliga community, a minority in the Ballari-Sandur belt where Scheduled Caste communities, Scheduled Tribes including Lambanis, and Telugu-speaking groups are numerically larger."
+        }
+      },
+      "dropped": [],
+      "filledAt": "2026-12-08T08:04:23+00:00"
+    },
+    "dropout": {
+      "useCase": "dropout",
+      "schemaProposedAt": "2026-12-08T07:15:48+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "7bbe041d63",
+      "evidenceItems": 13,
+      "values": {
+        "child_engaged_in_labour": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "household_below_poverty": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "The weighbridge salary is therefore the household's primary and most reliable income, though it carries no pension or formal provident-fund coverage."
+        },
+        "girl_at_marriage_risk": {
+          "value": "not applicable",
+          "basis": "persona",
+          "quote": "their ten-year-old daughter Anitha"
+        },
+        "household_migrates_seasonally": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nagesha lives with his wife Sumitra, their fourteen-year-old son Kiran, and their ten-year-old daughter Anitha in a rented two-room house."
+        },
+        "distance_to_secondary_school_km": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "school_lacks_toilets_or_teachers": {
+          "value": "In their district, 395 of 1,014 sanctioned government high school posts were vacant in 2025, with guest teachers covering 434 posts and maths/science gaps documented.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E3",
+            "E11"
+          ],
+          "claims": [
+            "Teacher vacancies in high schools: Ballari had 395 vacancies among 1,014 sanctioned government high school posts in 2025, worst in Siruguppa (157 of 269) and Sandur (92 of 181); guest teachers covered 434 posts, with maths and science gaps.",
+            "Govt high school teacher posts filled, Ballari, 2025: 619 of 1,014 sanctioned"
+          ],
+          "sources": [
+            {
+              "title": "Ballari Govt Schools Face Scrutiny Over Poor SSLC Results Amid Teacher Shortage",
+              "outlet": "News Karnataka",
+              "url": "https://newskarnataka.com/ballary/ballari-govt-schools-face-scrutiny-over-poor-sslc-results-amid-teacher-shortage/08052025/",
+              "date": "2025-05-08"
+            }
+          ]
+        },
+        "sslc_failure_or_hall_ticket_blocked": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "single_parent_or_absent_parent": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nagesha lives with his wife Sumitra, their fourteen-year-old son Kiran, and their ten-year-old daughter Anitha in a rented two-room house."
+        },
+        "tribal_or_forest_hamlet": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nagesha belongs to the Vokkaliga community, a minority in the Ballari-Sandur belt where Scheduled Caste communities, Scheduled Tribes including Lambanis, and Telugu-speaking groups are numerically larger."
+        },
+        "parent_literate_and_values_schooling": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Nagesha and Sumitra hope she will continue through to high school and, if the family finances allow, to a government degree college in Ballari city."
+        },
+        "non_kannada_speaking_household": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "community_norm_restricts_girls_mobility": {
+          "value": "If Anitha reaches secondary school age, the Shakti free-bus scheme is cited by Sumitra as addressing travel barriers, suggesting awareness of mobility concerns.",
+          "basis": "conditional"
+        }
+      },
+      "dropped": [
+        {
+          "key": "non_kannada_speaking_household",
+          "value": "no",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "home_language: Kannada (mixed with Telugu and Urdu)",
+          "evidence": null
+        }
+      ],
+      "filledAt": "2026-12-08T08:04:23+00:00"
+    },
+    "income": {
+      "useCase": "income",
+      "schemaProposedAt": "2026-12-08T07:16:45+00:00",
+      "schemaStatus": "reviewed",
+      "personaVersion": "7bbe041d63",
+      "evidenceItems": 11,
+      "values": {
+        "primary_livelihood_source": {
+          "value": "industry-salary",
+          "basis": "persona",
+          "quote": "The weighbridge salary is therefore the household's primary and most reliable income, though it carries no pension or formal provident-fund coverage."
+        },
+        "farm_irrigated": {
+          "value": "rain-fed",
+          "basis": "persona",
+          "quote": "his elder brother tends their two shared acres under rainfed cotton and groundnut."
+        },
+        "has_migrant_member": {
+          "value": "no",
+          "basis": "persona",
+          "quote": "Nagesha lives with his wife Sumitra, their fourteen-year-old son Kiran, and their ten-year-old daughter Anitha in a rented two-room house."
+        },
+        "highest_education_level": {
+          "value": "diploma-vocational",
+          "basis": "persona",
+          "quote": "Nagesha studied up to pre-university college in Ballari city, travelling daily by bus, but did not proceed to a degree because the family could not sustain the expense."
+        },
+        "distance_to_industrial_zone": {
+          "value": "In their district, the JSW steel plant at Toranagallu and the broader Ballari-Vijayanagara steel belt represent major nearby industrial zones; Kurugodu taluk is within the same district.",
+          "basis": "district-evidence",
+          "evidence": [
+            "E1",
+            "E2"
+          ],
+          "claims": [
+            "Steel plant anchors Ballari jobs: Ballari district (Ballari): the JSW steel plant at Toranagallu is cited as employing 25000 people, and locals say people largely depend on it for livelihood (2019).",
+            "Ballari-Vijayanagara steel belt: A 2026 letter calls the Ballari-Vijayanagara steel belt among the largest integrated steel clusters in the country, with abundant mineral resources and manufacturing facilities."
+          ],
+          "sources": [
+            {
+              "title": "Ballari depends on JSW plant for livelihood | Ballari depends on JSW plant for livelihood",
+              "outlet": "deccanchronicle.com",
+              "url": "https://deccanchronicle.com/nation/current-affairs/090619/ballari-depends-on-jsw-plant-for-livelihood-a-chartered-accountant.html",
+              "date": "2019-06-09"
+            },
+            {
+              "title": "Karnataka: BJP MP urges Centre to set up National Steel Research Centre in Ballari",
+              "outlet": "Deccan Herald",
+              "url": "https://www.deccanherald.com/amp/story/india/karnataka/karnataka-bjp-mp-urges-centre-to-set-up-national-steel-research-centre-in-ballari-vijayanagara-region-4096677",
+              "date": "2026-08-02"
+            }
+          ]
+        },
+        "farm_debt_outstanding": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "crop_or_income_shock_last3yr": {
+          "value": "",
+          "basis": "unknown"
+        },
+        "access_to_paved_road_and_transport": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "On weekends he travels by KKRTC bus to his ancestral village where his elder brother tends their two shared acres."
+        },
+        "government_scheme_recipient": {
+          "value": "yes",
+          "basis": "persona",
+          "quote": "Sumitra manages the household, keeps the cooking-gas cylinder account under the Ujjwala scheme, and collects the Gruha Lakshmi cash transfer each month."
+        },
+        "land_holding": {
+          "value": "Two shared acres, rain-fed dryland (ancestral, shared with elder brother); cotton and groundnut cultivation.",
+          "basis": "persona",
+          "quote": "competing pulls of cotton farming on his ancestral two-acre dryland plot."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — mining logistics/weighbridge operations and basic computer data-entry skills used in iron-ore transport corridor.",
+          "basis": "persona",
+          "quote": "His job is to log truck weights, cross-check permits, and issue gate-passes for iron-ore loads moving from cluster mines toward the rail-loading yard."
+        },
+        "non_farm_income": {
+          "value": "Fixed monthly salary from private weighbridge employer; Gruha Lakshmi cash transfer received by wife Sumitra monthly.",
+          "basis": "persona",
+          "quote": "he earns a fixed monthly salary with occasional overtime."
+        }
+      },
+      "dropped": [
+        {
+          "key": "crop_or_income_shock_last3yr",
+          "value": "multiple",
+          "basis": "persona",
+          "reason": "quote not found in the persona",
+          "quote": "two successive poor-rainfall years have produced below-average yields. The weighbridge sat half-idle for stretches of two or three years and his employer paid reduced wages.",
+          "evidence": []
+        }
+      ],
+      "filledAt": "2026-12-08T08:04:32+00:00"
+    }
+  }
+}
