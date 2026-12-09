@@ -1,5 +1,6 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
+  ClientOnly,
   Outlet,
   Link,
   createRootRouteWithContext,
@@ -12,7 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { THEME_INIT_SCRIPT } from "../lib/theme";
-import { assetUrl } from "../lib/worldview/api";
+import { assetUrl, STATIC_DATA } from "../lib/worldview/api";
 
 function NotFoundComponent() {
   return (
@@ -138,8 +139,16 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes.
+          The static Pages build prerenders only an empty shell (SPA mode), so there the page is drawn just
+          after hydration; drawing it during hydration made React report a mismatch (#418) and redraw. */}
+      {STATIC_DATA ? (
+        <ClientOnly>
+          <Outlet />
+        </ClientOnly>
+      ) : (
+        <Outlet />
+      )}
     </QueryClientProvider>
   );
 }
