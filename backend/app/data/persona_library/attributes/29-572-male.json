@@ -1,87 +1,86 @@
 {
   "personaId": "29-572-male",
-  "version": "c14f7b50bc",
+  "version": "5b0e45fcf4",
   "attributes": {
     "age": {
-      "value": "Mid-career adult (exact age not stated)",
-      "quote": "a mid-career Vokkaliga vegetable commission agent working the wholesale supply chain between Anekal taluk's peri-urban farming belt",
+      "value": "Mid-career (implied 30s)",
+      "quote": "a mid-career Vokkaliga software engineer living in Krishnarajapura",
       "basis": "persona"
     },
     "gender": {
       "value": "Man",
-      "quote": "a composite portrait of the men who straddle the shrinking agricultural periphery of Bengaluru Urban district",
+      "quote": "Aravind is a composite portrait of a mid-career Vokkaliga software engineer",
       "basis": "persona"
     },
     "place": {
-      "value": "Anekal town, Anekal taluk, Bengaluru Urban district",
-      "quote": "Sridhar lives in a concrete house on the edge of Anekal town",
+      "value": "Krishnarajapura, eastern Bengaluru Urban district",
+      "quote": "living in Krishnarajapura, on the eastern edge of Bengaluru Urban district",
+      "basis": "persona"
+    },
+    "occupation": {
+      "value": "Software engineer, team lead at product company",
+      "quote": "he leads a team of eight engineers working across time zones, spending his mornings in design reviews",
       "basis": "persona"
     },
     "community": {
       "value": "Vokkaliga",
-      "quote": "Sridhar identifies firmly as Vokkaliga",
-      "basis": "persona"
-    },
-    "religion": {
-      "value": "Hindu (observes Vokkaliga ritual calendar)",
-      "quote": "the household observes the customary ritual calendar — Ugadi, the gowri-ganesha festivals, and an annual visit to a Vokkaliga-associated temple",
+      "quote": "Aravind is Vokkaliga, the community that carries significant social weight across Bengaluru's rural periphery",
       "basis": "persona"
     },
     "home_language": {
       "value": "Kannada",
-      "quote": "often in a mix of Kannada and broken Telugu with migrant porters",
+      "quote": "Old Mysuru Kannada, the textbook standard variety, is his mother tongue",
       "basis": "persona"
     },
     "household": {
-      "value": "Wife, two children, widowed mother",
-      "quote": "Sridhar lives in a concrete house on the edge of Anekal town with his wife Savitha, their two children, and his widowed mother",
+      "value": "Wife Poornima, daughter aged eight, son aged five",
+      "quote": "Aravind lives with his wife Poornima… They have two children: a daughter aged eight and a son aged five",
       "basis": "persona"
     },
     "children": {
-      "value": "Two: daughter aged 15, son aged 11",
-      "quote": "The older child, a daughter of fifteen, is in secondary school, and the younger, a son of eleven, is in a private Kannada-medium school",
+      "value": "Two children: daughter aged 8, son aged 5",
+      "quote": "They have two children: a daughter aged eight and a son aged five",
       "basis": "persona"
     },
     "land": {
-      "value": "Small ancestral patch leased to a vegetable farmer",
-      "quote": "The family owns a small ancestral patch of land nearby that they currently lease to a vegetable farmer rather than cultivating themselves",
+      "value": "Father tends small land near Kanakapura village",
+      "quote": "His father, now retired, stays in the village and tends a small piece of land",
+      "basis": "persona"
+    },
+    "income": {
+      "value": "Around thirty-two lakh rupees a year",
+      "quote": "His salary, around thirty-two lakh rupees a year, places him well above most households in Bengaluru Urban",
       "basis": "persona"
     },
     "own_schooling": {
-      "value": "Completed PUC at government college, Anekal",
-      "quote": "Sridhar completed his PUC from a government college in Anekal and did not pursue a degree",
+      "value": "BE in computer science, private engineering college Bengaluru",
+      "quote": "Aravind completed a BE in computer science from a private engineering college in Bengaluru",
       "basis": "persona"
     },
     "housing": {
-      "value": "Concrete house",
-      "quote": "Sridhar lives in a concrete house on the edge of Anekal town",
+      "value": "Three-bedroom flat, owned with home loan",
+      "quote": "a home-loan EMI on the flat he bought in Krishnarajapura three years ago… The flat has three bedrooms",
+      "basis": "persona"
+    },
+    "water_source": {
+      "value": "BWSSB Cauvery piped supply; tanker when supply irregular",
+      "quote": "BWSSB Cauvery supply to their layout ran irregular for weeks, meant relying on tanker deliveries",
       "basis": "persona"
     },
     "transport": {
-      "value": "Travels by truck/tempo to aggregation point; phone-based coordination",
-      "quote": "Sridhar wakes before four in the morning to reach the vegetable aggregation point near Anekal town",
+      "value": "Namma Metro Purple Line; occasional cab",
+      "quote": "rides the Namma Metro Purple Line every morning to his product company's Whitefield office",
       "basis": "persona"
     },
     "health_access": {
-      "value": "Private clinic in Anekal; avoids government PHC",
-      "quote": "occasional visits to a private clinic in Anekal rather than the government PHC, which he finds crowded and slow",
+      "value": "Private clinic nearby; corporate hospitals in Whitefield",
+      "quote": "Routine care happens at a private clinic near the apartment; for anything serious the family would go to one of Whitefield's corporate hospitals",
       "basis": "persona"
     }
   },
-  "dropped": [
-    {
-      "key": "occupation",
-      "value": "Vegetable commission agent",
-      "quote": "As a commission agent he brokers between these farmers and buyers from Bengaluru's wholesale markets and supermarket-chain procurement teams"
-    },
-    {
-      "key": "income",
-      "value": "Irregular commission-based earnings",
-      "quote": "Income is irregular: a good week in the bean season can be generous; a sudden oversupply of tomatoes or a blocked road crushes margins"
-    }
-  ],
+  "dropped": [],
   "placeCheck": {
-    "place": "Anekal taluk, Bengaluru Urban",
+    "place": "Krishnarajapura, Bengaluru Urban",
     "inDistrict": true,
     "basis": "encyclopedia",
     "sources": [
@@ -96,6 +95,6 @@
       }
     ]
   },
-  "extractedAt": "2026-12-08T07:44:09+00:00",
+  "extractedAt": "2026-12-09T07:25:39+00:00",
   "studyFraming": []
 }

@@ -5,7 +5,7 @@
       "useCase": "dropout",
       "schemaProposedAt": "2026-12-08T07:15:48+00:00",
       "schemaStatus": "reviewed",
-      "personaVersion": "c14f7b50bc",
+      "personaVersion": "5b0e45fcf4",
       "evidenceItems": 14,
       "values": {
         "child_engaged_in_labour": {
@@ -15,24 +15,25 @@
         "household_below_poverty": {
           "value": "no",
           "basis": "persona",
-          "quote": "Sridhar lives in a concrete house on the edge of Anekal town with his wife Savitha, their two children, and his widowed mother."
+          "quote": "His salary, around thirty-two lakh rupees a year, places him well above most households in Bengaluru Urban"
         },
         "girl_at_marriage_risk": {
-          "value": "",
-          "basis": "unknown"
+          "value": "not applicable",
+          "basis": "persona",
+          "quote": "They have two children: a daughter aged eight and a son aged five."
         },
         "household_migrates_seasonally": {
           "value": "no",
           "basis": "persona",
-          "quote": "Sridhar wakes before four in the morning to reach the vegetable aggregation point near Anekal town, where growers from surrounding villages bring tomatoes, beans, greens and gourds."
+          "quote": "Aravind is a composite portrait of a mid-career Vokkaliga software engineer living in Krishnarajapura, on the eastern edge of Bengaluru Urban district"
         },
         "distance_to_secondary_school_km": {
           "value": "",
           "basis": "unknown"
         },
         "school_lacks_toilets_or_teachers": {
-          "value": "If the daughter attended a government school, in their district a 2023 High Court report found four Bengaluru South schools without toilets, but she attends private school.",
-          "basis": "conditional"
+          "value": "",
+          "basis": "unknown"
         },
         "sslc_failure_or_hall_ticket_blocked": {
           "value": "",
@@ -41,65 +42,61 @@
         "single_parent_or_absent_parent": {
           "value": "no",
           "basis": "persona",
-          "quote": "Sridhar lives in a concrete house on the edge of Anekal town with his wife Savitha, their two children, and his widowed mother."
+          "quote": "Aravind lives with his wife Poornima, who worked as a business analyst before their younger child was born"
         },
         "tribal_or_forest_hamlet": {
           "value": "no",
           "basis": "persona",
-          "quote": "Sridhar is a composite portrait of a mid-career Vokkaliga vegetable commission agent working the wholesale supply chain between Anekal taluk's peri-urban farming belt and Bengaluru's expanding city markets."
+          "quote": "Aravind is a composite portrait of a mid-career Vokkaliga software engineer living in Krishnarajapura, on the eastern edge of Bengaluru Urban district"
         },
         "parent_literate_and_values_schooling": {
           "value": "yes",
           "basis": "persona",
-          "quote": "He and Savitha are determined she should sit the SSLC and go on to PU college, ideally in Bengaluru city if transport can be managed."
+          "quote": "The family hopes their daughter might pursue engineering or medicine, keeping options open rather than pressuring her. They are prepared to spend on private tuition through high school"
         },
         "non_kannada_speaking_household": {
           "value": "no",
           "basis": "persona",
-          "quote": "he is acutely aware that the IT-corridor economy around Bengaluru now rewards engineering and management credentials he does not hold."
+          "quote": "Old Mysuru Kannada, the textbook standard variety, is his mother tongue in a city where Kannada is statistically a minority among its own residents."
         },
         "community_norm_restricts_girls_mobility": {
           "value": "",
           "basis": "unknown"
         }
       },
-      "dropped": [],
-      "filledAt": "2026-12-08T08:05:51+00:00"
+      "dropped": [
+        {
+          "key": "school_lacks_toilets_or_teachers",
+          "value": "In their district, government schools have documented toilet shortages: 1 school in Bengaluru North and 4 in Bengaluru South lacked toilets per 2023 High Court findings.",
+          "basis": "district-evidence",
+          "reason": "numbers not in the evidence: ['1', '4']",
+          "quote": "",
+          "evidence": [
+            "E2"
+          ]
+        }
+      ],
+      "filledAt": "2026-12-09T07:25:52+00:00"
     },
     "stunting": {
       "useCase": "stunting",
       "schemaProposedAt": "2026-12-08T07:16:13+00:00",
       "schemaStatus": "reviewed",
-      "personaVersion": "c14f7b50bc",
+      "personaVersion": "5b0e45fcf4",
       "evidenceItems": 8,
       "values": {
         "maternal_anaemia_or_undernutrition": {
-          "value": "In their district, 35.6% of women are anaemic; no record of Savitha's status during pregnancy.",
-          "basis": "district-evidence",
-          "evidence": [
-            "E1",
-            "E5"
-          ],
-          "claims": [
-            "Maternal anaemia: 35.6% of women in Bengaluru Urban are anaemic, contributing to undernourished newborns and poor maternal health outcomes.",
-            "Maternal anaemia prevalence: 35.6% of women"
-          ],
-          "sources": [
-            {
-              "title": "PHC / CHC in Bengaluru Urban, Karnataka",
-              "outlet": "youthpower.in",
-              "url": "https://youthpower.in/institution/karnataka/bengaluru-urban/phc-chc",
-              "date": ""
-            }
-          ]
+          "value": "",
+          "basis": "unknown"
         },
         "age_at_marriage_or_first_birth": {
           "value": "",
           "basis": "unknown"
         },
         "child_diet": {
-          "value": "",
-          "basis": "unknown"
+          "value": "Likely varied diet including staples, pulses, milk; groceries from neighbourhood supermarket; grandmother brings homemade items.",
+          "basis": "persona",
+          "quote": "groceries from the neighbourhood supermarket"
         },
         "anganwadi_access_quality": {
           "value": "",
@@ -114,12 +111,14 @@
           "basis": "unknown"
         },
         "household_below_poverty_line": {
-          "value": "",
-          "basis": "unknown"
+          "value": "No; salary around thirty-two lakh rupees per year, owns flat, holds private health insurance.",
+          "basis": "persona",
+          "quote": "His salary, around thirty-two lakh rupees a year, places him well above most households in Bengaluru Urban"
         },
         "safe_water_and_sanitation": {
-          "value": "",
-          "basis": "unknown"
+          "value": "both; BWSSB Cauvery piped water (with tanker backup) and three-bedroom flat with sanitation.",
+          "basis": "persona",
+          "quote": "BWSSB Cauvery supply to their layout ran irregular for weeks, meant relying on tanker deliveries"
         },
         "child_marriage_in_household": {
           "value": "",
@@ -134,66 +133,71 @@
           "basis": "unknown"
         },
         "scheduled_tribe_or_marginalised_group": {
-          "value": "No; household is Vokkaliga, an Other Backward Class community, not a Scheduled Tribe or Scheduled Caste.",
+          "value": "No; Aravind is Vokkaliga, a socially dominant community not classified as SC/ST.",
           "basis": "persona",
-          "quote": "Sridhar identifies firmly as Vokkaliga and the household observes the customary ritual calendar"
+          "quote": "Aravind is Vokkaliga, the community that carries significant social weight across Bengaluru's rural periphery, Ramanagara and Mandya"
         }
       },
       "dropped": [],
-      "filledAt": "2026-12-08T08:05:54+00:00"
+      "filledAt": "2026-12-09T07:25:55+00:00"
     },
     "income": {
       "useCase": "income",
       "schemaProposedAt": "2026-12-08T07:16:45+00:00",
       "schemaStatus": "reviewed",
-      "personaVersion": "c14f7b50bc",
+      "personaVersion": "5b0e45fcf4",
       "evidenceItems": 13,
       "values": {
         "primary_livelihood_source": {
-          "value": "self-employed",
+          "value": "IT-services",
           "basis": "persona",
-          "quote": "As a commission agent he brokers between these farmers — many of them Vokkaliga smallholders whose land is steadily shrinking under real-estate pressure — and buyers from Bengaluru's wholesale markets"
+          "quote": "His salary, around thirty-two lakh rupees a year, places him well above most households in Bengaluru Urban"
         },
         "farm_irrigated": {
           "value": "no-farm-land",
           "basis": "persona",
-          "quote": "The family owns a small ancestral patch of land nearby that they currently lease to a vegetable farmer rather than cultivating themselves."
+          "quote": "His father, now retired, stays in the village and tends a small piece of land."
         },
         "has_migrant_member": {
-          "value": "no",
-          "basis": "persona",
-          "quote": "Sridhar lives in a concrete house on the edge of Anekal town with his wife Savitha, their two children, and his widowed mother."
+          "value": "",
+          "basis": "unknown"
         },
         "highest_education_level": {
-          "value": "diploma-vocational",
+          "value": "graduate",
           "basis": "persona",
-          "quote": "Sridhar completed his PUC from a government college in Anekal and did not pursue a degree, entering the market trade in his early twenties alongside his father."
+          "quote": "Aravind completed a BE in computer science from a private engineering college in Bengaluru, the first in his family to earn an engineering degree"
         },
         "distance_to_industrial_zone": {
-          "value": "In their district, services dominate at 84.5% of output with IT and finance concentrated in the capital region; Anekal is on the city's south-eastern periphery near the Electronic City corridor.",
+          "value": "In their district, Whitefield's dense cluster of product and services firms is the nearest major employment zone, reachable via the Purple Line metro from Krishnarajapura.",
           "basis": "district-evidence",
           "evidence": [
-            "E12",
             "E1",
+            "E2",
             "E4"
           ],
           "claims": [
-            "Per capita income Bengaluru Urban 2024-25: Rs 855,960, rank 1 of 31 districts; state average Rs 386,156. Economy: agriculture 1.5%, industry 13.9%, services 84.5%.",
             "High-value services concentrated in Bengaluru: Deccan Herald says IT, finance, professional services and start-ups are overwhelmingly concentrated in the capital region, while northern and interior districts rely on agriculture, informal work and low-value manufacturing.",
+            "Global capability centres and tech hub: The Chief Minister said more than 1000 global capability centres have chosen Bengaluru as their base, and a 2026 report finds the city dominates senior AI job postings.",
             "Industry concentration and infrastructure: The state Economic Survey, as reported by ThePrint, puts the gap with other districts down to major industries and developed infrastructure being concentrated in Bengaluru Urban."
           ],
           "sources": [
-            {
-              "title": "Economic Survey of Karnataka 2025-26",
-              "outlet": "Directorate of Economics and Statistics, Government of Karnataka",
-              "url": "https://des.karnataka.gov.in/uploads/Economic_Survey_2025-26_English_FinalMpdf_1772796504.pdf",
-              "date": "2026"
-            },
             {
               "title": "Growth at the cost of parity",
               "outlet": "Deccan Herald",
               "url": "https://www.deccanherald.com/opinion/growth-at-the-cost-of-parity-3842061",
               "date": "2025-12-25"
+            },
+            {
+              "title": "Karnataka emerges as India's GCC powerhouse with 1,088 centres, says Kharge",
+              "outlet": "yourstory.com",
+              "url": "https://yourstory.com/2026/11/karnataka-accounts-for-51-of-indias-gccs-says-new-report",
+              "date": "2026-11-19"
+            },
+            {
+              "title": "Karnataka Aims To Emerge As Global Hub For AI, Deep Tech And Semiconductor Manufacturing: Shivakumar",
+              "outlet": "deccanchronicle.com",
+              "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-aims-to-emerge-as-global-hub-for-ai-deep-tech-and-semiconductor-manufacturing-shivakumar-2005308",
+              "date": "2026-11-17"
             },
             {
               "title": "Karnataka’s economic survey lays bare a 500% income gulf between its richest and poorest districts",
@@ -208,37 +212,36 @@
           "basis": "unknown"
         },
         "crop_or_income_shock_last3yr": {
-          "value": "yes-price-crash",
-          "basis": "persona",
-          "quote": "a sudden oversupply of tomatoes or a blocked road toward the city electronic city area crushes margins."
-        },
-        "access_to_paved_road_and_transport": {
-          "value": "yes",
-          "basis": "persona",
-          "quote": "He benefited indirectly from a road-widening scheme that improved truck access from his aggregation yard to the main road."
-        },
-        "government_scheme_recipient": {
-          "value": "yes",
-          "basis": "persona",
-          "quote": "He is registered under the state's farmer-linked procurement scheme as an agent but rarely engages with its paperwork directly."
-        },
-        "land_holding": {
           "value": "",
           "basis": "unknown"
         },
-        "sector_specific_skill_or_craft": {
-          "value": "yes — vegetable wholesale commission agency and APMC-regulated agricultural trade brokerage",
+        "access_to_paved_road_and_transport": {
+          "value": "partial (paved road but infrequent service)",
           "basis": "persona",
-          "quote": "As a commission agent he brokers between these farmers — many of them Vokkaliga smallholders whose land is steadily shrinking under real-estate pressure — and buyers from Bengaluru's wholesale markets"
+          "quote": "the potholed kilometre between his apartment and the metro station reminds him every morning that the two worlds sit uneasily together"
+        },
+        "government_scheme_recipient": {
+          "value": "If the household receives BWSSB Jal Jeevan-linked pipeline or similar, they may qualify; Aravind registered but supply not yet confirmed.",
+          "basis": "conditional"
+        },
+        "land_holding": {
+          "value": "Father tends small land near Kanakapura village; Aravind's urban household holds no farm land.",
+          "basis": "persona",
+          "quote": "His father, now retired, stays in the village and tends a small piece of land."
+        },
+        "sector_specific_skill_or_craft": {
+          "value": "yes — IT/software engineering (enterprise software, team lead); Poornima has prior business analyst skills.",
+          "basis": "persona",
+          "quote": "his company builds enterprise software and he leads a team of eight engineers working across time zones"
         },
         "non_farm_income": {
-          "value": "Commission earnings from brokering vegetable transactions between Anekal-area growers and Bengaluru wholesale/supermarket buyers; income is irregular and season-dependent.",
+          "value": "Aravind's IT salary of approximately thirty-two lakh rupees per year; Poornima seeking part-time remote work.",
           "basis": "persona",
-          "quote": "He earns a percentage on each transaction and handles the loading records himself, often in a mix of Kannada and broken Telugu with migrant porters."
+          "quote": "His salary, around thirty-two lakh rupees a year, places him well above most households in Bengaluru Urban"
         }
       },
       "dropped": [],
-      "filledAt": "2026-12-08T08:06:04+00:00"
+      "filledAt": "2026-12-09T07:25:56+00:00"
     }
   }
 }

@@ -43,6 +43,8 @@ PUB = os.path.join(ROOT, "public", "data")
 ENRICH = os.path.join(ROOT, "backend", "app", "data", "persona_library", "enrichment")
 BACKDROP = {"old-mysuru": "fields", "bayaluseeme": "dry-plains", "karavali": "coast", "malnad": "hills-forest",
             "kitturu-karnataka": "fields", "kalyana-karnataka": "dry-plains"}
+# Districts whose personas live in a city rather than the region's countryside.
+DISTRICT_BACKDROP = {"29-572": "city"}
 CARD_KEYS = ("name", "ageLabel", "role", "place", "community", "tagline", "household", "vitals", "dayInLife", "worries")
 
 
@@ -217,7 +219,7 @@ async def intro(llm, rec: dict) -> dict:
             if ln.get("topic"):
                 x["topic"] = str(ln["topic"])
             lines.append(x)
-        script = {"backdrop": BACKDROP.get(rec["regionId"], "fields"), "lines": lines}
+        script = {"backdrop": DISTRICT_BACKDROP.get(rec["districtId"], BACKDROP.get(rec["regionId"], "fields")), "lines": lines}
         errs, _ = check_intro(rec["regionId"], rec["id"], {**card, "intro": script})
         if not errs:
             return script

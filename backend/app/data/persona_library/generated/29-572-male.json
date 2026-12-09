@@ -3,225 +3,243 @@
   "districtName": "Bengaluru Urban",
   "regionId": "old-mysuru",
   "gender": "male",
-  "name": "Sridhar",
-  "place": "Anekal taluk, Bengaluru Urban",
-  "definition": "Sridhar is a composite portrait of a mid-career Vokkaliga vegetable commission agent working the wholesale supply chain between Anekal taluk's peri-urban farming belt and Bengaluru's expanding city markets. He is a composite portrait of the men who straddle the shrinking agricultural periphery of Bengaluru Urban district and the city's voracious wholesale economy, navigating rising land prices, long truck-hours and a household caught between two worlds.",
+  "name": "Aravind",
+  "place": "Krishnarajapura, Bengaluru Urban",
+  "definition": "Aravind is a composite portrait of a mid-career Vokkaliga software engineer living in Krishnarajapura, on the eastern edge of Bengaluru Urban district, who rides the Namma Metro Purple Line every morning to his product company's Whitefield office. He is a portrait of the educated, salaried professional class that the IT corridor has produced within Old Mysuru, holding a comfortable income and urban amenities while remaining embedded in Bengaluru's daily frustrations of traffic, water scarcity and rising costs.",
   "topics": [
     {
       "key": "daily_life_and_work",
       "label": "Daily Life and Work",
-      "profile": "Sridhar wakes before four in the morning to reach the vegetable aggregation point near Anekal town, where growers from surrounding villages bring tomatoes, beans, greens and gourds loaded on tempos. As a commission agent he brokers between these farmers — many of them Vokkaliga smallholders whose land is steadily shrinking under real-estate pressure — and buyers from Bengaluru's wholesale markets and supermarket-chain procurement teams. He earns a percentage on each transaction and handles the loading records himself, often in a mix of Kannada and broken Telugu with migrant porters. By nine he is on the phone resolving disputes over weights or delayed payments. By afternoon he checks with growers planning tomorrow's consignments and updates a WhatsApp ledger. Income is irregular: a good week in the bean season can be generous; a sudden oversupply of tomatoes or a blocked road toward the city electronic city area crushes margins. He worries constantly about the highway extending past Anekal pulling land into plotted layouts and reducing the farming hinterland he depends on."
+      "profile": "Aravind wakes before seven, packs a quick breakfast and walks to the Baiyappanahalli end of the Purple Line, boarding a metro that fills rapidly with fellow software workers headed toward Whitefield's dense cluster of product and services firms. His company builds enterprise software and he leads a team of eight engineers working across time zones, spending his mornings in design reviews and his afternoons on calls with counterparts in Europe. His salary, around thirty-two lakh rupees a year, places him well above most households in Bengaluru Urban, but the city absorbs much of it: a home-loan EMI on the flat he bought in Krishnarajapura three years ago, school fees, groceries from the neighbourhood supermarket, and an occasional cab on days the metro feel impossible. He tracks his spending closely, divides savings between a provident fund and mutual funds, and worries that any prolonged illness or job market shift could quickly erode the buffer he has built. The Whitefield corridor's cafeterias and open-plan offices feel global, but the potholed kilometre between his apartment and the metro station reminds him every morning that the two worlds sit uneasily together."
     },
     {
       "key": "family_and_household",
       "label": "Family and Household",
-      "profile": "Sridhar lives in a concrete house on the edge of Anekal town with his wife Savitha, their two children, and his widowed mother. Savitha manages the household, looks after the mother-in-law, and keeps an informal record of credit advanced to small farmers who sell through Sridhar — a role she is not formally acknowledged for. The older child, a daughter of fifteen, is in secondary school, and the younger, a son of eleven, is in a private Kannada-medium school nearby. Sridhar's mother has mild diabetes and requires regular attention. Gender roles in the household are conventional: Savitha does not accompany him to the market, but she is the one who coordinates school fees, tracks the children's timetables, and manages relations with the extended Vokkaliga kin network in nearby villages. The family owns a small ancestral patch of land nearby that they currently lease to a vegetable farmer rather than cultivating themselves."
+      "profile": "Aravind lives with his wife Poornima, who worked as a business analyst before their younger child was born and now handles most of the household while she looks for a part-time remote role. They have two children: a daughter aged eight and a son aged five. His mother visits for two or three months each year from the family's native village near Kanakapura, helping with the children during those stretches and bringing homemade items she insists the grandchildren need. His father, now retired, stays in the village and tends a small piece of land. The flat has three bedrooms, one of which Aravind uses as a workspace for evening calls. Poornima manages the household budget, the children's schedules and the complex logistics of a Bengaluru school run. Gender roles in the household are quietly negotiated rather than fixed: Aravind cooks on weekends and handles the children's baths at night, but the daily weight of domestic coordination falls more heavily on Poornima, something they both acknowledge and argue about occasionally with affection."
     },
     {
       "key": "education_and_schooling",
       "label": "Education and Schooling",
-      "profile": "Sridhar completed his PUC from a government college in Anekal and did not pursue a degree, entering the market trade in his early twenties alongside his father. He considers that decision pragmatic rather than regretted, though he is acutely aware that the IT-corridor economy around Bengaluru now rewards engineering and management credentials he does not hold. His daughter attends a private English-medium school in Anekal town; the family pays fees that require careful budgeting each term. He and Savitha are determined she should sit the SSLC and go on to PU college, ideally in Bengaluru city if transport can be managed, possibly with help from the Shakti scheme for bus travel. His son is in a Kannada-medium school that Sridhar chose for its lower fees, though he quietly worries whether that choice will disadvantage the boy later in a job market where English fluency is increasingly expected."
+      "profile": "Aravind completed a BE in computer science from a private engineering college in Bengaluru, the first in his family to earn an engineering degree, a fact his parents still mention with visible pride. His daughter attends a private English-medium school in Krishnarajapura, where the annual fees and transport together cost roughly one and a half lakh rupees. His son is in the kindergarten section of the same school. The choice of English medium was deliberate: Bengaluru's job market, as Aravind experienced it firsthand, rewards fluent English and technical credentials far more than Kannada-medium schooling, even though he is personally fond of Kannada literature and watches Sandalwood films with his wife. Both children also attend a Carnatic music class on Saturday mornings, something Poornima arranged partly for cultural continuity. The family hopes their daughter might pursue engineering or medicine, keeping options open rather than pressuring her. They are prepared to spend on private tuition through high school and competitive-exam coaching if the children choose technical streams."
     },
     {
       "key": "health_and_wellbeing",
       "label": "Health and Wellbeing",
-      "profile": "The pre-dawn hours and physical exposure at the aggregation yard — dust, cold air, the exertion of supervising loading — have left Sridhar with a chronic lower-back problem he treats with occasional visits to a private clinic in Anekal rather than the government PHC, which he finds crowded and slow. He has not done a full health check-up in years and tends to downplay symptoms as occupational inevitabilities. Savitha manages her mother-in-law's diabetes prescriptions from a medical shop in town. Bengaluru's referral hospitals — including Jayadeva for cardiac issues and Kidwai for cancer — feel distant but reassuring to Sridhar as a backstop for serious illness, though the costs of private care at those institutions intimidate him. The family's main health anxiety is financial: a prolonged illness would stop his income immediately since there is no employer-provided cover and no savings buffer large enough to absorb a hospital stay."
+      "profile": "Aravind's employer provides a group health insurance policy that covers the four household members up to five lakh rupees per year, a benefit he considers one of the most important parts of his compensation package. Routine care happens at a private clinic near the apartment; for anything serious the family would go to one of Whitefield's corporate hospitals or, for complex referrals, to institutions like Sri Jayadeva or NIMHANS on the other side of the city. Aravind sits at a desk for nine to ten hours a day and has begun noticing lower-back discomfort that his physiotherapist attributes to posture and sedentary hours. Bengaluru's air quality, particularly near the Outer Ring Road during peak traffic, troubles him, and his daughter had a respiratory episode last winter that he connected to smog. The 2024 water crisis, when BWSSB Cauvery supply to their layout ran irregular for weeks, meant relying on tanker deliveries, and the memory of that made him check repeatedly whether the apartment's overhead tank was full. He finds the city's traffic-injury risk a constant low-level anxiety whenever Poornima takes an auto."
     },
     {
       "key": "community_and_belief",
       "label": "Community and Belief",
-      "profile": "Sridhar identifies firmly as Vokkaliga and the household observes the customary ritual calendar — Ugadi, the gowri-ganesha festivals, and an annual visit to a Vokkaliga-associated temple in a nearby village where his father's family has roots. He is aware of the Adichunchanagiri Mutt's presence as a welfare and educational institution for his community and contributed modestly to a local mutt-linked school fund drive. The Vokkaliga social network around Anekal is both a support structure — growers trust him partly because of shared community — and an obligation, since disputes between kin-linked farmers occasionally land on his desk expecting favourable mediation. Bengaluru's cosmopolitan tide has reached even Anekal's edges: his neighbours include Tamil-speaking families and Bihari construction workers, and the marketplace is multilingual. He navigates this easily enough in commerce but remains socially closest to his Kannada-Vokkaliga circle."
+      "profile": "Aravind is Vokkaliga, the community that carries significant social weight across Bengaluru's rural periphery, Ramanagara and Mandya, though in Krishnarajapura's urban mix the community identity is less visible in daily life than it would be in a village. He is loosely observant: the family visits the Cheluvanarayana Swamy temple at Melukote during Vairamudi season when his parents are in town, and they make an annual trip to Mysuru for Dasara, partly for the grandeur of the Jamboo Savari and partly because Poornima insists the children see it at least once a year. The local Ganesha Chaturthi celebration in their apartment complex is the festival where Aravind most visibly organises and contributes. He is aware that the Adichunchanagiri Mutt runs educational and welfare institutions that many Vokkaliga families use, though he personally did not study in a Mutt-affiliated college. His friendship circle in Whitefield is entirely mixed by community and state of origin, and he is comfortable moving between those two registers of identity without obvious tension."
     },
     {
       "key": "civic_life_and_government",
       "label": "Civic Life and Government",
-      "profile": "Sridhar has an APMC licence that he renews through the regulated market committee, an interaction that gives him periodic dealings with taluk-level officials. He benefited indirectly from a road-widening scheme that improved truck access from his aggregation yard to the main road, though he had to follow up repeatedly through the local gram panchayat. The GBA restructuring of BBMP and discussions about the five new city corporations are distant concerns for him — Anekal is at the urban periphery, and he observes that civic infrastructure investments tend to follow the IT corridor westward rather than his direction. He is registered under the state's farmer-linked procurement scheme as an agent but rarely engages with its paperwork directly. He has attended one KSRTC-related public meeting about routes serving Anekal, an issue that affects both his workers' commutes and his daughter's ability to reach city colleges affordably."
+      "profile": "Krishnarajapura falls within the BBMP restructuring area that became one of the five Greater Bengaluru governance corporations under the Greater Bengaluru Governance Act of 2024, operational since September 2025, though Aravind is not entirely clear which of the five his locality now belongs to. He has not had a sitting elected corporator in his ward since the BBMP elections lapsed years ago, and he navigates civic needs through the Sahaya portal, calling the helpline about a stormwater drain that overflows each monsoon. He registered for the Jal Jeevan-linked pipeline extension scheme that BWSSB was rolling out in peripheral layouts, unsure when it will actually reach his building. His employer's HR team facilitated registration under state professional-tax rules; he has never personally queued at a taluk office. He pays his property tax online and monitors BDA notifications about road widening near his street. The five state guarantee schemes interest him mainly through what his mother describes when she visits: her observations on the ration shop and the electricity subsidy back in the village."
     },
     {
       "key": "worldview_and_concerns",
       "label": "Worldview and Concerns",
-      "profile": "Sridhar's dominant anxiety is land: every year the vegetable-growing belt around Anekal contracts as fields are sold to real-estate developers building gated layouts for IT workers. He sees this as a slow erosion of his livelihood's foundation. He is proud of Bengaluru's economic energy and benefits from it daily, but he articulates what many in his network describe as a felt imbalance — the city's growth raises prices and attracts investment, yet the peripheral farming communities and commission agents who supply it receive little of the infrastructure attention. The Cauvery water shortfalls that periodically hit parts of the district remind him how the city's expansion stresses basic resources. He is proud his daughter is in English-medium school and hopes she can enter a commerce or business course. He feels Vokkaliga agricultural communities like his are squeezed between a state government that prioritises urban infrastructure and a market that prices them out of their own land."
+      "profile": "Aravind holds a quietly dual pride: in Bengaluru's global technical reputation, which gave him his livelihood, and in Mysuru-rooted Kannada cultural identity, which he considers distinct from and older than the city's IT-corridor image. He worries about Bengaluru's water supply, believing the 2024 crisis exposed how fragile Cauvery-dependent piped supply is for a city of this size, and he follows news of the Mekedatu project without fully trusting that interstate clearances will come through in his lifetime. The rising cost of private schooling unsettles him: he earns well but can see how quickly fees compound as children move up classes. He resents the potholed roads and broken footpaths in what is officially a gazetted town within a booming tech district. Among colleagues he is known for being quietly proud that Old Mysuru Kannada, the textbook standard variety, is his mother tongue in a city where Kannada is statistically a minority among its own residents. His deepest professional anxiety is about the pace of change in software tools: he invests in upskilling consistently, knowing that the seniority he holds today is not guaranteed five years from now."
     }
   ],
   "card": {
-    "name": "Sridhar",
-    "ageLabel": "Mid-career adult",
-    "emoji": "🧑‍💼",
-    "role": "Vegetable commission agent, wholesale market",
-    "place": "Anekal taluk, Bengaluru Urban",
+    "name": "Aravind",
+    "ageLabel": "Mid-career professional",
+    "emoji": "👨‍💻",
+    "role": "Software team lead, enterprise product",
+    "place": "Krishnarajapura, Bengaluru Urban",
     "community": "Vokkaliga",
-    "tagline": "He brokers the farm-to-city chain as Bengaluru's edge swallows the fields around him.",
+    "tagline": "He rides the Purple Line daily, bridging two uneasily coexisting worlds.",
     "household": [
       {
-        "who": "Savitha, wife",
+        "who": "Poornima, wife",
         "emoji": "👩"
       },
       {
-        "who": "Daughter, 15, secondary school",
+        "who": "Daughter, age 8",
         "emoji": "👧"
       },
       {
-        "who": "Son, 11, Kannada-medium school",
+        "who": "Son, age 5",
         "emoji": "👦"
       },
       {
-        "who": "Widowed mother, mild diabetes",
+        "who": "Mother, visits 2–3 months yearly",
         "emoji": "👵"
       }
     ],
     "vitals": [
       {
-        "label": "Daughter's school",
-        "value": "Private English-medium, Anekal"
+        "label": "Annual salary",
+        "value": "₹32 LPA"
       },
       {
-        "label": "Son's school",
-        "value": "Private Kannada-medium, Anekal"
+        "label": "Team size",
+        "value": "8 engineers"
       },
       {
-        "label": "Land holding",
-        "value": "Small ancestral patch, leased out"
+        "label": "School fees + transport",
+        "value": "₹1.5 L/year"
       },
       {
         "label": "Health cover",
-        "value": "None — no employer, no savings buffer"
+        "value": "₹5 L/year (group policy)"
       }
     ],
     "dayInLife": [
       {
-        "when": "Before 4 AM",
-        "emoji": "🌙",
-        "text": "Reaches vegetable aggregation point near Anekal town as farmers arrive by tempo."
+        "when": "Before 7 AM",
+        "emoji": "🌅",
+        "text": "Wakes early, packs a quick breakfast, walks to Baiyappanahalli metro station."
       },
       {
-        "when": "Early morning",
-        "emoji": "⚖️",
-        "text": "Brokers tomatoes, beans, greens and gourds between smallholders and Bengaluru buyers."
+        "when": "Morning",
+        "emoji": "🚇",
+        "text": "Rides the Purple Line to Whitefield amid fellow software workers."
       },
       {
-        "when": "By 9 AM",
-        "emoji": "📞",
-        "text": "On the phone resolving disputes over weights or delayed payments with buyers."
+        "when": "Late morning",
+        "emoji": "🖥️",
+        "text": "Leads design reviews with his team of eight engineers."
       },
       {
         "when": "Afternoon",
-        "emoji": "📱",
-        "text": "Checks tomorrow's consignments with growers and updates a WhatsApp ledger."
+        "emoji": "📞",
+        "text": "Joins calls with European counterparts across time zones."
       },
       {
-        "when": "Evening",
-        "emoji": "🏠",
-        "text": "Home; Savitha coordinates school fees and kin relations while he accounts the day's margins."
+        "when": "Night",
+        "emoji": "🛁",
+        "text": "Handles children's baths; cooks on weekends; manages an evening call from home workspace."
       }
     ],
     "topics": [
       {
         "key": "daily_life_and_work",
         "label": "Daily Life and Work",
-        "emoji": "🥬",
-        "headline": "Commission agent bridging peri-urban farms and city wholesale markets",
+        "emoji": "💼",
+        "headline": "A global office job anchored by a potholed last kilometre",
         "points": [
-          "Earns a percentage on each transaction; income swings sharply with seasonal oversupply or blocked roads.",
-          "Works in Kannada and broken Telugu alongside migrant porters and Vokkaliga smallholder farmers.",
-          "Worries highway expansion past Anekal converts farmland into plotted layouts, shrinking his supply base."
-        ]
+          "Leads eight engineers at a Whitefield enterprise software company, mornings in design reviews, afternoons on Europe calls.",
+          "Earns thirty-two lakh rupees a year; much is absorbed by home-loan EMI, school fees and city costs.",
+          "Splits savings between provident fund and mutual funds; worries one illness or job shift could erode his buffer."
+        ],
+        "stat": {
+          "value": "₹32 LPA",
+          "label": "annual salary"
+        }
       },
       {
         "key": "family_and_household",
         "label": "Family and Household",
-        "emoji": "🏡",
-        "headline": "Concrete house on Anekal's edge; Savitha keeps the books behind the scenes",
+        "emoji": "🏠",
+        "headline": "Domestic weight falls unevenly, acknowledged with affectionate argument",
         "points": [
-          "Savitha informally tracks credit advanced to small farmers but receives no formal acknowledgement for this work.",
-          "Mother-in-law has mild diabetes requiring regular attention and prescription management.",
-          "Family leases their small ancestral land patch to a vegetable farmer rather than cultivating it themselves."
+          "Wife Poornima, a former business analyst, manages household and school run while seeking a part-time remote role.",
+          "Mother visits two to three months yearly from near Kanakapura, helping with grandchildren and bringing homemade provisions.",
+          "Gender roles are quietly negotiated: Aravind cooks weekends and bathes the children, but daily coordination rests on Poornima."
         ]
       },
       {
         "key": "education_and_schooling",
         "label": "Education and Schooling",
         "emoji": "📚",
-        "headline": "Daughter in English-medium school; son's Kannada-medium choice quietly worries Sridhar",
+        "headline": "First engineer in his family; now investing heavily in children's schooling",
         "points": [
-          "Sridhar completed PUC at a government college in Anekal and entered market trade in his early twenties.",
-          "Daughter's private school fees require careful budgeting each term; family hopes she reaches PU college.",
-          "Shakti scheme bus travel seen as a possible way to make a Bengaluru city college reachable for her."
-        ]
+          "Completed BE in computer science at a Bengaluru private college; his parents still speak of this with visible pride.",
+          "Both children attend a private English-medium school in Krishnarajapura; fees and transport total roughly one and a half lakh yearly.",
+          "Saturday Carnatic music class for both children; family is open to engineering or medicine, without pressure."
+        ],
+        "stat": {
+          "value": "₹1.5 L",
+          "label": "annual school fees and transport"
+        }
       },
       {
         "key": "health_and_wellbeing",
         "label": "Health and Wellbeing",
-        "emoji": "🩺",
-        "headline": "Chronic back pain, no health check-up in years, no financial buffer for illness",
+        "emoji": "🏥",
+        "headline": "Good employer coverage, but city air and water create constant low anxiety",
         "points": [
-          "Uses a private clinic in Anekal for his back; avoids the PHC as crowded and slow.",
-          "Bengaluru referral hospitals like Jayadeva and Kidwai feel like distant backstops — costs intimidate him.",
-          "A prolonged illness would halt income immediately with no employer cover and no adequate savings."
-        ]
+          "Group health policy covers all four household members up to five lakh rupees; he considers it among his best benefits.",
+          "Sits nine to ten hours daily; physiotherapist has flagged lower-back discomfort tied to posture and sedentary hours.",
+          "Daughter had a respiratory episode last winter he linked to smog; 2024 water crisis and tanker reliance still unsettles him."
+        ],
+        "stat": {
+          "value": "₹5 L",
+          "label": "family health cover per year"
+        }
       },
       {
         "key": "community_and_belief",
         "label": "Community and Belief",
         "emoji": "🛕",
-        "headline": "Vokkaliga identity anchors trust in trade and shapes social obligations",
+        "headline": "Vokkaliga roots held lightly in the city, more visible during festivals",
         "points": [
-          "Household observes Ugadi, Gowri-Ganesha festivals and annual visits to a Vokkaliga-associated village temple.",
-          "Shared community ties make growers trust him, but kin disputes between farmers also land on his desk.",
-          "Contributed modestly to a local Adichunchanagiri Mutt-linked school fund drive."
+          "Visits Melukote during Vairamudi season when parents visit; annual Dasara trip to Mysuru is a family fixture.",
+          "Organises the Ganesha Chaturthi celebration in his apartment complex most visibly among all festivals.",
+          "Whitefield friend circle is fully mixed by community; he moves between urban and Vokkaliga registers without obvious tension."
         ]
       },
       {
         "key": "civic_life_and_government",
         "label": "Civic Life and Government",
         "emoji": "🏛️",
-        "headline": "APMC licence holder; civic investment follows the IT corridor, not Anekal",
+        "headline": "Navigates civic gaps online, unsure which new corporation covers his ward",
         "points": [
-          "Benefited from a road-widening scheme improving truck access, but had to follow up repeatedly via gram panchayat.",
-          "GBA restructuring and new city corporations feel distant — Anekal sits at the neglected urban periphery.",
-          "Attended one KSRTC public meeting on routes affecting workers' commutes and his daughter's college access."
+          "Krishnarajapura now falls under the Greater Bengaluru Governance Act 2024 restructuring, but Aravind is unsure which of the five corporations covers him.",
+          "No sitting elected corporator in his ward for years; he uses the Sahaya portal to report an overflowing stormwater drain.",
+          "Registered for the BWSSB Jal Jeevan pipeline extension; pays property tax online; monitors BDA road-widening notices."
         ]
       },
       {
         "key": "worldview_and_concerns",
         "label": "Worldview and Concerns",
-        "emoji": "🌱",
-        "headline": "Proud of Bengaluru's energy; fears farming communities are squeezed out by its growth",
+        "emoji": "🌐",
+        "headline": "Proud of both Bengaluru's tech reputation and Old Mysuru Kannada roots",
         "points": [
-          "Every year more vegetable fields around Anekal are sold to real-estate developers for IT-worker gated layouts.",
-          "Feels peripheral farming communities supply the city's food yet receive little of its infrastructure attention.",
-          "Cauvery water shortfalls remind him how city expansion stresses basic resources for those on its edge."
+          "Worries the 2024 water crisis exposed how fragile Cauvery-dependent supply is; follows Mekedatu news without optimism.",
+          "Rising private school fees compound fast; he earns well but can see how quickly costs outpace income across classes.",
+          "Deepest professional fear is that today's seniority will not hold five years on; invests in upskilling consistently."
         ]
       }
     ],
     "worries": [
-      "Farmland lost to layouts",
-      "Tomato oversupply crashes",
-      "No illness safety net",
-      "Son's English gap",
-      "Truck road blockages",
-      "Kin dispute obligations"
+      "Water supply fragility",
+      "Rising school fees",
+      "Job market shifts",
+      "Potholed roads, footpaths",
+      "Air quality and smog",
+      "Upskilling pace"
     ],
     "intro": {
-      "backdrop": "fields",
+      "backdrop": "city",
       "lines": [
         {
           "scene": "hello",
-          "text": "I'm Sridhar, a vegetable commission agent working the wholesale market on Anekal taluk's edge of Bengaluru Urban.",
-          "say": "I'm Sridhar, a vegetable commission agent working the wholesale market on Anekal taluk's edge of Bengaluru Urban."
+          "text": "I'm Aravind — a software team lead at a Whitefield enterprise company, living in Krishnarajapura, Bengaluru Urban.",
+          "say": "I'm Aravind — a software team lead at a Whitefield enterprise company, living in Krishnarajapura, Bengaluru Urban."
         },
         {
           "scene": "household",
-          "text": "At home are my wife Savitha, our fifteen-year-old daughter, our eleven-year-old son, and my widowed mother who has mild diabetes.",
+          "text": "Home is my wife Poornima, our daughter aged eight, and son aged five.",
           "show": [
             0,
             1,
-            2,
+            2
+          ]
+        },
+        {
+          "scene": "household",
+          "text": "My mother visits two to three months every year — a welcome presence for everyone.",
+          "show": [
             3
           ]
         },
         {
           "scene": "day",
-          "text": "I'm at the aggregation point before four in the morning, brokering tomatoes, beans and gourds between smallholders and city buyers.",
+          "text": "I wake before seven, walk to the metro station, and ride the Purple Line to Whitefield.",
           "show": [
             0,
             1
@@ -229,7 +247,7 @@
         },
         {
           "scene": "day",
-          "text": "By nine I'm on the phone sorting weight disputes. Afternoons I update tomorrow's consignments on a WhatsApp ledger.",
+          "text": "Mornings mean design reviews with my eight engineers; afternoons mean calls with European counterparts.",
           "show": [
             2,
             3
@@ -237,39 +255,47 @@
         },
         {
           "scene": "day",
-          "text": "Evenings, Savitha handles school fees and kin relations while I tally the day's margins.",
+          "text": "Evenings: children's baths, a late work call, and weekend cooking.",
           "show": [
             4
           ]
         },
         {
+          "scene": "world",
+          "text": "I earn thirty-two lakh rupees a year, but EMI, school fees, and city costs absorb a surprising share.",
+          "say": "I earn thirty-two lakh rupees a year, but EMI, school fees, and city costs absorb a surprising share.",
+          "topic": "daily_life_and_work"
+        },
+        {
           "scene": "worries",
-          "text": "My biggest worries: farmland lost to layouts, tomato oversupply crashes, no illness safety net, and my son's English gap.",
+          "text": "Water supply fragility and smog keep me uneasy at home.",
           "show": [
             0,
-            1,
-            2,
-            3
+            4
           ]
         },
         {
           "scene": "worries",
-          "text": "Truck road blockages and kin dispute obligations round out a list that never quite shrinks.",
+          "text": "Rising school fees, potholed roads, job market shifts, and upskilling pace worry me too.",
           "show": [
-            4,
+            1,
+            2,
+            3,
             5
           ]
         },
         {
           "scene": "outro",
-          "text": "I am a composite persona built from public data. I represent patterns, not a single real person — Sridhar does not exist."
+          "text": "I'm Aravind — a composite persona built from public data. I represent patterns, not a real person."
         }
       ]
     }
   },
   "traits": {
-    "age": "41",
-    "occupation": "Vegetable wholesale commission agent",
+    "occupation": "Senior software engineer, product company",
+    "place": "Krishnarajapura, Bengaluru Urban",
+    "notes": "Works at a software product company in the Whitefield IT corridor and earns well: a salary of about Rs 32 lakh a year, comfortably above most households in the district. Has an engineering degree. Commutes on the Purple Line metro. The household is financially secure (home loan, health insurance through his employer, savings) but he still feels Bengaluru's rents, traffic and water shortages.",
+    "age": "34",
     "community": "Vokkaliga"
   },
   "basedOn": null,
@@ -286,79 +312,79 @@
   },
   "id": "29-572-male",
   "source": "generated",
-  "createdAt": "2026-12-08T07:15:18+00:00",
+  "createdAt": "2026-12-09T07:25:17+00:00",
   "lenses": {
     "dropout": {
       "schoolPressures": [
         {
           "emoji": "💸",
-          "label": "Private school fees",
-          "detail": "Both children attend private schools; term fees require careful budgeting each term."
+          "label": "Rising fee burden",
+          "detail": "School fees and transport already consume one and a half lakh yearly and compound fast."
         },
         {
-          "emoji": "🏗️",
-          "label": "Farmland loss income",
-          "detail": "Shrinking supply base cuts commission margins, threatening funds for daughter's PU college."
+          "emoji": "😮‍💨",
+          "label": "Air quality risk",
+          "detail": "Daughter had a respiratory episode linked to smog, threatening school attendance."
         },
         {
-          "emoji": "🤒",
-          "label": "No illness buffer",
-          "detail": "A prolonged illness halts income immediately; no cover exists to protect school continuity."
+          "emoji": "💧",
+          "label": "Water supply fragility",
+          "detail": "Tanker dependence and supply gaps create household stress that can disrupt daily school routines."
         },
         {
-          "emoji": "🔤",
-          "label": "Son's English gap",
-          "detail": "Kannada-medium schooling quietly worries Sridhar about son's secondary transition prospects."
+          "emoji": "💼",
+          "label": "Parental job insecurity",
+          "detail": "If Aravind's tech seniority erodes, the private school fees and transport costs become hard to sustain."
         }
       ],
       "factorEffects": {
         "districtId": "29-572",
         "pressures": [
-          "If fees for two private schools coincide with a poor commission season, the daughter's secondary or PU college place is the first expenditure the household might be forced to renegotiate.",
-          "If Anekal's remaining vegetable fields continue converting to layouts, Sridhar's transaction volume and income fall, narrowing the financial runway that currently keeps his daughter on track for PU college.",
-          "If Sridhar's chronic back pain or his mother's diabetes escalates into a crisis requiring Bengaluru hospital costs, income stops immediately, and the first discretionary cuts would likely be private school fees.",
-          "If the son's English deficit widens through Kannada-medium secondary years, he may face a barrier moving into English-medium PU or vocational streams, reducing the perceived value of continuing school."
+          "If fees keep rising faster than salary, Aravind has said costs outpace income across classes; children's private school place could become financially untenable.",
+          "If respiratory episodes recur, the daughter faces repeated school absences; smog anxiety already registers as a named household worry.",
+          "If water supply fails again as in 2024, morning household routines collapse, making punctual school attendance for two young children harder to manage.",
+          "If Aravind loses his current role or income drops, the one and a half lakh annual school bill and home-loan EMI would compete directly, putting the children's school choice at risk."
         ],
-        "sanitation": "If this household lacked a proper toilet, the daughter at fifteen in secondary school would face the greatest daily risk to continued attendance and privacy.",
-        "district": "The district-level factor flags protected well coverage in schools. The card situates Sridhar's children in private schools in Anekal town, where water infrastructure concerns may differ from the district average, though the card does not confirm their schools' water arrangements."
+        "sanitation": "If this household lacked a proper toilet, the burden would fall most heavily on Poornima, who manages the daily home and school run for two young children.",
+        "district": "Bengaluru Urban's dominant factor concerns functional protected wells in schools. Aravind's household relies on BWSSB piped supply and registered for the Jal Jeevan extension; the 2024 water crisis and tanker dependence are named worries, suggesting piped water is not reliably secure."
       },
       "dataLens": {
-        "area": "Bengaluru U South",
+        "area": "Bengaluru U North",
         "changes": [
           {
             "factor": "% Teachers Trained in ICT/Computers",
-            "effect": "If teachers at the daughter's private English-medium school gain stronger ICT training, her preparation for competitive PU college entry could improve, directly supporting the family's stated goal of her reaching that level."
+            "effect": "Aravind leads engineers in an enterprise software company; if his children's government or aided school teachers were more ICT-trained, the digital learning environment would align closer to the professional world he models at home."
           },
           {
             "factor": "% of female teachers",
-            "effect": "With the district's high share of female teachers, the daughter's secondary school is likely staffed in ways the family may find reassuring for a fifteen-year-old girl navigating the transition toward PU college."
+            "effect": "If the high share of female teachers reaches his children's school, Poornima's daily school-run conversations and parent engagement would occur mostly with women teachers, potentially easing coordination while she seeks a part-time remote role."
           },
           {
-            "factor": "% Women with 10+ Years Schooling",
-            "effect": "With Savitha herself operating in a district where women's schooling attainment is high, she is well placed to actively sustain her daughter's educational trajectory and counter any pressure to withdraw her early."
+            "factor": "% Schools with Computer/ICT Labs",
+            "effect": "If his children's school has a computer or ICT lab, the Saturday Carnatic class pattern shows the family already invests in structured skill-building; a school lab would extend that into digital literacy Aravind explicitly values."
           }
         ],
         "lag": {
           "factor": "% Schools with CCE Implemented",
-          "effect": "If CCE is not fully implemented at the son's Kannada-medium school, the continuous feedback that might catch his English gap early is absent, leaving the problem to surface only at higher-stakes secondary assessment points."
+          "effect": "If Continuous and Comprehensive Evaluation is not fully implemented in his children's school, the holistic assessment the family hopes for alongside music and open career choices would rest on exam scores alone, undermining the low-pressure approach Aravind and Poornima describe."
         }
       }
     },
     "stunting": {
       "districtId": "29-572",
-      "underFive": "No child under five lives in this household; the youngest child is the eleven-year-old son.",
+      "underFive": "No child under five is present; the son is exactly five and the daughter is eight.",
       "changes": [
         {
           "factor": "Children age 3–6 recorded as school-going",
-          "effect": "No child aged 3–6 is present. If a future child or a neighbour's child in this age group misses pre-school, early nutrition tracking and supplementary feeding through Anganwadi would be lost."
+          "effect": "Both children are beyond age six, so this factor does not directly apply. If Poornima has a future pregnancy, any child born would eventually enter this pre-school window."
         },
         {
           "factor": "Mothers who took iron-folic acid for 180+ days in pregnancy",
-          "effect": "No current pregnancy is recorded. If Savitha or a close relative becomes pregnant, the household's lack of health cover and irregular clinic visits could make sustained iron-folic acid compliance harder to maintain."
+          "effect": "No current pregnancy is noted. If a future pregnancy occurs, Poornima's access to antenatal care under the group health policy could support sustained iron-folic acid adherence."
         },
         {
           "factor": "Household members covered by health insurance",
-          "effect": "The card explicitly states no health cover exists. If a future infant or toddler in the household fell ill, absence of insurance would force immediate out-of-pocket spending Sridhar has no savings buffer to absorb."
+          "effect": "All four household members are covered under Aravind's employer group health policy, placing this household above the district coverage level for this protective factor."
         }
       ]
     }
