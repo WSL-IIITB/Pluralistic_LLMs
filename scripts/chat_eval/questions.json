@@ -165,7 +165,7 @@
   "question": "Which region has the highest average dropout rate in the casefile?",
   "include": [
    "Kalyana Karnataka",
-   "29\\.3"
+   "29\\.4"
   ]
  },
  {
@@ -264,7 +264,7 @@
    },
    {
     "role": "assistant",
-    "content": "The average casefile dropout rate for the Kalyana Karnataka region is 29.3%."
+    "content": "The average casefile dropout rate for the Kalyana Karnataka region is 29.4%."
    }
   ],
   "question": "why do you think so and what interventions can be made?",
@@ -291,7 +291,7 @@
   ],
   "question": "tell me the numbers",
   "include": [
-   "29\\.3",
+   "29\\.4",
    "(Yadgir|37\\.4)",
    "(Kalaburagi|30\\.0)"
   ]

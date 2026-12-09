@@ -113,6 +113,12 @@ FACTOR_REASONING = [
 ]
 
 
+def r1(x: float) -> str:
+    """One decimal, half up, ignoring float noise (29.349999999999998 -> '29.4'), as the dashboard rounds."""
+    from decimal import ROUND_HALF_UP, Decimal
+    return str(Decimal(repr(round(x, 9))).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
+
+
 def read(path: str):
     with open(path, encoding="utf-8") as fh:
         return json.load(fh)
@@ -356,7 +362,7 @@ def build() -> dict:
     for rid, r in regions.items():
         members = [(did, research[did]) for did in r["district_ids"] if did in research]
         rates = [profiles[did]["dropoutRate"] for did, _ in members if profiles.get(did, {}).get("dropoutRate") is not None]
-        L = [f"REGION: {r['name']} | {len(members)} districts | average casefile dropout rate: {sum(rates) / len(rates):.1f}%" if rates else f"REGION: {r['name']}"]
+        L = [f"REGION: {r['name']} | {len(members)} districts | average casefile dropout rate: {r1(sum(rates) / len(rates))}%" if rates else f"REGION: {r['name']}"]
         L.append(f"Most-documented reasons across its districts (DISTRICT-level evidence, summed): {', '.join(top_cats(rid)) or 'mixed'}.")
         L.append("Districts:")
         for did, d in sorted(members, key=lambda m: m[1]["name"]):
@@ -484,7 +490,7 @@ def build() -> dict:
          f"from {stats['sources']} sources ({stats['outlets']} outlets, {stats['headlines']} news items, plus government and NGO reports). "
          f"Coverage: {coverage.get('moderate', 0)} districts moderate, {coverage.get('thin', 0)} thin. Every figure was checked against its cited page.",
          "Reasons documented, by number of districts: " + "; ".join(f"{CATEGORY_LABEL[c]} {len(s)} of {stats['districts']}" for c, s in categories if c != "other") + ".",
-         "Regions: " + "; ".join(f"{region_short[rid]} (avg casefile dropout {sum(profiles[d]['dropoutRate'] for d in r['district_ids'] if profiles.get(d, {}).get('dropoutRate') is not None) / max(1, sum(1 for d in r['district_ids'] if profiles.get(d, {}).get('dropoutRate') is not None)):.1f}%; main reasons: {', '.join(top_cats(rid, 2))})" for rid, r in regions.items()) + ".",
+         "Regions: " + "; ".join(f"{region_short[rid]} (avg casefile dropout {r1(sum(profiles[d]['dropoutRate'] for d in r['district_ids'] if profiles.get(d, {}).get('dropoutRate') is not None) / max(1, sum(1 for d in r['district_ids'] if profiles.get(d, {}).get('dropoutRate') is not None)))}%; main reasons: {', '.join(top_cats(rid, 2))})" for rid, r in regions.items()) + ".",
          "UIDAI/NITI factor checks: " + "; ".join(f"{m}-method " + ", ".join(f"{v} {n}" for v, n in sorted(t.items())) for m, t in verdicts.items()) + " (no-evidence = sources silent).",
          "District index (name | region | coverage | casefile dropout rate | headline):"]
     for did, d in sorted(research.items(), key=lambda kv: kv[1]["name"]):
@@ -757,6 +763,96 @@ def build() -> dict:
                 L += mocha_lines(extra)
             district_context[did] = "\n".join(L)
 
+    # ---- structured tables for the chat's computed analysis (src/lib/worldview/analysis.ts) -----------------
+    # The chat's planner picks operations over these; the browser computes the numbers exactly. Sources are the
+    # same global ids the text sections cite (None where a figure has no source id, e.g. the casefile rate).
+    stj = read(st_path) if os.path.isfile(st_path) else {"districts": {}}
+    incj = read(inc_path) if os.path.isfile(inc_path) else None
+    pct = "%"
+    S_INC = S_ES.strip("[]") if incj else None
+    S_POV = S_MPI.strip("[]") if incj else None
+    d_rows = []
+    for did, d in sorted(research.items(), key=lambda t: t[1]["name"]):
+        p = profiles.get(did, {})
+        row = {"id": did, "name": d["name"], "region": region_short[d["regionId"]],
+               "dropout_rate": p.get("dropoutRate"), "stunting": (stj["districts"].get(did) or {}).get("stunting")}
+        r = (incj or {}).get("districts", {}).get(did) if incj else None
+        if r:
+            row["pci"] = (r.get("combined") or {}).get("pci") or r["pci"]
+            pov = r.get("poverty") or {}
+            row["poverty_2019_21"] = (pov.get("2019-21") or {}).get("headcount")
+            row["poverty_2015_16"] = (pov.get("2015-16") or {}).get("headcount")
+        d_rows.append(row)
+    tables = {
+        "districts": {
+            "label": "Karnataka's 30 map districts (Ballari's area includes Vijayanagara)", "rowsLabel": "districts",
+            "columns": [
+                {"key": "dropout_rate", "label": "secondary dropout rate (LKI-SSM casefile)", "unit": pct, "source": None,
+                 "higherIsWorse": True,
+                 "note": "Bengaluru Urban has only sub-area rates (Bengaluru North 7.3%, South 12.5%), so it has no single figure."},
+                {"key": "stunting", "label": "under-5 stunting (NFHS-6)", "unit": pct, "source": None, "higherIsWorse": True,
+                 "note": "No figure for Mandya."},
+                {"key": "pci", "label": "per capita income 2024-25", "unit": "₹", "source": S_INC, "higherIsWorse": False,
+                 "note": "Ballari's area is Ballari and Vijayanagara together (computed by the dashboard, not published)."},
+                {"key": "poverty_2019_21", "label": "multidimensional poverty headcount 2019-21", "unit": pct, "source": S_POV,
+                 "higherIsWorse": True, "note": "Vijayanagara shares Ballari's figure."},
+                {"key": "poverty_2015_16", "label": "multidimensional poverty headcount 2015-16", "unit": pct, "source": S_POV,
+                 "higherIsWorse": True},
+            ],
+            "rows": d_rows,
+        },
+    }
+    constants = []
+    if incj:
+        reg_of = {did: region_short[research[did]["regionId"]] for did in research}
+        i_rows = []
+        for did, r in incj["districts"].items():
+            for rec, name in [(r, dname[did]), *[(a, a["name"]) for a in r.get("also", [])]]:
+                pov = rec.get("poverty") or r.get("poverty") or {}
+                i_rows.append({
+                    "id": did, "name": name, "region": reg_of.get(did, ""), "pci": rec["pci"], "gddp_crore": rec["gddpCrore"],
+                    "nddp_crore": rec["nddpCrore"], "population": rec["impliedPopulation"], "share_of_state": rec["shareOfState"],
+                    "agriculture_share": rec["sectors"]["agriculture"], "industry_share": rec["sectors"]["industry"],
+                    "services_share": rec["sectors"]["services"],
+                    "poverty_2019_21": (pov.get("2019-21") or {}).get("headcount"),
+                    "history": rec.get("history") or {},
+                })
+        i_rows.sort(key=lambda x: x["name"])
+        tables["income_districts"] = {
+            "label": f"Karnataka's {len(i_rows)} Survey districts, income {yr} (Vijayanagara separate from Ballari)", "rowsLabel": "districts",
+            "columns": [
+                {"key": "pci", "label": f"per capita income {yr}", "unit": "₹", "source": S_INC, "higherIsWorse": False,
+                 "weighted": {"num": "nddp_crore", "den": "population", "scale": 10_000_000,
+                              "label": "computed as a ratio of totals: total district income divided by total population, the way the state figure is computed",
+                              "aggregate": "Karnataka", "aggregateLabel": "Karnataka's per capita income"}},
+                {"key": "gddp_crore", "label": f"gross district domestic product {yr}", "unit": "₹ crore", "source": S_INC},
+                {"key": "nddp_crore", "label": f"net district domestic product {yr}", "unit": "₹ crore", "source": S_INC},
+                {"key": "population", "label": "population implied by the Survey (net product / per capita income)", "unit": "people",
+                 "source": S_INC},
+                {"key": "share_of_state", "label": "share of the state economy", "unit": pct, "source": S_INC},
+                {"key": "agriculture_share", "label": "agriculture's share of district output", "unit": pct, "source": S_INC},
+                {"key": "industry_share", "label": "industry's share of district output", "unit": pct, "source": S_INC},
+                {"key": "services_share", "label": "services' share of district output", "unit": pct, "source": S_INC},
+                {"key": "poverty_2019_21", "label": "multidimensional poverty headcount 2019-21", "unit": pct, "source": S_POV,
+                 "higherIsWorse": True, "note": "Vijayanagara shares Ballari's figure."},
+            ],
+            "historyColumn": {"key": "pci", "label": "per capita income (current prices)", "unit": "₹", "source": S_INC,
+                              "state": st["history"]},
+            "rows": i_rows,
+        }
+        tables["states"] = {
+            "label": f"the 14 states the Economic Survey of Karnataka compares, {yr}", "rowsLabel": "states",
+            "columns": [
+                {"key": "pci", "label": f"per capita income {yr}", "unit": "₹", "source": S_INC, "higherIsWorse": False},
+                {"key": "income", "label": f"state income {yr}", "unit": "₹ crore", "source": S_INC},
+            ],
+            "rows": [{"id": x["state"], "name": x["state"], "region": "", "pci": x["pci"], "income": x["income"]} for x in st["states2024"]],
+        }
+        constants += [
+            {"key": "karnataka_pci", "label": f"Karnataka per capita income {yr} (official)", "unit": "₹", "value": st["pci"], "source": S_INC},
+            {"key": "india_pci", "label": f"India per capita income {yr}", "unit": "₹", "value": st["india2024"]["pci"], "source": S_INC},
+        ]
+
     # ---- router index --------------------------------------------------------------------------
     index = {
         "districts": [{"id": did, "name": d["name"], "regionId": d["regionId"], "aliases": ALIASES.get(d["name"], [d["name"].lower()])} for did, d in sorted(research.items())],
@@ -784,6 +880,8 @@ def build() -> dict:
         "income": income_text,
         "incomeDistricts": income_districts,
         "districtContext": district_context,
+        "tables": tables,
+        "constants": constants,
     }
     sections = [CAVEATS, digest, uidai, news_vs_data, prescriptive, analysis, personas, *region_sections.values(), *districts.values(),
                 stunting_text, *stunting_districts.values(),

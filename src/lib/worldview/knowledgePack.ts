@@ -1,5 +1,6 @@
 /** Types and loader for the hardcoded knowledge pack (public/data/knowledge-pack.json). */
 
+import type { AnalysisConstant, AnalysisTable } from "./analysis";
 import { assetUrl } from "./api";
 
 export interface PackSource {
@@ -52,6 +53,9 @@ export interface KnowledgePack {
   analysis: string;
   personas: string;
   tokenEstimate: Record<string, number>;
+  /** District/state tables for the chat's computed analysis (see analysis.ts). Absent in older packs. */
+  tables?: Record<string, AnalysisTable>;
+  constants?: AnalysisConstant[];
 }
 
 let inflight: Promise<KnowledgePack | null> | null = null;

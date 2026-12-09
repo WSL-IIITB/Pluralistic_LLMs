@@ -147,6 +147,32 @@ income use case, for any question that does not mention school; CAVEATS rule 12 
 person, Karnataka 3rd of 14 states, no rupee growth across decades). The chat eval has income questions
 (`scripts/chat_eval/questions.json`, ids `income-*`).
 
+## Calculations and charts in the Ask chat
+
+The chat can work figures out ("the average without Bengaluru Urban, and how many fall below it", "is stunting higher
+where income is lower?", "chart dropout by region") and draws a chart with the answer. The model never does the
+arithmetic:
+
+1. `scripts/build_knowledge_pack.py` writes `tables` into the pack: the 30 map districts (dropout rate, stunting, per
+   capita income, poverty), the 31 Survey income districts (income, product, population, sector shares, yearly history)
+   and the 14 Survey states, each column with its unit and source id.
+2. For a question with calculation words (`ANALYTIC_QUESTION` in `src/lib/worldview/analysis.ts`) the browser first
+   asks the Worker with `mode: "plan"`. The Worker's server-held `planner` rules (`proxy/src/chatRules.json`) make the
+   model reply with a JSON plan over a closed set of operations (summary, count, rank, group, correlate, compare,
+   trend, outliers) using only the listed tables and columns.
+3. `runAnalysis` checks the plan and computes every figure exactly: simple and population-weighted averages (the
+   weighted one reproduces Karnataka's official ₹3,86,156), counts against an earlier result, rankings, Pearson and
+   Spearman correlations. Invalid steps are skipped and listed; an empty plan falls back to a normal answer.
+4. The results go into the answer request as a `COMPUTED ANALYSIS` section (figures pre-formatted, with source ids,
+   and its own instruction to quote them as written); the answer rules themselves are unchanged. Charts are dropped if
+   the answer is a refusal. `AnalysisCharts.tsx` draws the charts (bars, scatter, line) from the operations, with hover
+   values and a "How this was worked out" list. A calculation question costs two Worker calls (plan + answer), so
+   the per-IP limit of 10 calls a minute is 5 such questions.
+
+Eval: `cd backend && .venv/bin/python ../scripts/chat_eval/run_analysis_eval.py` (Gemma plans and answers; the real
+executor computes via `analysis_helper.mjs`; checks the figures in the answer, citations and charts). With `--main` it
+runs every `questions.json` question the planner gate fires on through the same path, with that question's own checks.
+
 ## District profiles (outside context)
 
 Every district sheet, in both topics, has a **Profile** tab with that district's background from

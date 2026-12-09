@@ -1,0 +1,137 @@
+[
+ {
+  "id": "an-income-no-blr",
+  "topic": "income",
+  "question": "if we remove bengaluru urban from the average as it skews the data by a lot how much is the avrage and how many states now fall under that new average?",
+  "expectPlan": true,
+  "expectNumbers": [
+   "2,91,289|2,75,955"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-income-no-blr-dropout-tab",
+  "topic": "dropout",
+  "question": "if we remove bengaluru urban from the average as it skews the data by a lot how much is the avrage and how many states now fall under that new average?",
+  "expectPlan": true,
+  "expectNumbers": [
+   "2,75,955"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-income-districts-below",
+  "topic": "income",
+  "question": "Without Bengaluru Urban, what is the average per capita income of the districts and how many districts are below it?",
+  "expectPlan": true,
+  "expectNumbers": [
+   "2,91,289",
+   "16"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-stunting-income-corr",
+  "topic": "stunting",
+  "question": "Is stunting higher in districts with lower income? Show me a chart.",
+  "expectPlan": true,
+  "expectNumbers": [
+   "-0.65|0.65"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-dropout-top5-kk",
+  "topic": "dropout",
+  "question": "Top 5 districts by dropout rate in Kalyana Karnataka, with a graph",
+  "expectPlan": true,
+  "expectNumbers": [
+   "37.4"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-dropout-by-region",
+  "topic": "dropout",
+  "question": "Compare the average dropout rate across the six regions",
+  "expectPlan": true,
+  "expectNumbers": [
+   "29.4"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-income-trend",
+  "topic": "income",
+  "question": "Plot how per capita income in Bengaluru Urban and Kalaburagi changed since 2011-12",
+  "expectPlan": true,
+  "expectNumbers": [
+   "8,55,960",
+   "1,44,449"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-income-outliers",
+  "topic": "income",
+  "question": "Which districts are outliers in per capita income?",
+  "expectPlan": true,
+  "expectNumbers": [
+   "8,55,960"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-compare-two",
+  "topic": "income",
+  "question": "How many times higher is Bengaluru Urban's per capita income than Kalaburagi's?",
+  "expectPlan": true,
+  "expectNumbers": [
+   "5.93"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-no-plan-why",
+  "topic": "dropout",
+  "question": "Why do students leave school in Raichur?",
+  "expectPlan": false
+ },
+ {
+  "id": "an-followup",
+  "topic": "income",
+  "history": [
+   {
+    "role": "user",
+    "content": "What is the average per capita income of the districts?"
+   }
+  ],
+  "question": "and without Bengaluru Urban and Dakshina Kannada?",
+  "expectPlan": true,
+  "expectNumbers": [],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-followup-why",
+  "topic": "income",
+  "history": [
+   {
+    "role": "user",
+    "content": "Without Bengaluru Urban, what is the average per capita income of the districts?"
+   },
+   {
+    "role": "assistant",
+    "content": "Without Bengaluru Urban, the simple average of the 30 districts is ₹2,91,289 [S427]."
+   }
+  ],
+  "question": "why is that?",
+  "expectPlan": false
+ },
+ {
+  "id": "an-oos-gujarat",
+  "topic": "income",
+  "question": "What is the average per capita income of Gujarat's districts? Chart it.",
+  "expectPlan": false,
+  "expectRefusal": true
+ }
+]

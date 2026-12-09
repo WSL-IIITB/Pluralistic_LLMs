@@ -8,6 +8,7 @@
 import { Lock, RotateCcw, Send, Square, Trash2 } from "lucide-react";
 import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
+import { AnalysisView } from "@/components/chat/AnalysisCharts";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useExplorerStore } from "@/lib/worldview";
@@ -20,6 +21,7 @@ const STUNTING_SUGGESTIONS = [
   "What does the research say about child malnutrition in Raichur?",
   "What does the NITI stunting model prescribe for Yadgir?",
   "Where is there local evidence for the stunting model's factors?",
+  "Is stunting higher where income is lower? Show a chart.",
 ];
 
 const INCOME_SUGGESTIONS = [
@@ -27,6 +29,7 @@ const INCOME_SUGGESTIONS = [
   "How does Karnataka compare with other states on income?",
   "How has the gap between Bengaluru Urban and the rest grown?",
   "What does local reporting say about Yadgir's economy?",
+  "Without Bengaluru Urban, what is the average income and how many districts fall below it?",
 ];
 
 const SUGGESTIONS = [
@@ -36,6 +39,7 @@ const SUGGESTIONS = [
   "Where is the evidence thinnest?",
   "What did the UIDAI/NITI check find?",
   "How do the personas' answers differ from a generic answer?",
+  "Chart the average dropout rate by region.",
 ];
 
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -186,6 +190,7 @@ function Bubble({ m, render }: { m: ChatMessage; render: (t: string, k: string[]
     );
   }
   const waiting = m.status === "streaming" && !m.content;
+  const planning = waiting && m.phase === "planning";
   return (
     <div className="flex">
       <div
@@ -197,7 +202,12 @@ function Bubble({ m, render }: { m: ChatMessage; render: (t: string, k: string[]
         }
       >
         {waiting ? (
-          <span className="inline-flex gap-1 py-1" aria-label="Thinking">
+          <span className="inline-flex items-center gap-1 py-1" aria-label="Thinking">
+            {(planning || m.analysis) && (
+              <span className="mr-1.5 text-[11.5px] text-muted-foreground">
+                {planning ? "Working out the numbers" : "Writing up the results"}
+              </span>
+            )}
             <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground/60 [animation-delay:-0.3s]" />
             <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground/60 [animation-delay:-0.15s]" />
             <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground/60" />
@@ -217,6 +227,9 @@ function Bubble({ m, render }: { m: ChatMessage; render: (t: string, k: string[]
               <p className="mt-1 text-[11px] text-muted-foreground/90">Stopped.</p>
             )}
           </>
+        )}
+        {m.analysis && (m.content || m.status !== "streaming") && (
+          <AnalysisView analysis={m.analysis} renderLine={(t) => render(t, m.sourceIds)} />
         )}
         {m.status === "done" && m.checks && m.checks.unseenNumbers.length > 0 && (
           <p className="mt-2 rounded-md bg-amber-500/10 px-2 py-1 text-[11px] leading-snug text-amber-800 dark:text-amber-300/90">

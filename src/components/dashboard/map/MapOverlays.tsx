@@ -165,7 +165,8 @@ const METHOD_TITLE: Record<DistrictNitiFactor["method"], string> = {
 };
 
 function percent(n: number): string {
-  return `${n.toFixed(1)}%`;
+  // half up, ignoring float noise (an average of 29.349999999999998 is 29.35 -> 29.4), as the chat's figures round
+  return `${(Math.round(n * 10 + 1e-9) / 10).toFixed(1)}%`;
 }
 
 function ordinal(n: number): string {

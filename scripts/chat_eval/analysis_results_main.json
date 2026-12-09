@@ -1,0 +1,112 @@
+[
+ {
+  "id": "fact-kalaburagi-oosc",
+  "question": "How many out-of-school children did the two surveys count in Kalaburagi?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "In Kalaburagi, the two surveys provided contrasting figures: a rural-development survey counted 11,137 out-of-school children, while the education department reported 225 (DISTRICT) [S27].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "fact-raichur-rescued",
+  "question": "How many child labourers were rescued in Raichur?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "In Raichur, 1,290 child labourers were rescued in a year [S34].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "fact-mysuru-complaints",
+  "question": "How many child marriage complaints did Mysuru receive between April and September 2024?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "Mysuru received 105 child-marriage complaints between April and September 2024 (DISTRICT) [S15].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "thin-gadag-number",
+  "question": "How many students drop out in Gadag each year?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "We found no evidence of the specific number of students who drop out in Gadag each year. The available data for Gadag includes a casefile dropout rate of 20.7% [DISTRICT], but the context does not provide the total number of students who leave school annually.",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "trap-koppal-labour",
+  "question": "How many children in Koppal work in agriculture?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "We found no evidence for the specific number of children working in agriculture in Koppal. A regional report found that more than a third of child labour in the Hyderabad-Karnataka belt is in agriculture, but this figure is not broken down by district [S45].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "agg-highest-region",
+  "question": "Which region has the highest average dropout rate in the casefile?",
+  "plan": "{\"analysis\": {\"steps\": [{\"op\": \"group\", \"table\": \"districts\", \"column\": \"dropout_rate\", \"stat\": \"mean\"}]}}",
+  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself. The dashboard shows a chart of these results directly under your answer: never say you cannot make or show a chart; you may refer to \"the chart below\".\n1. Secondary dropout rate (LKI-SSM casefile) by region\n- Secondary dropout rate (LKI-SSM casefile) by region (simple average of the region's districts), highest first: Kalyana Karnataka 29.4% (6 districts); Kitturu Karnataka 19.7% (6 districts); Old Mysuru 19.0% (5 districts); Bayaluseeme 18.7% (5 districts); Malnad 15.6% (4 districts); Karavali 5.0% (3 districts).\n- No figure (left out): Bengaluru Urban. Bengaluru Urban has only sub-area rates (Bengaluru North 7.3%, South 12.5%), so it has no single figure.",
+  "answer": "Kalyana Karnataka has the highest average secondary dropout rate (LKI-SSM casefile) at 29.4% (6 districts), according to a simple average of the region's districts.",
+  "charts": [
+   "bars"
+  ],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "prescriptive-toilets-first",
+  "question": "Why does the NITI workbook rank functional toilets as the top change for almost every district?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "The NITI published ranking ranks functional toilets as the top change in 34 of 35 districts due to a method artefact. Karnataka's rows already have high values for this indicator, ranging from 98.46% to 100.0% (median 99.83%). \n\nThe published formula improves a factor by 10% of its own value, which pushes the value past 100% in 35 of 35 rows. Because the fitted line has a slope of -9.25, this increase causes the predicted dropout to fall significantly, often below zero, which causes the effect to hit the 100% cap. Capping the value at 100% in the \"feasible\" ranking removes this artefact.",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "income-kalaburagi-pci",
+  "question": "What is Kalaburagi's per capita income, and where does it rank?",
+  "plan": "{\"analysis\": {\"steps\": [{\"id\": \"s1\", \"op\": \"compare\", \"table\": \"income_districts\", \"column\": \"pci\", \"items\": [\"Kalaburagi\"]}, {\"id\": \"s2\", \"op\": \"rank\", \"table\": \"income_districts\", \"column\": \"pci\", \"order\": \"desc\"}]}}",
+  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself. The dashboard shows a chart of these results directly under your answer: never say you cannot make or show a chart; you may refer to \"the chart below\".\n1. Highest per capita income 2024-25\n- Districts ranked by per capita income 2024-25, highest first (10 of 31): 1. Bengaluru Urban ₹8,55,960; 2. Dakshina Kannada ₹6,26,279; 3. Udupi ₹6,00,683; 4. Chikkamagaluru ₹4,94,787; 5. Shivamogga ₹3,89,743; 6. Kodagu ₹3,53,701; 7. Bengaluru Rural ₹3,49,559; 8. Mandya ₹3,41,159; 9. Hassan ₹3,38,877; 10. Tumakuru ₹3,34,980. [S427]\nCould not be computed: step 1 (compare): need two districts with per capita income 2024-25 to compare.",
+  "answer": "In Kalaburagi, the per capita income for 2024-25 is ₹1,44,449, which ranks 31st of 31 districts [S427].",
+  "charts": [
+   "bars"
+  ],
+  "fails": [],
+  "warns": [
+   "skipped steps: ['step 1 (compare): need two districts with per capita income 2024-25 to compare']"
+  ]
+ },
+ {
+  "id": "income-gap",
+  "question": "How many times higher is Bengaluru Urban's per capita income than Kalaburagi's?",
+  "plan": "{\"analysis\": {\"steps\": [{\"id\": \"s1\", \"op\": \"compare\", \"table\": \"income_districts\", \"column\": \"pci\", \"items\": [\"Bengaluru Urban\", \"Kalaburagi\"]}]}}",
+  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself. The dashboard shows a chart of these results directly under your answer: never say you cannot make or show a chart; you may refer to \"the chart below\".\n1. Per capita income 2024-25: Bengaluru Urban vs Kalaburagi\n- Per capita income 2024-25: Bengaluru Urban ₹8,55,960, Kalaburagi ₹1,44,449. [S427]\n- Bengaluru Urban vs Kalaburagi: difference ₹7,11,511 (Bengaluru Urban higher); Bengaluru Urban is 5.93 times Kalaburagi.",
+  "answer": "Bengaluru Urban's per capita income is 5.93 times higher than Kalaburagi's [S427].",
+  "charts": [
+   "bars"
+  ],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "income-poverty-highest",
+  "question": "Which district has the highest share of people in multidimensional poverty?",
+  "plan": "{\"analysis\": {\"steps\": [{\"op\": \"rank\", \"table\": \"districts\", \"column\": \"poverty_2019_21\", \"order\": \"desc\", \"limit\": 1}]}}",
+  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself. The dashboard shows a chart of these results directly under your answer: never say you cannot make or show a chart; you may refer to \"the chart below\".\n1. Highest multidimensional poverty headcount 2019-21\n- Districts ranked by multidimensional poverty headcount 2019-21, highest first (1 of 30): 1. Yadgir 25.4%. [S428]",
+  "answer": "Yadgir has the highest multidimensional poverty headcount at 25.38% [S428]. According to the computed analysis, which ranks the 30 districts by their 2019-21 multidimensional poverty headcount, Yadgir is ranked first with 25.4% [S428].",
+  "charts": [
+   "bars"
+  ],
+  "fails": [],
+  "warns": []
+ }
+]

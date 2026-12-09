@@ -11,6 +11,13 @@ import {
   type AnswerChecks,
   type ChatTurn,
 } from "./chat";
+import {
+  parsePlan,
+  plannerContext,
+  runAnalysis,
+  wantsAnalysis as needsPlan,
+  type AnalysisResult,
+} from "./analysis";
 import type { KnowledgePack } from "./knowledgePack";
 import { routeContext, type RouteOptions } from "./knowledgeRouter";
 
@@ -25,6 +32,10 @@ export interface ChatMessage {
   /** Source ids that were in the context for this answer. */
   sourceIds: string[];
   checks?: AnswerChecks;
+  /** Figures and charts the dashboard computed for this answer (see analysis.ts). */
+  analysis?: AnalysisResult | undefined;
+  /** While streaming: what the reply is doing before text arrives. */
+  phase?: "planning" | "answering";
   /** True when the model gave the fixed "not covered by this research" reply. */
   refused?: boolean;
   error?: string;
@@ -123,6 +134,8 @@ export const useChatStore = create<ChatStore>((set, get) => ({
       .map((m) => ({ role: m.role, content: m.content }));
     const turns: ChatTurn[] = [...history, { role: "user", content: q }];
     const routed = routeContext(pack, turns, { focus, topic });
+    const lastUser = [...history].reverse().find((t) => t.role === "user")?.content ?? "";
+    const wantsAnalysis = !!pack.tables && needsPlan(q, lastUser);
 
     const user: ChatMessage = {
       id: nextId(),
@@ -137,6 +150,7 @@ export const useChatStore = create<ChatStore>((set, get) => ({
       content: "",
       status: "streaming",
       sourceIds: routed.sourceIds,
+      phase: wantsAnalysis ? "planning" : "answering",
     };
     set({ messages: [...messages, user, reply], busy: true, notice: null, lastQuestion: q });
 
@@ -145,10 +159,53 @@ export const useChatStore = create<ChatStore>((set, get) => ({
 
     controller = new AbortController();
     try {
+      // 1. Questions that need figures worked out: the planner turns them into a plan, the browser runs it.
+      let analysis: AnalysisResult | null = null;
+      if (wantsAnalysis && pack.tables) {
+        const data = {
+          tables: pack.tables,
+          constants: pack.constants ?? [],
+          aliases: pack.index.districts,
+        };
+        const focusName = focus.districtId
+          ? pack.index.districts.find((d) => d.id === focus.districtId)?.name
+          : focus.regionId
+            ? pack.index.regions.find((r) => r.id === focus.regionId)?.name
+            : null;
+        try {
+          const planText = await streamChat({
+            url: CHAT_URL,
+            passphrase,
+            mode: "plan",
+            context: plannerContext(data, topic, focusName ?? null),
+            // the previous question too, so "and without Udupi?" can build on it
+            messages: turns.filter((t) => t.role === "user").slice(-2),
+            signal: controller.signal,
+            onDelta: () => {},
+          });
+          const plan = parsePlan(planText);
+          analysis = plan ? runAnalysis(plan, data) : null;
+        } catch (err) {
+          if (err instanceof DOMException && err.name === "AbortError") throw err;
+          if (
+            err instanceof ChatError &&
+            (err.code === "unauthorized" || err.code === "rate_limited")
+          )
+            throw err;
+          analysis = null; // planning is best-effort: fall through to a normal answer
+        }
+      }
+      const context = analysis ? `${routed.context}\n\n${analysis.block}` : routed.context;
+      const sourceIds = analysis
+        ? [...new Set([...routed.sourceIds, ...analysis.sourceIds])]
+        : routed.sourceIds;
+      patch({ phase: "answering", sourceIds, ...(analysis ? { analysis } : {}) });
+
+      // 2. The answer, from the routed research plus any computed figures.
       const text = await streamChat({
         url: CHAT_URL,
         passphrase,
-        context: routed.context,
+        context,
         messages: turns,
         signal: controller.signal,
         onDelta: (piece) =>
@@ -163,9 +220,11 @@ export const useChatStore = create<ChatStore>((set, get) => ({
         status: "done",
         content: text.trim(),
         refused,
+        // a refusal is not an answer: don't leave figures or charts under it
+        ...(refused ? { analysis: undefined } : {}),
         checks: refused
           ? { unknownIds: [], unseenNumbers: [] }
-          : checkAnswer(text, routed.sourceIds, routed.context),
+          : checkAnswer(text, sourceIds, context),
       });
     } catch (err) {
       if (err instanceof DOMException && err.name === "AbortError") {

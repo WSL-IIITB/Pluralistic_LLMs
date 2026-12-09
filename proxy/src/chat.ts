@@ -10,6 +10,9 @@
  *   5. prepends the server-held rules ("answer only from the context, cite, refuse otherwise") --
  *      the browser never supplies or can alter them,
  *   6. streams Gemma's reply back unchanged (OpenAI-style SSE).
+ * With `mode: "plan"` the server-held PLANNER rules are used instead: the model only turns the question into a
+ * JSON plan of calculations over the tables in `context`, which the browser runs exactly (src/lib/worldview/
+ * analysis.ts) and then sends back, as a COMPUTED ANALYSIS section, in a normal answer request.
  * Secrets (CHAT_PASSPHRASE, GEMMA_UPSTREAM_URL) exist only as Worker secrets.
  */
 
@@ -36,10 +39,14 @@ const MAX_TURNS = 6;
 const MAX_USER_CHARS = 1_000;
 const MAX_ASSISTANT_CHARS = 4_000;
 const MAX_OUTPUT_TOKENS = 700;
+const MAX_PLAN_TOKENS = 600;
 const UPSTREAM_FIRST_BYTE_MS = 60_000;
 const DEFAULT_MODEL = "Firworks/gemma-4-26B-A4B-it-fp8";
 
 const SYSTEM_PROMPT = rules.system.replace("{{REFUSAL}}", `"${rules.refusal}"`);
+const PLANNER_PROMPT = rules.planner;
+
+type Mode = "answer" | "plan";
 
 function allowedOrigins(env: ChatEnv): string[] {
   return (env.ALLOWED_ORIGINS ?? "")
@@ -89,9 +96,10 @@ interface Turn {
 }
 
 /** Returns the validated request, or a message describing what is wrong. Unknown fields are dropped. */
-function validate(body: unknown): { context: string; messages: Turn[] } | string {
+function validate(body: unknown): { context: string; messages: Turn[]; mode: Mode } | string {
   if (!body || typeof body !== "object") return "Body must be a JSON object.";
-  const { context, messages } = body as { context?: unknown; messages?: unknown };
+  const { context, messages, mode } = body as { context?: unknown; messages?: unknown; mode?: unknown };
+  if (mode !== undefined && mode !== "answer" && mode !== "plan") return "`mode` must be 'answer' or 'plan'.";
   if (typeof context !== "string" || !context.trim()) return "`context` must be a non-empty string.";
   if (context.length > MAX_CONTEXT_CHARS) return `\`context\` is longer than ${MAX_CONTEXT_CHARS} characters.`;
   if (!Array.isArray(messages) || messages.length === 0) return "`messages` must be a non-empty array.";
@@ -107,7 +115,7 @@ function validate(body: unknown): { context: string; messages: Turn[] } | string
     clean.push({ role, content });
   }
   if (clean[clean.length - 1]!.role !== "user") return "The last message must be from the user.";
-  return { context, messages: clean };
+  return { context, messages: clean, mode: mode === "plan" ? "plan" : "answer" };
 }
 
 export async function handleChat(request: Request, env: ChatEnv): Promise<Response> {
@@ -156,9 +164,15 @@ export async function handleChat(request: Request, env: ChatEnv): Promise<Respon
   const upstreamBody = {
     model: env.GEMMA_MODEL || DEFAULT_MODEL,
     temperature: 0,
-    max_tokens: MAX_OUTPUT_TOKENS,
+    max_tokens: checked.mode === "plan" ? MAX_PLAN_TOKENS : MAX_OUTPUT_TOKENS,
     stream: true,
-    messages: [{ role: "system", content: `${SYSTEM_PROMPT}\n\n<CONTEXT>\n${context}\n</CONTEXT>` }, ...checked.messages],
+    messages: [
+      {
+        role: "system",
+        content: `${checked.mode === "plan" ? PLANNER_PROMPT : SYSTEM_PROMPT}\n\n<CONTEXT>\n${context}\n</CONTEXT>`,
+      },
+      ...checked.messages,
+    ],
   };
 
   const abort = new AbortController();
