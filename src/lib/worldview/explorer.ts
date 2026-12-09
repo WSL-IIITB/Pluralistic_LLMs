@@ -30,6 +30,8 @@ export interface ExplorerState {
   tab: DashboardTab;
   /** Which study the data views show: secondary-school dropout or under-5 stunting. Personas are shared. */
   topic: StudyTopic;
+  /** Map districts coloured by how much of the use case's problem they have (else by persona region). */
+  heatmap: boolean;
   /** Region the map is zoomed to (set directly, or implied by a district). */
   regionId: string | null;
   /** District the map is zoomed to; implies `regionId`. */
@@ -43,6 +45,7 @@ export interface ExplorerState {
 
   setTab(tab: DashboardTab): void;
   setTopic(topic: StudyTopic): void;
+  setHeatmap(on: boolean): void;
   focusRegion(regionId: string): void;
   /** Zoom to a district; its sheet opens on `tab` (default: what's on the ground). */
   focusDistrict(districtId: string, regionId: string, tab?: DistrictSheetTab): void;
@@ -58,6 +61,7 @@ export interface ExplorerState {
 export const useExplorerStore = create<ExplorerState>((set) => ({
   tab: "Map",
   topic: "dropout",
+  heatmap: true,
   regionId: null,
   districtId: null,
   districtTab: "reasons",
@@ -66,6 +70,7 @@ export const useExplorerStore = create<ExplorerState>((set) => ({
 
   setTab: (tab) => set({ tab }),
   setTopic: (topic) => set({ topic }),
+  setHeatmap: (heatmap) => set({ heatmap }),
   focusRegion: (regionId) => set({ regionId, districtId: null }),
   focusDistrict: (districtId, regionId, tab = "reasons") =>
     set({ districtId, regionId, districtTab: tab }),

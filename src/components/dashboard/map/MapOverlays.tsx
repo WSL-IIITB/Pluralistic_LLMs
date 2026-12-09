@@ -1,6 +1,6 @@
 /**
  * Overlays on the right-half map: region pills + a "back to Karnataka" control
- * along the top, and the district / region detail sheet along the bottom
+ * along the top, the heatmap toggle and its scale just below them, and the district / region detail sheet along the bottom
  * (shown when the map is focused on something).
  */
 
@@ -10,10 +10,14 @@ import { StuntingDistrictSheet } from "@/components/stunting/StuntingResearchVie
 import { StuntingRegionView } from "@/components/stunting/StuntingViews";
 import { IncomeDistrictSheet, IncomeRegionView } from "@/components/income/IncomeViews";
 import { useMemo, useState } from "react";
+import { useTheme } from "@/lib/theme";
 
 import {
   CATEGORY_EMOJI,
   KARNATAKA_REGIONS,
+  heatGradientCss,
+  heatNoDataColor,
+  useHeatScale,
   personaCard,
   regionColor,
   regionMeta,
@@ -45,41 +49,110 @@ export function RegionPills() {
   const focused = !!(regionId || districtId);
 
   return (
-    <div className="pointer-events-none absolute inset-x-3 top-3 z-10 flex flex-wrap items-center gap-1.5">
-      {focused && (
-        <button
-          type="button"
-          onClick={resetFocus}
-          className="pointer-events-auto flex items-center gap-1.5 rounded-full border border-panel-border bg-panel px-3 py-1 text-[11px] font-medium text-foreground backdrop-blur-md transition-colors hover:bg-secondary"
-        >
-          <ArrowLeft className="size-3" />
-          All Karnataka
-        </button>
-      )}
-      {KARNATAKA_REGIONS.map((r) => {
-        const active = regionId === r.id;
-        return (
+    <div className="pointer-events-none absolute inset-x-3 top-3 z-10 flex flex-col items-start gap-1.5">
+      <div className="flex flex-wrap items-center gap-1.5">
+        {focused && (
           <button
-            key={r.id}
             type="button"
-            onClick={() => focusRegion(r.id)}
-            aria-pressed={active}
-            className={
-              "pointer-events-auto flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium backdrop-blur-md transition-colors " +
-              (active
-                ? "border-foreground/40 bg-secondary text-foreground"
-                : "border-panel-border bg-panel text-muted-foreground hover:text-foreground")
-            }
+            onClick={resetFocus}
+            className="pointer-events-auto flex items-center gap-1.5 rounded-full border border-panel-border bg-panel px-3 py-1 text-[11px] font-medium text-foreground backdrop-blur-md transition-colors hover:bg-secondary"
           >
+            <ArrowLeft className="size-3" />
+            All Karnataka
+          </button>
+        )}
+        {KARNATAKA_REGIONS.map((r) => {
+          const active = regionId === r.id;
+          return (
+            <button
+              key={r.id}
+              type="button"
+              onClick={() => focusRegion(r.id)}
+              aria-pressed={active}
+              className={
+                "pointer-events-auto flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium backdrop-blur-md transition-colors " +
+                (active
+                  ? "border-foreground/40 bg-secondary text-foreground"
+                  : "border-panel-border bg-panel text-muted-foreground hover:text-foreground")
+              }
+            >
+              <span
+                className="size-2 rounded-full"
+                style={{ backgroundColor: rgbaCss(r.color) }}
+                aria-hidden
+              />
+              {r.shortName}
+            </button>
+          );
+        })}
+      </div>
+      <HeatLegend />
+    </div>
+  );
+}
+
+/** Heatmap on/off switch, and with it on, the scale: what is shown, its two ends, and the no-data grey. */
+function HeatLegend() {
+  const topic = useExplorerStore((s) => s.topic);
+  const on = useExplorerStore((s) => s.heatmap);
+  const setHeatmap = useExplorerStore((s) => s.setHeatmap);
+  const theme = useTheme();
+  const scale = useHeatScale(topic);
+  const hasNoData = !!scale && Object.values(scale.values).some((v) => typeof v !== "number");
+
+  return (
+    <div
+      className="pointer-events-auto flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-lg border border-panel-border bg-panel px-2.5 py-1 text-[11px] backdrop-blur-md"
+      title={on && scale ? `${scale.label}: ${scale.direction}` : undefined}
+    >
+      <button
+        type="button"
+        role="switch"
+        aria-checked={on}
+        onClick={() => setHeatmap(!on)}
+        className="flex items-center gap-1.5 font-medium text-foreground"
+      >
+        <span
+          className={
+            "relative h-3.5 w-6 shrink-0 rounded-full transition-colors " +
+            (on ? "bg-foreground/80" : "bg-foreground/20")
+          }
+          aria-hidden
+        >
+          <span
+            className={
+              "absolute top-0.5 size-2.5 rounded-full bg-background shadow transition-[left] " +
+              (on ? "left-3" : "left-0.5")
+            }
+          />
+        </span>
+        Heatmap
+      </button>
+      {on && scale && (
+        <>
+          <span className="h-3 w-px bg-border" aria-hidden />
+          <span className="text-muted-foreground">{scale.label}</span>
+          <span className="flex items-center gap-1.5 tabular-nums text-muted-foreground">
+            {scale.format(scale.low)}
             <span
-              className="size-2 rounded-full"
-              style={{ backgroundColor: rgbaCss(r.color) }}
+              className="h-2 w-20 rounded-full ring-1 ring-border"
+              style={{ background: heatGradientCss(theme) }}
               aria-hidden
             />
-            {r.shortName}
-          </button>
-        );
-      })}
+            {scale.format(scale.high)}
+          </span>
+          {hasNoData && (
+            <span className="flex items-center gap-1 text-muted-foreground">
+              <span
+                className="size-2 rounded-[3px]"
+                style={{ backgroundColor: `rgb(${heatNoDataColor(theme).join(",")})` }}
+                aria-hidden
+              />
+              No data
+            </span>
+          )}
+        </>
+      )}
     </div>
   );
 }

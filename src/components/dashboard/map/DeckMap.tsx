@@ -19,6 +19,7 @@ import {
   KARNATAKA_VIEW,
   regionShortName,
   useExplorerStore,
+  useHeatScale,
   type MapViewState,
 } from "@/lib/worldview";
 import type { BBox, DistrictFeatureProps, DistrictGeo } from "@/lib/worldview/geo/districts";
@@ -60,8 +61,8 @@ const KARNATAKA_BOUNDS: BBox = [74.0, 11.5, 78.6, 18.5];
 const FALLBACK_VIEW: ViewState = { ...KARNATAKA_VIEW, pitch: 0, bearing: 0 };
 /** Share of the map's height kept clear at the bottom for the detail sheet when something is focused. */
 const SHEET_FRACTION = 0.46;
-/** Top inset: room for the region pills overlaid on the map (they wrap to two rows when narrow). */
-const topInset = (width: number) => (width < 640 ? 82 : 52);
+/** Top inset: room for the region pills (two rows when narrow) and the heatmap row under them. */
+const topInset = (width: number) => (width < 640 ? 118 : 86);
 
 const NO_INTERACTION = {
   dragPan: false,
@@ -110,6 +111,10 @@ export default function DeckMap({ geo, mapboxToken }: DeckMapProps) {
   const regionId = useExplorerStore((s) => s.regionId);
   const districtId = useExplorerStore((s) => s.districtId);
   const theme = useTheme();
+  const topic = useExplorerStore((s) => s.topic);
+  const heatOn = useExplorerStore((s) => s.heatmap);
+  const scale = useHeatScale(topic);
+  const heat = heatOn ? scale : null;
 
   const districtToRegion = useMemo(() => {
     const out: Record<string, string> = {};
@@ -120,8 +125,18 @@ export default function DeckMap({ geo, mapboxToken }: DeckMapProps) {
   }, [regionGeo]);
 
   const layers = useMemo(
-    () => buildLayers({ geo, stateGeo, regionGeo, districtToRegion, regionId, districtId, theme }),
-    [geo, stateGeo, regionGeo, districtToRegion, regionId, districtId, theme],
+    () =>
+      buildLayers({
+        geo,
+        stateGeo,
+        regionGeo,
+        districtToRegion,
+        regionId,
+        districtId,
+        theme,
+        heat,
+      }),
+    [geo, stateGeo, regionGeo, districtToRegion, regionId, districtId, theme, heat],
   );
 
   // ── Camera ────────────────────────────────────────────────────────────────
@@ -187,8 +202,18 @@ export default function DeckMap({ geo, mapboxToken }: DeckMapProps) {
       const d = pickedDistrict(info);
       if (!d) return null;
       const rid = districtToRegion[d.districtId];
+      let heatLine = "";
+      if (heat) {
+        const v = heat.values[d.districtId];
+        const note = heat.notes[d.districtId];
+        heatLine =
+          `<div style="margin-top:3px">${escapeHtml(heat.label)}: <b>${escapeHtml(typeof v === "number" ? heat.format(v) : "no data")}</b></div>` +
+          (note
+            ? `<div style="opacity:.7;max-width:220px;white-space:normal">${escapeHtml(note)}</div>`
+            : "");
+      }
       return {
-        html: `<div style="font-weight:600">${escapeHtml(d.districtName)}</div><div style="opacity:.7">${escapeHtml(regionShortName(rid))}</div>`,
+        html: `<div style="font-weight:600">${escapeHtml(d.districtName)}</div><div style="opacity:.7">${escapeHtml(regionShortName(rid))}</div>${heatLine}`,
         style: {
           ...TOOLTIP_STYLE[theme],
           fontSize: "11px",
@@ -197,7 +222,7 @@ export default function DeckMap({ geo, mapboxToken }: DeckMapProps) {
         },
       };
     },
-    [districtToRegion, theme],
+    [districtToRegion, theme, heat],
   );
 
   return (

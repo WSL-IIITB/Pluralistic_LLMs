@@ -3,7 +3,8 @@
  * DeckMap, so all deck.gl code stays in the client-only chunk.
  *
  * Bottom → top: India state backing → state borders → district fills (each
- * district takes its persona region's colour; pickable) → district outlines →
+ * district takes its persona region's colour, or with the heatmap on its place on the use case's
+ * red–orange–white scale; pickable) → district outlines →
  * region borders → labels (region names overview; district names once zoomed).
  */
 
@@ -12,7 +13,7 @@ import type { Layer } from "@deck.gl/core";
 import type { Feature, FeatureCollection } from "geojson";
 
 import type { Theme } from "@/lib/theme";
-import { regionColor, withAlpha, type RGBAColor } from "@/lib/worldview";
+import { heatFill, regionColor, withAlpha, type HeatScale, type RGBAColor } from "@/lib/worldview";
 import type { DistrictFeatureProps, DistrictGeo } from "@/lib/worldview/geo/districts";
 import type { StateFeatureCollection } from "@/lib/worldview/geo/states";
 import type { RegionFeature, RegionFeatureCollection } from "./useRegionGeo";
@@ -26,6 +27,8 @@ export interface BuildLayersParams {
   regionId: string | null;
   districtId: string | null;
   theme: Theme;
+  /** When set, districts are filled by this scale instead of by region. */
+  heat: HeatScale | null;
 }
 
 interface MapPalette {
@@ -40,6 +43,11 @@ interface MapPalette {
   outlineSelected: RGBAColor;
   outline: RGBAColor;
   outlineDim: RGBAColor;
+  /** district outlines with the heatmap on (the light end of the scale is near-white) */
+  heatOutline: RGBAColor;
+  heatOutlineDim: RGBAColor;
+  /** heatmap fill alphas: selected / in focus / out of focus */
+  heatAlpha: readonly [number, number, number];
   /** district fill alphas: selected / in focus / out of focus */
   fillAlpha: readonly [number, number, number];
   labelText: RGBAColor;
@@ -60,6 +68,9 @@ const PALETTES: Record<Theme, MapPalette> = {
     outlineSelected: [255, 255, 255, 255],
     outline: [255, 255, 255, 85],
     outlineDim: [255, 255, 255, 24],
+    heatOutline: [255, 255, 255, 70],
+    heatOutlineDim: [255, 255, 255, 20],
+    heatAlpha: [255, 235, 60],
     fillAlpha: [240, 150, 38],
     labelText: [244, 240, 232, 240],
     labelBg: [20, 20, 24, 190],
@@ -77,6 +88,9 @@ const PALETTES: Record<Theme, MapPalette> = {
     outlineSelected: [30, 25, 20, 255],
     outline: [255, 255, 255, 200],
     outlineDim: [255, 255, 255, 70],
+    heatOutline: [110, 95, 80, 150],
+    heatOutlineDim: [110, 95, 80, 50],
+    heatAlpha: [255, 240, 70],
     fillAlpha: [245, 195, 60],
     labelText: [30, 28, 26, 245],
     labelBg: [255, 255, 255, 220],
@@ -96,6 +110,7 @@ export function buildLayers({
   regionId,
   districtId,
   theme,
+  heat,
 }: BuildLayersParams): Layer[] {
   const layers: Layer[] = [];
   const pal = PALETTES[theme];
@@ -172,11 +187,20 @@ export function buildLayers({
       highlightColor: pal.districtHighlight,
       getFillColor: (f: Feature): RGBAColor => {
         const id = districtProps(f).districtId;
+        if (heat) {
+          const a =
+            id === districtId
+              ? pal.heatAlpha[0]
+              : inFocus(id)
+                ? pal.heatAlpha[1]
+                : pal.heatAlpha[2];
+          return heatFill(heat, id, theme, a);
+        }
         const base = regionColor(districtToRegion[id] ?? "");
         if (id === districtId) return withAlpha(base, pal.fillAlpha[0]);
         return withAlpha(base, inFocus(id) ? pal.fillAlpha[1] : pal.fillAlpha[2]);
       },
-      updateTriggers: { getFillColor: [regionId, districtId, districtToRegion, theme] },
+      updateTriggers: { getFillColor: [regionId, districtId, districtToRegion, theme, heat] },
     }),
     new GeoJsonLayer({
       id: "district-outlines",
@@ -189,9 +213,16 @@ export function buildLayers({
         districtProps(f).districtId === districtId
           ? pal.outlineSelected
           : inFocus(districtProps(f).districtId)
-            ? pal.outline
-            : pal.outlineDim,
-      updateTriggers: { getLineWidth: [districtId], getLineColor: [regionId, districtId, theme] },
+            ? heat
+              ? pal.heatOutline
+              : pal.outline
+            : heat
+              ? pal.heatOutlineDim
+              : pal.outlineDim,
+      updateTriggers: {
+        getLineWidth: [districtId],
+        getLineColor: [regionId, districtId, theme, !!heat],
+      },
       parameters: { depthCompare: "always" },
     }),
     new GeoJsonLayer({
