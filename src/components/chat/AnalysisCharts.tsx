@@ -74,6 +74,7 @@ function tick(v: number, unit: Unit): string {
   if (unit === "₹")
     return v >= 1e5 ? `₹${(v / 1e5).toFixed(v >= 1e6 ? 0 : 1)}L` : `₹${Math.round(v / 1e3)}k`;
   if (unit === "%") return `${Math.round(v)}%`;
+  if (unit === "pp") return `${Math.round(v * 10) / 10} pp`;
   if (unit === "₹ crore") return `₹${(v / 1e5).toFixed(1)}L cr`;
   if (unit === "people") return v >= 1e5 ? `${(v / 1e5).toFixed(0)}L` : String(Math.round(v));
   return String(Math.round(v * 100) / 100);

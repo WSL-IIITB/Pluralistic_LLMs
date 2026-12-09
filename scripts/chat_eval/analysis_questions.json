@@ -89,7 +89,7 @@
   "expectNumbers": [
    "5.93"
   ],
-  "expectCharts": 1
+  "expectCharts": 0
  },
  {
   "id": "an-no-plan-why",
@@ -133,5 +133,87 @@
   "question": "What is the average per capita income of Gujarat's districts? Chart it.",
   "expectPlan": false,
   "expectRefusal": true
+ },
+ {
+  "id": "an-share-top5",
+  "topic": "income",
+  "question": "how much does the top 5% contribute to the overall per capita income",
+  "expectPlan": true,
+  "expectNumbers": [
+   "47.4"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "an-share-blr",
+  "topic": "income",
+  "question": "What share of Karnataka's income does Bengaluru Urban produce, and what is its share of the population?",
+  "expectPlan": true,
+  "expectNumbers": [],
+  "expectCharts": 1
+ },
+ {
+  "id": "q-half-state",
+  "topic": "income",
+  "question": "Which districts have per capita income below half the state average?",
+  "expectPlan": true,
+  "expectNumbers": [
+   "Kalaburagi"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "q-poverty-fall-region",
+  "topic": "income",
+  "question": "How much did poverty fall in each region between 2015-16 and 2019-21?",
+  "expectPlan": true,
+  "expectNumbers": [],
+  "expectCharts": 1
+ },
+ {
+  "id": "q-region-pci",
+  "topic": "income",
+  "question": "What is the per capita income of each region and its share of state income?",
+  "expectPlan": true,
+  "expectNumbers": [
+   "6,40,437"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "q-dropout-poverty",
+  "topic": "dropout",
+  "question": "Which districts have above-average dropout and more than 10% poverty?",
+  "expectPlan": true,
+  "expectNumbers": [
+   "Yadgir"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "q-ratio-india",
+  "topic": "income",
+  "question": "What is the ratio of Bengaluru Urban's per capita income to India's?",
+  "expectPlan": true,
+  "expectNumbers": [
+   "4.17|416.9|417"
+  ]
+ },
+ {
+  "id": "q-region-gap",
+  "topic": "income",
+  "question": "Which region has the biggest gap between its richest and poorest district in per capita income?",
+  "expectPlan": true,
+  "expectNumbers": [
+   "Old Mysuru"
+  ],
+  "expectCharts": 1
+ },
+ {
+  "id": "q-kk-pop-share",
+  "topic": "income",
+  "question": "What share of the state's population lives in Kalyana Karnataka?",
+  "expectPlan": true,
+  "expectNumbers": []
  }
 ]

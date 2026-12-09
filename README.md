@@ -158,8 +158,11 @@ arithmetic:
    and the 14 Survey states, each column with its unit and source id.
 2. For a question with calculation words (`ANALYTIC_QUESTION` in `src/lib/worldview/analysis.ts`) the browser first
    asks the Worker with `mode: "plan"`. The Worker's server-held `planner` rules (`proxy/src/chatRules.json`) make the
-   model reply with a JSON plan over a closed set of operations (summary, count, rank, group, correlate, compare,
-   trend, outliers) using only the listed tables and columns.
+   model reply with a JSON plan: fixed operations (summary, count, rank, group, correlate, compare, trend, outliers,
+   share) or, for anything else, a `query` of formulas over the tables: a `where` condition, derived columns,
+   `groupBy` with aggregates, sort and limit. Formulas are parsed by a small expression engine in `analysis.ts`
+   (never eval'd): column names, constants, arithmetic, comparisons, and a fixed list of functions (mean, median, sum,
+   percentile, weighted_mean, corr, total, lookup, rank, zscore, share, cumshare, if, pct, round, log...).
 3. `runAnalysis` checks the plan and computes every figure exactly: simple and population-weighted averages (the
    weighted one reproduces Karnataka's official ₹3,86,156), counts against an earlier result, rankings, Pearson and
    Spearman correlations. Invalid steps are skipped and listed; an empty plan falls back to a normal answer.

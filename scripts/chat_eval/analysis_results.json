@@ -1,15 +1,28 @@
 [
  {
-  "id": "an-income-no-blr-dropout-tab",
-  "question": "if we remove bengaluru urban from the average as it skews the data by a lot how much is the avrage and how many states now fall under that new average?",
-  "plan": "{\"analysis\": {\"steps\": [{\"id\": \"s1\", \"op\": \"summary\", \"table\": \"income_districts\", \"column\": \"pci\", \"exclude\": [\"Bengaluru Urban\"]}, {\"op\": \"count\", \"table\": \"states\", \"column\": \"pci\", \"compare\": \"below\", \"value\": {\"step\": \"s1\", \"stat\": \"weighted\"}}]}}",
-  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself. The dashboard shows 2 charts of these results directly under your answer: never say you cannot make or show a chart; you may refer to \"the chart below\".\n1. Per capita income 2024-25\n- Summary of per capita income 2024-25 over 30 districts: simple average (mean) ₹2,91,289, median ₹2,74,626, lowest Kalaburagi ₹1,44,449, highest Dakshina Kannada ₹6,26,279, standard deviation ₹1,15,978. [S427]\n- Population-weighted figure for the same districts, computed as a ratio of totals: total district income divided by total population, the way the state figure is computed: ₹2,75,955. This is Karnataka's per capita income recomputed without Bengaluru Urban. [S427]\n- For comparison, with Bengaluru Urban included (31 districts): simple average ₹3,09,504, median ₹2,79,919. Leaving it out moves the simple average by ₹18,215 (down).\n- Population-weighted with Bengaluru Urban included: ₹3,86,155 (the official figure, Karnataka per capita income 2024-25 (official), is ₹3,86,156 [S427]; the dashboard's total matches it to rounding); without: ₹2,75,955.\n- Left out on request: Bengaluru Urban.\n2. States below ₹2,75,955\n- States below Karnataka's per capita income without Bengaluru Urban, ₹2,75,955: 7 of the 13 other states: Andhra Pradesh ₹2,66,240, Rajasthan ₹1,85,053, Odisha ₹1,68,966, West Bengal ₹1,63,467, Madhya Pradesh ₹1,52,615, Uttar Pradesh ₹1,08,572, Bihar ₹69,321. [S427]\n- Karnataka's per capita income without Bengaluru Urban (₹2,75,955) would rank 7th of the 14 states, against 3rd with Karnataka's official figure (₹3,86,156). [S427]",
-  "answer": "If Bengaluru Urban is left out, the simple average per capita income for the remaining 30 districts is ₹2,91,289, which is a median of ₹2,74,626 [S427]. \n\nWith this new average of ₹2,75,955 (the population-weighted figure without Bengaluru Urban), 7 of the 13 other states fall below it: \n- Andhra Pradesh: ₹2,66,240\n- Rajasthan: ₹1,85,053\n- Odisha: ₹1,68,966\n- West Bengal: ₹1,63,467\n- Madhya Pradesh: ₹1,52,615\n- Uttar Pradesh: ₹1,08,572\n- Bihar: ₹69,321 [S427].",
+  "id": "an-compare-two",
+  "question": "How many times higher is Bengaluru Urban's per capita income than Kalaburagi's?",
+  "plan": "```json\n{\"analysis\": {\"steps\": [{\"id\": \"s1\", \"op\": \"query\", \"title\": \"Ratio of Bengaluru Urban to Kalaburagi PCI\", \"table\": \"income_districts\", \"derive\": [{\"name\": \"ratio\", \"expr\": \"lookup(pci, name == 'Bengaluru Urban') / lookup(pci, name == 'Kalaburagi')\", \"unit\": \"\"}], \"show\": [\"ratio\"]}]}}\n```",
+  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself.\n1. Ratio of Bengaluru Urban to Kalaburagi PCI\n- Ratio of Bengaluru Urban to Kalaburagi PCI: ratio = 5.93. [S427]\n- How (the formulas the dashboard ran; describe them in words, do not quote them): ratio = lookup(pci, name == 'Bengaluru Urban') / lookup(pci, name == 'Kalaburagi').",
+  "answer": "Bengaluru Urban's per capita income is 5.93 times higher than Kalaburagi's [S427]. This ratio was calculated by dividing the per capita income of Bengaluru Urban by the per capita income of Kalaburagi [S427].",
   "charts": [
-   "bars",
-   "bars"
+   null
   ],
   "fails": [],
+  "warns": []
+ },
+ {
+  "id": "q-ratio-india",
+  "question": "What is the ratio of Bengaluru Urban's per capita income to India's?",
+  "plan": "{\"analysis\": {\"steps\": [{\"op\": \"query\", \"title\": \"Ratio of Bengaluru Urban's PCI to India's PCI\", \"table\": \"income_districts\", \"derive\": [{\"name\": \"pci_to_india_ratio\", \"expr\": \"pci / india_pci * 100\", \"unit\": \"%\"}], \"where\": \"name == 'Bengaluru Urban'\", \"show\": [\"pci_to_india_ratio\"]}]}}",
+  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself.\n1. Ratio of Bengaluru Urban's PCI to India's PCI\n- Ratio of Bengaluru Urban's PCI to India's PCI: 1 districts, sorted by pci to india ratio (highest first). [S427]\n- 1. Bengaluru Urban: pci to india ratio 416.9%\n- How (the formulas the dashboard ran; describe them in words, do not quote them): rows kept where name == 'Bengaluru Urban'; pci to india ratio = pci / india_pci * 100.",
+  "answer": "The ratio of Bengaluru Urban's per capita income to India's is 416.9% [S427].",
+  "charts": [
+   null
+  ],
+  "fails": [
+   "answer lacks 4.17|417"
+  ],
   "warns": []
  }
 ]

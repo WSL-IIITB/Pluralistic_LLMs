@@ -196,6 +196,8 @@ function Bubble({ m, render }: { m: ChatMessage; render: (t: string, k: string[]
       <div
         className={
           "max-w-[92%] rounded-2xl rounded-bl-md border border-panel-border px-3.5 py-2.5 text-[13px] leading-relaxed " +
+          // charts need the room even when the answer text is short
+          (m.analysis ? "w-[92%] " : "") +
           (m.refused
             ? "bg-secondary/20 text-muted-foreground"
             : "bg-secondary/40 text-foreground/90")

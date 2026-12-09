@@ -14,7 +14,8 @@
 
 // ── Tables (built by scripts/build_knowledge_pack.py) ─────────────────────────
 
-export type Unit = "%" | "₹" | "₹ crore" | "people" | "";
+/** "pp": percentage points, a difference between two percentages. */
+export type Unit = "%" | "pp" | "₹" | "₹ crore" | "people" | "";
 
 export interface TableColumn {
   key: string;
@@ -146,6 +147,8 @@ export function formatValue(v: number, unit: Unit): string {
   switch (unit) {
     case "%":
       return `${round(v, 1).toFixed(1)}%`;
+    case "pp":
+      return `${round(v, 1).toFixed(1)} percentage points`;
     case "₹":
       return `₹${groupIndian(v)}`;
     case "₹ crore":
@@ -181,6 +184,7 @@ const OPS = [
   "compare",
   "trend",
   "outliers",
+  "share",
 ] as const;
 type Op = (typeof OPS)[number];
 
@@ -206,6 +210,9 @@ interface Step extends Filter {
   items?: string[] | undefined;
   from?: string | undefined;
   to?: string | undefined;
+  rankBy?: string | undefined;
+  top?: number | undefined;
+  topPercent?: number | undefined;
 }
 
 const MAX_STEPS = 5;
@@ -221,17 +228,40 @@ const strList = (v: unknown): string[] =>
 
 /** Pull the first JSON object out of the planner's reply (it may wrap it in prose or a code fence). */
 export function parsePlan(text: string): { steps: unknown[] } | null {
-  const start = text.indexOf("{");
-  const end = text.lastIndexOf("}");
-  if (start < 0 || end <= start) return null;
-  try {
-    const obj = JSON.parse(text.slice(start, end + 1)) as { analysis?: unknown };
-    const a = obj.analysis as { steps?: unknown } | null | undefined;
-    if (!a || !Array.isArray(a.steps) || a.steps.length === 0) return null;
-    return { steps: a.steps.slice(0, MAX_STEPS) };
-  } catch {
-    return null;
+  // The planner sometimes thinks aloud and writes a corrected plan after a first one: take the last
+  // top-level JSON object that parses and has an "analysis" key.
+  const blocks: string[] = [];
+  let depth = 0;
+  let start = -1;
+  let inStr: string | null = null;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i]!;
+    if (inStr) {
+      if (ch === "\\") i++;
+      else if (ch === inStr) inStr = null;
+      continue;
+    }
+    if (ch === '"') inStr = ch;
+    else if (ch === "{") {
+      if (depth === 0) start = i;
+      depth++;
+    } else if (ch === "}" && depth > 0) {
+      depth--;
+      if (depth === 0 && start >= 0) blocks.push(text.slice(start, i + 1));
+    }
   }
+  for (const b of blocks.reverse()) {
+    try {
+      const obj = JSON.parse(b) as { analysis?: unknown };
+      if (!("analysis" in obj)) continue;
+      const a = obj.analysis as { steps?: unknown } | null | undefined;
+      if (!a || !Array.isArray(a.steps) || a.steps.length === 0) return null;
+      return { steps: a.steps.slice(0, MAX_STEPS) };
+    } catch {
+      /* not JSON: try the previous block */
+    }
+  }
+  return null;
 }
 
 type Loose<K extends string> = { [P in K]?: unknown };
@@ -254,6 +284,9 @@ type RawStep = Loose<
   | "only"
   | "region"
   | "where"
+  | "rankBy"
+  | "top"
+  | "topPercent"
 >;
 
 function normStep(raw: unknown, i: number): Step | string {
@@ -297,6 +330,12 @@ function normStep(raw: unknown, i: number): Step | string {
     limit: typeof r.limit === "number" ? Math.max(1, Math.min(31, Math.round(r.limit))) : undefined,
     stat: (["mean", "median", "weighted"] as const).find((s) => s === r.stat),
     items: strList(r.items),
+    rankBy: str(r.rankBy),
+    top: typeof r.top === "number" ? Math.max(1, Math.round(r.top)) : undefined,
+    topPercent:
+      typeof r.topPercent === "number" && r.topPercent > 0 && r.topPercent <= 100
+        ? r.topPercent
+        : undefined,
     from: str(r.from),
     to: str(r.to),
     exclude: strList(r.exclude),
@@ -509,6 +548,8 @@ function runStep(step: Step, ctx: Ctx): AnalysisStepResult | string {
       return compare(step, t, ctx);
     case "trend":
       return trend(step, t, ctx);
+    case "share":
+      return share(step, t, ctx);
   }
 }
 
@@ -958,6 +999,98 @@ function compare(step: Step, t: AnalysisTable, ctx: Ctx): AnalysisStepResult | s
   };
 }
 
+/**
+ * What share of a total (income, population) a set of rows holds: the top N or top X% by another column, or
+ * named rows. For a per-person column the totals behind it are used (income = net product, not per capita
+ * figures, which cannot be added up), and the whole place's per-person figure is given with and without them.
+ */
+function share(step: Step, t: AnalysisTable, ctx: Ctx): AnalysisStepResult | string {
+  let col = column(t, step.column);
+  if (typeof col === "string") return col;
+  const perPerson = col.weighted;
+  const rankCol = column(t, step.rankBy ?? (perPerson ? col.key : col.key));
+  if (typeof rankCol === "string") return rankCol;
+  // per capita figures can't be summed: use the total they are made from (net product), ranked by the per capita figure
+  if (perPerson) {
+    const total = t.columns.find((c) => c.key === perPerson.num);
+    if (!total) return `cannot add up ${col.label}`;
+    col = total;
+  }
+  if (col.unit === "%") return `${col.label} is a percentage and cannot be added up`;
+  const f = applyFilter(t, step, [col.key, rankCol.key], ctx.data);
+  if (f.rows.length < 2) return `fewer than two ${t.rowsLabel} have ${col.label}`;
+  const ranked = [...f.rows].sort((a, b) => num(b, rankCol.key)! - num(a, rankCol.key)!);
+  let picked: TableRow[];
+  let how: string;
+  if (step.items?.length) {
+    picked = step.items
+      .flatMap((ref) => resolve(t, ref, ctx.data))
+      .filter((r) => f.rows.includes(r));
+    how = picked.map((r) => r.name).join(", ");
+  } else if (step.topPercent) {
+    const n = Math.max(1, Math.round((f.rows.length * step.topPercent) / 100));
+    picked = ranked.slice(0, n);
+    how = `the top ${step.topPercent}% of ${f.rows.length} ${t.rowsLabel} by ${rankCol.label} (${n} ${n === 1 ? t.rowsLabel.replace(/s$/, "") : t.rowsLabel}, rounded): ${picked.map((r) => r.name).join(", ")}`;
+  } else {
+    const n = Math.min(step.top ?? 1, f.rows.length - 1);
+    picked = ranked.slice(0, n);
+    how = `the top ${n} ${t.rowsLabel} by ${rankCol.label}: ${picked.map((r) => r.name).join(", ")}`;
+  }
+  if (!picked.length) return "none of those rows are in the data";
+  const sum = (rows: TableRow[], key: string) => rows.reduce((a, r) => a + (num(r, key) ?? 0), 0);
+  const total = sum(f.rows, col.key);
+  const part = sum(picked, col.key);
+  const src = cite([col.source, rankCol.source]);
+  const lines = [
+    `${cap(how)}. Together they hold ${formatValue((part / total) * 100, "%")} of the total ${col.label} (${formatValue(part, col.unit)} of ${formatValue(total, col.unit)}) across the ${f.rows.length} ${t.rowsLabel}. ${src}`.trim(),
+  ];
+  if (perPerson) {
+    const popKey = perPerson.den;
+    const popCol = t.columns.find((c) => c.key === popKey);
+    const popPart = sum(picked, popKey);
+    const popTotal = sum(f.rows, popKey);
+    if (popCol && popTotal > 0)
+      lines.push(
+        `They have ${formatValue((popPart / popTotal) * 100, "%")} of the ${popCol.label.split(" (")[0]} (${formatValue(popPart, popCol.unit)} of ${formatValue(popTotal, popCol.unit)}).`,
+      );
+    const rest = f.rows.filter((r) => !picked.includes(r));
+    const withAll = weightedOf(t, rankCol, f.rows);
+    const without = weightedOf(t, rankCol, rest);
+    if (withAll !== null && without !== null && perPerson.aggregate && !f.scope)
+      lines.push(
+        `${perPerson.aggregateLabel ?? perPerson.aggregate}: ${formatValue(withAll, rankCol.unit)} with them${officialMatch(ctx, withAll, rankCol.unit)}, ${formatValue(without, rankCol.unit)} without them, a drop of ${formatValue(((withAll - without) / withAll) * 100, "%")}. ${src}`.trim(),
+      );
+  }
+  lines.push(...exclusionNote(f, col));
+  const items = ranked
+    .map((r) => ({
+      label: r.name,
+      value: ((num(r, col.key) ?? 0) / total) * 100,
+      tone: (picked.includes(r) ? "highlight" : "base") as BarTone,
+    }))
+    .sort((a, b) => b.value - a.value);
+  return {
+    title: `Share of total ${col.label}`,
+    lines,
+    sources: [col.source, rankCol.source].filter((x): x is string => !!x),
+    chart: {
+      kind: "bars",
+      title: `Share of total ${col.label}: ${picked.length === 1 ? picked[0]!.name : `${picked.length} ${t.rowsLabel}`} ${formatValue((part / total) * 100, "%")}`,
+      unit: "%",
+      items,
+      lines: [],
+      legend: [
+        {
+          tone: "highlight",
+          label: picked.length === 1 ? picked[0]!.name : "the group asked about",
+        },
+        { tone: "base", label: `other ${t.rowsLabel}` },
+      ],
+      source: col.source,
+    },
+  };
+}
+
 function trend(step: Step, t: AnalysisTable, ctx: Ctx): AnalysisStepResult | string {
   const h = t.historyColumn;
   if (!h) return `the ${t.rowsLabel} table has no yearly history`;
@@ -1021,12 +1154,799 @@ const filterKey = (table: string, column: string, f: Filtered) =>
     f.scope,
   ].join("|");
 
+// ── General query: formulas over the tables ───────────────────────────────────
+//
+// For anything the fixed operations don't cover, the planner writes a "query": a filter, derived columns,
+// optional grouping with aggregates, sorting and a limit, all as formulas in a small expression language
+// that is parsed here (never eval'd). Identifiers can only name the table's columns, `name`, `region` and the
+// constants; functions are a fixed list. Every value is computed over the rows exactly.
+//
+// Order: the step's exclude/only/region filters -> "where" -> "derive" -> "groupBy" + "aggregate" (or the
+// rows) -> "sort" / "limit". Set functions (mean, sum, rank, share...) see the rows left at that stage.
+
+type QVal = number | string | boolean | null;
+type QNode =
+  | { k: "num"; v: number }
+  | { k: "str"; v: string }
+  | { k: "id"; name: string }
+  | { k: "un"; op: "-" | "not"; a: QNode }
+  | { k: "bin"; op: string; a: QNode; b: QNode }
+  | { k: "call"; fn: string; args: QNode[] };
+
+const MAX_EXPR = 400;
+const ELEMENTWISE = new Set(["abs", "sqrt", "log", "ln", "exp", "round", "if", "pct", "coalesce"]);
+const AGGREGATES = new Set([
+  "mean",
+  "avg",
+  "median",
+  "sum",
+  "std",
+  "count",
+  "min",
+  "max",
+  "percentile",
+  "weighted_mean",
+  "corr",
+  "total",
+  "lookup",
+]);
+const WINDOW = new Set(["rank", "rank_asc", "zscore", "share", "cumshare"]);
+
+function tokenize(src: string): string[] {
+  const out: string[] = [];
+  const re =
+    /\s*(\d+(?:\.\d+)?(?:e[+-]?\d+)?|[A-Za-z_][A-Za-z0-9_]*|'[^']*'|"[^"]*"|<=|>=|==|!=|&&|\|\||[-+*/^(),<>!%])/gy;
+  let m: RegExpExecArray | null;
+  let pos = 0;
+  while (pos < src.length) {
+    re.lastIndex = pos;
+    m = re.exec(src);
+    if (!m) {
+      if (/^\s+$/.test(src.slice(pos))) break;
+      throw new Error(`cannot read the formula near "${src.slice(pos, pos + 12)}"`);
+    }
+    out.push(m[1]!);
+    pos = re.lastIndex;
+  }
+  return out;
+}
+
+function parseExpr(src: string): QNode {
+  if (src.length > MAX_EXPR) throw new Error("formula is too long");
+  const t = tokenize(src);
+  let i = 0;
+  const peek = () => t[i];
+  const take = (x?: string) => {
+    const v = t[i];
+    if (x !== undefined && v?.toLowerCase() !== x) throw new Error(`expected "${x}" in "${src}"`);
+    i++;
+    return v;
+  };
+  const PREC: Record<string, number> = {
+    or: 1,
+    "||": 1,
+    and: 2,
+    "&&": 2,
+    "==": 3,
+    "!=": 3,
+    "<": 4,
+    "<=": 4,
+    ">": 4,
+    ">=": 4,
+    "+": 5,
+    "-": 5,
+    "*": 6,
+    "/": 6,
+    "%": 6,
+    "^": 7,
+  };
+  const binOp = (tok: string | undefined) => {
+    const k = tok?.toLowerCase();
+    return k && k in PREC ? (k === "&&" ? "and" : k === "||" ? "or" : k) : null;
+  };
+  function primary(): QNode {
+    const tok = take();
+    if (tok === undefined) throw new Error(`formula "${src}" ends too early`);
+    if (tok === "(") {
+      const e = expr(0);
+      take(")");
+      return e;
+    }
+    if (tok === "-") return { k: "un", op: "-", a: expr(PREC["^"]!) };
+    if (tok.toLowerCase() === "not" || tok === "!") return { k: "un", op: "not", a: expr(3) };
+    if (/^\d/.test(tok)) return { k: "num", v: Number(tok) };
+    if (/^['"]/.test(tok)) return { k: "str", v: tok.slice(1, -1) };
+    if (/^[A-Za-z_]/.test(tok)) {
+      const low = tok.toLowerCase();
+      if (low === "true" || low === "false") return { k: "num", v: low === "true" ? 1 : 0 };
+      if (peek() === "(") {
+        take("(");
+        const args: QNode[] = [];
+        if (peek() !== ")") {
+          args.push(expr(0));
+          while (peek() === ",") {
+            take(",");
+            args.push(expr(0));
+          }
+        }
+        take(")");
+        const fn = low === "select" || low === "value" || low === "value_of" ? "lookup" : low;
+        if (!ELEMENTWISE.has(fn) && !AGGREGATES.has(fn) && !WINDOW.has(fn))
+          throw new Error(`unknown function ${tok}()`);
+        return { k: "call", fn, args };
+      }
+      return { k: "id", name: ["row", "district", "state"].includes(low) ? "name" : tok };
+    }
+    throw new Error(`unexpected "${tok}" in "${src}"`);
+  }
+  function expr(min: number): QNode {
+    let left = primary();
+    for (;;) {
+      const op = binOp(peek());
+      if (!op || PREC[op]! <= min - (op === "^" ? 1 : 0)) break;
+      take();
+      const right = expr(op === "^" ? PREC[op]! : PREC[op]! + 1);
+      left = { k: "bin", op, a: left, b: right };
+    }
+    return left;
+  }
+  const node = expr(0);
+  if (i < t.length) throw new Error(`unexpected "${t[i]}" in "${src}"`);
+  return node;
+}
+
+/** Column keys a formula reads (for sources and units). */
+function idsOf(n: QNode, out = new Set<string>()): Set<string> {
+  if (n.k === "id") out.add(n.name);
+  else if (n.k === "un") idsOf(n.a, out);
+  else if (n.k === "bin") {
+    idsOf(n.a, out);
+    idsOf(n.b, out);
+  } else if (n.k === "call") n.args.forEach((a) => idsOf(a, out));
+  return out;
+}
+
+interface QEnv {
+  rows: TableRow[];
+  /** Derived columns so far, by name, one value per row of `rows`. */
+  derived: Record<string, QVal[]>;
+  table: AnalysisTable;
+  data: AnalysisData;
+  /** Inside a group: the whole set. */
+  parent?: QEnv | undefined;
+  /** The rows before "where" (after exclude/only/region), for total(). */
+  base?: QEnv | undefined;
+  /** Derived columns that are one value for every row (e.g. a lookup or an average). */
+  scalars?: Set<string> | undefined;
+}
+interface QRes {
+  v: QVal[];
+  scalar: boolean;
+}
+
+const isNum = (x: QVal): x is number => typeof x === "number" && Number.isFinite(x);
+const nums = (r: QRes) => r.v.filter(isNum);
+
+function evalQ(n: QNode, env: QEnv): QRes {
+  const len = env.rows.length;
+  const fill = (x: QVal): QRes => ({ v: new Array<QVal>(len).fill(x), scalar: true });
+  switch (n.k) {
+    case "num":
+      return fill(n.v);
+    case "str":
+      return fill(n.v);
+    case "id": {
+      const key = n.name;
+      if (key in env.derived) return { v: env.derived[key]!, scalar: !!env.scalars?.has(key) };
+      if (key === "name" || key === "region")
+        return { v: env.rows.map((r) => r[key] as string), scalar: false };
+      if (env.table.columns.some((c) => c.key === key))
+        return { v: env.rows.map((r) => num(r, key)), scalar: false };
+      const c = env.data.constants.find((k) => k.key === key);
+      if (c) return fill(c.value);
+      throw new Error(`unknown name "${key}" (use a column of the ${env.table.rowsLabel} table)`);
+    }
+    case "un": {
+      const a = evalQ(n.a, env);
+      return {
+        v: a.v.map((x) => (n.op === "-" ? (isNum(x) ? -x : null) : !truthy(x))),
+        scalar: a.scalar,
+      };
+    }
+    case "bin": {
+      const a = evalQ(n.a, env);
+      const b = evalQ(n.b, env);
+      const v = a.v.map((x, i) => binary(n.op, x, b.v[i] ?? null));
+      return { v, scalar: a.scalar && b.scalar };
+    }
+    case "call":
+      return callQ(n.fn, n.args, env);
+  }
+}
+
+const truthy = (x: QVal) => x !== null && x !== false && x !== 0 && x !== "";
+
+function binary(op: string, x: QVal, y: QVal): QVal {
+  if (op === "and") return truthy(x) && truthy(y);
+  if (op === "or") return truthy(x) || truthy(y);
+  if (op === "==" || op === "!=") {
+    const eq =
+      typeof x === "string" || typeof y === "string"
+        ? norm(String(x ?? "")) === norm(String(y ?? ""))
+        : x === y;
+    return op === "==" ? eq : !eq;
+  }
+  if (!isNum(x) || !isNum(y)) return null;
+  switch (op) {
+    case "+":
+      return x + y;
+    case "-":
+      return x - y;
+    case "*":
+      return x * y;
+    case "/":
+      return y === 0 ? null : x / y;
+    case "%":
+      return y === 0 ? null : x % y;
+    case "^":
+      return x ** y;
+    case "<":
+      return x < y;
+    case "<=":
+      return x <= y;
+    case ">":
+      return x > y;
+    case ">=":
+      return x >= y;
+  }
+  return null;
+}
+
+function callQ(fn: string, args: QNode[], env: QEnv): QRes {
+  const len = env.rows.length;
+  const A = args.map((a) => evalQ(a, env));
+  const one = (k: number) => {
+    const r = A[k];
+    if (!r) throw new Error(`${fn}() needs ${k + 1} argument${k ? "s" : ""}`);
+    return r;
+  };
+  const scalarOf = (x: QVal): QRes => ({ v: new Array<QVal>(len).fill(x), scalar: true });
+  const map1 = (f: (x: number) => number | null): QRes => ({
+    v: one(0).v.map((x) => (isNum(x) ? f(x) : null)),
+    scalar: one(0).scalar,
+  });
+  // min/max with two arguments are element-wise; with one they summarise the set
+  if ((fn === "min" || fn === "max") && A.length === 2)
+    return {
+      v: A[0]!.v.map((x, i) => {
+        const y = A[1]!.v[i] ?? null;
+        return isNum(x) && isNum(y) ? (fn === "min" ? Math.min(x, y) : Math.max(x, y)) : null;
+      }),
+      scalar: A[0]!.scalar && A[1]!.scalar,
+    };
+  switch (fn) {
+    case "abs":
+      return map1(Math.abs);
+    case "sqrt":
+      return map1((x) => (x < 0 ? null : Math.sqrt(x)));
+    case "log":
+      return map1((x) => (x <= 0 ? null : Math.log10(x)));
+    case "ln":
+      return map1((x) => (x <= 0 ? null : Math.log(x)));
+    case "exp":
+      return map1(Math.exp);
+    case "round": {
+      const d = A[1] && isNum(A[1].v[0] ?? null) ? (A[1].v[0] as number) : 0;
+      return map1((x) => Math.round(x * 10 ** d + 1e-9) / 10 ** d);
+    }
+    case "pct":
+      return {
+        v: one(0).v.map((x, i) => {
+          const y = one(1).v[i] ?? null;
+          return isNum(x) && isNum(y) && y !== 0 ? (x / y) * 100 : null;
+        }),
+        scalar: one(0).scalar && one(1).scalar,
+      };
+    case "if":
+      return {
+        v: one(0).v.map((c, i) => (truthy(c) ? (one(1).v[i] ?? null) : (one(2).v[i] ?? null))),
+        scalar: one(0).scalar && one(1).scalar && one(2).scalar,
+      };
+    case "coalesce":
+      return {
+        v: one(0).v.map((x, i) => (x === null ? (one(1).v[i] ?? null) : x)),
+        scalar: one(0).scalar && one(1).scalar,
+      };
+    case "mean":
+    case "avg": {
+      const xs = nums(one(0));
+      return scalarOf(xs.length ? mean(xs) : null);
+    }
+    case "median": {
+      const xs = nums(one(0));
+      return scalarOf(xs.length ? median(xs) : null);
+    }
+    case "sum":
+      return scalarOf(nums(one(0)).reduce((a, b) => a + b, 0));
+    case "lookup": {
+      // lookup(x, condition): x for the (first) row where the condition holds, e.g. lookup(pci, name == 'Kalaburagi')
+      const c = one(1).v;
+      const k = c.findIndex(truthy);
+      if (k >= 0) return scalarOf(one(0).v[k] ?? null);
+      // lookup(pci, name == 'Karnataka'): Karnataka and India are constants, not rows
+      const cond = args[1];
+      const col = args[0];
+      if (cond?.k === "bin" && cond.op === "==" && col?.k === "id") {
+        const lit = cond.a.k === "str" ? cond.a.v : cond.b.k === "str" ? cond.b.v : null;
+        const c2 = lit
+          ? env.data.constants.find((x) => x.key === `${norm(lit)}_${col.name}`)
+          : undefined;
+        if (c2) return scalarOf(c2.value);
+      }
+      return scalarOf(null);
+    }
+    case "total": {
+      // the sum over every row (all groups), e.g. a group's share: sum(x) / total(x) * 100
+      // over the rows before "where", so a filtered group's share of the whole works
+      const base = env.base ?? env.parent?.base;
+      let whole: QRes;
+      try {
+        whole = base ? evalQ(args[0]!, base) : env.parent ? evalQ(args[0]!, env.parent) : one(0);
+      } catch {
+        whole = env.parent ? evalQ(args[0]!, env.parent) : one(0); // uses a derived column: the set after "where"
+      }
+      return scalarOf(nums(whole).reduce((a, b) => a + b, 0));
+    }
+    case "std": {
+      const xs = nums(one(0));
+      return scalarOf(xs.length ? sd(xs) : null);
+    }
+    case "count":
+      return scalarOf(A.length ? one(0).v.filter((x) => x !== null && x !== false).length : len);
+    case "min": {
+      const xs = nums(one(0));
+      return scalarOf(xs.length ? Math.min(...xs) : null);
+    }
+    case "max": {
+      const xs = nums(one(0));
+      return scalarOf(xs.length ? Math.max(...xs) : null);
+    }
+    case "percentile": {
+      const xs = nums(one(0)).sort((a, b) => a - b);
+      const p = (one(1).v[0] as number) ?? 50;
+      if (!xs.length || !isNum(p)) return scalarOf(null);
+      const k = ((xs.length - 1) * Math.max(0, Math.min(100, p))) / 100;
+      const lo = Math.floor(k);
+      return scalarOf(xs[lo]! + (xs[Math.ceil(k)]! - xs[lo]!) * (k - lo));
+    }
+    case "weighted_mean": {
+      let s = 0;
+      let w = 0;
+      one(0).v.forEach((x, i) => {
+        const y = one(1).v[i] ?? null;
+        if (isNum(x) && isNum(y)) {
+          s += x * y;
+          w += y;
+        }
+      });
+      return scalarOf(w ? s / w : null);
+    }
+    case "corr": {
+      const xs: number[] = [];
+      const ys: number[] = [];
+      one(0).v.forEach((x, i) => {
+        const y = one(1).v[i] ?? null;
+        if (isNum(x) && isNum(y)) {
+          xs.push(x);
+          ys.push(y);
+        }
+      });
+      return scalarOf(xs.length >= 3 ? pearson(xs, ys) : null);
+    }
+    case "rank":
+    case "rank_asc": {
+      const v = one(0).v;
+      const order = v
+        .map((x, i) => ({ x, i }))
+        .filter((o): o is { x: number; i: number } => isNum(o.x))
+        .sort((a, b) => (fn === "rank" ? b.x - a.x : a.x - b.x));
+      const out = new Array<QVal>(len).fill(null);
+      order.forEach((o, r) => (out[o.i] = r + 1));
+      return { v: out, scalar: false };
+    }
+    case "zscore": {
+      const xs = nums(one(0));
+      const m = mean(xs);
+      const s = sd(xs);
+      return { v: one(0).v.map((x) => (isNum(x) && s ? (x - m) / s : null)), scalar: false };
+    }
+    case "share": {
+      const tot = nums(one(0)).reduce((a, b) => a + b, 0);
+      return { v: one(0).v.map((x) => (isNum(x) && tot ? (x / tot) * 100 : null)), scalar: false };
+    }
+    case "cumshare": {
+      // share of the total held by this row and every row above it (highest first)
+      const v = one(0).v;
+      const tot = nums(one(0)).reduce((a, b) => a + b, 0);
+      const order = v
+        .map((x, i) => ({ x, i }))
+        .filter((o): o is { x: number; i: number } => isNum(o.x))
+        .sort((a, b) => b.x - a.x);
+      const out = new Array<QVal>(len).fill(null);
+      let run = 0;
+      for (const o of order) {
+        run += o.x;
+        out[o.i] = tot ? (run / tot) * 100 : null;
+      }
+      return { v: out, scalar: false };
+    }
+  }
+  throw new Error(`unknown function ${fn}()`);
+}
+
+/** Units of a formula: a plain column (or an average of one) keeps its unit; anything else needs one given. */
+function unitOf(
+  n: QNode,
+  table: AnalysisTable,
+  derivedUnits: Record<string, Unit>,
+  given?: Unit,
+): Unit {
+  if (given !== undefined) return given;
+  if (n.k === "id")
+    return derivedUnits[n.name] ?? table.columns.find((c) => c.key === n.name)?.unit ?? "";
+  if (
+    n.k === "call" &&
+    ["mean", "avg", "median", "min", "max", "percentile", "sum", "weighted_mean"].includes(n.fn) &&
+    n.args[0]
+  )
+    return unitOf(n.args[0], table, derivedUnits);
+  if (n.k === "call" && (n.fn === "share" || n.fn === "cumshare" || n.fn === "pct")) return "%";
+  if (n.k === "un" && n.op === "-") return unitOf(n.a, table, derivedUnits);
+  if (n.k === "bin" && (n.op === "+" || n.op === "-")) {
+    const a = unitOf(n.a, table, derivedUnits);
+    const b = unitOf(n.b, table, derivedUnits);
+    if (a === "%" && b === "%") return n.op === "-" ? "pp" : "%";
+    return a === b ? a : "";
+  }
+  return "";
+}
+
+const UNITS: Unit[] = ["%", "pp", "₹", "₹ crore", "people", ""];
+const asUnit = (u: unknown): Unit | undefined =>
+  UNITS.includes(u as Unit) ? (u as Unit) : undefined;
+
+/** Format a query value: units as elsewhere; plain numbers with sensible decimals. */
+function fmtQ(v: QVal, unit: Unit): string {
+  if (v === null) return "no figure";
+  if (typeof v === "boolean") return v ? "yes" : "no";
+  if (typeof v === "string") return v;
+  if (unit) return formatValue(v, unit);
+  if (Number.isInteger(v) && Math.abs(v) >= 1000) return groupIndian(v);
+  if (Number.isInteger(v)) return String(v);
+  const a = Math.abs(v);
+  return a >= 100 ? v.toFixed(1) : a >= 1 ? v.toFixed(2) : v.toFixed(3);
+}
+
+type Loose2 = { [k: string]: unknown };
+const rowsN = (n: number, t: AnalysisTable) =>
+  `${n} ${n === 1 ? t.rowsLabel.replace(/s$/, "") : t.rowsLabel}`;
+
+function runQuery(raw: Loose2, data: AnalysisData, i: number): AnalysisStepResult | string {
+  const tkey = typeof raw["table"] === "string" ? (raw["table"] as string) : "districts";
+  const t = data.tables[tkey];
+  if (!t) return `no table "${tkey}"`;
+  const filter: Filter = {
+    exclude: strList(raw["exclude"]),
+    only: strList(raw["only"]),
+    region: str(raw["region"]) ?? null,
+    where: [],
+  };
+  const f = applyFilter(t, filter, [], data);
+  const env: QEnv = { rows: f.rows, derived: {}, table: t, data };
+  // total() sums over every row not left out with "exclude": "only" / "region" / "where" pick a group of that whole
+  const whole = applyFilter(t, { ...filter, only: [], region: null }, [], data);
+  env.base = { rows: whole.rows, derived: {}, table: t, data };
+  const used = new Set<string>();
+  const notes: string[] = [];
+  const derivedUnits: Record<string, Unit> = {};
+
+  // where
+  const whereSrc = str(raw["where"]);
+  if (whereSrc) {
+    const node = parseExpr(whereSrc);
+    idsOf(node, used);
+    const keep = evalQ(node, env).v.map(truthy);
+    env.rows = env.rows.filter((_, k) => keep[k]);
+    notes.push(`rows kept where ${whereSrc}`);
+  }
+  // derive
+  const derive = Array.isArray(raw["derive"]) ? (raw["derive"] as Loose2[]).slice(0, 8) : [];
+  const shownDerived: { name: string; unit: Unit; src: string }[] = [];
+  for (const d of derive) {
+    const name = str(d["name"]);
+    const src = str(d["expr"]);
+    if (!name || !src || !/^[A-Za-z_][A-Za-z0-9_]*$/.test(name)) continue;
+    const node = parseExpr(src);
+    idsOf(node, used);
+    const res = evalQ(node, env);
+    env.derived[name] = res.v;
+    if (res.scalar) (env.scalars ??= new Set()).add(name);
+    else env.scalars?.delete(name);
+    derivedUnits[name] = unitOf(node, t, derivedUnits, asUnit(d["unit"]));
+    shownDerived.push({ name, unit: derivedUnits[name], src });
+  }
+  const label = (key: string) =>
+    t.columns.find((c) => c.key === key)?.label ?? key.replace(/_/g, " ");
+  const unitFor = (key: string): Unit =>
+    derivedUnits[key] ?? t.columns.find((c) => c.key === key)?.unit ?? "";
+  const valueOf = (key: string, k: number): QVal =>
+    key in env.derived
+      ? (env.derived[key]![k] ?? null)
+      : key === "name" || key === "region"
+        ? (env.rows[k]![key] as string)
+        : num(env.rows[k]!, key);
+
+  const title = str(raw["title"]) ?? "Query";
+  const groupBy = str(raw["groupBy"]);
+  const aggs = Array.isArray(raw["aggregate"]) ? (raw["aggregate"] as Loose2[]).slice(0, 8) : [];
+  const order = raw["order"] === "asc" ? "asc" : "desc";
+  const limit =
+    typeof raw["limit"] === "number"
+      ? Math.max(1, Math.min(40, Math.round(raw["limit"])))
+      : undefined;
+  const sortKey = str(raw["sort"]);
+  const lines: string[] = [];
+  let chart: ChartSpec | undefined;
+
+  const scope = [
+    f.scope,
+    f.excluded.length ? `without ${f.excluded.map((r) => r.name).join(", ")}` : "",
+  ]
+    .filter(Boolean)
+    .join("; ");
+
+  if (aggs.length) {
+    const parsed = aggs
+      .map((a) => ({ name: str(a["name"]), src: str(a["expr"]), unit: asUnit(a["unit"]) }))
+      .filter(
+        (a): a is { name: string; src: string; unit: Unit | undefined } => !!a.name && !!a.src,
+      )
+      .map((a) => {
+        const node = parseExpr(a.src);
+        idsOf(node, used);
+        return { ...a, node, u: unitOf(node, t, derivedUnits, a.unit) };
+      });
+    const evalGroup = (rows: TableRow[], idx: number[]) => {
+      const sub: QEnv = {
+        rows,
+        derived: Object.fromEntries(
+          Object.entries(env.derived).map(([k, v]) => [k, idx.map((j) => v[j] ?? null)]),
+        ),
+        table: t,
+        data,
+        parent: env,
+        scalars: env.scalars,
+      };
+      return parsed.map((a) => {
+        const r = evalQ(a.node, sub);
+        if (!r.scalar && rows.length === 1) return r.v[0] ?? null; // one row: its own value
+        if (!r.scalar)
+          throw new Error(
+            `aggregate "${a.name}" must reduce the rows to one value (wrap it in mean(), sum()...)`,
+          );
+        return r.v[0] ?? null;
+      });
+    };
+    if (groupBy) {
+      if (
+        groupBy !== "region" &&
+        groupBy !== "name" &&
+        !(groupBy in env.derived) &&
+        !t.columns.some((c) => c.key === groupBy)
+      )
+        return `cannot group by "${groupBy}"`;
+      const keys = [...new Set(env.rows.map((_, k) => String(valueOf(groupBy, k) ?? "")))].filter(
+        Boolean,
+      );
+      let groups = keys.map((g) => {
+        const idx = env.rows
+          .map((_, k) => k)
+          .filter((k) => String(valueOf(groupBy, k) ?? "") === g);
+        return {
+          g,
+          n: idx.length,
+          vals: evalGroup(
+            idx.map((k) => env.rows[k]!),
+            idx,
+          ),
+        };
+      });
+      const si = Math.max(
+        0,
+        parsed.findIndex((a) => a.name === sortKey),
+      );
+      groups.sort((a, b) => {
+        const x = a.vals[si] ?? null;
+        const y = b.vals[si] ?? null;
+        return isNum(x) && isNum(y) ? (order === "asc" ? x - y : y - x) : 0;
+      });
+      if (limit) groups = groups.slice(0, limit);
+      lines.push(
+        `${title}${new RegExp(`by ${groupBy}`, "i").test(title) ? "" : ` by ${groupBy}`}${scope ? ` (${scope})` : ""}: ` +
+          groups
+            .map(
+              (g) =>
+                `${g.g} (${rowsN(g.n, t)}): ${parsed.map((a, k) => `${a.name.replace(/_/g, " ")} ${fmtQ(g.vals[k] ?? null, a.u)}`).join(", ")}`,
+            )
+            .join("; ") +
+          ".",
+      );
+      const ci = si;
+      const a0 = parsed[ci];
+      if (a0)
+        chart = {
+          kind: "bars",
+          title: `${title}: ${a0.name.replace(/_/g, " ")}`,
+          unit: a0.u,
+          items: groups
+            .filter((g) => isNum(g.vals[ci] ?? null))
+            .map((g) => ({ label: g.g, value: g.vals[ci] as number, tone: "base" as BarTone })),
+          lines: [],
+          legend: [],
+          source: null,
+        };
+    } else {
+      const vals = evalGroup(
+        env.rows,
+        env.rows.map((_, k) => k),
+      );
+      lines.push(
+        `${title} over ${rowsN(env.rows.length, t)}${scope ? ` (${scope})` : ""}: ` +
+          parsed
+            .map((a, k) => `${a.name.replace(/_/g, " ")} = ${fmtQ(vals[k] ?? null, a.u)}`)
+            .join("; ") +
+          ".",
+      );
+    }
+  } else {
+    // a list of rows -- unless every derived value is one number (e.g. a ratio of two lookups): say it once
+    if (shownDerived.length && !sortKey && shownDerived.every((d) => env.scalars?.has(d.name))) {
+      lines.push(
+        `${title}: ` +
+          shownDerived
+            .map(
+              (d) =>
+                `${d.name.replace(/_/g, " ")} = ${fmtQ(env.derived[d.name]?.[0] ?? null, d.unit)}`,
+            )
+            .join("; ") +
+          ".",
+      );
+      for (const d of shownDerived) notes.push(`${d.name.replace(/_/g, " ")} = ${d.src}`);
+      const sources1 = [...used]
+        .map(
+          (k) =>
+            t.columns.find((c) => c.key === k)?.source ??
+            data.constants.find((c) => c.key === k)?.source,
+        )
+        .filter((x): x is string => !!x);
+      if (sources1.length) lines[0] = `${lines[0]} ${cite(sources1)}`;
+      lines.push(
+        `How (the formulas the dashboard ran; describe them in words, do not quote them): ${notes.join("; ")}.`,
+      );
+      return { title, lines, sources: [...new Set(sources1)] };
+    }
+    let idx = env.rows.map((_, k) => k);
+    const sk = sortKey ?? shownDerived[0]?.name;
+    if (sk) {
+      idx = idx
+        .filter((k) => valueOf(sk, k) !== null)
+        .sort((a, b) => {
+          const x = valueOf(sk, a);
+          const y = valueOf(sk, b);
+          return isNum(x) && isNum(y)
+            ? order === "asc"
+              ? x - y
+              : y - x
+            : String(x).localeCompare(String(y));
+        });
+    }
+    const total = idx.length;
+    if (limit) idx = idx.slice(0, limit);
+    const show = (Array.isArray(raw["show"]) ? strList(raw["show"]) : []).filter(
+      (k) => k in env.derived || t.columns.some((c) => c.key === k),
+    );
+    const cols = [
+      ...new Set([...(sk ? [sk] : []), ...shownDerived.map((d) => d.name), ...show]),
+    ].slice(0, 5);
+    cols.forEach((c) => used.add(c));
+    lines.push(
+      `${title}${scope ? ` (${scope})` : ""}: ${rowsN(total, t)}${limit && total > idx.length ? `, first ${idx.length} shown` : ""}${sk ? `, sorted by ${label(sk)} (${order === "asc" ? "lowest" : "highest"} first)` : ""}.`,
+    );
+    idx.forEach((k, r) =>
+      lines.push(
+        `${r + 1}. ${env.rows[k]!.name}: ${cols.map((c) => `${label(c)} ${fmtQ(valueOf(c, k), unitFor(c))}`).join(", ")}`,
+      ),
+    );
+    const ck = (str((raw["chart"] as Loose2 | undefined)?.["y"]) ?? sk ?? cols[0]) as
+      string | undefined;
+    const kind = str((raw["chart"] as Loose2 | undefined)?.["kind"]);
+    const xk = str((raw["chart"] as Loose2 | undefined)?.["x"]);
+    if (kind === "scatter" && xk && ck) {
+      const pts = idx
+        .map((k) => ({ label: env.rows[k]!.name, x: valueOf(xk, k), y: valueOf(ck, k) }))
+        .filter((p): p is { label: string; x: number; y: number } => isNum(p.x) && isNum(p.y))
+        .map((p) => ({ ...p, tone: "base" as BarTone }));
+      if (pts.length >= 3)
+        chart = {
+          kind: "scatter",
+          title,
+          x: { label: label(xk), unit: unitFor(xk) },
+          y: { label: label(ck), unit: unitFor(ck) },
+          points: pts,
+          sources: [],
+        };
+    } else if (kind !== "none" && ck) {
+      const items = idx
+        .map((k) => ({ label: env.rows[k]!.name, value: valueOf(ck, k), tone: "base" as BarTone }))
+        .filter((it): it is { label: string; value: number; tone: BarTone } => isNum(it.value));
+      if (items.length >= 2 && items.every((it) => it.value >= 0))
+        chart = {
+          kind: "bars",
+          title: title.toLowerCase().includes(label(ck).toLowerCase())
+            ? title
+            : `${title}: ${label(ck)}`,
+          unit: unitFor(ck),
+          items,
+          lines: [],
+          legend: [],
+          source: null,
+        };
+    }
+  }
+  for (const d of shownDerived) notes.push(`${d.name.replace(/_/g, " ")} = ${d.src}`);
+  const sources = [...used]
+    .map(
+      (k) =>
+        t.columns.find((c) => c.key === k)?.source ??
+        data.constants.find((c) => c.key === k)?.source,
+    )
+    .filter((x): x is string => !!x);
+  const src = cite(sources);
+  if (src) lines[0] = `${lines[0]} ${src}`;
+  if (notes.length)
+    lines.push(
+      `How (the formulas the dashboard ran; describe them in words, do not quote them): ${notes.join("; ")}.`,
+    );
+  if (f.unknown.length) lines.push(`Not found in the data: ${f.unknown.join(", ")}.`);
+  const missing = [...used]
+    .filter((k) => t.columns.some((c) => c.key === k))
+    .flatMap((k) => f.rows.filter((r) => num(r, k) === null).map((r) => r.name));
+  if (missing.length)
+    lines.push(
+      `No figure for: ${[...new Set(missing)].join(", ")} (left out of sums and averages).`,
+    );
+  if (chart && "source" in chart) chart.source = sources[0] ?? null;
+  if (chart && chart.kind === "scatter") chart.sources = [...new Set(sources)];
+  void i;
+  return { title, lines, chart, sources: [...new Set(sources)] };
+}
+
 /** Run a parsed plan. Steps that are invalid are skipped (and listed), never thrown. */
 export function runAnalysis(plan: { steps: unknown[] }, data: AnalysisData): AnalysisResult | null {
   const ctx: Ctx = { data, stats: {} };
   const steps: AnalysisStepResult[] = [];
   const skipped: string[] = [];
   plan.steps.forEach((raw, i) => {
+    if (raw && typeof raw === "object" && (raw as { op?: unknown }).op === "query") {
+      try {
+        const r = runQuery(raw as Loose2, data, i);
+        if (typeof r === "string") skipped.push(`step ${i + 1} (query): ${r}`);
+        else steps.push(r);
+      } catch (err) {
+        skipped.push(`step ${i + 1} (query): ${err instanceof Error ? err.message : "failed"}`);
+      }
+      return;
+    }
     const step = normStep(raw, i);
     if (typeof step === "string") {
       skipped.push(step);
@@ -1063,7 +1983,7 @@ export function runAnalysis(plan: { steps: unknown[] }, data: AnalysisData): Ana
 
 /** Words that suggest a question needs figures worked out (gates the extra planner call). */
 export const ANALYTIC_QUESTION =
-  /\b(average|mean|median|exclud\w*|without|remov\w*|except|leav(e|ing) out|how many|count|number of|rank\w*|top \d+|bottom \d+|highest|lowest|correlat\w*|relationship|related|compare|comparison|versus|vs\.?|ratio|times (higher|lower|more|less)|gap|difference|percent(age)?|share|total|sum|distribution|spread|outliers?|skew\w*|trend|grew|growth|chart|graph|plot|diagram|visuali[sz]\w*|above|below|more than|less than|fall (under|below|above)|weighted|by region|per region)\b/i;
+  /\b(average|mean|median|exclud\w*|without|remov\w*|except|leav(e|ing) out|how many|count|number of|rank\w*|top \d+|bottom \d+|highest|lowest|correlat\w*|relationship|related|compare|comparison|versus|vs\.?|ratio|times (higher|lower|more|less)|gap|difference|percent(age)?|share|total|sum|distribution|spread|outliers?|skew\w*|trend|grew|growth|chart|graph|plot|diagram|visuali[sz]\w*|above|below|more than|less than|fall (under|below|above)|weighted|by region|per region|contribut\w*|account(s|ed)? for|proportion|fraction|percentile|increase\w*|decrease\w*|change\w*|fell|rose|drop\w*|ratio|divided|multipl\w*|formula|calculate|compute|work out)\b/i;
 
 /** A short reply that continues the previous calculation ("and without Udupi?", "what about stunting?"). */
 const FOLLOW_UP =

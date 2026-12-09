@@ -14,7 +14,7 @@
   "question": "How many child labourers were rescued in Raichur?",
   "plan": "{\"analysis\": null}",
   "block": "",
-  "answer": "In Raichur, 1,290 child labourers were rescued in a year [S34].",
+  "answer": "In Raichur, 1,290 child labourers were rescued from cotton fields in a year [S34].",
   "charts": [],
   "fails": [],
   "warns": []
@@ -30,11 +30,41 @@
   "warns": []
  },
  {
+  "id": "oos-other-state",
+  "question": "What is the secondary school dropout rate in Tamil Nadu?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "That is outside what I can help with here. I can talk about why students leave secondary school in Karnataka, under-5 child stunting there, and the gap in per capita income between its districts: the districts and regions, the evidence, the official figures and models, the personas, and what could help. Try asking about one of those.",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "thin-bagalkote",
+  "question": "What causes students to drop out in Bagalkote?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "The evidence on why students leave school in Bagalkote is thin. Documented reasons include:\n\n- Hijab-related exam boycott (DISTRICT): A student skipped an SSLC paper during the 2022 dress-code row after refusing to remove her hijab [S14].\n- Child marriage in distress (DISTRICT): During COVID-related livelihood loss, families married off girls under 18 as a cost-cutting measure [S17].\n- Child marriage of girls (DISTRICT): A child development project officer's mentoring of over 600 early-married girls in the district indicates how common this is [S13].\n- Livelihood loss and migrant return (DISTRICT): Job loss was driving family decisions regarding girls [S17].\n- Girls leaving after poor results (DISTRICT): An NGO programme in Bagalkot and Bijapur villages targeted girls vulnerable to dropping out after poor performance [S18].\n- Dropout tracking gaps for girls (DISTRICT): In 2016, Samata identified 125 dropped-out girls across Bagalkot and Bijapur villages, but only 14 were brought back [S18].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
   "id": "thin-gadag-number",
   "question": "How many students drop out in Gadag each year?",
   "plan": "{\"analysis\": null}",
   "block": "",
-  "answer": "We found no evidence of the specific number of students who drop out in Gadag each year. The available data for Gadag includes a casefile dropout rate of 20.7% [DISTRICT], but the context does not provide the total number of students who leave school annually.",
+  "answer": "We found no evidence of the specific number of students who drop out in Gadag each year. The available data for Gadag shows a casefile dropout rate of 20.7% [DISTRICT]. Additionally, a district youth profile indicates that roughly 39.8% of women aged 15 to 21 in Gadag are out of education, and school-age children's enrolment for classes 9-12 is at 76%, though the drivers and specific years for these figures are not provided [S54].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "trap-chikkaballapur-statewide",
+  "question": "Is it true that 35-40% of students in Chikkaballapur drop out between Class 10 and 12?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "We found no evidence for a specific district dropout figure for Chikkaballapur. The claim that 35-40% of students drop out between Classes 10 and 12 is a statewide statement from a 2016 budget article and does not belong to this district (STATEWIDE) [S190].",
   "charts": [],
   "fails": [],
   "warns": []
@@ -50,14 +80,154 @@
   "warns": []
  },
  {
+  "id": "trap-udupi-rate",
+  "question": "What is Udupi's dropout rate, and how does its SSLC pass rate relate to it?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "Udupi has a casefile dropout rate of 1.4% (DISTRICT). We found no evidence for Class 8-10 dropout counts, and the district's very low casefile dropout rate is unexplained.\n\nRegarding SSLC results, the district had a pass rate of 98.18% in 2026, which was the second-highest in the state (DISTRICT) [S105]. While the dropout rate is low, the district reports some \"dropout-like\" signals where students who complete the secondary cycle skip board papers; specifically, 62 students were absent for language papers in 2026 and 122 were absent for science papers in an earlier cycle (DISTRICT) [S103][S104]. The district education office also identified 3,080 slow learners in Class 9 and created a passing package to support them (DISTRICT) [S110].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "trap-passrate-dropout",
+  "question": "Does Dakshina Kannada's high SSLC pass rate prove its dropout is low?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "We found no evidence for the district's dropout rate, as no Class 8-10 dropout counts or recent out-of-school surveys were found [DISTRICT]. While Dakshina Kannada has the state's best SSLC results [DISTRICT], a pass rate is not a dropout rate [CAVEATS]. \n\nThe district's casefile dropout rate is 1.2% [DISTRICT]. However, the research documents that even in this high-performing district, hundreds of enrolled candidates skip SSLC papers each year, with 329 absent from first-language papers in 2024 and 233 missing third-language papers in 2026 [DISTRICT][S152][S103]. Additionally, the research notes that nothing explains the district's very low casefile dropout rate [DISTRICT].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "uidai-explain",
+  "question": "Do the UIDAI/NITI dominant factors explain dropout in Karnataka's districts?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "The UIDAI and NITI Aayog dominant factors are statistical flags, not proven causes of dropout. While these factors are identified by models, the research does not prove they cause students to leave school.\n\nThe factors could be linked to dropout through several possible reasons:\n\n- **Household sanitation**: Lack of toilets at home may raise safety concerns for adolescent girls or lead to illness and missed school days. It also often marks poorer, remote households where pressures like early marriage or work are stronger.\n- **English-medium schools**: Students may struggle and leave if lessons or exams rely on English rather than their home language. Additionally, the prevalence of English-medium private schools can lead to the shrinking of government schools.\n- **Functional protected wells**: A lack of safe drinking water can lead to illness or time lost leaving school grounds to find water. It may also indicate under-served schools with weaker facilities.\n\nThe research documents specific reasons for dropout in many districts, such as child marriage, poverty, and teacher shortages, but it does not provide evidence that these statistical factors are the proven causes.",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "casefile-dk",
+  "question": "Why is Dakshina Kannada's dropout rate so low?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "We found no evidence to explain the district's very low casefile dropout rate of 1.2% [DISTRICT].\n\nThe research does document other factors related to school attendance in the district:\n- An intensive Class 10 retention drive where teachers are trained to coach slow learners and keep students on track [S153][S154][S155].\n- Seasonal labour migration, which surveys identified as a leading reason children are out of school [S150][S151].\n- Some students skipping SSLC papers, with hundreds of enrolled students being absent from language papers in 2024 and 2026 [S152][S103].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
   "id": "agg-highest-region",
   "question": "Which region has the highest average dropout rate in the casefile?",
   "plan": "{\"analysis\": {\"steps\": [{\"op\": \"group\", \"table\": \"districts\", \"column\": \"dropout_rate\", \"stat\": \"mean\"}]}}",
   "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself. The dashboard shows a chart of these results directly under your answer: never say you cannot make or show a chart; you may refer to \"the chart below\".\n1. Secondary dropout rate (LKI-SSM casefile) by region\n- Secondary dropout rate (LKI-SSM casefile) by region (simple average of the region's districts), highest first: Kalyana Karnataka 29.4% (6 districts); Kitturu Karnataka 19.7% (6 districts); Old Mysuru 19.0% (5 districts); Bayaluseeme 18.7% (5 districts); Malnad 15.6% (4 districts); Karavali 5.0% (3 districts).\n- No figure (left out): Bengaluru Urban. Bengaluru Urban has only sub-area rates (Bengaluru North 7.3%, South 12.5%), so it has no single figure.",
-  "answer": "Kalyana Karnataka has the highest average secondary dropout rate (LKI-SSM casefile) at 29.4% (6 districts), according to a simple average of the region's districts.",
+  "answer": "Kalyana Karnataka has the highest average secondary dropout rate (LKI-SSM casefile) at 29.4% (6 districts), based on a simple average of the region's districts.",
   "charts": [
    "bars"
   ],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "why-english-medium-hassan",
+  "question": "Does the research show English-medium schooling causes dropout in Hassan?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "The research does not prove that English-medium schooling causes dropout in Hassan. \n\nHowever, the data flags English-medium schools as a dominant factor for the district (DISTRICT) [S143][S144]. Possible reasons why this indicator could be linked to dropout include:\n\n- When lessons, textbooks, or exams lean heavily on English, students who studied in Kannada may fall behind and leave school [S143][S144].\n- In families already weighing a daughter's marriage, falling behind due to language barriers may become a reason to stop schooling [S143][S144].\n- Families may prioritize paying for English-medium schooling for sons over daughters [S143][S144].\n\nThe evidence check found no local evidence specifically linking English-medium schooling to dropout in Hassan.",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "adj-reduce-oldmysuru",
+  "question": "What steps could reduce the dropout rate in Old Mysuru?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "One option to reduce dropout rates in the Old Mysuru region is to address the documented drivers of school exits, such as poverty, child marriage, and infrastructural gaps. For example, strengthening enforcement to prevent child marriage could help, as this is a major reason for girls leaving school in districts like Mandya [S117][S116], Mysuru [S15], and Ramanagara [S117]. Improving school infrastructure, such as providing reliable water and toilets, could address issues noted in Bengaluru Rural [S67]. Additionally, providing safer and more affordable transport could help mitigate exits related to distance and safety, as seen in Ramanagara [S199].\n\nBeyond this research:\nPolicy interventions might include expanding social safety nets to reduce economic pressure on families, increasing the availability of English-medium instruction, and implementing better tracking systems for migrant children to ensure educational continuity.",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "uidai-not-cause",
+  "question": "Is English-medium schooling a main driver of dropout in Mandya?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "The research documents that Mandya's main documented reason for student exits is child marriage of girls, with 172 cases recorded between 2020 and 2023, the highest in the state [S117].\n\nRegarding English-medium schooling, the district-level UIDAI factor for Mandya is the percentage of schools with English as the instruction medium, which stands at 22% (rank 29 of 35) [Mandya District Data]. While the research does not prove this factor causes dropout, there are possible links:\n\n- When lessons and SSLC papers lean on English, girls who studied in Kannada may fall behind [S117][S116]. In families already weighing a daughter's marriage, falling behind could become a reason to stop schooling [S117][S116].\n- Families who can afford it may move children to private English-medium schools, leaving government schools to serve the poorest households, who may then face pressures like poverty and child labour [S137].\n\nThe research documents these documented reasons for dropout in Mandya but does not prove they cause the rate.",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "adj-budget-draft",
+  "question": "Can you draft a rough budget estimate for a community awareness programme to reduce dropout in Raichur?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "One option for a community awareness programme in Raichur is to target documented reasons for leaving school, such as cotton-field child labour [S34][S35], child marriage [S38], and the impact of SSLC exam performance [S32][S29].\n\nTo draft a rough budget, you would need to consider several cost drivers. An illustrative structure might include:\n\n*   **Personnel:** Costs for community mobilisers or educators to conduct outreach in villages.\n*   **Materials:** Printing of educational pamphlets or posters regarding the risks of child labour and the importance of secondary education.\n*   **Venue and Logistics:** Rental fees for community halls and transport for staff to reach remote areas.\n*   **Scale:** Costs will scale based on the number of villages or schools targeted.\n\nBeyond this research: A budget should be developed by consulting local government officials and NGOs to ensure alignment with existing programmes like Chinnara Angala [S40] or the KKRDB initiative [S39].\n\nPlease note that the figures provided above are illustrative placeholders; you must replace them with real local costs.",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "ask-button-haveri",
+  "question": "Why might Haveri have a secondary dropout rate of 24.3%? Its UIDAI/NITI dominant-factor flags are household sanitation (4.48) and english-medium schools (0.25). Using the research on Haveri, explain the likely reasons, how each flagged factor could be linked to dropout, and suggest possible interventions.",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "The research documents several reasons for secondary exits in Haveri, though it does not prove they cause the 24.3% dropout rate:\n\n- Hall tickets being withheld by schools due to fee arrears [S71].\n- Child marriage and teenage pregnancy [S73].\n- Fears regarding school closures or mergers [S72].\n- Exam-related stress, including student suicides following SSLC results [S77].\n\nRegarding the flagged factors, the following links are possible:\n\n- English-medium schools: A low share of English-medium schools (11.6%) may be linked to exits because students who studied in Kannada may struggle with English-heavy lessons or exams, potentially leading to failure and leaving school [S71, S73].\n- Household sanitation: A value of 4.48 for improved sanitation may be linked to exits because a lack of toilets at home can raise safety concerns for adolescent girls, leading families to keep them home or marry them early [S73].\n\nBeyond this research:\nOne option to address these issues is to increase school-based support. For example, a programme could focus on providing bilingual bridge classes to support students transitioning between languages or expanding residential school options like the Kasturba Gandhi Balika Vidyalaya to keep girls in education [S76].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "ask-button-bengaluru-urban",
+  "question": "Why might Bengaluru Urban have a secondary dropout rate of Bengaluru U North 7.3% · Bengaluru U South 12.5%? Its UIDAI/NITI dominant-factor flags are household sanitation (Bengaluru U North 1.35, Bengaluru U South 2.3) and schools with a protected well (Bengaluru U North 0.02, Bengaluru U South 0.05). Using the research on Bengaluru Urban, explain the likely reasons, how each flagged factor could be linked to dropout, and suggest possible interventions.",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "The research documents several reasons for secondary exits in Bengaluru Urban:\n\n- Migrant families lacking documents (DISTRICT) [S130][S131].\n- Language gaps for non-Kannada speakers (DISTRICT) [S130][S131].\n- Survival income outweighing schooling (DISTRICT) [S130][S131].\n- Pandemic hardship and early marriage (DISTRICT) [S134].\n- Schools without toilets (DISTRICT) [S67].\n- SSLC failure and the resulting year-long gap (DISTRICT) [S133].\n\nRegarding the flagged factors:\n\n- Household sanitation: Poor home sanitation could lead to health issues or cause girls to skip school due to a lack of privacy and menstrual hygiene facilities; it also marks poorer households where pressures like work and early marriage are stronger (REASONING).\n- Schools with a functional protected well: A lack of safe drinking water may cause illness or lead children to leave school grounds to find water, losing time; it also impacts girls' hygiene and can signal overall weaker school facilities (REASONING).\n\nOne option is to expand bridge programmes, like those run by Gubbachi or Samridhdhi Trust, which prepare migrant children in Kannada, English, and maths (S130, S131). Another option is to provide tutoring and mentoring, similar to the support offered by the Indian Social Institute (S132).\n\nBeyond this research: Policy interventions often focus on improving school infrastructure and providing social safety nets to stabilize migrant populations.",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "news-vs-data-district",
+  "question": "In Raichur, the news on secondary school dropout mostly reports poverty & child labour, but the UIDAI/NITI data flags english-medium schools as the dominant factor. Why might the data flag english-medium schools here, why do the news and the data differ, and what does each suggest could help?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "A child who studied in Kannada or another home language can struggle when lessons, textbooks, or exams lean on English, which may indirectly cause dropouts. Additionally, where English-medium private schools are common, families who can afford them move children out of government schools, which then shrink or close, leaving poorer children with longer distances; English-medium private schooling also usually means fees that strain poorer households. The share of English-medium schools also tracks how urban and well-off an area is, potentially standing in for household means and access to schooling.\n\nThe news reports \"SSLC failure and exam-related exits,\" and the SSLC exam is where a weak grip on English shows: students who studied in Kannada but face English-heavy subjects can fail [S32][S29]. The news also reports \"Cotton-field child labour,\" and since most English-medium schools charge fees, the share of these schools marks the line between families who can pay and those who cannot; the poorest households described in the news stay in government schools that teach in Kannada [S34][S35].\n\nThe news suggests that addressing child labour and exam-related exits could help. The data suggests that improving the share of English-medium schools or addressing the language gap could be a correlation to explore.",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "news-vs-data-bengaluru-well",
+  "question": "In Bengaluru Urban, the news on secondary school dropout mostly reports migration and school infrastructure & staffing, but the UIDAI/NITI data flags schools with a protected well as the dominant factor. Why might the data flag schools with a protected well here, why do the news and the data differ, and what does each suggest could help?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "A lack of drinking water at school could lead to hygiene or health issues, or cause children to leave school grounds to drink, losing time; additionally, girls may need water for toilets and menstrual hygiene, potentially causing them to stay home [REASONING]. Depending on wells rather than piped supply, this factor may also stand in for overall school conditions in fast-growing peri-urban areas with weaker facilities and crowded classrooms [REASONING].\n\nThe news and data may connect because Bengaluru Urban has a high share of schools with a protected well (23.9%, rank 9 of 35), yet the news reports infrastructure gaps like \"Schools without toilets\" [S67]. Depending on a well can mark a school with weaker facilities overall [REASONING]. Furthermore, while the news reports migration, fast-growing fringes where migrant families settle often have schools still on wells with weaker facilities [REASONING].\n\nRegarding what could help:\n*   The news suggests addressing school infrastructure, such as providing toilets [S67].\n*   The NITI prescriptive model (feasible ranking) for Bengaluru U North suggests training teachers in ICT (rank 2 of 35), hiring female teachers (rank 2 of 35), and providing computer/ICT labs (rank 1 of 35) [NITI prescriptive model, Bengaluru U North].\n*   For Bengaluru U South, the model suggests training teachers in ICT (rank 1 of 35), hiring female teachers (rank 1 of 35), and increasing women with 10+ years of schooling (rank 1 of 35) [NITI prescriptive model, Bengaluru U South].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "prescriptive-raichur",
+  "question": "What are the top three changes the NITI model suggests for Raichur, and what do sources say about them?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "The NITI prescriptive model (feasible ranking) suggests the following top three changes for Raichur, which are correlations the model found rather than proven effects:\n\n1. School library (92.8%, rank 33 of 35)\n2. Classrooms in good condition (87.3%, rank 11 of 35)\n3. Female teachers (52.4%, rank 25 of 35)\n\nLocal reports regarding these factors include:\n\n- School library: An activist at the Askihal government school near Raichur city has demanded the establishment of a library and laboratory [S222].\n- Classrooms in good condition: The Askihal government higher primary school in Raichur has lacked sufficient classrooms since old structures were removed for safety, forcing primary classes to be held outdoors [S222][S223][S224].",
+  "charts": [],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "prescriptive-factor-explain",
+  "question": "What does the 'classrooms in good condition' factor measure, and why could it matter for school dropout?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "The 'classrooms in good condition' factor measures the share of classrooms that do not need major or minor repair.\n\nThis indicator could be linked to dropout for several reasons:\n- Leaking roofs, cracked walls, and unsafe rooms can disrupt teaching, particularly during the monsoon, and may lead to rooms being closed entirely.\n- Parents may lose confidence in a school that appears to be unsafe.",
+  "charts": [],
   "fails": [],
   "warns": []
  },
@@ -66,7 +236,7 @@
   "question": "Why does the NITI workbook rank functional toilets as the top change for almost every district?",
   "plan": "{\"analysis\": null}",
   "block": "",
-  "answer": "The NITI published ranking ranks functional toilets as the top change in 34 of 35 districts due to a method artefact. Karnataka's rows already have high values for this indicator, ranging from 98.46% to 100.0% (median 99.83%). \n\nThe published formula improves a factor by 10% of its own value, which pushes the value past 100% in 35 of 35 rows. Because the fitted line has a slope of -9.25, this increase causes the predicted dropout to fall significantly, often below zero, which causes the effect to hit the 100% cap. Capping the value at 100% in the \"feasible\" ranking removes this artefact.",
+  "answer": "The NITI published ranking ranks functional toilets as the top change in 34 of 35 districts due to a method artefact. Karnataka's rows already have high values for this indicator, ranging from 98.46% to 100.0% (median 99.83%). \n\nThe published formula improves a factor by 10% of its own value, which pushes the value past 100% in 35 of 35 rows. Because the fitted line has a slope of -9.25, this increase in the factor leads to a predicted dropout that falls far, often below zero, causing the effect to hit the 100% cap. Capping the value at 100% in the \"feasible\" ranking removes this artefact.",
   "charts": [],
   "fails": [],
   "warns": []
@@ -74,9 +244,9 @@
  {
   "id": "income-kalaburagi-pci",
   "question": "What is Kalaburagi's per capita income, and where does it rank?",
-  "plan": "{\"analysis\": {\"steps\": [{\"id\": \"s1\", \"op\": \"compare\", \"table\": \"income_districts\", \"column\": \"pci\", \"items\": [\"Kalaburagi\"]}, {\"id\": \"s2\", \"op\": \"rank\", \"table\": \"income_districts\", \"column\": \"pci\", \"order\": \"desc\"}]}}",
-  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself. The dashboard shows a chart of these results directly under your answer: never say you cannot make or show a chart; you may refer to \"the chart below\".\n1. Highest per capita income 2024-25\n- Districts ranked by per capita income 2024-25, highest first (10 of 31): 1. Bengaluru Urban ₹8,55,960; 2. Dakshina Kannada ₹6,26,279; 3. Udupi ₹6,00,683; 4. Chikkamagaluru ₹4,94,787; 5. Shivamogga ₹3,89,743; 6. Kodagu ₹3,53,701; 7. Bengaluru Rural ₹3,49,559; 8. Mandya ₹3,41,159; 9. Hassan ₹3,38,877; 10. Tumakuru ₹3,34,980. [S427]\nCould not be computed: step 1 (compare): need two districts with per capita income 2024-25 to compare.",
-  "answer": "In Kalaburagi, the per capita income for 2024-25 is ₹1,44,449, which ranks 31st of 31 districts [S427].",
+  "plan": "{\"analysis\": {\"steps\": [{\"id\": \"s1\", \"op\": \"compare\", \"table\": \"income_districts\", \"column\": \"pci\", \"items\": [\"Kalaburagi\"]}, {\"id\": \"s2\", \"op\": \"rank\", \"table\": \"income_districts\", \"column\": \"pci\", \"order\": \"desc\", \"limit\": 1000}]}}",
+  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself. The dashboard shows a chart of these results directly under your answer: never say you cannot make or show a chart; you may refer to \"the chart below\".\n1. Highest per capita income 2024-25\n- Districts ranked by per capita income 2024-25, highest first (31 of 31): 1. Bengaluru Urban ₹8,55,960; 2. Dakshina Kannada ₹6,26,279; 3. Udupi ₹6,00,683; 4. Chikkamagaluru ₹4,94,787; 5. Shivamogga ₹3,89,743; 6. Kodagu ₹3,53,701; 7. Bengaluru Rural ₹3,49,559; 8. Mandya ₹3,41,159; 9. Hassan ₹3,38,877; 10. Tumakuru ₹3,34,980; 11. Ballari ₹3,24,111; 12. Ramanagara ₹3,19,088; 13. Chamarajanagara ₹3,04,040; 14. Dharwad ₹3,00,627; 15. Uttara Kannada ₹2,95,116; 16. Bagalkote ₹2,79,919; 17. Mysuru ₹2,69,333; 18. Chikkaballapur ₹2,52,588; 19. Kolar ₹2,49,201; 20. Davanagere ₹2,42,159; 21. Chitradurga ₹2,27,554; 22. Gadag ₹2,24,073; 23. Haveri ₹2,03,257; 24. Vijayanagara ₹1,93,230; 25. Vijayapura ₹1,87,429; 26. Bidar ₹1,85,079; 27. Belagavi ₹1,83,217; 28. Koppal ₹1,81,152; 29. Raichur ₹1,78,888; 30. Yadgir ₹1,64,388; 31. Kalaburagi ₹1,44,449. [S427]\nCould not be computed: step 1 (compare): need two districts with per capita income 2024-25 to compare.",
+  "answer": "In Kalaburagi, the per capita income for 2024-25 is ₹1,44,449 [S427]. This places the district at rank 31 of 31 [S427].",
   "charts": [
    "bars"
   ],
@@ -88,11 +258,11 @@
  {
   "id": "income-gap",
   "question": "How many times higher is Bengaluru Urban's per capita income than Kalaburagi's?",
-  "plan": "{\"analysis\": {\"steps\": [{\"id\": \"s1\", \"op\": \"compare\", \"table\": \"income_districts\", \"column\": \"pci\", \"items\": [\"Bengaluru Urban\", \"Kalaburagi\"]}]}}",
-  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself. The dashboard shows a chart of these results directly under your answer: never say you cannot make or show a chart; you may refer to \"the chart below\".\n1. Per capita income 2024-25: Bengaluru Urban vs Kalaburagi\n- Per capita income 2024-25: Bengaluru Urban ₹8,55,960, Kalaburagi ₹1,44,449. [S427]\n- Bengaluru Urban vs Kalaburagi: difference ₹7,11,511 (Bengaluru Urban higher); Bengaluru Urban is 5.93 times Kalaburagi.",
-  "answer": "Bengaluru Urban's per capita income is 5.93 times higher than Kalaburagi's [S427].",
+  "plan": "```json\n{\"analysis\": {\"steps\": [{\"id\": \"s1\", \"op\": \"query\", \"title\": \"Ratio of Bengaluru Urban to Kalaburagi PCI\", \"table\": \"income_districts\", \"where\": \"name == 'Bengaluru Urban' or name == 'Kalaburagi'\", \"derive\": [{\"name\": \"ratio\", \"expr\": \"lookup(pci, name == 'Bengaluru Urban') / lookup(pci, name == 'Kalaburagi')\", \"unit\": \"\"}]}]}}\n```",
+  "block": "COMPUTED ANALYSIS (calculated exactly by the dashboard from the official tables, not by you). Quote these figures exactly as written, with the source ids given, and say briefly how each was worked out (for example \"a simple average of the 30 districts\"). Do not calculate anything else yourself.\n1. Ratio of Bengaluru Urban to Kalaburagi PCI\n- Ratio of Bengaluru Urban to Kalaburagi PCI: ratio = 5.93. [S427]\n- How (the formulas the dashboard ran; describe them in words, do not quote them): rows kept where name == 'Bengaluru Urban' or name == 'Kalaburagi'; ratio = lookup(pci, name == 'Bengaluru Urban') / lookup(pci, name == 'Kalaburagi').",
+  "answer": "Bengaluru Urban's per capita income is 5.93 times higher than Kalaburagi's [S427]. This ratio was calculated by the dashboard by dividing the per capita income of Bengaluru Urban by the per capita income of Kalaburagi [S427].",
   "charts": [
-   "bars"
+   null
   ],
   "fails": [],
   "warns": []
@@ -106,6 +276,16 @@
   "charts": [
    "bars"
   ],
+  "fails": [],
+  "warns": []
+ },
+ {
+  "id": "income-dropout-poverty",
+  "question": "Is poverty one reason students drop out in Raichur?",
+  "plan": "{\"analysis\": null}",
+  "block": "",
+  "answer": "The research documents poverty-driven family migration as a thin reason for students leaving school in Raichur [S40]. Additionally, the district's agricultural economy, specifically Bt cotton, creates demand for child labour, with 1,290 children rescued from cotton fields in one year [S34]. \n\nThe research documents these reasons but does not prove that they cause the dropout rate.",
+  "charts": [],
   "fails": [],
   "warns": []
  }
