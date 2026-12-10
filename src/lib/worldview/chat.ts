@@ -47,7 +47,7 @@ export interface StreamOptions {
   context: string;
   messages: ChatTurn[];
   /** "plan" asks the Worker's planner for a JSON plan of calculations instead of an answer. */
-  mode?: "answer" | "plan";
+  mode?: "answer" | "plan" | "persona_profile" | "persona_card" | "persona_answer";
   signal?: AbortSignal;
   /** Called with each new piece of text. */
   onDelta: (text: string) => void;
@@ -63,7 +63,7 @@ export async function streamChat(opts: StreamOptions): Promise<string> {
       body: JSON.stringify({
         context: opts.context,
         messages: opts.messages,
-        ...(opts.mode === "plan" ? { mode: "plan" } : {}),
+        ...(opts.mode && opts.mode !== "answer" ? { mode: opts.mode } : {}),
       }),
       ...(opts.signal ? { signal: opts.signal } : {}),
     });

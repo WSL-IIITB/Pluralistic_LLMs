@@ -90,6 +90,11 @@ export function usePersonaExtras(personaId: string | null): PersonaExtras | null
   );
   useEffect(() => {
     if (!personaId) return;
+    // personas made in the browser (and drafts) have no published extras file: don't ask for one
+    if (personaId.startsWith("custom-") || personaId === "draft") {
+      setState({ id: personaId, data: null });
+      return;
+    }
     let alive = true;
     let load = loaders.get(personaId);
     if (!load) {

@@ -73,6 +73,13 @@ def write_persona_library() -> None:
         total += os.path.getsize(os.path.join(OUT, "persona-extras", f"{p['id']}.json"))
     print(f"  persona-extras/: {len(lib['personas'])} files, {total // 1024} KB")
     write("persona-eval.json", get("/api/persona-eval"))
+    # what the static site needs to write, check and ask personas through the chat Worker (personaGen.ts):
+    # one file per district, fetched only when someone creates or asks a persona there
+    total = 0
+    for d in lib["districts"]:
+        write(f"persona-gen/{d['districtId']}.json", get(f"/api/persona-library/gen-context/{d['districtId']}"), quiet=True)
+        total += os.path.getsize(os.path.join(OUT, "persona-gen", f"{d['districtId']}.json"))
+    print(f"  persona-gen/: {len(lib['districts'])} files, {total // 1024} KB")
 
 
 STUNTING_QUERY = re.compile(r"stunt|malnutri|malnourish|undernutri|undernourish|child nutrition", re.I)

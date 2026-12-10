@@ -9,7 +9,10 @@
 
 import { create } from "zustand";
 
-import { apiUrl, assetUrl, STATIC_DATA } from "./api";
+import { apiUrl, assetUrl, dataUrl, STATIC_DATA } from "./api";
+import { CHAT_URL, ChatError, streamChat, type StreamOptions } from "./chat";
+import { useChatStore } from "./chatStore";
+import * as gen from "./personaGen";
 import type { PersonaCard, PersonaStudyLens, PersonaStuntingLens } from "./personaCards";
 import type { StudyTopic } from "./stunting";
 
@@ -85,8 +88,17 @@ export interface AskResult {
   provider: string;
 }
 
-/** Generating, saving and asking need the backend; the static site only shows the library. */
+/** The backend is there (the stunting pipeline run needs it; nothing else in this file does any more). */
 export const LIBRARY_LIVE = !STATIC_DATA;
+
+/**
+ * Creating, fine-tuning and asking personas: through the backend, or on the static site through the chat
+ * Worker's persona modes (personaGen.ts), with the user's own personas kept in this browser.
+ */
+export const PERSONA_VIA_WORKER = STATIC_DATA && !!CHAT_URL;
+export const PERSONA_TOOLS_LIVE = LIBRARY_LIVE || PERSONA_VIA_WORKER;
+/** Shown as the model that wrote a persona or answer on the static site. */
+const WORKER_PROVIDER = "Gemma (through the chat Worker)";
 
 /** The library id of a curated regional persona (it lives in the district its card names). */
 const CURATED_DISTRICT: Record<string, string> = {
@@ -172,11 +184,12 @@ export const usePersonaLibrary = create<LibraryState>((set, get) => ({
       const d = await getJson<{ districts: LibraryDistrict[]; personas: LibraryPersona[] }>(
         assetUrl("data/persona-library.json"),
       );
+      const all = [...d.personas, ...(STATIC_DATA ? Object.values(readLocalPersonas()) : [])];
       set({
         status: "ready",
         districts: d.districts,
-        personas: d.personas.map(summarise),
-        full: Object.fromEntries(d.personas.map((p) => [p.id, p])),
+        personas: all.map(summarise),
+        full: Object.fromEntries(all.map((p) => [p.id, p])),
       });
     };
     try {
@@ -210,7 +223,174 @@ export const usePersonaLibrary = create<LibraryState>((set, get) => ({
   },
 }));
 
-// ── Actions (backend only) ───────────────────────────────────────────────────
+// ── Personas made in this browser (static site) ──────────────────────────────
+
+const LOCAL_KEY = "wv.customPersonas";
+
+function readLocalPersonas(): Record<string, LibraryPersona> {
+  try {
+    const v = JSON.parse(window.localStorage.getItem(LOCAL_KEY) ?? "{}") as unknown;
+    return v && typeof v === "object" ? (v as Record<string, LibraryPersona>) : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeLocalPersonas(map: Record<string, LibraryPersona>): void {
+  try {
+    window.localStorage.setItem(LOCAL_KEY, JSON.stringify(map));
+  } catch {
+    throw new Error("This browser would not save the persona (storage is full or blocked).");
+  }
+}
+
+/** Raised when the chat Worker needs the team passphrase first. */
+export class PassphraseNeeded extends Error {
+  constructor() {
+    super("Enter the team passphrase to use the persona tools.");
+  }
+}
+
+/** One persona-mode call to the chat Worker; returns the model's full reply text. */
+async function worker(
+  mode: NonNullable<StreamOptions["mode"]>,
+  context: string,
+  user: string,
+): Promise<string> {
+  const passphrase = useChatStore.getState().passphrase;
+  if (!CHAT_URL)
+    throw new Error("The chat service is not configured for this copy of the dashboard.");
+  if (!passphrase) throw new PassphraseNeeded();
+  try {
+    return await streamChat({
+      url: CHAT_URL,
+      passphrase,
+      mode,
+      context,
+      messages: [{ role: "user", content: user }],
+      onDelta: () => {},
+    });
+  } catch (e) {
+    if (e instanceof ChatError && e.code === "unauthorized") {
+      useChatStore.getState().lock();
+      throw new PassphraseNeeded();
+    }
+    if (e instanceof ChatError && e.code === "rate_limited")
+      throw new Error(
+        `Too many requests just now: wait about ${e.retryAfter ?? 60} seconds and try again.`,
+      );
+    throw e;
+  }
+}
+
+const genContexts = new Map<string, Promise<gen.GenContext>>();
+function genContext(districtId: string): Promise<gen.GenContext> {
+  let p = genContexts.get(districtId);
+  if (!p) {
+    p = getJson<gen.GenContext>(
+      dataUrl(`/api/persona-library/gen-context/${encodeURIComponent(districtId)}`),
+    );
+    p.catch(() => genContexts.delete(districtId));
+    genContexts.set(districtId, p);
+  }
+  return p;
+}
+
+async function generateViaWorker(
+  districtId: string,
+  gender: Gender,
+  traits: Record<string, string>,
+): Promise<LibraryPersona> {
+  const ctx = await genContext(districtId);
+  const library = Object.values(usePersonaLibrary.getState().full);
+  const profile = await worker(
+    "persona_profile",
+    JSON.stringify(gen.profileInput(ctx, gender, traits, library)),
+    gen.PROFILE_REQUEST,
+  );
+  const record = gen.recordFromProfile(
+    gen.parseModelJson(profile),
+    ctx,
+    gender,
+    traits,
+    WORKER_PROVIDER,
+  );
+  const card = await worker(
+    "persona_card",
+    JSON.stringify(gen.cardInput(record)),
+    gen.CARD_REQUEST,
+  );
+  record.card = gen.cleanCard(gen.parseModelJson(card));
+  const wrong = gen.misplaced(record, ctx);
+  if (wrong)
+    throw new Error(`The card placed them in ${wrong}, not ${ctx.districtName}. Try again.`);
+  return {
+    ...record,
+    id: "draft",
+    source: "draft",
+    version: await gen.personaVersion(record, ctx.regionName),
+  } as LibraryPersona;
+}
+
+async function saveLocal(persona: LibraryPersona): Promise<LibraryPersona> {
+  const ctx = await genContext(persona.districtId);
+  const record = gen.cleanRecord(
+    persona as unknown as gen.GenRecord & Record<string, unknown>,
+    ctx,
+  );
+  const map = readLocalPersonas();
+  const editing =
+    persona.source === "custom" && persona.id.startsWith("custom-") && !!map[persona.id];
+  const id = editing
+    ? persona.id
+    : `custom-${record.districtId}-${record.gender}-${Math.random().toString(16).slice(2, 8)}`;
+  const now = new Date().toISOString();
+  const saved = {
+    ...record,
+    id,
+    source: "custom",
+    createdAt: (editing ? map[id]?.createdAt : undefined) ?? now,
+    updatedAt: now,
+    version: await gen.personaVersion(record, ctx.regionName),
+  } as LibraryPersona;
+  writeLocalPersonas({ ...map, [id]: saved });
+  return saved;
+}
+
+async function askViaWorker(
+  persona: LibraryPersona,
+  question: string,
+  topic: StudyTopic,
+): Promise<AskResult> {
+  const ctx = await genContext(persona.districtId);
+  const record = persona as unknown as gen.GenRecord;
+  const t = (["dropout", "stunting", "income"] as const).find((x) => x === topic) ?? "dropout";
+  // always on the district's evidence here: the live site is not a general chatbot
+  const evidence = gen.askEvidence(ctx, t, record);
+  const [generic, withPersona] = await Promise.all([
+    worker("persona_answer", gen.answerContext(null, evidence), question),
+    worker(
+      "persona_answer",
+      gen.answerContext(gen.buildPrompt(record, ctx.regionName), evidence),
+      question,
+    ),
+  ]);
+  return {
+    question,
+    personaId: persona.id,
+    personaVersion: persona.version ?? (await gen.personaVersion(record, ctx.regionName)),
+    evidence: { used: !!evidence, district: persona.districtName, topic },
+    generic: gen.parseAnswer(generic),
+    persona: gen.parseAnswer(withPersona),
+    // the backend compares the answers with a sentence-embedding model the browser doesn't have; no score
+    similarity: null,
+    onlyWithPersona: [],
+    onlyWithout: [],
+    provider: WORKER_PROVIDER,
+  };
+}
+
+// ── Actions ──────────────────────────────────────────────────────────────────
 
 const json = (body: unknown, method = "POST"): RequestInit => ({
   method,
@@ -233,17 +413,37 @@ export function generatePersona(
   traits: GenerateTraits,
 ): Promise<LibraryPersona> {
   const clean = Object.fromEntries(Object.entries(traits).filter(([, v]) => v && v.trim()));
+  if (PERSONA_VIA_WORKER)
+    return generateViaWorker(districtId, gender, clean as Record<string, string>);
   return getJson(
     apiUrl("/api/persona-library/generate"),
     json({ districtId, gender, traits: clean }),
   );
 }
 
-export function rebuildCard(persona: LibraryPersona): Promise<PersonaCard> {
+export async function rebuildCard(persona: LibraryPersona): Promise<PersonaCard> {
+  if (PERSONA_VIA_WORKER) {
+    const ctx = await genContext(persona.districtId);
+    const record = gen.cleanRecord(
+      persona as unknown as gen.GenRecord & Record<string, unknown>,
+      ctx,
+    );
+    return gen.cleanCard(
+      gen.parseModelJson(
+        await worker("persona_card", JSON.stringify(gen.cardInput(record)), gen.CARD_REQUEST),
+      ),
+    );
+  }
   return getJson(apiUrl("/api/persona-library/card"), json({ persona }));
 }
 
 export async function saveCustomPersona(persona: LibraryPersona): Promise<LibraryPersona> {
+  if (PERSONA_VIA_WORKER) {
+    const saved = await saveLocal(persona);
+    usePersonaLibrary.setState((s) => ({ full: { ...s.full, [saved.id]: saved } }));
+    await usePersonaLibrary.getState().load(true);
+    return saved;
+  }
   const editing = persona.source === "custom" && persona.id.startsWith("custom-");
   const saved = await getJson<LibraryPersona>(
     apiUrl(
@@ -259,9 +459,14 @@ export async function saveCustomPersona(persona: LibraryPersona): Promise<Librar
 }
 
 export async function deleteCustomPersona(id: string): Promise<void> {
-  await getJson(apiUrl(`/api/persona-library/custom/${encodeURIComponent(id)}`), {
-    method: "DELETE",
-  });
+  if (PERSONA_VIA_WORKER) {
+    const map = readLocalPersonas();
+    delete map[id];
+    writeLocalPersonas(map);
+  } else
+    await getJson(apiUrl(`/api/persona-library/custom/${encodeURIComponent(id)}`), {
+      method: "DELETE",
+    });
   usePersonaLibrary.setState((s) => {
     const full = { ...s.full };
     delete full[id];
@@ -276,6 +481,7 @@ export function askWithAndWithout(
   useEvidence: boolean,
   topic: StudyTopic = "dropout",
 ): Promise<AskResult> {
+  if (PERSONA_VIA_WORKER) return askViaWorker(persona, question, topic);
   const body =
     persona.source === "draft"
       ? { persona, question, useEvidence, topic }

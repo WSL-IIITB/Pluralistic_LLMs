@@ -92,8 +92,23 @@ A man and a woman for every district, kept independent of the dropout study
   generate, edit, save). Stored in `backend/app/data/persona_library/custom/` (git-ignored).
 
 "Ask a question" answers the same question twice with identical evidence — without a persona and as
-the persona — and shows how far they differ. Generating, saving and asking need the backend; the
-static site shows the library read-only (`public/data/persona-library.json`).
+the persona — and shows how far they differ.
+
+On the published (static) site the same tools run through the chat Worker, behind the team passphrase
+(`src/lib/worldview/personaGen.ts`, `PERSONA_VIA_WORKER` in `personaLibrary.ts`):
+
+- `scripts/export_static_data.py` writes `public/data/persona-gen/<districtId>.json` per district (served from
+  `/api/persona-library/gen-context/<id>`): the region brief, the encyclopedia excerpt and taluks the generator
+  reads, the word lists the place check uses, and the dropout / stunting / income evidence `ask` hands to answers.
+- The Worker's `persona_profile`, `persona_card` and `persona_answer` modes hold the backend's own prompts
+  (copied into `proxy/src/chatRules.json`) and fix each mode's temperature, output limit and JSON mode. Gemma
+  writes; the browser builds the inputs and runs the same checks as the backend (`_clean_record`, `_clean_card`,
+  `_misplaced`, `place_in_district`; prompt text and version hash identical to `build_prompt`).
+- Personas made or fine-tuned there are saved in that browser only (`localStorage`). Answers always use the
+  district's evidence, and there is no similarity score (the backend's comparison needs a sentence-embedding
+  model). The stunting pipeline run still needs the backend.
+- Pilot: `cd backend && .venv/bin/python ../scripts/chat_eval/persona_pilot.py` sends the Worker's exact requests
+  to Gemma for several districts and runs the browser's checks on the replies.
 
 ### Base personas, use-case enrichment and evaluation
 

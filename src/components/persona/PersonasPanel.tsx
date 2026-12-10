@@ -25,7 +25,8 @@ import { useTheme } from "@/lib/theme";
 import {
   formatFactorValue,
   KARNATAKA_REGIONS,
-  LIBRARY_LIVE,
+  PERSONA_TOOLS_LIVE,
+  PERSONA_VIA_WORKER,
   personaCard,
   rgbaCss,
   studyLens,
@@ -61,7 +62,12 @@ const SOURCE_BADGE: Record<string, { label: string; title: string }> = {
     title:
       "Written by an LLM from the district's encyclopedia article and the region's research brief; not source-verified",
   },
-  custom: { label: "Your persona", title: "Created or fine-tuned in this dashboard" },
+  custom: {
+    label: "Your persona",
+    title: PERSONA_VIA_WORKER
+      ? "Created or fine-tuned in this browser; saved here only"
+      : "Created or fine-tuned in this dashboard",
+  },
   draft: { label: "Draft", title: "Not saved yet" },
 };
 
@@ -219,7 +225,7 @@ function Picker({ onCreate }: { onCreate: (districtId: string, gender: Gender) =
                       No persona here yet.
                     </p>
                   )}
-                  {LIBRARY_LIVE && (
+                  {PERSONA_TOOLS_LIVE && (
                     <button
                       type="button"
                       onClick={() => onCreate(districtId, g)}
@@ -964,7 +970,7 @@ function PersonaView({ persona, onFineTune }: { persona: LibraryPersona; onFineT
         <span className="text-[10.5px] text-muted-foreground">
           {persona.districtName} district · persona {persona.version}
         </span>
-        {LIBRARY_LIVE && (
+        {PERSONA_TOOLS_LIVE && (
           <button
             type="button"
             onClick={onFineTune}

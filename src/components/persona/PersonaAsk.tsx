@@ -8,9 +8,12 @@
 import { Loader2, Send } from "lucide-react";
 import { useEffect, useState } from "react";
 
+import { WorkerUnlock } from "@/components/persona/WorkerUnlock";
+
 import {
   askWithAndWithout,
-  LIBRARY_LIVE,
+  PERSONA_TOOLS_LIVE,
+  PERSONA_VIA_WORKER,
   rgbaCss,
   useExplorerStore,
   type AskResult,
@@ -103,7 +106,7 @@ export function PersonaAsk({ persona, color }: { persona: LibraryPersona; color:
   const [result, setResult] = useState<AskResult | null>(null);
   const shortName = (persona.card?.name ?? persona.name).replace(/^The /, "the ");
 
-  if (!LIBRARY_LIVE)
+  if (!PERSONA_TOOLS_LIVE)
     return (
       <p className="rounded-xl border border-dashed border-panel-border px-4 py-3 text-[12px] leading-snug text-muted-foreground">
         Asking a persona needs the analysis backend; this published copy of the dashboard is
@@ -129,6 +132,7 @@ export function PersonaAsk({ persona, color }: { persona: LibraryPersona; color:
 
   return (
     <div className="space-y-3">
+      <WorkerUnlock />
       <form
         className="flex gap-2"
         onSubmit={(e) => {
@@ -174,15 +178,18 @@ export function PersonaAsk({ persona, color }: { persona: LibraryPersona; color:
             </button>
           ))}
         </div>
-        <label className="flex items-center gap-2 text-[11.5px] text-muted-foreground">
-          <input
-            type="checkbox"
-            checked={useEvidence}
-            onChange={(e) => setUseEvidence(e.target.checked)}
-            className="accent-current"
-          />
-          Give both answers {persona.districtName}&apos;s {EVIDENCE_LABEL[topic]} as evidence
-        </label>
+        {/* on the published site both answers always get the evidence: the Worker is not a general chatbot */}
+        {!PERSONA_VIA_WORKER && (
+          <label className="flex items-center gap-2 text-[11.5px] text-muted-foreground">
+            <input
+              type="checkbox"
+              checked={useEvidence}
+              onChange={(e) => setUseEvidence(e.target.checked)}
+              className="accent-current"
+            />
+            Give both answers {persona.districtName}&apos;s {EVIDENCE_LABEL[topic]} as evidence
+          </label>
+        )}
       </div>
 
       {error && (
@@ -231,9 +238,10 @@ export function PersonaAsk({ persona, color }: { persona: LibraryPersona; color:
             />
           </div>
           <p className="mt-2 text-[10.5px] leading-snug text-muted-foreground">
-            Highlighted points have no close match in the other answer. Both answers come from the
-            same model ({result.provider}) with the same instructions and evidence; only the persona
-            text differs.
+            {result.similarity != null &&
+              "Highlighted points have no close match in the other answer. "}
+            Both answers come from the same model ({result.provider}) with the same instructions and
+            evidence; only the persona text differs.
           </p>
         </div>
       )}

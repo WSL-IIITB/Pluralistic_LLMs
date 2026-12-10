@@ -44,6 +44,7 @@ const STATIC_FILES: Record<string, string> = {
 /** API path prefix -> the folder of per-id snapshots that stands in for it (`<prefix><id>` -> `<folder>/<id>.json`). */
 const STATIC_PREFIXES: [string, string][] = [
   ["/api/persona-library/extras/", "data/persona-extras"],
+  ["/api/persona-library/gen-context/", "data/persona-gen"],
 ];
 
 function staticFile(path: string): string | undefined {

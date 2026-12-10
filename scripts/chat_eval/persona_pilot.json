@@ -1,0 +1,158 @@
+[
+ {
+  "districtId": "29-569",
+  "gender": "male",
+  "contextChars": 29669,
+  "profile": {
+   "secs": 11.7,
+   "finish": "stop",
+   "chars": 5491
+  },
+  "card": {
+   "secs": 6.8,
+   "finish": "stop"
+  },
+  "persona": {
+   "name": "Raghavendra",
+   "place": "Brahmavara, Udupi",
+   "role": "Coconut oil mill laborer",
+   "words": 772,
+   "version": "18cba94498"
+  },
+  "ask": {
+   "secs": 2.9,
+   "persona": "In Udupi, we take great pride in our high literacy, but I see the struggles families face. While many children stay in school, some are pulled away by the need to earn. At Malpe harbour, you can see children working, often because their families are desperate for extra income. Even when children finish their studies, some simply stop showing up for their final SSLC board exams, which is a quiet wa",
+   "generic": "While Udupi has very high school passing rates, families still face hidden challenges that pull children away from education. One major issue is the pressure of child labour, particularly around Malpe harbour, where children are sometimes found working in the fishing industry. Even when children sta"
+  }
+ },
+ {
+  "districtId": "29-565",
+  "gender": "female",
+  "contextChars": 33583,
+  "profile": {
+   "secs": 11.4,
+   "finish": "stop",
+   "chars": 5152
+  },
+  "card": {
+   "secs": 7.1,
+   "finish": "stop"
+  },
+  "persona": {
+   "name": "Laxmidevi",
+   "place": "Sandur, Ballari",
+   "role": "Stone crushing unit worker",
+   "words": 741,
+   "version": "f057f76c97"
+  },
+  "ask": {
+   "secs": 2.9,
+   "persona": "In our part of Sandur, keeping children in school is a constant struggle. Many families face a hard choice when the school is too far away. For our girls, the distance to higher classes is a major worry; often, local schools only go up to grade 8, and the higher schools are far from home or hostels, making parents hesitant to send them. We also see many children missing out because they are needed",
+   "generic": "Families in Ballari face several hurdles that make staying in school difficult. One major problem is that many local schools only offer classes up to grade 8. For higher grades, children must travel much further, and parents often worry about the safety and distance, especially for girls. Even when "
+  }
+ },
+ {
+  "districtId": "29-570",
+  "gender": "female",
+  "contextChars": 32777,
+  "profile": {
+   "secs": 13.8,
+   "finish": "stop",
+   "chars": 6595
+  },
+  "card": {
+   "secs": 6.5,
+   "finish": "stop"
+  },
+  "persona": {
+   "name": "Shanthamma",
+   "place": "Mudigere, Chikkamagaluru",
+   "role": "Small-scale coffee and arecanut grower",
+   "words": 949,
+   "version": "ed9cf1341a"
+  },
+  "ask": {
+   "secs": 2.9,
+   "persona": "In our hills, keeping children in school is a constant struggle against the seasons. During the coffee and pepper harvests, many families migrate to work in the plantations, living in makeshift roadside tents. In these camps, children often stay behind to mind younger siblings instead of attending classes. For our forest communities near Ajjampura, getting to school is even harder, especially when",
+   "generic": "Families in Chikkamagaluru face many hurdles that pull children away from classrooms. During the coffee and pepper harvest seasons, many families migrate to work in plantations, living in roadside tents where children often stay behind to mind younger siblings instead of attending school. For some, "
+  }
+ },
+ {
+  "districtId": "29-582",
+  "gender": "male",
+  "contextChars": 27335,
+  "profile": {
+   "secs": 11.2,
+   "finish": "stop",
+   "chars": 5358
+  },
+  "card": {
+   "secs": 6.7,
+   "finish": "stop"
+  },
+  "persona": {
+   "name": "Muniyappa",
+   "place": "Sidlaghatta, Chikkaballapur",
+   "role": "Seasonal vineyard laborer",
+   "words": 739,
+   "version": "f8d6680947"
+  },
+  "ask": {
+   "secs": 2.8,
+   "persona": "In our villages around Sidlaghatta, keeping children in school is a constant struggle against hard realities. For many families like mine, the pressure to earn means children are often pulled away to help with work or to lighten the household burden. I have seen how girls suffer most; some are forced into early marriages, especially in border areas, which ends their education completely. Even when",
+   "generic": "In Chikkaballapur, families face heavy pressure to pull girls out of school once they reach their teenage years. In border areas like Bagepalli, parents often marry off their daughters young to reduce the financial burden on the household. This often means a girl's education ends abruptly, sometimes"
+  }
+ },
+ {
+  "districtId": "29-575",
+  "gender": "female",
+  "contextChars": 35842,
+  "profile": {
+   "secs": 11.0,
+   "finish": "stop",
+   "chars": 5217
+  },
+  "card": {
+   "secs": 6.6,
+   "finish": "stop"
+  },
+  "persona": {
+   "name": "Kusuma",
+   "place": "Belthangady, Dakshina Kannada",
+   "role": "Cashew processing worker",
+   "words": 733,
+   "version": "ac8239950c"
+  },
+  "ask": {
+   "secs": 2.5,
+   "persona": "Even though our district has the best SSLC results in the state, many families like mine still struggle to keep children in school. The biggest problem is that work is seasonal. When my husband or neighbors have to migrate for plantation work or when the cashew season changes, children often have to move with them, which pulls them away from their classrooms. Sometimes, even students who are enrol",
+   "generic": "Even though this district has excellent school results, many families struggle to keep their children in the classroom. The biggest problem is seasonal migration. When parents have to move away for work, children often end up out of school because they cannot stay behind or follow their families. Th"
+  }
+ },
+ {
+  "districtId": "29-556",
+  "gender": "male",
+  "contextChars": 32235,
+  "profile": {
+   "secs": 12.5,
+   "finish": "stop",
+   "chars": 6012
+  },
+  "card": {
+   "secs": 6.8,
+   "finish": "stop"
+  },
+  "persona": {
+   "name": "Mallesh",
+   "place": "Mudhol, Bagalkote",
+   "role": "Small-scale farmer",
+   "words": 865,
+   "version": "dd0258c860"
+  },
+  "ask": {
+   "secs": 2.6,
+   "persona": "In our villages, keeping children in school is a constant struggle against hard realities. When the crops fail or sugarcane prices drop, families face terrible pressure to cut costs. I have seen how some families, driven by the loss of livelihoods, decide to marry off their daughters early just to reduce the number of mouths to feed. It is heartbreaking to see girls leave school because of these e",
+   "generic": "In Bagalkote, families face several pressures that pull children away from classrooms. When livelihoods are lost, especially during difficult times like the pandemic, many parents see marrying off their daughters as a way to reduce household costs. This makes child marriage a major reason girls leav"
+  }
+ }
+]

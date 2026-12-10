@@ -46,6 +46,52 @@ def extras(persona_id: str) -> dict:
             "evaluation": persona_eval.for_persona(persona_id)}
 
 
+@router.get("/gen-context/{district_id}")
+def gen_context(district_id: str) -> dict:
+    """Everything the static site needs to write, check and ask a persona for one district without this backend:
+    the same inputs `persona_library.generate` gives the model, what `encyclopedia.place_in_district` and
+    `_misplaced` check against, and the evidence `ask` hands to both answers (src/lib/worldview/personaGen.ts)."""
+    import re as _re
+
+    from . import encyclopedia
+
+    district = lib.district_by_id().get(district_id)
+    if not district:
+        raise HTTPException(status_code=404, detail="no such district")
+    region = lib.region_by_id()[district["regionId"]]
+    art = encyclopedia.district(district_id) or {"articles": []}
+    title = lambda a: _re.sub(r"\s+district.*$|,.*$", "", a["title"], flags=_re.I)  # noqa: E731
+    others = {}
+    for d in lib.districts():
+        if d["districtId"] == district_id:
+            continue
+        o = encyclopedia.district(d["districtId"]) or {"articles": []}
+        others[d["districtId"]] = sorted(set(encyclopedia.taluks(d["districtId"])) | {title(a) for a in o["articles"]})
+    text = " ".join(a["text"] for a in art["articles"]).lower()
+    return {
+        "districtId": district_id,
+        "districtName": district["name"],
+        "regionId": district["regionId"],
+        "regionName": region["name"],
+        "regionDefinition": region.get("definition", ""),
+        "regionBrief": lib._region_brief(district["regionId"]),
+        "encyclopedia": encyclopedia.district_text(district_id),
+        "taluks": encyclopedia.taluks(district_id),
+        "sources": encyclopedia.sources(district_id),
+        "placeCheck": {
+            "hasCorpus": bool(art["articles"]),
+            "ownNames": sorted(set(encyclopedia.taluks(district_id)) | {title(a) for a in art["articles"]}
+                               | set(lib._district_aliases(district_id))),
+            "otherNames": others,
+            "articleWords": sorted(set(_re.findall(r"[a-z][a-z'-]{2,}", text))),
+            "titleWords": sorted({w.lower() for a in art["articles"] for w in _re.findall(r"[A-Za-z]+", a["title"])}),
+            "generic": sorted(encyclopedia._GENERIC),
+        },
+        "districtNames": [{"id": d["districtId"], "name": d["name"]} for d in lib.districts()],
+        "evidence": {t: lib.topic_evidence(t, district_id) for t in lib.TOPICS_EVIDENCE},
+    }
+
+
 @router.get("/{persona_id}")
 def persona(persona_id: str) -> dict:
     record = lib.get_persona(persona_id)

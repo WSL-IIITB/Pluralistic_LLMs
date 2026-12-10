@@ -6,13 +6,16 @@
  */
 
 import { Loader2, RefreshCw, Save, Sparkles, Trash2, X } from "lucide-react";
+
+import { WorkerUnlock } from "@/components/persona/WorkerUnlock";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import {
   deleteCustomPersona,
   generatePersona,
   KARNATAKA_REGIONS,
-  LIBRARY_LIVE,
+  PERSONA_TOOLS_LIVE,
+  PERSONA_VIA_WORKER,
   personaCard,
   rebuildCard,
   rgbaCss,
@@ -93,7 +96,7 @@ export function PersonaEditor({
     root.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, []);
 
-  if (!LIBRARY_LIVE)
+  if (!PERSONA_TOOLS_LIVE)
     return (
       <p className="rounded-xl border border-dashed border-panel-border px-4 py-3 text-[12px] text-muted-foreground">
         Creating personas needs the analysis backend; this published copy of the dashboard is
@@ -162,6 +165,7 @@ export function PersonaEditor({
       className="scroll-mt-4 space-y-4 rounded-2xl border p-4"
       style={{ borderColor: rgbaCss(region.color, 0.6), background: rgbaCss(region.color, 0.05) }}
     >
+      <WorkerUnlock />
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="label-micro">
@@ -175,6 +179,8 @@ export function PersonaEditor({
             {base && !editingCustom
               ? "Change where they live or any trait and re-create them, or edit their text directly. The original stays as it is; your version is saved as a new persona."
               : "Place a person in a district, fix any traits you care about, and let the model write the rest from the region's research brief. Review and edit before saving."}
+            {PERSONA_VIA_WORKER &&
+              " On this published site Gemma writes the persona, and what you save stays in this browser only."}
           </p>
         </div>
         <button

@@ -13,6 +13,11 @@
  * With `mode: "plan"` the server-held PLANNER rules are used instead: the model only turns the question into a
  * JSON plan of calculations over the tables in `context`, which the browser runs exactly (src/lib/worldview/
  * analysis.ts) and then sends back, as a COMPUTED ANALYSIS section, in a normal answer request.
+ * The persona modes serve the Personas tab on the static site (src/lib/worldview/personaGen.ts):
+ * `persona_profile` writes a persona from the district inputs in `context`, `persona_card` distils its display
+ * card, and `persona_answer` answers a question on the district evidence, as the person given in `context` or,
+ * when that is null, plainly (so the two answers differ only by the persona). Each mode's prompt, output limit,
+ * temperature and JSON mode are fixed here, never by the browser.
  * Secrets (CHAT_PASSPHRASE, GEMMA_UPSTREAM_URL) exist only as Worker secrets.
  */
 
@@ -44,9 +49,22 @@ const UPSTREAM_FIRST_BYTE_MS = 60_000;
 const DEFAULT_MODEL = "Firworks/gemma-4-26B-A4B-it-fp8";
 
 const SYSTEM_PROMPT = rules.system.replace("{{REFUSAL}}", `"${rules.refusal}"`);
-const PLANNER_PROMPT = rules.planner;
 
-type Mode = "answer" | "plan";
+interface ModeSpec {
+  system: string;
+  maxTokens: number;
+  temperature: number;
+  json: boolean;
+}
+const MODES = {
+  answer: { system: SYSTEM_PROMPT, maxTokens: MAX_OUTPUT_TOKENS, temperature: 0, json: false },
+  plan: { system: rules.planner, maxTokens: MAX_PLAN_TOKENS, temperature: 0, json: false },
+  // a new persona should differ each time it is re-created: the only mode with a non-zero temperature
+  persona_profile: { system: rules.persona_profile, maxTokens: 3600, temperature: 0.7, json: true },
+  persona_card: { system: rules.persona_card, maxTokens: 2000, temperature: 0, json: true },
+  persona_answer: { system: rules.persona_answer, maxTokens: 900, temperature: 0, json: true },
+} satisfies Record<string, ModeSpec>;
+type Mode = keyof typeof MODES;
 
 function allowedOrigins(env: ChatEnv): string[] {
   return (env.ALLOWED_ORIGINS ?? "")
@@ -99,7 +117,8 @@ interface Turn {
 function validate(body: unknown): { context: string; messages: Turn[]; mode: Mode } | string {
   if (!body || typeof body !== "object") return "Body must be a JSON object.";
   const { context, messages, mode } = body as { context?: unknown; messages?: unknown; mode?: unknown };
-  if (mode !== undefined && mode !== "answer" && mode !== "plan") return "`mode` must be 'answer' or 'plan'.";
+  if (mode !== undefined && (typeof mode !== "string" || !Object.prototype.hasOwnProperty.call(MODES, mode)))
+    return `\`mode\` must be one of: ${Object.keys(MODES).join(", ")}.`;
   if (typeof context !== "string" || !context.trim()) return "`context` must be a non-empty string.";
   if (context.length > MAX_CONTEXT_CHARS) return `\`context\` is longer than ${MAX_CONTEXT_CHARS} characters.`;
   if (!Array.isArray(messages) || messages.length === 0) return "`messages` must be a non-empty array.";
@@ -115,7 +134,7 @@ function validate(body: unknown): { context: string; messages: Turn[]; mode: Mod
     clean.push({ role, content });
   }
   if (clean[clean.length - 1]!.role !== "user") return "The last message must be from the user.";
-  return { context, messages: clean, mode: mode === "plan" ? "plan" : "answer" };
+  return { context, messages: clean, mode: (mode as Mode | undefined) ?? "answer" };
 }
 
 export async function handleChat(request: Request, env: ChatEnv): Promise<Response> {
@@ -161,16 +180,15 @@ export async function handleChat(request: Request, env: ChatEnv): Promise<Respon
 
   // Keep the client-supplied context from closing the delimiter the rules rely on.
   const context = checked.context.replaceAll("</CONTEXT>", "</ CONTEXT>").replaceAll("<CONTEXT>", "< CONTEXT>");
+  const spec: ModeSpec = MODES[checked.mode];
   const upstreamBody = {
     model: env.GEMMA_MODEL || DEFAULT_MODEL,
-    temperature: 0,
-    max_tokens: checked.mode === "plan" ? MAX_PLAN_TOKENS : MAX_OUTPUT_TOKENS,
+    temperature: spec.temperature,
+    max_tokens: spec.maxTokens,
     stream: true,
+    ...(spec.json ? { response_format: { type: "json_object" } } : {}),
     messages: [
-      {
-        role: "system",
-        content: `${checked.mode === "plan" ? PLANNER_PROMPT : SYSTEM_PROMPT}\n\n<CONTEXT>\n${context}\n</CONTEXT>`,
-      },
+      { role: "system", content: `${spec.system}\n\n<CONTEXT>\n${context}\n</CONTEXT>` },
       ...checked.messages,
     ],
   };
