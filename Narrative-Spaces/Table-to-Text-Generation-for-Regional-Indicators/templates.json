@@ -1,0 +1,64 @@
+{
+  "indicators": {
+    "total number of school": {
+      "kind": "count",
+      "label": "number of schools",
+      "row_template": "{entity} had {value} schools in {year}."
+    },
+    "total number of enrolments": {
+      "kind": "count",
+      "label": "student enrolment",
+      "row_template": "{entity} recorded an enrolment of {value} students in {year}."
+    },
+    "enrolment of students": {
+      "kind": "count",
+      "label": "student enrolment",
+      "row_template": "{entity} recorded an enrolment of {value} students in {year}."
+    },
+    "total number of teachers": {
+      "kind": "count",
+      "label": "number of teachers",
+      "row_template": "{entity} had {value} teachers in {year}."
+    },
+    "pupil teacher ratio": {
+      "kind": "ratio",
+      "label": "pupil-teacher ratio",
+      "row_template": "{entity} had a pupil-teacher ratio of {value} in {year}."
+    },
+    "dropout rate": {
+      "kind": "percentage",
+      "label": "dropout rate",
+      "row_template": "{entity} recorded a dropout rate of {value}% in {year}."
+    },
+    "transition rate": {
+      "kind": "percentage",
+      "label": "transition rate",
+      "row_template": "{entity} recorded a transition rate of {value}% in {year}."
+    },
+    "retention rate": {
+      "kind": "percentage",
+      "label": "retention rate",
+      "row_template": "{entity} recorded a retention rate of {value}% in {year}."
+    },
+    "gross enrolment ratio (ger)": {
+      "kind": "percentage",
+      "label": "gross enrolment ratio",
+      "row_template": "{entity} recorded a gross enrolment ratio of {value}% in {year}."
+    }
+  },
+  "fallbacks": {
+    "percentage": "For {entity}, {indicator} was {value}% in {year}.",
+    "ratio": "For {entity}, {indicator} was {value} in {year}.",
+    "value": "For {entity}, {indicator} was {value} in {year}."
+  },
+  "summaries": {
+    "count": "Across {region_count} regions, the total {label} in {year} was {total}, with an average of {average} per region. {highest_entity} ranked first with {highest_value}, while {lowest_entity} recorded the lowest value at {lowest_value}. The top {top_count} regions were {top_regions}.",
+    "non_additive": "Across {region_count} regions, the average {label} in {year} was {average}{unit}. {highest_entity} ranked first with {highest_value}{unit}, while {lowest_entity} recorded the lowest value at {lowest_value}{unit}. The top {top_count} regions were {top_regions}."
+  },
+  "comparisons": {
+    "increase": "{entity}'s {label} increased from {from_value}{unit} in {from_year} to {to_value}{unit} in {to_year}, an increase of {percentage_change}%.",
+    "decrease": "{entity}'s {label} decreased from {from_value}{unit} in {from_year} to {to_value}{unit} in {to_year}, a decrease of {percentage_change}%.",
+    "no_change": "{entity}'s {label} remained unchanged at {to_value}{unit} between {from_year} and {to_year}.",
+    "zero_baseline": "{entity}'s {label} changed from {from_value}{unit} in {from_year} to {to_value}{unit} in {to_year}. Percentage change cannot be calculated from a zero baseline."
+  }
+}
