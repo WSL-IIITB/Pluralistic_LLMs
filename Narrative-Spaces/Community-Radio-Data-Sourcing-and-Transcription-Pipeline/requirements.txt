@@ -1,0 +1,7 @@
+# Collection and audio validation; Python 3.11 recommended.
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+feedparser>=6,<7
+av>=14,<20
+yt-dlp>=2025.1
+numpy>=1.26,<3

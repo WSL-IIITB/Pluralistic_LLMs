@@ -1,0 +1,151 @@
+[
+  {
+    "station": "Kumaon Vani",
+    "url": "https://www.youtube.com/watch?v=FeFU0ivNbS8",
+    "page": "https://www.youtube.com/watch?v=FeFU0ivNbS8",
+    "topic": "Agriculture",
+    "locality": "Uttarakhand",
+    "language_hint": "Hindi",
+    "method": "Public media via yt-dlp"
+  },
+  {
+    "station": "Kumaon Vani",
+    "url": "https://www.youtube.com/watch?v=5dKme92DldM",
+    "page": "https://www.youtube.com/watch?v=5dKme92DldM",
+    "topic": "Agriculture",
+    "locality": "Uttarakhand",
+    "language_hint": "Hindi",
+    "method": "Public media via yt-dlp"
+  },
+  {
+    "station": "CR Connect",
+    "url": "https://www.mixcloud.com/Alfazemewat/helpline-climate-smart-water-saving-practices-expert-sh-lalit-mohan-sharma/",
+    "page": "https://www.mixcloud.com/Alfazemewat/helpline-climate-smart-water-saving-practices-expert-sh-lalit-mohan-sharma/",
+    "topic": "Agriculture",
+    "locality": "Nuh, Haryana",
+    "language_hint": "Hindi",
+    "method": "Public media via yt-dlp"
+  },
+  {
+    "station": "CR Connect",
+    "url": "https://www.mixcloud.com/Alfazemewat/ep_2-covid-19-vaccination_myths-around-vaccination/",
+    "page": "https://www.mixcloud.com/Alfazemewat/ep_2-covid-19-vaccination_myths-around-vaccination/",
+    "topic": "Health",
+    "locality": "Nuh, Haryana",
+    "language_hint": "Hindi",
+    "method": "Public media via yt-dlp"
+  },
+  {
+    "station": "CR Connect",
+    "url": "https://www.mixcloud.com/Alfazemewat/ep-2-poshan-ki-potali_prenatal-care-precautions-during-pregnancy/",
+    "page": "https://www.mixcloud.com/Alfazemewat/ep-2-poshan-ki-potali_prenatal-care-precautions-during-pregnancy/",
+    "topic": "Health",
+    "locality": "Nuh, Haryana",
+    "language_hint": "Hindi",
+    "method": "Public media via yt-dlp"
+  },
+  {
+    "station": "Gurgaon Ki Awaaz",
+    "url": "https://www.youtube.com/watch?v=oz9KQT1xwoU",
+    "page": "https://www.youtube.com/watch?v=oz9KQT1xwoU",
+    "topic": "Education",
+    "locality": "Gurugram, Haryana",
+    "language_hint": "Hindi",
+    "method": "Public media via yt-dlp"
+  },
+  {
+    "station": "Gurgaon Ki Awaaz",
+    "url": "https://www.youtube.com/watch?v=fcxqjU2sdrU",
+    "page": "https://www.youtube.com/watch?v=fcxqjU2sdrU",
+    "topic": "Education",
+    "locality": "Gurugram, Haryana",
+    "language_hint": "Hindi",
+    "method": "Public media via yt-dlp"
+  },
+  {
+    "station": "Gurgaon Ki Awaaz",
+    "url": "https://www.youtube.com/watch?v=mfLwlBzOiJ0",
+    "page": "https://www.youtube.com/watch?v=mfLwlBzOiJ0",
+    "topic": "Health",
+    "locality": "Gurugram, Haryana",
+    "language_hint": "Hindi",
+    "method": "Public media via yt-dlp"
+  },
+  {
+    "title": "തുടർപഠനം - അനന്തസാധ്യതകൾ - മെയ് 26",
+    "date": "Wed, 27 May 2026 07:46:18 GMT",
+    "page": "https://podcasters.spotify.com/pod/show/radiomattoli/episodes/------26-e3jv3jf",
+    "station": "mattoli",
+    "topic": "Education",
+    "locality": "Wayanad, Kerala",
+    "language_hint": "Malayalam",
+    "method": "RSS enclosure",
+    "url": "https://anchor.fm/s/2b3c7ff0/podcast/play/120605743/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-27%2Fba9a40f7-00ea-05ec-2ec3-d4fad6bac5bd.mp3"
+  },
+  {
+    "title": "Health Connect May 26",
+    "date": "Wed, 27 May 2026 07:17:20 GMT",
+    "page": "https://podcasters.spotify.com/pod/show/radiomattoli/episodes/Health-Connect-May-26-e3jv125",
+    "station": "mattoli",
+    "topic": "Health",
+    "locality": "Wayanad, Kerala",
+    "language_hint": "Malayalam",
+    "method": "RSS enclosure",
+    "url": "https://anchor.fm/s/2b3c7ff0/podcast/play/120603141/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-27%2Fde865e2f-085f-92b5-9f0d-a5240dbb9399.mp3"
+  },
+  {
+    "title": "ഞാററുവേല - കൂൺ കൃഷി - ജൂലൈ 03",
+    "date": "Sat, 05 Jul 2025 09:11:31 GMT",
+    "page": "https://podcasters.spotify.com/pod/show/radiomattoli/episodes/-------03-e354n9o",
+    "station": "mattoli",
+    "topic": "Agriculture",
+    "locality": "Wayanad, Kerala",
+    "language_hint": "Malayalam",
+    "method": "RSS enclosure",
+    "url": "https://anchor.fm/s/2b3c7ff0/podcast/play/105061112/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-5%2F6e174268-c7dc-55aa-2cee-93d677f00496.mp3"
+  },
+  {
+    "title": "ഞാററുവേല - മൺസൂൺ കൃഷി - ജൂലായ് 02",
+    "date": "Sat, 05 Jul 2025 09:04:34 GMT",
+    "page": "https://podcasters.spotify.com/pod/show/radiomattoli/episodes/-------02-e354n67",
+    "station": "mattoli",
+    "topic": "Agriculture",
+    "locality": "Wayanad, Kerala",
+    "language_hint": "Malayalam",
+    "method": "RSS enclosure",
+    "url": "https://anchor.fm/s/2b3c7ff0/podcast/play/105060999/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-5%2F637f6419-a653-e885-f505-e736542736ac.mp3"
+  },
+  {
+    "title": "AUCR90.8-குருமொழி -Episode- 76",
+    "date": "Thu, 01 Oct 2026 00:15:00 GMT",
+    "page": "https://podcasters.spotify.com/pod/show/aucrfm/episodes/AUCR90-8---Episode--76-e3pg0rn",
+    "station": "alagappa",
+    "topic": "Education",
+    "locality": "Karaikudi, Tamil Nadu",
+    "language_hint": "Tamil",
+    "method": "RSS enclosure",
+    "url": "https://anchor.fm/s/bc174690/podcast/play/126402871/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-28%2Fbbe518bf-4dc8-1803-5bda-ee60887423f6.mp3"
+  },
+  {
+    "title": "AUCR 90.8 Director Speech On World Education Day",
+    "date": "Wed, 25 Jan 2023 10:13:09 GMT",
+    "page": "https://podcasters.spotify.com/pod/show/aucrfm/episodes/AUCR-90-8-Director-Speech-On-World-Education-Day-e1tvtae",
+    "station": "alagappa",
+    "topic": "Education",
+    "locality": "Karaikudi, Tamil Nadu",
+    "language_hint": "Tamil",
+    "method": "RSS enclosure",
+    "url": "https://anchor.fm/s/bc174690/podcast/play/64008974/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-25%2F196ea0ec-91b5-e4c5-3334-73fbc4f5e5fb.mp3"
+  },
+  {
+    "station": "Namdu1Radio",
+    "title": "Girish–Achutrao corona N1Radio (archive filename)",
+    "topic": "Health",
+    "locality": "Karnataka; village context requires listening",
+    "language_hint": "Kannada (expected, unverified)",
+    "date": null,
+    "method": "Public share WebDAV",
+    "url": "https://files.janastu.org/public.php/webdav/Audios/girish-achutrao-corona-n1radio.ogg",
+    "page": "https://www.are.na/block/15420328"
+  }
+]
